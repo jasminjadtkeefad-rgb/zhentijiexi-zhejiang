@@ -1,66 +1,78 @@
-# 阿里云部署
+# 阿里云 ECS 与 RDS MySQL 部署
 
-前端静态文件由 ECS 上的 Nginx 提供。Nginx 把同域 `/api/` 请求转给仅监听环回地址的 Express。应用通过 VPC 私网连接 RDS MySQL 8.4。这种部署让题库与接口都走同一个 HTTPS 域名，浏览器无需配置另一套 API 地址。RDS 的 MySQL 版本以所选地域实际提供的规格为准。若该地域没有 8.4，可在购买前选择提供该版本的地域。
+Nginx 直接提供静态题库，将同一域名的 `/api/` 转发到 ECS 环回地址上的 Express。用户、会话、词条、设置、导入回执与 D1 身份映射保存在 RDS。浏览器使用第一方 HTTPS Cookie。
 
-## 本地开发
+## 容量及费用
 
-保留本地现有 `zhejiang_exam` 数据库和 `exam_app` 用户。使用 Node.js 22 或更新版本。先备份已有库，并检查下列元数据。
+以下是约 1,000 个注册账号、日常读题为主、单地域部署的起步选型。注册总数不能直接推算高峰并发，bcrypt 登录主要消耗 ECS CPU。
 
-```sql
-SHOW CREATE TABLE zhejiang_exam.users;
-SHOW CREATE TABLE zhejiang_exam.wordbook_items;
-SHOW GRANTS FOR CURRENT_USER;
-```
+| 资源 | 起步配置与依据 |
+| --- | --- |
+| ECS | 通用或经济型 2 vCPU、2–4 GiB RAM，40 GiB 系统盘。2 GiB 适合轻量运行，4 GiB 给依赖安装、发布与高峰登录留出空间。 |
+| RDS | 同 VPC 的 MySQL 8.4，优先比较当地可售的入门 1–2 核、2–4 GiB、20–40 GiB SSD。预算优先可选基础版，需实例故障自动切换时选高可用版。 |
+| 网络 | 同地域私网访问 RDS，公网带宽可从 3–5 Mbps 或按使用流量计费起步。题库按章节加载。监测高峰带宽、API 延迟、429、CPU、内存、连接数与存储增长后调整。 |
+| 备份 | 开启 RDS 自动备份及可用的日志备份，按可接受的数据损失窗口和保留期选择配置。旧方案保留最多 52 周周备份，如需同等历史跨度，将加密周期备份保存在限权存储中并做恢复演练。 |
 
-迁移会保留既有记录、表名与列。它识别整数自增主键、`users.username`、`users.password_hash`、`created_at`、`wordbook_items.user_id` 与 `word`，沿用已有 `part_of_speech` / `pos` 和 `meaning` / `gloss` / `definition`。它会添加缺少的词卡字段和会话、导入回执表。既有用户名索引区分大小写时，需要补充规范化唯一索引。遇到不兼容的基础字段或已有大小写重名时会报错。MySQL DDL 逐条提交，请先在备份副本运行并检查。运行时需 SELECT、INSERT、UPDATE、DELETE。迁移所需 CREATE、ALTER、INDEX、REFERENCES 权限可由单独的数据库迁移账号持有。
+规格和费用取决于地域、可售版本、可用性、流量及备份保留期。下单、计费方式、预算和域名由账号持有人确认。当前公网可用性需要从实际大陆网络验收。
+
+## 私网、系统与凭据
+
+1. ECS 与 RDS 放入同一 VPC，RDS 白名单仅允许所需 ECS 私网来源。安全组开放 80/443，维护入口限制来源。在 RDS 建立 `zhejiang_exam`。运行账号 `exam_app` 只有本库 SELECT、INSERT、UPDATE、DELETE。另行发放仅用于建表和增量迁移的管理账号。
+2. 以下脚本面向使用 systemd 的 Ubuntu ECS。由管理员准备 Nginx、Git、curl、tar、flock 及系统可访问的 Node 22.9+（建议当前受支持的 Node 24 LTS）。建立非 root 发布账号，并为其授权有限的 `sudo systemctl restart zhejiang-exam`。Node 的安装路径需同时对服务账号可读可执行。
+3. 在 ECS 的私有目录保存应用环境和迁移环境。应用模板为 [.env.example](../.env.example)，管理模板为 [.env.migration.example](../.env.migration.example)。以 root 管理 `/etc/zhejiang-exam/server.env` 和 `/etc/zhejiang-exam/migration.env`，权限 0600。systemd 读取前者后以 `zhejiang-exam` 运行。RDS 官方 CA 文件应允许服务读取。
+4. 生产应用设置 `NODE_ENV=production`、`HOST=127.0.0.1`、`PORT=3000`、`TRUST_PROXY_HOPS=1`、`APP_ORIGINS=`、`DB_HOST=实际RDS私网主机名`、`DB_PORT=3306`、`DB_NAME=zhejiang_exam`、`DB_USER=exam_app`、`DB_TLS=1`、`DB_CA_FILE=/etc/zhejiang-exam/rds-ca.pem`，填写实际 `DB_PASSWORD` 和至少 32 字节随机 `JWT_SECRET`。密钥跨发布保持稳定。迁移配置使用相同数据库地址与 TLS 配置，并单独填写 `MIGRATION_DB_USER` 和 `MIGRATION_DB_PASSWORD`。应用进程不读取管理文件。
+5. 暂无正式域名时可用本机开发服务，或在已有 ECS 通过 SSH 本地端口转发测试。正式站点需配置域名解析、适用的备案和匹配主机名的 TLS 证书。脚本约定证书位于 `/etc/letsencrypt/live/实际域名/{fullchain.pem,privkey.pem}`，也可由管理员审阅后调整路径。
+
+## 首次安装、验证及上线
+
+在独立的运维检出中获取已审核的完整提交 SHA。发布目录与代码检出分开。先执行一次系统配置。
 
 ```sh
-npm ci
-cp -n .env.example .env
-# 编辑 .env，填写现有 MySQL 的配置和随机 JWT_SECRET。
-# openssl rand -hex 48
-npm run db:migrate
-npm run build
-npm start
+sudo ./deploy/bootstrap.sh deployer 实际域名
 ```
 
-同一台机器上可以填写 `DB_SOCKET_PATH`。若本地开发通过 TCP 连接 MySQL 8.4，启用受信任的 TLS，或将 MySQL 数据目录的可信 `public_key.pem` 复制到应用可读位置，并设置 `DB_SERVER_PUBLIC_KEY_FILE`。相关值均保存在私有环境文件中。`npm test` 只接受名称以 `_test` 结尾的验证库。Codex Cloud 的独立测试库用 `scripts/cloud-dev.sh prepare` 启动数据库和初始化结构，`scripts/cloud-dev.sh start` 启动网站，`scripts/cloud-dev.sh test` 执行 API 集成测试。浏览器回归使用 `npm run test:browser`，可用 `CHROMIUM_PATH` 指定已有 Chromium。
+脚本创建低权限服务账号、发布目录，安装 Nginx 和 systemd 配置并运行 `nginx -t`。它会要求人工审阅已存在且内容不同的系统配置。然后以发布账号构建指定版本。
 
-## ECS 和 RDS
-
-1. 确认地域、ECS 与 RDS 规格和预算。将实例放在同一 VPC。限制 RDS 私网白名单为 ECS 的实际私网来源，避免把 3306 暴露到公网。在 RDS 中创建 `zhejiang_exam` 并启用自动备份。在空库中运行迁移即可建表。若需搬迁现有 MySQL 数据，先在测试实例做备份恢复演练，再安排写入冻结、备份、导入、核对行数和切换。
-2. 让 ECS 安装 Node.js 22 或以上版本与 Nginx。检出审核过的提交到 `/srv/zhejiang-exam`，用构建用户执行 `npm ci` 和 `npm run build`。静态文件发布范围为 `dist/`。让 Nginx 能遍历上层目录并读取静态文件，例如 `chmod -R a+rX dist`。应用账号 `zhejiang-exam` 只需读程序文件。创建同名系统用户和组后，把 [systemd 单元](../deploy/zhejiang-exam.service) 安装到 `/etc/systemd/system/`。如 Node.js 的绝对路径不同，更新 `ExecStart`。
-3. 创建 root 专用的 `/etc/zhejiang-exam/server.env`，权限设为 0600。参照 `.env.example` 填入下列配置，将占位项替换为实际值。数据库密码和 JWT 密钥通过安全配置渠道录入。JWT 密钥更新会使现有 JWT 失效。将 RDS 官方 CA 放到只有服务能读取的路径，CA 文件应允许 systemd 服务账号读取。
-```dotenv
-NODE_ENV=production
-HOST=127.0.0.1
-PORT=3000
-TRUST_PROXY_HOPS=1
-APP_ORIGINS=
-DB_HOST=实际的RDS私网主机名
-DB_PORT=3306
-DB_NAME=zhejiang_exam
-DB_USER=exam_app
-DB_PASSWORD=从安全配置渠道录入
-DB_TLS=1
-DB_CA_FILE=/etc/zhejiang-exam/rds-ca.pem
-JWT_SECRET=单独生成的随机密钥
+```sh
+read -r revision
+./deploy/release.sh stage "$revision"
 ```
-4. 从应用目录按 [迁移方案](mysql-migration.md) 核对已有库，用具备迁移权限的配置运行 `node --env-file=/path/to/migration.env server/migrate.js`。生产服务继续使用受限的 `exam_app`。执行 `systemctl daemon-reload` 和 `systemctl enable --now zhejiang-exam`，先从 ECS 本机测试 `curl -fsS http://127.0.0.1:3000/api/health`。
-5. 有域名和 TLS 证书后，将 [Nginx 配置](../deploy/nginx.conf) 安装到生效的站点目录。替换示例主机名、证书路径，核对 Nginx 能读 `dist/`。执行 `nginx -t` 后重载。安全组仅开放所需的 80/443 及受限运维入口。当前反代拓扑为单层 Nginx，`TRUST_PROXY_HOPS=1`，由 Nginx 用实际客户端地址重写转发头。若以后引入 CDN 或负载均衡，先核对可信代理链。API 默认同源。若增设同站的前端来源，可明确填入 `APP_ORIGINS`，并在前端站点反代 `/api/`，以便账号 Cookie 保持第一方上下文。
-6. 发布后从中国大陆实际网络检查 HTTPS 首页、题库、`/api/health`、注册、退出、跨设备收藏。检查有道朗读和外链词典。它们沿用原网站的外部服务。Cloudflare 统计脚本属于原站外部请求，题库与认证均可独立加载。检查 RDS 备份策略，并从恢复副本验证定期可恢复性。可以用计划任务定期清理过期会话 `DELETE FROM sessions WHERE expires_at < UTC_TIMESTAMP(3)`。
 
-## 暂无域名的测试
+输入审核通过的 40 位提交 SHA。构建通过 `git archive` 提取该提交，执行锁文件安装、静态构建及生产依赖裁剪。管理员从已审阅的发布版本执行数据库工作，先在可恢复副本演练。这里的绝对路径示例假定环境文件由管理员读取。
 
-在本机或云机器环回地址用开发配置完成浏览器验证。若已有 ECS，可通过 SSH 隧道将测试服务转发到个人电脑的环回地址，公开上线前保持服务仅在内网或环回监听。生产 HTTPS 配置可用受信任的测试证书验证；正式域名、DNS、证书与中国大陆站点要求的备案后续由账号持有人处理。
+```sh
+cd "/srv/zhejiang-exam/releases/$revision"
+node --env-file=/etc/zhejiang-exam/server.env server/migrate.js --dry-run
+node --env-file=/etc/zhejiang-exam/migration.env server/migrate.js --apply
+node --env-file=/etc/zhejiang-exam/server.env server/migrate.js --verify
+```
 
-## 从旧站迁移浏览器单词
+数据来自原 MySQL 或 D1 时，在停写窗口内按对应文档备份、恢复或导入，并完成逐项验收。[MySQL 迁移](mysql-migration.md) · [D1 迁移](d1-migration.md)
 
-同一站点地址升级后，首次登录且当前浏览器有旧数据时，单词本会提示导入。导入成功后保留本地原始记录。旧网站与新域名不同的时候，浏览器按协议、主机与端口隔离站点存储。请在旧站的同一来源发布 `legacy-wordbook.html` 和 `legacy-wordbook.js`，原站样式可继续使用。用户在原浏览器打开旧站备份页，下载 JSON，再登录新站，从「我的单词本」导入备份文件。应在旧站仍可访问时安排这一步。每个用户要在收藏过单词的对应浏览器重复导出。
+回到运维检出，以发布账号启用版本。
 
-## 需账号持有人处理
+```sh
+./deploy/release.sh publish "$revision"
+curl -fsS https://实际域名/api/health
+curl -fsS https://实际域名/release-id.txt
+```
 
-- 确认 ECS、RDS、证书选项及预算，开通实例、配置 VPC 白名单、私网连接和备份。
-- 通过受控方式提供部署访问，创建数据库账号并在服务器配置密钥。
-- 准备正式域名、备案、DNS 与证书，并确认公网切换。
-- 如果旧站与新站地址不同，把备份页发布到旧站来源，给现有用户留出导出期。
+发布脚本用文件锁串行操作，将 `current` 原子切换至新发布目录，重启 systemd，验证数据库连接和正在提供的静态版本 SHA。已有可用版本时，健康检查失败会切回上一版本并再次检查。首次启动失败可用 `journalctl -u zhejiang-exam` 查看启动错误。Nginx 只对外提供 `current/dist` 和同源 API。
+
+## 更新与回滚
+
+每次更新都记录当前提交，再拉取、审核并构建新提交。常规代码发布只切换程序和静态文件。RDS 数据、环境文件和签名密钥独立于发布目录。只有数据库计划显示有结构变更时，管理员才在确认备份和向后兼容性后执行。D1 导入是单独的割接动作。
+
+```sh
+previous=$(cat /srv/zhejiang-exam/current/dist/release-id.txt)
+git fetch origin
+./deploy/release.sh stage "$revision"
+# 管理员核验 schema 计划，再发布
+./deploy/release.sh publish "$revision"
+# 需要回退时，使用已验证与当前数据库兼容的旧版本
+./deploy/release.sh rollback "$previous"
+```
+
+回滚脚本仅切换程序，保留当前数据库写入。已有 D1 用户后，回退版本还需能验证旧密码和升级后的长密码。涉及不兼容的数据库演进时，先制定独立的前向修复和恢复方案，再开放写入。回退前保留新账号、词条和学习设置的差量。恢复演练在新的 RDS 实例或空白库完成。
+
+上线验收包括大陆网络的 HTTPS、154 个题库入口中的代表页、词典、外部有道发音、注册登录、两个设备收藏与设置同步、账户隔离、备份恢复和告警。第三方统计与有道服务的境内可达性需在实际网络核验。
