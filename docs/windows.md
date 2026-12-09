@@ -2,7 +2,26 @@
 
 使用已安装的 MySQL 8.4、Node.js 22.13+ LTS 与 VS Code。在 VS Code 中打开项目目录，使用 PowerShell 终端。下列 npm 命令使用 Windows 自带的 `npm.cmd` 入口。
 
-## 应用连接和只读检查
+## 从一条命令开始
+
+在 VS Code 中打开仓库，选择 PowerShell 终端。
+
+| 任务 | 命令 | 会发生什么 |
+| --- | --- | --- |
+| 首次验收或更新后复测 | `.\site.cmd test` | 使用现有 mysqld.exe 启动专用 MySQL 8.4 进程，创建临时 `zhejiang_exam_test`，运行建表、权限、账号、单词本、设置和 154 个入口的浏览器测试，完成后关闭该进程并清理其临时目录。 |
+| 运行日常网站 | `.\site.cmd` | 按锁文件安装依赖，检查当前开发库与程序兼容性，构建并启动网站。默认打开地址为 `http://127.0.0.1:3000/`，按 Ctrl+C 停止。 |
+| 只看待执行的结构变更 | `.\site.cmd check` | 执行只读计划和校验。发现缺表时退出，终端会显示需要管理员处理的 DDL。 |
+
+验收模式只需现有 Node、MySQL Server 8.4 和 Chrome 或 Edge。它忽略日常项目的 `.env`，使用随机环回端口和新建的数据目录，初始化、迁移及清理均指向本次专用实例。原来的 Windows MySQL 服务可同时运行。首次安装依赖需要联网。若找不到程序，可显式指定路径，再执行同一条命令。
+
+```powershell
+$env:MYSQL_BIN = 'C:\Program Files\MySQL\MySQL Server 8.4\bin'
+$env:CHROMIUM_PATH = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
+```
+
+**日常配置**优先读取已有 `.env`。默认连接 `exam_app@127.0.0.1:3306/zhejiang_exam`。首次缺少数据库密码时只提示输入一次，缺少 JWT 密钥时自动生成。两者分别由 Windows DPAPI 加密保存在当前用户的 `%LOCALAPPDATA%\ZhejiangExam` 下，绑定当前设备与用户。启动器重用现有 JWT。数据库密码变更后，可更新已有 `.env` 的 `DB_PASSWORD`，或删除对应配置目录中单独的 `mysql.dpapi` 重新输入。其他私有配置文件也可通过 `.\site.cmd check -ConfigFile C:\secure\exam.env` 指定。启动和检查步骤会显示待执行 DDL；实际结构调整使用下面的独立管理员流程。
+
+## 手动配置与只读检查（可选）
 
 ```powershell
 node --version
@@ -56,25 +75,11 @@ npm.cmd run db:verify
 
 `.env.migration` 的服务器、库名、TLS 或公钥设置应与目标库一致。`DB_USER=exam_app` 标识运行账号。`MIGRATION_DB_USER` 和 `MIGRATION_DB_PASSWORD` 填写独立数据库管理员的凭据。请通过文件 ACL 限制两个环境文件的读取。若只有应用账号，请把只读计划交给管理员。平时运行网站只使用 `.env`。
 
-## 在 Windows 演练 D1 数据导入
+## 旧浏览器收藏
 
-如果旧 D1 有用户，准备仓库外的私人 SQL 或 SQLite 副本。转换器使用 Python 3 标准库。以下命令在项目目录运行，两个环境文件均应先指向同一个已完成结构验证的演练库。
+已确认旧 Cloudflare 站点没有真实用户，本次上线跳过 D1 服务端导入。原有单词仍可在同一浏览器首次登录后导入，换域名可导入私人 JSON。跨来源转移和历史工具说明见 [浏览器数据与 D1 工具](d1-migration.md#旧域名上仅存于浏览器的数据)。
 
-```powershell
-$source = Join-Path $backupDir 'source.sql'
-$snapshot = Join-Path $backupDir 'd1-snapshot.json'
-py -3 scripts/migration/d1-snapshot.py "$source" --output "$snapshot"
-if ($LASTEXITCODE -ne 0) { throw '请检查源文件及输出路径' }
-npm.cmd run d1:plan -- --input "$snapshot"
-if ($LASTEXITCODE -ne 0) { throw '请先核对预检报告与冲突账号' }
-npm.cmd run d1:apply -- --input "$snapshot"
-if ($LASTEXITCODE -ne 0) { throw '请检查迁移报告' }
-npm.cmd run d1:verify -- --input "$snapshot"
-```
-
-正式停写、获取最终快照及回退条件见 [D1 迁移说明](d1-migration.md)。
-
-## 启动与更新
+## 手动启动与更新（可选）
 
 ```powershell
 npm.cmd run build
@@ -91,4 +96,4 @@ npm.cmd start
 | RSA 或证书校验失败 | 核对本机公钥来源或 RDS CA、主机名和时钟。 |
 | EADDRINUSE | `Get-NetTCPConnection -LocalPort 3000` 查看占用，或在 `.env` 更改 `PORT` 并使用相应访问地址。 |
 | 测试提示数据库名须以 _test 结尾 | API 和迁移回归写入合成数据，请使用独立测试库。常规开发继续使用 `zhejiang_exam`。 |
-| 浏览器自动化找不到 Chrome | 设置 `$env:CHROMIUM_PATH` 为本机 Chrome 或 Edge 的可执行文件路径，再运行 `npm.cmd run test:browser`。 |
+| 浏览器自动化找不到 Chrome | 设置 `$env:CHROMIUM_PATH` 为本机 Chrome 或 Edge 的可执行文件路径，再运行 `.\site.cmd test`。 |

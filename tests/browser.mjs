@@ -185,6 +185,13 @@ try {
   const download = await downloadEvent;
   const backup = await download.path();
   await page.locator('#wordbook-open').click();
+  await page.evaluate(() => {
+    const set = Storage.prototype.setItem;
+    Storage.prototype.setItem = function(key, value) {
+      if (key.includes('-file-')) throw new DOMException('Storage full', 'QuotaExceededError');
+      return set.call(this,key,value);
+    };
+  });
   await page.locator('#wordbook-file').setInputFiles(backup);
   await page.getByText('导入完成，新增 1 个单词。').waitFor();
   const portable=page.locator('[data-review-word=portable]');

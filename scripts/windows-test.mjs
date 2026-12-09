@@ -28,6 +28,37 @@ function mysqlBin(env) {
   throw new Error('Set MYSQL_BIN to the bin directory of your existing MySQL Server 8.4 installation.');
 }
 
+async function checkNormalStart(config, env) {
+  const launcher = spawn('powershell.exe',['-NoProfile','-ExecutionPolicy','RemoteSigned','-File',
+    'scripts/windows.ps1','start','-ConfigFile',config], {env,stdio:['ignore','pipe','inherit']});
+  const exit = once(launcher,'exit');
+  try {
+    const port = await Promise.race([
+      (async () => {
+        let output = '';
+        for await (const chunk of launcher.stdout) {
+          output = (output + chunk).slice(-1024);
+          const match = /Site listening on port (\d+)\r?\n/.exec(output);
+          if (match) return match[1];
+        }
+        throw new Error('Local start exited before readiness.');
+      })(),
+      delay(60000, null, {ref:false}).then(() => { throw new Error('Local start timed out.'); })
+    ]);
+    const url = 'http://127.0.0.1:' + port;
+    const response = await fetch(url + '/api/health',{signal:AbortSignal.timeout(5000)});
+    const health = await response.json();
+    if (!response.ok || health.database !== 'connected' || health.isolatedTest || !(await fetch(url)).ok) {
+      throw new Error('Normal Windows startup failed the homepage or health check.');
+    }
+  } finally {
+    if (launcher.exitCode === null) {
+      execFileSync('taskkill.exe',['/PID',String(launcher.pid),'/T','/F'],{stdio:'ignore'});
+    }
+    await exit;
+  }
+}
+
 async function waitForDatabase(child, options, publicKey) {
   let reason = 'starting';
   for (let i = 0; i < 120 && child.exitCode === null; i++) {
@@ -90,7 +121,7 @@ export async function acceptance(run, env) {
     await run(process.execPath, ['server/migrate.js','--apply'], admin);
     await run(process.execPath, ['server/migrate.js','--verify'], runtime);
     const config = join(dir,'local.env');
-    await writeFile(config, ['DB_HOST=127.0.0.1','DB_PORT='+port,'DB_NAME=zhejiang_exam_test','DB_USER=exam_app',
+    await writeFile(config, ['PORT=0','DB_HOST=127.0.0.1','DB_PORT='+port,'DB_NAME=zhejiang_exam_test','DB_USER=exam_app',
       'DB_PASSWORD='+appPassword,'DB_SERVER_PUBLIC_KEY_FILE="'+key+'"'].join('\n'),{flag:'wx'});
     const check = () => run('powershell.exe',['-NoProfile','-ExecutionPolicy','RemoteSigned','-File',
       'scripts/windows.ps1','check','-ConfigFile',config],{...env,LOCALAPPDATA:dir});
@@ -100,6 +131,7 @@ export async function acceptance(run, env) {
     const encrypted = await readFile(jwtFile,'utf8');
     await check();
     if (!encrypted || await readFile(jwtFile,'utf8') !== encrypted) throw new Error('Local session key changed.');
+    await checkNormalStart(config,{...env,LOCALAPPDATA:dir});
     await run(process.execPath, ['--test','tests/api.test.js'], runtime);
     app = spawn(process.execPath, ['server/index.js'], {env:{...runtime, PORT:'0'},stdio:['ignore','pipe','inherit']});
     appExit = once(app,'exit');

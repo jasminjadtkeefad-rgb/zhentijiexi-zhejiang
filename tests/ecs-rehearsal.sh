@@ -89,5 +89,12 @@ git -C "$scratch/incompatible" -c user.name=CI -c user.email=ci@example.invalid 
 incompatible=$(git -C "$scratch/incompatible" rev-parse HEAD)
 if ./deploy/release.sh publish "$incompatible"; then echo 'Schema gate should block publication'; exit 1; fi
 [[ "$("${client[@]}" "$base/release-id.txt")" == "$second" ]]
+git -C "$scratch/incompatible" restore --source="$second" -- server/migrate.js
+printf '%s\n' "throw new Error('Synthetic startup failure');" > "$scratch/incompatible/server/index.js"
+git -C "$scratch/incompatible" add server/migrate.js server/index.js
+git -C "$scratch/incompatible" -c user.name=CI -c user.email=ci@example.invalid commit -qm 'Synthetic unhealthy application'
+unhealthy=$(git -C "$scratch/incompatible" rev-parse HEAD)
+if ./deploy/release.sh publish "$unhealthy"; then echo 'Unhealthy revision must fail'; exit 1; fi
+[[ "$("${client[@]}" "$base/release-id.txt")" == "$second" && -f /srv/zhejiang-exam/.updates-paused ]]
 "${client[@]}" -b "$scratch/cookie" "$base/api/wordbook" | jq -e '.items|length==2'
 echo 'Verified checked promotion, read-only schema gate, paused rollback and persistent private data.'

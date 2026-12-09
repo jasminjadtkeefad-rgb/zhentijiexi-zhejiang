@@ -7,8 +7,13 @@ if (args.length > 1 || !['--dry-run','--apply','--verify'].includes(mode)) throw
 const pool = connect({ migration: mode === '--apply' });
 let db;
 let locked = false;
+let readOnly = false;
 try {
   db = await pool.getConnection();
+  if (mode !== '--apply') {
+    await db.query('START TRANSACTION WITH CONSISTENT SNAPSHOT, READ ONLY');
+    readOnly = true;
+  }
   if (mode === '--verify') {
     await verifySchema(db);
     console.log('Schema and ownership verified');
@@ -29,6 +34,7 @@ try {
   }
 } finally {
   try {
+    if (readOnly) await db.rollback();
     if (locked) await db.query("DO RELEASE_LOCK(SHA2(CONCAT(DATABASE(), ':schema'), 256))");
   } finally {
     db?.release();

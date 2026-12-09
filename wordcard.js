@@ -41,7 +41,7 @@ const Dictionary = (() => {
       importPanel.hidden=!localWords().length || localStorage.getItem(importKey(userId))==='done';
       importButton.disabled=importing;
     }catch{
-      importStatus.textContent='无法读取本机旧单词，请检查浏览器的站点存储设置。';
+      if(!importStatus.textContent)importStatus.textContent='无法读取本机旧单词。仍可选择私人备份文件导入。';
     }
   }
   async function importWords(userId, readBackup){
@@ -53,12 +53,20 @@ const Dictionary = (() => {
     try{
       const { items, key, local, settings }=await readBackup();
       if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
-      let importId=localStorage.getItem(key);
+      let importId;
+      try { importId=localStorage.getItem(key); } catch {}
       if(importId==='done')return;
       if(!importId){
-        importId=crypto.randomUUID();
-        localStorage.setItem(key,importId);
+        // The receipt remains stable across retries even when the browser refuses to store it.
+        const input=local ? key+'\n'+JSON.stringify(items) : key;
+        const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(input)));
+        bytes[6]=(bytes[6]&15)|64;
+        bytes[8]=(bytes[8]&63)|128;
+        const hex=Array.from(bytes.slice(0,16),byte=>byte.toString(16).padStart(2,'0')).join('');
+        importId=[hex.slice(0,8),hex.slice(8,12),hex.slice(12,16),hex.slice(16,20),hex.slice(20)].join('-');
+        try { localStorage.setItem(key,importId); } catch {}
       }
+      if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
       const result=items.length ? await Account.request('/wordbook/import',{method:'POST',body:{importId,items}}) : {added:0};
       if(settings){
         await Learning.importMissing(userId, settings);

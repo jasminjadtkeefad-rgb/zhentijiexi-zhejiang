@@ -12,9 +12,9 @@
 | 版本与存储 | D1 整体 JSON、revision 和 Worker 会话 | MySQL 独立记录，设置按字段并发写入，导入保留旧 revision。旧会话切换为重新登录。 |
 | 运维 | Worker 部署、D1 Time Travel、R2 周备份 | ECS 原子发布、RDS 自动备份和独立恢复演练。原备份由旧站负责人按原保留期管理。 |
 
-## 本轮文件清单
+## 首轮文件清单
 
-以下相对于本轮起点 `f59f841`，完整差异可用 `git diff --name-status f59f841..HEAD` 查看。
+以下为 `f59f841..8a052f9` 的文件。本次正式部署前复审从 `8a052f9` 继续。
 
 | 范围 | 文件 |
 | --- | --- |
@@ -26,26 +26,31 @@
 | 部署 | `deploy/bootstrap.sh`、`deploy/release.sh`、`deploy/nginx.conf`、`deploy/zhejiang-exam.service` |
 | 文档 | `README.md`、`docs/api.md`、`docs/mysql-migration.md`、`docs/d1-migration.md`、`docs/deploy-alibaba.md`、`docs/windows.md`、`docs/test-report.md`、`docs/security.md`、`docs/review.md` |
 
+## 正式部署前复审
+
+- 登录状态查询失败时，页面清除旧账号的私人视图，保留未确认状态。确认访客身份后才能向访客单词本或偏好写入。文件导入使用稳定的服务端回执，浏览器存储已满时也能重试。
+- 浏览器验收在创建测试账号前检查环回 URL 以及服务返回的专用测试库标记。Windows 自动验收用新数据目录、随机端口和测试账号实际启动 MySQL 8.4，运行完毕清理该实例。日常启动只读校验数据库结构。
+- ECS 从个人仓库拉取通过检查的精确提交，发布前用 DML 账号核对数据库结构。已演练失败检查、跳过 Windows 检查、阻止结构不兼容版本、正常更新以及回滚后读回更新前后的私人数据。
+- 旧 Cloudflare 已由持有人确认为零真实用户，本次发布跳过服务端数据迁移。D1 工具和本机收藏导入均继续保留。
+
+本轮新增的主要入口为 `site.cmd`、`scripts/windows.ps1`、`scripts/windows.mjs`、`scripts/windows-test.mjs`、`deploy/auto-update.sh`、候选版本检查与定时更新的 systemd 单元，以及 [控制台上线清单](aliyun-console.md)。完整逐文件变更可用 `git diff --name-status 8a052f9..HEAD` 查看。
+
 ## 审核后同步到个人仓库
 
-个人仓库的默认分支也是线上部署分支 `cloudflare-deploy`。建议在个人仓库创建独立的 `review/express-mysql` 分支用于留存审核通过的版本。先核对 Cloudflare 构建设置中的生产及预览分支选择。以下是审核后由持有人执行的 PowerShell 示例。
+个人仓库以独立的 **aliyun-deploy** 保存阿里云版本。默认分支 `cloudflare-deploy` 继续用于原 Cloudflare 站点。核对目标 PR 的完整提交和所有检查后，将相同 Git 对象快进推送到指定引用。下面的命令从目标仓库检出目录执行。
 
 ```powershell
-git fetch origin
-$approved = Read-Host '输入审核通过的完整提交 SHA'
+git fetch origin feature/cloud-wordbook
+$approved = Read-Host '输入已通过最终检查的完整提交 SHA'
 git show --no-patch --oneline $approved
-git remote get-url personal
-# 第一次设置这个远端时执行
-# git remote add personal https://github.com/FitzLeewenlei/zhentijiexi-zhejiang.git
-git push personal "${approved}:refs/heads/review/express-mysql"
-git ls-remote personal refs/heads/review/express-mysql
+$personal = 'https://github.com/FitzLeewenlei/zhentijiexi-zhejiang.git'
+git ls-remote $personal refs/heads/cloudflare-deploy refs/heads/aliyun-deploy
+git push $personal "${approved}:refs/heads/aliyun-deploy"
+git ls-remote $personal refs/heads/cloudflare-deploy refs/heads/aliyun-deploy
 ```
 
-核对返回 SHA 与审核记录。如需个人仓库内再审，显式选择独立的 Express 集成分支为 PR 基线。若留存分支已有分叉，另建带版本号的分支保留两个版本。当前改动只推送到目标仓库的 PR #1。
+对照两次查询，阿里云分支应等于审核 SHA，Cloudflare 分支应仍是原 SHA。已有分支分叉或受保护时，在个人仓库提交以 `aliyun-deploy` 为基线的审查请求并核对新增差异。后续 ECS 自动更新还会独立验证个人仓库此次 push 的 CI。
 
-## 仍需持有人安排
+## 持有人负责的上线事项
 
-- 审核 PR 和其最新提交的检查，决定何时合并或同步审核版本。
-- 在已有 Cloudflare 账户运行只读计数。如果有真实用户，安排备份、停写窗口和迁移负责人，在隔离 MySQL 副本逐项验收。用户名冲突需核对源账号归属。
-- 在本人 Windows 电脑用应用账号运行只读检查，备份原库并验证可恢复性，由独立管理员处理报告中的增量 DDL。
-- 确定地域、预算、域名、备案、证书、RDS 备份保留期及访问权限，授权后再进行实际 ECS/RDS 发布、恢复演练与大陆网络验收。
+确认预算与地域，完成域名、备案及账号授权，配置 RDS 备份与恢复，最后进行真实域名和大陆网络验收。使用现有本地 MySQL 数据时，由管理员另行执行经备份、在副本验证过的迁移计划。[控制台顺序](aliyun-console.md) · [Windows 与本地数据库](windows.md)
