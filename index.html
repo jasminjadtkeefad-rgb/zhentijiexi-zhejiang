@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="zhejiang.css">
   <script src="icons.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="learning.js" defer></script>
   <script src="wordcard.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -18,6 +20,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题解析首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题解析</span></a></div>
+    <button type="button" class="account-button" id="account-open" aria-haspopup="dialog" aria-controls="account-dialog">登录 / 注册</button>
   </div>
 </header>
 <button class="sidebar-backdrop" id="sidebar-backdrop" aria-label="收起侧栏" tabindex="-1" hidden></button>
@@ -26,6 +29,7 @@
   <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
   <span class="sidebar-section-label">题型</span>
   <nav id="type-nav" class="type-nav" aria-label="选择题型"></nav>
+  <p role="status" id="settings-status"></p>
   <div class="wordbook-nav">
     <span class="sidebar-section-label">我的</span>
     <button type="button" class="type-link type-wordbook" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
@@ -57,7 +61,36 @@
     <h2 id="wordbook-title">我的单词本</h2>
     <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
   </div>
+  <div id="wordbook-import" hidden>
+    <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
+    <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
+  </div>
+  <div class="dictionary-actions" id="wordbook-file-actions" hidden>
+    <button id="wordbook-file-button" type="button">导入备份文件</button>
+    <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
+  </div>
+  <p id="wordbook-import-status" role="status"></p>
   <div id="wordbook-content"></div>
+</dialog>
+<dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">
+  <div class="dictionary-top wordbook-heading">
+    <h2 id="account-title">登录</h2>
+    <button type="button" class="icon-button" id="account-close" aria-label="关闭账号窗口"><span data-icon="close"></span></button>
+  </div>
+  <form id="account-form">
+    <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    <label id="account-confirm-row" hidden>确认密码<input name="confirmation" type="password" autocomplete="new-password"></label>
+    <div class="dictionary-actions">
+      <button type="submit" id="account-submit">登录</button>
+      <button type="button" id="account-mode">注册新账号</button>
+    </div>
+  </form>
+  <div id="account-profile" hidden>
+    <p>已登录为 <strong id="account-username"></strong></p>
+    <div class="dictionary-actions"><button type="button" id="account-sync">立即同步</button><button type="button" id="account-logout">退出登录</button></div>
+  </div>
+  <p id="account-status" role="status"></p>
 </dialog>
 <noscript><p>请启用 JavaScript 以查看试卷。</p></noscript>
 <!-- Cloudflare Web Analytics -->

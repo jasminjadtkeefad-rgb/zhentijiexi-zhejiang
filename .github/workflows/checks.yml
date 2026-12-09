@@ -1,0 +1,66 @@
+name: Zhejiang site checks
+
+on:
+  pull_request:
+  push:
+    branches: [main, aliyun-deploy]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Lint JavaScript and verify the original exam assets
+        run: |
+          npm run lint
+          npm run check
+      - name: Audit production dependencies
+        run: npm audit --omit=dev
+      - name: Build the static site
+        run: npm run build
+      - name: Start isolated MySQL 8.4 with separate application and DDL accounts
+        run: ./scripts/cloud-dev.sh bootstrap
+      - name: Rehearse schema and D1 migrations and verify historical passwords
+        run: npm run test:migration
+      - name: Exercise sessions, account isolation, vocabulary CRUD and settings
+        run: ./scripts/cloud-dev.sh test
+      - name: Exercise all lesson pages and cross-device flows in Chrome
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./scripts/cloud-dev.sh serve-test > "$RUNNER_TEMP/zhejiang-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/api/health
+          export CHROMIUM_PATH="$(command -v google-chrome)"
+          npm run test:browser
+      - name: Rehearse ECS HTTPS deployment, update and rollback with systemd
+        run: ./tests/ecs-rehearsal.sh
+
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+          cache: npm
+      - name: Run the Windows launcher with a private MySQL 8.4 instance and browser
+        shell: cmd
+        run: site.cmd test

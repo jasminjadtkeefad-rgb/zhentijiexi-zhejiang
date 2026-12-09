@@ -12,56 +12,261 @@ const Dictionary = (() => {
   const save = $('#wordbook-save');
   const status = $('#wordbook-status');
   let activeWord;
+  let activeScope;
   let bookChanged = false;
 
-  function savedWords(){
-    const rows=JSON.parse(localStorage.getItem(bookKey)||'[]');
-    if(!Array.isArray(rows))throw new Error('Invalid wordbook');
-    return rows.filter(row=>row && typeof row.word==='string' && row.word && typeof row.label==='string');
+  let remoteWords = [];
+  let remoteReady = false;
+  let syncError = '';
+  let syncRevision = 0;
+  let mutationPending = false;
+  let loadedAccount;
+  const importPanel = $('#wordbook-import');
+  const importButton = $('#wordbook-import-button');
+  const importStatus = $('#wordbook-import-status');
+  const fileButton = $('#wordbook-file-button');
+  const fileInput = $('#wordbook-file');
+  let importing = false;
+
+  function importKey(userId){
+    return bookKey+'-import-'+userId;
   }
-  function updateSave(isSaved){
+  function renderImport(){
+    const userId=Account.user?.id;
+    importPanel.hidden=true;
+    $('#wordbook-file-actions').hidden=!userId;
+    fileButton.disabled=importing;
+    if(!userId)return;
+    try{
+      importPanel.hidden=!localWords().length || localStorage.getItem(importKey(userId))==='done';
+      importButton.disabled=importing;
+    }catch{
+      if(!importStatus.textContent)importStatus.textContent='无法读取本机旧单词。仍可选择私人备份文件导入。';
+    }
+  }
+  async function importWords(userId, readBackup){
+    if(!userId || importing)return;
+    importing=true;
+    importStatus.textContent='正在导入单词…';
+    renderImport();
+    let imported=false;
+    try{
+      const { items, key, local, settings }=await readBackup();
+      if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
+      let importId;
+      try { importId=localStorage.getItem(key); } catch {}
+      if(importId==='done')return;
+      if(!importId){
+        // The receipt remains stable across retries even when the browser refuses to store it.
+        const input=local ? key+'\n'+JSON.stringify(items) : key;
+        const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(input)));
+        bytes[6]=(bytes[6]&15)|64;
+        bytes[8]=(bytes[8]&63)|128;
+        const hex=Array.from(bytes.slice(0,16),byte=>byte.toString(16).padStart(2,'0')).join('');
+        importId=[hex.slice(0,8),hex.slice(8,12),hex.slice(12,16),hex.slice(16,20),hex.slice(20)].join('-');
+        try { localStorage.setItem(key,importId); } catch {}
+      }
+      if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
+      const result=items.length ? await Account.request('/wordbook/import',{method:'POST',body:{importId,items}}) : {added:0};
+      if(settings){
+        await Learning.importMissing(userId, settings);
+        await Learning.refresh();
+      }
+      imported=true;
+      if(local)localStorage.setItem(key,'done');
+      if(Account.user?.id===userId){
+        importStatus.textContent=result.alreadyImported?'该备份已导入。':'导入完成，新增 '+result.added+' 个单词。';
+      }
+    }catch(error){
+      if(Account.user?.id===userId){
+        importStatus.textContent=imported?'云端已导入，但本机无法记录完成状态。':(error.message || '导入失败，请稍后重试。');
+      }
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
+    }finally{
+      importing=false;
+      renderImport();
+      void syncWords();
+    }
+  }
+  importButton.addEventListener('click',()=>{
+    const userId=Account.user?.id;
+    void importWords(userId,()=>({ items:localWords(), key:importKey(userId), local:true }));
+  });
+  fileButton.addEventListener('click',()=>fileInput.click());
+  fileInput.addEventListener('change',()=>{
+    const [file]=fileInput.files;
+    fileInput.value='';
+    if(!file)return;
+    const userId=Account.user?.id;
+    void importWords(userId,async ()=>{
+      if(file.size>8*1024*1024)throw new Error('备份文件过大。');
+      const bytes=await file.arrayBuffer();
+      let backup;
+      try{backup=JSON.parse(new TextDecoder().decode(bytes));}catch{}
+      const items=Array.isArray(backup)?backup:backup?.schema===1?backup.wordbook:null;
+      if(!Array.isArray(items))throw new Error('请选择单词本 JSON 备份。');
+      if(backup.ownerId && backup.ownerId!==Account.user?.legacyId){
+        throw new Error('此备份属于另一个旧账号，请用原账号登录。');
+      }
+      const settings=backup.settings;
+      const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+      const key=importKey(userId)+'-file-'+Array.from(hash,byte=>byte.toString(16).padStart(2,'0')).join('');
+      return {items,key,settings};
+    });
+  });
+
+  function localWords(){
+    const rows=Learning.source(Account.user).wordbook;
+    if(!Array.isArray(rows))throw new Error('单词本格式无法读取。');
+    return rows.map(row=>{
+      if(!row || typeof row.word!=='string' || !row.word.trim() ||
+          (row.label!=null && typeof row.label!=='string')) {
+        throw new Error('本机旧单词本中有无法识别的词条，请先备份原始数据。');
+      }
+      return row.label ? row : {...row,label:row.word};
+    });
+  }
+  function savedWords(){
+    return Account.user ? remoteWords : Account.user === null ? localWords() : [];
+  }
+  function updateSave(){
+    let isSaved=false;
+    try{isSaved=savedWords().some(row=>row.word===activeWord?.word)}catch{}
+    save.disabled=!activeWord?.word || mutationPending;
     save.setAttribute('aria-pressed',String(isSaved));
     save.textContent=isSaved?'移出单词本':'加入单词本';
   }
   function renderBook(){
     const content=$('#wordbook-content');
+    renderImport();
     try{
       const words=savedWords();
-      content.innerHTML=words.length?'<ul class="wordbook-list">'+words.map(item=>
-        '<li><button class="wordbook-entry" type="button" data-review-word="'+escapeHTML(item.word)+'">'+
-        '<span class="wordbook-entry-word" lang="en">'+escapeHTML(item.label)+'</span>'+
-        (item.gloss?'<span class="wordbook-entry-gloss">'+escapeHTML(item.gloss)+'</span>':'')+
-        '</button></li>'
-      ).join('')+'</ul>':'<p class="wordbook-empty">还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。</p>';
+      const message=Account.user
+        ? syncError || (!remoteReady ? '正在加载云端单词本…' : '')
+        : Account.error || (Account.user===undefined ? '正在检查登录状态…' : '登录后可在多设备同步。当前显示此浏览器的单词本。');
+      content.innerHTML=(message?'<p id="wordbook-sync-status" role="status">'+escapeHTML(message)+'</p>':'')+
+        (syncError || Account.error?'<div class="dictionary-actions"><button id="wordbook-retry" type="button">重试</button></div>':'')+
+        (Account.user === null?'<div class="dictionary-actions"><button id="wordbook-login" type="button">登录 / 注册</button></div>':'')+
+        (words.length?'<ul class="wordbook-list">'+words.map(item=>
+          '<li><button class="wordbook-entry" type="button" data-review-word="'+escapeHTML(item.word)+'">'+
+          '<span class="wordbook-entry-word" lang="en">'+escapeHTML(item.label)+'</span>'+
+          (item.gloss?'<span class="wordbook-entry-gloss">'+escapeHTML(item.gloss)+'</span>':'')+
+          '</button></li>'
+        ).join('')+'</ul>':(Account.user === null || remoteReady
+          ? '<p class="wordbook-empty">还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。</p>' : ''));
     }catch{
       content.innerHTML='<p class="wordbook-empty" role="alert">暂时无法读取单词本，请检查浏览器的站点存储设置。</p>';
     }
   }
+  async function syncWords(){
+    const userId=Account.user?.id;
+    if(!userId || mutationPending)return;
+    const stamp=++syncRevision;
+    try{
+      const {items}=await Account.request('/wordbook');
+      if(stamp!==syncRevision || userId!==Account.user?.id)return;
+      remoteWords=items;
+      remoteReady=true;
+      syncError='';
+    }catch(error){
+      if(stamp!==syncRevision || userId!==Account.user?.id)return;
+      syncError=error.message;
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
+    }
+    if(book.open)renderBook();
+    updateSave();
+    return !syncError;
+  }
+  document.addEventListener('account-change',event=>{
+    const userId=Account.user?.id;
+    if(userId!==loadedAccount){
+      if(activeScope && activeScope!==userId){
+        ++generation;
+        card.close();
+        $('#dict-content').replaceChildren();
+        activeWord=undefined;
+        activeScope=undefined;
+      }
+      ++syncRevision;
+      loadedAccount=userId;
+      remoteWords=[];
+      remoteReady=false;
+      syncError='';
+      status.textContent='';
+      importStatus.textContent='';
+      void syncWords();
+    }
+    if(event.detail?.login && userId && !book.open){
+      renderImport();
+      if(!importPanel.hidden)book.showModal();
+    }
+    if(book.open)renderBook();
+    updateSave();
+  });
+  document.addEventListener('learning-refresh',event=>event.detail.tasks.push(syncWords()));
   $('#wordbook-open').addEventListener('click',()=>{
     renderBook();
     book.showModal();
+    void syncWords();
   });
   $('#wordbook-close').addEventListener('click',()=>book.close());
   $('#wordbook-content').addEventListener('click',event=>{
+    if(event.target.closest('#wordbook-login'))return Account.open();
+    if(event.target.closest('#wordbook-retry'))return Account.error ? void Account.refresh() : void syncWords();
     const button=event.target.closest('[data-review-word]');
     if(!button)return;
     try{
       const item=savedWords().find(row=>row.word===button.dataset.reviewWord);
-      if(item)openEntry(item);
+      if(item)openEntry(item,Account.user?.id);
     }catch{renderBook()}
   });
-  save.addEventListener('click',()=>{
-    if(!activeWord?.word)return;
+  save.addEventListener('click',async ()=>{
+    const selected=activeWord;
+    if(!selected?.word || mutationPending)return;
+    if(Account.user===undefined){
+      status.textContent=Account.error || '正在检查登录状态，请稍后重试。';
+      void Account.refresh();
+      return;
+    }
+    const userId=Account.user?.id;
+    if(userId && !remoteReady){
+      status.textContent=syncError || '正在加载云端单词本，请稍后重试。';
+      void syncWords();
+      return;
+    }
+    mutationPending=true;
+    ++syncRevision;
+    updateSave();
     try{
       const words=savedWords();
-      const isSaved=words.some(item=>item.word===activeWord.word);
-      const updated=isSaved?words.filter(item=>item.word!==activeWord.word):[activeWord,...words];
-      localStorage.setItem(bookKey,JSON.stringify(updated));
-      updateSave(!isSaved);
-      status.textContent=isSaved?'已移出单词本。':'已加入单词本。';
+      const existing=words.find(item=>item.word===selected.word);
+      if(userId){
+        if(existing){
+          await Account.request('/wordbook/'+existing.id,{method:'DELETE'}).catch(error=>{
+            if(error.status!==404)throw error;
+          });
+          if(Account.user?.id===userId)remoteWords=remoteWords.filter(item=>item.id!==existing.id);
+        }else{
+          const {item}=await Account.request('/wordbook',{method:'POST',body:selected});
+          if(Account.user?.id===userId)remoteWords=[item,...remoteWords.filter(row=>row.id!==item.id)];
+        }
+      }else{
+        const updated=existing?words.filter(item=>item.word!==selected.word):[selected,...words];
+        localStorage.setItem(Learning.guestKey('wordbook'),JSON.stringify(updated));
+      }
+      if(activeWord===selected && Account.user?.id===userId){
+        status.textContent=existing?'已移出单词本。':userId?'已同步到云端。':'已保存到此浏览器。';
+      }
       bookChanged=book.open;
-    }catch{
-      status.textContent='无法保存，请检查浏览器的站点存储设置。';
+    }catch(error){
+      if(activeWord===selected && Account.user?.id===userId){
+        status.textContent=userId?error.message:'无法保存，请检查浏览器的站点存储设置。';
+      }
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
+    }finally{
+      mutationPending=false;
+      updateSave();
+      void syncWords();
     }
   });
   async function entry(word) {
@@ -130,15 +335,13 @@ const Dictionary = (() => {
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
     });
   }
-  async function openEntry(item){
+  async function openEntry(item,scope){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
+    activeScope=scope;
     status.textContent='';
-    save.disabled=!word;
-    try{
-      updateSave(savedWords().some(row=>row.word===word));
-    }catch{updateSave(false)}
+    updateSave();
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
     const immediate=renderSenses(null,null,word,pos,zhContext,gloss);
     const content=$('#dict-content');

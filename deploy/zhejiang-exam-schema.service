@@ -1,0 +1,15 @@
+[Unit]
+Description=Verify database compatibility of the staged Zhejiang exam release
+
+[Service]
+Type=oneshot
+User=zhejiang-exam
+Group=zhejiang-exam
+WorkingDirectory=/srv/zhejiang-exam/candidate
+EnvironmentFile=/etc/zhejiang-exam/server.env
+ExecStart=/usr/bin/node server/migrate.js --verify
+TimeoutStartSec=90
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true

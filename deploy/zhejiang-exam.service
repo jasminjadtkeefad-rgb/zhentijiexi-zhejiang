@@ -1,0 +1,21 @@
+[Unit]
+Description=Zhejiang exam analysis API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=zhejiang-exam
+Group=zhejiang-exam
+WorkingDirectory=/srv/zhejiang-exam/current
+EnvironmentFile=/etc/zhejiang-exam/server.env
+ExecStart=/usr/bin/node server/index.js
+Restart=on-failure
+RestartSec=3
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
