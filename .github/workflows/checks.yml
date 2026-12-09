@@ -1,0 +1,48 @@
+name: Zhejiang site checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Lint JavaScript and verify the original exam assets
+        run: |
+          npm run lint
+          npm run check
+      - name: Audit production dependencies
+        run: npm audit --omit=dev
+      - name: Build the static site
+        run: npm run build
+      - name: Start isolated MySQL 8.4 with separate application and DDL accounts
+        run: ./scripts/cloud-dev.sh bootstrap
+      - name: Rehearse schema and D1 migrations and verify historical passwords
+        run: npm run test:migration
+      - name: Exercise sessions, account isolation, vocabulary CRUD and settings
+        run: ./scripts/cloud-dev.sh test
+      - name: Exercise all lesson pages and cross-device flows in Chrome
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./scripts/cloud-dev.sh start > "$RUNNER_TEMP/zhejiang-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/api/health
+          export CHROMIUM_PATH="$(command -v google-chrome)"
+          npm run test:browser
