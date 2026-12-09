@@ -134,3 +134,34 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .translated-fill {color:var(--red);text-decoration:underline;text-underline-offset:4px;font-weight:650}
 .translated-fill .word {font-weight:inherit}
 .pronunciation-status {margin-top:5px;font:13px/1.6 system-ui;color:#6e6e73}
+
+.account-button {
+  margin-inline-start: auto;
+  max-width: min(32vw, 15rem);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: 1px solid #dedee3;
+  border-radius: 9px;
+  background: #fff;
+  color: inherit;
+  padding: .4rem .7rem;
+  cursor: pointer;
+}
+#account-form label {
+  display: grid;
+  gap: .25rem;
+  margin-block: .8rem;
+}
+#account-form input {
+  font: inherit;
+  padding: .5rem .65rem;
+  border: 1px solid #d2d2d7;
+  border-radius: 8px;
+}
+#account-status, #wordbook-sync-status {
+  font-size: .9rem;
+}
+#account-status:empty, #wordbook-sync-status:empty {
+  display: none;
+}

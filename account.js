@@ -1,0 +1,134 @@
+'use strict';
+const Account = (() => {
+  const dialog = document.querySelector('#account-dialog');
+  const form = document.querySelector('#account-form');
+  const profile = document.querySelector('#account-profile');
+  const status = document.querySelector('#account-status');
+  const opener = document.querySelector('#account-open');
+  const mode = document.querySelector('#account-mode');
+  const submit = document.querySelector('#account-submit');
+  const logout = document.querySelector('#account-logout');
+  let registering = false;
+  let user;
+  let sessionError = '';
+  let busy = false;
+  let revision = 0;
+
+  async function request(path, { method = 'GET', body } = {}) {
+    let response;
+    try {
+      response = await fetch('/api' + path, {
+        method, credentials: 'same-origin',
+        headers: body === undefined ? undefined : { 'Content-Type': 'application/json' },
+        body: body === undefined ? undefined : JSON.stringify(body),
+        signal: AbortSignal.timeout(15000)
+      });
+    } catch {
+      throw new Error('无法连接服务器，请检查网络后重试。');
+    }
+    if (response.status === 204) return;
+    const json = await response.json().catch(() => null);
+    if (!response.ok || !json) {
+      const error = new Error(json?.error?.message || '服务暂时不可用，请稍后重试。');
+      error.status = response.status;
+      throw error;
+    }
+    return json;
+  }
+
+  function render() {
+    const title = registering ? '注册' : '登录';
+    document.querySelector('#account-title').textContent = user ? '我的账号' : title;
+    document.querySelector('#account-username').textContent = user?.username ?? '';
+    opener.textContent = user?.username ?? '登录 / 注册';
+    form.hidden = Boolean(user);
+    profile.hidden = !user;
+    submit.textContent = title;
+    mode.textContent = registering ? '已有账号，去登录' : '注册新账号';
+    form.elements.password.autocomplete = registering ? 'new-password' : 'current-password';
+    for (const control of form.elements) control.disabled = busy;
+    logout.disabled = busy;
+  }
+
+  function setUser(next) {
+    sessionError = '';
+    if (next?.id === user?.id && next === undefined) return;
+    const changed = next?.id !== user?.id || user === undefined;
+    user = next;
+    render();
+    if (changed) document.dispatchEvent(new Event('account-change'));
+  }
+
+  async function refresh() {
+    const stamp = ++revision;
+    try {
+      const data = await request('/auth/me');
+      if (stamp === revision) setUser(data.user);
+    } catch (error) {
+      if (stamp !== revision) return;
+      if (error.status === 401) setUser(null);
+      else {
+        sessionError = error.message;
+        document.dispatchEvent(new Event('account-change'));
+      }
+    }
+  }
+
+  function open() {
+    status.textContent = sessionError;
+    if (!dialog.open) dialog.showModal();
+    if (!busy) void refresh();
+  }
+
+  opener.addEventListener('click', open);
+  document.querySelector('#account-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { form.elements.password.value = ''; });
+  mode.addEventListener('click', () => {
+    registering = !registering;
+    form.elements.password.value = '';
+    status.textContent = '';
+    render();
+    form.elements.username.focus();
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (busy) return;
+    const body = Object.fromEntries(new FormData(form));
+    ++revision;
+    busy = true;
+    status.textContent = '';
+    render();
+    try {
+      const data = await request(registering ? '/auth/register' : '/auth/login', {
+        method: 'POST', body
+      });
+      setUser(data.user);
+      form.reset();
+      dialog.close();
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      busy = false;
+      render();
+    }
+  });
+  logout.addEventListener('click', async () => {
+    ++revision;
+    busy = true;
+    status.textContent = '';
+    render();
+    try {
+      await request('/auth/logout', { method: 'POST' });
+      setUser(null);
+      dialog.close();
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      busy = false;
+      render();
+    }
+  });
+  window.addEventListener('focus', () => { if (!busy) void refresh(); });
+  void refresh();
+  return { request, open, refresh, get user() { return user; }, get error() { return sessionError; } };
+})();

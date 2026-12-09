@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="zhejiang.css">
   <script src="icons.js" defer></script>
+  <script src="account.js" defer></script>
   <script src="wordcard.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -18,6 +19,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题解析首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题解析</span></a></div>
+    <button type="button" class="account-button" id="account-open" aria-haspopup="dialog" aria-controls="account-dialog">登录 / 注册</button>
   </div>
 </header>
 <button class="sidebar-backdrop" id="sidebar-backdrop" aria-label="收起侧栏" tabindex="-1" hidden></button>
@@ -58,6 +60,25 @@
     <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
   </div>
   <div id="wordbook-content"></div>
+</dialog>
+<dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">
+  <div class="dictionary-top wordbook-heading">
+    <h2 id="account-title">登录</h2>
+    <button type="button" class="icon-button" id="account-close" aria-label="关闭账号窗口"><span data-icon="close"></span></button>
+  </div>
+  <form id="account-form">
+    <label>用户名<input name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[A-Za-z0-9_\-]{3,32}" placeholder="字母、数字、下划线或连字符"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required minlength="8"></label>
+    <div class="dictionary-actions">
+      <button type="submit" id="account-submit">登录</button>
+      <button type="button" id="account-mode">注册新账号</button>
+    </div>
+  </form>
+  <div id="account-profile" hidden>
+    <p>已登录为 <strong id="account-username"></strong></p>
+    <div class="dictionary-actions"><button type="button" id="account-logout">退出登录</button></div>
+  </div>
+  <p id="account-status" role="status"></p>
 </dialog>
 <noscript><p>请启用 JavaScript 以查看试卷。</p></noscript>
 <!-- Cloudflare Web Analytics -->
