@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="zhejiang.css">
   <script src="icons.js" defer></script>
   <script src="account.js" defer></script>
+  <script src="learning.js" defer></script>
   <script src="wordcard.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -28,6 +29,7 @@
   <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
   <span class="sidebar-section-label">题型</span>
   <nav id="type-nav" class="type-nav" aria-label="选择题型"></nav>
+  <p role="status" id="settings-status"></p>
   <div class="wordbook-nav">
     <span class="sidebar-section-label">我的</span>
     <button type="button" class="type-link type-wordbook" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
@@ -76,8 +78,8 @@
     <button type="button" class="icon-button" id="account-close" aria-label="关闭账号窗口"><span data-icon="close"></span></button>
   </div>
   <form id="account-form">
-    <label>用户名<input name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[A-Za-z0-9_\-]{3,32}" placeholder="字母、数字、下划线或连字符"></label>
-    <label>密码<input name="password" type="password" autocomplete="current-password" required minlength="8"></label>
+    <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
     <div class="dictionary-actions">
       <button type="submit" id="account-submit">登录</button>
       <button type="button" id="account-mode">注册新账号</button>
@@ -85,7 +87,7 @@
   </form>
   <div id="account-profile" hidden>
     <p>已登录为 <strong id="account-username"></strong></p>
-    <div class="dictionary-actions"><button type="button" id="account-logout">退出登录</button></div>
+    <div class="dictionary-actions"><button type="button" id="account-sync">立即同步</button><button type="button" id="account-logout">退出登录</button></div>
   </div>
   <p id="account-status" role="status"></p>
 </dialog>

@@ -3,6 +3,7 @@ import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
 import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
+import { verifyPassword } from './passwords.js';
 import { transaction } from './db.js';
 import { HttpError, invalid } from './errors.js';
 
@@ -11,15 +12,18 @@ const jwtOptions = { issuer: 'zhejiang-exams', audience: 'zhejiang-web' };
 const wrongCredentials = () => new HttpError(401, 'INVALID_CREDENTIALS', '用户名或密码错误。');
 const loginRequired = () => new HttpError(401, 'AUTH_REQUIRED', '请先登录。');
 
-function credentials(body) {
+function credentials(body, login = false) {
   const { username, password } = body ?? {};
-  if (typeof username !== 'string' || !/^[A-Za-z0-9_-]{3,32}$/.test(username)) {
+  const name = typeof username === 'string' && login ? username.normalize('NFKC').trim() : username;
+  const validName = typeof name === 'string' && (login ? /^[\p{L}\p{N}_-]{3,32}$/u : /^[A-Za-z0-9_-]{3,32}$/).test(name);
+  if (!validName) {
     throw invalid('用户名须为 3–32 位字母、数字、下划线或连字符。');
   }
-  if (typeof password !== 'string' || [...password].length < 8 || Buffer.byteLength(password) > 72) {
+  if (login && (typeof password !== 'string' || !password.length || password.length > 128)) throw wrongCredentials();
+  if (!login && (typeof password !== 'string' || [...password].length < 8 || Buffer.byteLength(password) > 72)) {
     throw invalid('密码至少 8 个字符，且 UTF-8 编码最多 72 字节。');
   }
-  return { username, password };
+  return { username: name, password };
 }
 
 export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
@@ -48,8 +52,9 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
       throw loginRequired();
     }
     const [[user]] = await pool.execute(
-      `SELECT CAST(u.id AS CHAR) AS id, u.username, u.created_at AS createdAt
-       FROM sessions s JOIN users u ON u.id = s.user_id
+      `SELECT CAST(u.id AS CHAR) AS id, COALESCE(d.username,u.username) AS username, u.created_at AS createdAt,
+         d.legacy_id AS legacyId
+       FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN d1_accounts d ON d.user_id=u.id
        WHERE s.id = ? AND u.id = CAST(? AS UNSIGNED) AND s.expires_at > UTC_TIMESTAMP(3)`,
       [claims.jti, claims.sub]
     );
@@ -97,16 +102,32 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
   });
 
   router.post('/login', authLimit, async (req, res) => {
-    const { username, password } = credentials(req.body);
-    const key = usernameKey ? 'username_key' : 'username';
-    const [[record]] = await pool.execute(
-      `SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt, password_hash
-       FROM users WHERE ${key} = ?`, [username.toLowerCase()]
-    );
+    const { username, password } = credentials(req.body, true);
+    const norm = username.toLowerCase();
+    const columns = `CAST(u.id AS CHAR) AS id, COALESCE(d.username,u.username) AS username, u.created_at AS createdAt,
+      d.legacy_id AS legacyId, u.password_hash`;
+    let [[record]] = await pool.execute(
+      `SELECT ${columns} FROM d1_accounts d JOIN users u ON u.id=d.user_id WHERE d.username_norm=?`, [norm]);
+    if (!record && /^[A-Za-z0-9_-]+$/.test(username)) {
+      const key = usernameKey ? 'username_key' : 'username';
+      [[record]] = await pool.execute(
+        `SELECT ${columns} FROM users u LEFT JOIN d1_accounts d ON d.user_id=u.id
+         WHERE u.${key}=? AND d.user_id IS NULL`, [norm]);
+    }
     const { password_hash: hash, ...user } = record ?? {};
-    const matches = await bcrypt.compare(password, hash ?? await dummyHash);
-    if (!record || !matches) throw wrongCredentials();
-    respond(res, user, await openSession(pool, user), 200);
+    const result = await verifyPassword(password, hash ?? await dummyHash);
+    if (!record || !result.valid) throw wrongCredentials();
+    const token = await transaction(pool, async db => {
+      const [[current]] = await db.execute('SELECT password_hash FROM users WHERE id=? FOR UPDATE', [user.id]);
+      if (!current) throw wrongCredentials();
+      if (current.password_hash !== hash) {
+        if (!(await verifyPassword(password, current.password_hash)).valid) throw wrongCredentials();
+      } else if (result.upgrade) {
+        await db.execute('UPDATE users SET password_hash=? WHERE id=?', [result.upgrade, user.id]);
+      }
+      return openSession(db, user);
+    });
+    respond(res, user, token, 200);
   });
 
   router.get('/me', requireUser, (req, res) => res.json({ user: req.user }));

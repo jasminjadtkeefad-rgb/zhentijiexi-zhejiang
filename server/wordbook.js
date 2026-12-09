@@ -6,7 +6,7 @@ const missing = () => new HttpError(404, 'WORD_NOT_FOUND', '该单词不在你�
 const duplicate = () => new HttpError(409, 'WORD_EXISTS', '该单词已收藏。');
 const canonical = word => word.trim().toLowerCase().replaceAll('’', "'");
 
-function parseWord(input, limits) {
+export function parseWord(input, limits) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw invalid('单词格式不正确。');
   const record = {};
   for (const [key, limit] of Object.entries(limits)) {
@@ -31,12 +31,19 @@ function idFrom(req) {
   return id;
 }
 
+export async function insertWords(db, userId, words, { definition, partOfSpeech }, createdAt = new Date()) {
+  const columns = `user_id, word, label, lemma, ${partOfSpeech}, ${definition}, zh_context, created_at`;
+  const values = words.flatMap(w => [userId, w.word, w.label, w.lemma, w.pos, w.gloss, w.zhContext, createdAt]);
+  const placeholders = words.map(() => '(?, ?, ?, ?, ?, ?, ?, ?)').join(', ');
+  await db.execute(`INSERT INTO wordbook_items(${columns}) VALUES ${placeholders}`, values);
+}
+
 export function wordbook(pool, { definition, partOfSpeech, limits }) {
   const router = Router();
   const projection = `CAST(id AS CHAR) AS id, word, COALESCE(NULLIF(label, ''), word) AS label,
     lemma, COALESCE(${partOfSpeech}, '') AS pos, COALESCE(${definition}, '') AS gloss,
     COALESCE(zh_context, '') AS zhContext, created_at AS createdAt`;
-  const writeColumns = `user_id, word, label, lemma, ${partOfSpeech}, ${definition}, zh_context, created_at`;
+  const columns = { definition, partOfSpeech };
   const sameWord = "CAST(LOWER(REPLACE(TRIM(word), '’', CHAR(39))) AS BINARY) = CAST(? AS BINARY)";
 
   // Serializes writes for each account, including on older schemas without a vocabulary uniqueness index.
@@ -55,11 +62,6 @@ export function wordbook(pool, { definition, partOfSpeech, limits }) {
     return item ? { ...item, word: canonical(item.word) } : undefined;
   }
 
-  async function insert(db, userId, words) {
-    const values = words.flatMap(word => [userId, ...Object.values(word)]);
-    const placeholders = words.map(() => '(?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP())').join(', ');
-    await db.execute(`INSERT INTO wordbook_items(${writeColumns}) VALUES ${placeholders}`, values);
-  }
 
   router.get('/', async (req, res) => {
     const [items] = await pool.execute(
@@ -74,7 +76,7 @@ export function wordbook(pool, { definition, partOfSpeech, limits }) {
       const result = await mutate(userId, async db => {
         const existing = await findWord(db, userId, word.word);
         if (existing) return { item: existing, status: 200 };
-        await insert(db, userId, [word]);
+        await insertWords(db, userId, [word], columns);
         const [[item]] = await db.query(`SELECT ${projection} FROM wordbook_items WHERE id=LAST_INSERT_ID()`);
         return { item, status: 201 };
       });
@@ -109,7 +111,7 @@ export function wordbook(pool, { definition, partOfSpeech, limits }) {
         }
         pending.reverse();
         for (let offset = 0; offset < pending.length; offset += 100) {
-          await insert(db, userId, pending.slice(offset, offset + 100));
+          await insertWords(db, userId, pending.slice(offset, offset + 100), columns);
         }
         await db.execute('INSERT INTO wordbook_imports(user_id, import_id, added) VALUES (?, ?, ?)',
           [userId, importId, pending.length]);

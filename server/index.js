@@ -5,6 +5,7 @@ import cors from 'cors';
 import { rateLimit } from 'express-rate-limit';
 import { connect } from './db.js';
 import { auth } from './auth.js';
+import { settingsRouter } from './settings.js';
 import { wordbook } from './wordbook.js';
 import { schemaInfo, userIdType, wordColumns } from './schema.js';
 import { HttpError } from './errors.js';
@@ -21,6 +22,8 @@ userIdType(users);
 const columns = wordColumns(words);
 await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
 await pool.query('SELECT 1 FROM sessions LIMIT 0');
+await pool.query('SELECT user_id FROM d1_accounts LIMIT 0');
+await pool.query('SELECT revision FROM user_settings LIMIT 0');
 const app = express();
 const allowedOrigins = new Set((process.env.APP_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean));
 const isAllowed = (origin, req) =>
@@ -53,12 +56,15 @@ app.use('/api', (req, res, next) => {
   if (req.get('sec-fetch-site') === 'cross-site' && !allowedOrigins.has(origin)) {
     return next(new HttpError(403, 'ORIGIN_DENIED', '此来源无权访问接口。'));
   }
+  if (req.method === 'POST' && !origin && !req.is('application/json') && req.get('X-Zhejiang-Request') !== '1') {
+    return next(new HttpError(403, 'ORIGIN_REQUIRED', '此请求缺少来源校验。'));
+  }
   next();
 });
 app.use('/api', cors((req, callback) => callback(null, {
   origin: req.get('origin') ? isAllowed(req.get('origin'), req) : false,
   credentials: true,
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS']
 })));
 app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
@@ -69,13 +75,15 @@ const { router, requireUser } = auth(pool, {
   updatedAt: users.has('updated_at') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('updated_at').extra)
 });
 app.use('/api/auth', express.json({ limit: '8kb' }), router);
-app.use('/api/wordbook', requireUser, (req, _res, next) => {
+app.use(['/api/wordbook', '/api/settings'], requireUser, (req, _res, next) => {
   const expected = req.get('X-Wordbook-Account');
   if (expected && expected !== req.user.id) {
     return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
   }
   next();
-}, wordbook(pool, columns));
+});
+app.use('/api/wordbook', wordbook(pool, columns));
+app.use('/api/settings', settingsRouter(pool));
 app.use('/api', (_req, _res, next) => next(new HttpError(404, 'NOT_FOUND', '接口不存在。')));
 app.use(express.static(fileURLToPath(new URL('../dist/', import.meta.url))));
 app.use((error, _req, res, next) => {

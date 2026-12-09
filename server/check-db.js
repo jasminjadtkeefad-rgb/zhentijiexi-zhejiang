@@ -1,3 +1,4 @@
+import { supportedHash } from './passwords.js';
 import { connect } from './db.js';
 import { schemaInfo, userIdType } from './schema.js';
 
@@ -7,7 +8,7 @@ try {
   const { users, words } = await schemaInfo(pool);
   const [tables] = await pool.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
-    WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN ('users','wordbook_items','sessions','wordbook_imports')`);
+    WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts')`);
   const report = {
     version,
     tables,
@@ -16,9 +17,8 @@ try {
   };
   if (users.size) {
     userIdType(users);
-    const [[{ unsupportedHashes }]] = await pool.query(`
-      SELECT COUNT(*) AS unsupportedHashes FROM users
-      WHERE password_hash IS NULL OR NOT REGEXP_LIKE(password_hash, '^[$]2[ab][$][0-9]{2}[$][./A-Za-z0-9]{53}$', 'c')`);
+    const [credentials] = await pool.query('SELECT password_hash FROM users');
+    const unsupportedHashes = credentials.filter(row => !supportedHash(row.password_hash)).length;
     const [[{ duplicateUsernameGroups }]] = await pool.query(`
       SELECT COUNT(*) AS duplicateUsernameGroups FROM (
         SELECT 1 FROM users GROUP BY CAST(LOWER(username) AS BINARY) HAVING COUNT(*) > 1

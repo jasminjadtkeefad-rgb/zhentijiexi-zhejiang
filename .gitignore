@@ -5,3 +5,17 @@ dist/
 !.env.example
 deploy/certs/
 test-results/
+!.env.migration.example
+backups/
+private/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.pem
+*.key
+*.sql
+!db/*.sql
+!tests/fixtures/*.sql
+*d1-snapshot*.json
+.cloud-mysql/

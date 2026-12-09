@@ -171,3 +171,6 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 #wordbook-file-actions[hidden] {
   display: none;
 }
+
+#settings-status:empty { display: none; }
+#settings-status { padding-inline: .75rem; font-size: .85rem; }

@@ -11,7 +11,16 @@ const E=escapeHTML;
 const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
 let collapsed=false,drawer=false,readingMenu=false,showLabels=false;
-try {collapsed=localStorage.getItem('zhejiang-sidebar')==='collapsed';showLabels=localStorage.getItem('zhejiang-pos')==='on'} catch {}
+function restoreSettings(prefs){
+  collapsed=prefs.sidebar==='collapsed';
+  showLabels=prefs.pos==='on';
+  sidebar();
+  $('#lesson-content').classList.toggle('show-pos',showLabels);
+  const control=$('#pos-labels');
+  if(control)control.checked=showLabels;
+}
+document.addEventListener('settings-render',e=>restoreSettings(e.detail));
+restoreSettings(Learning.values());
 const getJSON=async path=>{const r=await fetch(path);if(!r.ok)throw Error('无法载入试卷');return r.json()};
 const typeOf=id=>/^r[1-4]$/.test(id)?'reading':id;
 function sidebar() {
@@ -28,7 +37,7 @@ function sidebar() {
 }
 function toggleSidebar(){
   if(mobile.matches)drawer=!drawer;
-  else {collapsed=!collapsed;try{localStorage.setItem('zhejiang-sidebar',collapsed?'collapsed':'expanded')}catch{}}
+  else {collapsed=!collapsed;Learning.set('sidebar',collapsed?'collapsed':'expanded')}
   sidebar();
   if(mobile.matches&&drawer)$('#year').focus();
 }
@@ -287,7 +296,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{
   if(e.target.id==='year')navigate(e.target.value,unitId,{keepDrawer:true});
-  if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);try{localStorage.setItem('zhejiang-pos',showLabels?'on':'off')}catch{}}
+  if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);Learning.set('pos',showLabels?'on':'off')}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
 window.addEventListener('popstate',()=>{if(!catalog)return;const [y,id]=currentURL();if(y===year&&id===unitId){jump(location.hash.slice(1)||'main',false)}else navigate(y,id,{push:false,anchor:location.hash})});

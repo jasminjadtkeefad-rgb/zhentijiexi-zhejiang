@@ -51,7 +51,7 @@ const Dictionary = (() => {
     renderImport();
     let imported=false;
     try{
-      const { items, key, local }=await readBackup();
+      const { items, key, local, settings }=await readBackup();
       if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
       let importId=localStorage.getItem(key);
       if(importId==='done')return;
@@ -59,7 +59,11 @@ const Dictionary = (() => {
         importId=crypto.randomUUID();
         localStorage.setItem(key,importId);
       }
-      const result=await Account.request('/wordbook/import',{method:'POST',body:{importId,items}});
+      const result=items.length ? await Account.request('/wordbook/import',{method:'POST',body:{importId,items}}) : {added:0};
+      if(settings){
+        await Learning.importMissing(userId, settings);
+        await Learning.refresh();
+      }
       imported=true;
       if(local)localStorage.setItem(key,'done');
       if(Account.user?.id===userId){
@@ -89,17 +93,22 @@ const Dictionary = (() => {
     void importWords(userId,async ()=>{
       if(file.size>8*1024*1024)throw new Error('备份文件过大。');
       const bytes=await file.arrayBuffer();
-      let items;
-      try{items=JSON.parse(new TextDecoder().decode(bytes));}catch{}
-      if(!Array.isArray(items) || !items.length)throw new Error('请选择包含单词的 JSON 备份。');
+      let backup;
+      try{backup=JSON.parse(new TextDecoder().decode(bytes));}catch{}
+      const items=Array.isArray(backup)?backup:backup?.schema===1?backup.wordbook:null;
+      if(!Array.isArray(items))throw new Error('请选择单词本 JSON 备份。');
+      if(backup.ownerId && backup.ownerId!==Account.user?.legacyId){
+        throw new Error('此备份属于另一个旧账号，请用原账号登录。');
+      }
+      const settings=backup.settings;
       const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
       const key=importKey(userId)+'-file-'+Array.from(hash,byte=>byte.toString(16).padStart(2,'0')).join('');
-      return {items,key};
+      return {items,key,settings};
     });
   });
 
   function localWords(){
-    const rows=JSON.parse(localStorage.getItem(bookKey)||'[]');
+    const rows=Learning.source(Account.user).wordbook;
     if(!Array.isArray(rows))throw new Error('单词本格式无法读取。');
     return rows.filter(row=>row && typeof row.word==='string' && row.word && typeof row.label==='string');
   }
@@ -179,7 +188,7 @@ const Dictionary = (() => {
     if(book.open)renderBook();
     updateSave();
   });
-  window.addEventListener('focus',()=>void syncWords());
+  document.addEventListener('learning-refresh',()=>void syncWords());
   $('#wordbook-open').addEventListener('click',()=>{
     renderBook();
     book.showModal();
@@ -228,7 +237,7 @@ const Dictionary = (() => {
         }
       }else{
         const updated=existing?words.filter(item=>item.word!==selected.word):[selected,...words];
-        localStorage.setItem(bookKey,JSON.stringify(updated));
+        localStorage.setItem(Learning.guestKey('wordbook'),JSON.stringify(updated));
       }
       if(activeWord===selected && Account.user?.id===userId){
         status.textContent=existing?'已移出单词本。':userId?'已同步到云端。':'已保存到此浏览器。';

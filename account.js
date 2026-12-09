@@ -8,6 +8,7 @@ const Account = (() => {
   const mode = document.querySelector('#account-mode');
   const submit = document.querySelector('#account-submit');
   const logout = document.querySelector('#account-logout');
+  const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('zhejiang-session') : null;
   let registering = false;
   let user;
   let sessionError = '';
@@ -19,7 +20,8 @@ const Account = (() => {
     try {
       const headers = new Headers();
       if (body !== undefined) headers.set('Content-Type', 'application/json');
-      if (path.startsWith('/wordbook') && user) headers.set('X-Wordbook-Account', user.id);
+      if (method !== 'GET') headers.set('X-Zhejiang-Request', '1');
+      if (user && (path.startsWith('/wordbook') || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
         headers,
@@ -49,6 +51,9 @@ const Account = (() => {
     profile.hidden = !user;
     submit.textContent = title;
     mode.textContent = registering ? '已有账号，去登录' : '注册新账号';
+    form.elements.password.minLength = registering ? 8 : 1;
+    if (registering) form.elements.username.setAttribute('pattern', '[A-Za-z0-9_\\-]{3,32}');
+    else form.elements.username.removeAttribute('pattern');
     form.elements.password.autocomplete = registering ? 'new-password' : 'current-password';
     for (const control of form.elements) control.disabled = busy;
     logout.disabled = busy;
@@ -108,6 +113,7 @@ const Account = (() => {
       form.reset();
       dialog.close();
       setUser(data.user, true);
+      channel?.postMessage('changed');
     } catch (error) {
       status.textContent = error.message;
     } finally {
@@ -123,6 +129,7 @@ const Account = (() => {
     try {
       await request('/auth/logout', { method: 'POST' });
       setUser(null);
+      channel?.postMessage('changed');
       dialog.close();
     } catch (error) {
       status.textContent = error.message;
@@ -131,7 +138,16 @@ const Account = (() => {
       render();
     }
   });
-  window.addEventListener('focus', () => { if (!busy) void refresh(); });
+  async function sync() {
+    if (busy) return;
+    await refresh();
+    if (user) document.dispatchEvent(new Event('learning-refresh'));
+  }
+  if (channel) channel.onmessage = sync;
+  document.querySelector('#account-sync').addEventListener('click', sync);
+  window.addEventListener('focus', sync);
+  window.addEventListener('online', sync);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) void sync(); });
   void refresh();
   return { request, open, refresh, get user() { return user; }, get error() { return sessionError; } };
 })();
