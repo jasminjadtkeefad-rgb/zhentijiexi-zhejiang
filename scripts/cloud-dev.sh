@@ -55,10 +55,11 @@ case "$action" in
     node --env-file="$state_dir/app.env" server/migrate.js --dry-run
     node --env-file="$state_dir/migration.env" server/migrate.js --apply
     exec node --env-file="$state_dir/app.env" server/migrate.js --verify ;;
-  start)
+  start|serve-test)
+    if [[ "$action" == serve-test ]]; then export NODE_ENV=test HOST=127.0.0.1; fi
     if [[ "$created" == true ]]; then node --env-file="$state_dir/migration.env" server/migrate.js --apply; fi
     exec node --env-file="$state_dir/app.env" server/index.js ;;
   test)
     exec node --env-file="$state_dir/app.env" --test tests/api.test.js ;;
-  *) echo 'Usage: scripts/cloud-dev.sh [prepare|start|test]' >&2; exit 2 ;;
+  *) echo 'Usage: scripts/cloud-dev.sh [prepare|start|test|serve-test]' >&2; exit 2 ;;
 esac

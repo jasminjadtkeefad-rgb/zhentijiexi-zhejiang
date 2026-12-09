@@ -50,11 +50,6 @@ app.use(helmet({
   },
   strictTransportSecurity: secureCookies
 }));
-app.get('/api/health', async (_req, res) => {
-  res.set('Cache-Control', 'no-store');
-  await pool.query('SELECT 1');
-  res.json({ status: 'ok', database: 'connected' });
-});
 app.use('/api', (req, res, next) => {
   res.set('Cache-Control', 'no-store');
   const origin = req.get('origin');
@@ -81,6 +76,11 @@ app.use('/api', rateLimit({
 const { router, requireUser } = auth(pool, {
   secret, secureCookies, usernameKey: users.has('username_key'),
   updatedAt: users.has('updated_at') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('updated_at').extra)
+});
+app.get('/api/health', async (_req, res) => {
+  const [[row]] = await pool.query('SELECT DATABASE() AS db');
+  const isolatedTest = process.env.NODE_ENV === 'test' && row.db === 'zhejiang_exam_test';
+  res.json({ status: 'ok', database: 'connected', ...(isolatedTest && { isolatedTest: true }) });
 });
 app.use('/api/auth', express.json({ limit: '8kb' }), router);
 app.use(['/api/wordbook', '/api/settings'], requireUser, (req, _res, next) => {

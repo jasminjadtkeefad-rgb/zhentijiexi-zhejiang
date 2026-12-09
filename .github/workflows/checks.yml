@@ -3,7 +3,7 @@ name: Zhejiang site checks
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, aliyun-deploy]
 
 permissions:
   contents: read
@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: 24
@@ -40,7 +41,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ./scripts/cloud-dev.sh start > "$RUNNER_TEMP/zhejiang-server.log" 2>&1 &
+          ./scripts/cloud-dev.sh serve-test > "$RUNNER_TEMP/zhejiang-server.log" 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true' EXIT
           curl -fsS --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/api/health
@@ -50,8 +51,8 @@ jobs:
         run: ./tests/ecs-rehearsal.sh
 
   windows:
-    runs-on: windows-latest
-    timeout-minutes: 10
+    runs-on: windows-2025
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -60,13 +61,6 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - name: Verify the PowerShell installation and build
-        shell: pwsh
-        run: |
-          npm.cmd ci
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          npm.cmd run check
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          npm.cmd run build
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          node -e "require('bcrypt'); require('mysql2/promise')"
+      - name: Run the Windows launcher with a private MySQL 8.4 instance and browser
+        shell: cmd
+        run: site.cmd test

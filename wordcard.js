@@ -137,7 +137,7 @@ const Dictionary = (() => {
         ? syncError || (!remoteReady ? '正在加载云端单词本…' : '')
         : Account.error || (Account.user===undefined ? '正在检查登录状态…' : '登录后可在多设备同步。当前显示此浏览器的单词本。');
       content.innerHTML=(message?'<p id="wordbook-sync-status" role="status">'+escapeHTML(message)+'</p>':'')+
-        (syncError && Account.user?'<div class="dictionary-actions"><button id="wordbook-retry" type="button">重试</button></div>':'')+
+        (syncError || Account.error?'<div class="dictionary-actions"><button id="wordbook-retry" type="button">重试</button></div>':'')+
         (Account.user === null?'<div class="dictionary-actions"><button id="wordbook-login" type="button">登录 / 注册</button></div>':'')+
         (words.length?'<ul class="wordbook-list">'+words.map(item=>
           '<li><button class="wordbook-entry" type="button" data-review-word="'+escapeHTML(item.word)+'">'+
@@ -204,7 +204,7 @@ const Dictionary = (() => {
   $('#wordbook-close').addEventListener('click',()=>book.close());
   $('#wordbook-content').addEventListener('click',event=>{
     if(event.target.closest('#wordbook-login'))return Account.open();
-    if(event.target.closest('#wordbook-retry'))return void syncWords();
+    if(event.target.closest('#wordbook-retry'))return Account.error ? void Account.refresh() : void syncWords();
     const button=event.target.closest('[data-review-word]');
     if(!button)return;
     try{

@@ -41,10 +41,53 @@ grep -Eiq '^set-cookie: .*HttpOnly' "$scratch/headers"
 grep -Eiq '^set-cookie: .*SameSite=Lax' "$scratch/headers"
 "${client[@]}" -b "$scratch/cookie" -H 'Content-Type: application/json' -d '{"word":"release"}' "$base/api/wordbook" >/dev/null
 "${client[@]}" -b "$scratch/cookie" -X PATCH -H 'Content-Type: application/json' -d '{"key":"pos","value":"on"}' "$base/api/settings" >/dev/null
-./deploy/release.sh publish "$second"
-[[ "$("${client[@]}" "$base/release-id.txt")" == "$second" ]]
-./deploy/release.sh rollback "$first"
+echo 'Rehearsing the GitHub promotion decision against a local copy of the deployment branch'
+git init --bare --quiet "$scratch/personal.git"
+git push --quiet "$scratch/personal.git" "$second:refs/heads/aliyun-deploy"
+mkdir "$scratch/bin"
+cat > "$scratch/bin/curl" <<'FIXTURE'
+#!/usr/bin/env bash
+case "${!#}" in
+  https://api.github.com/*/actions/runs\?*)
+    jq -nc --arg sha "$FIXTURE_SHA" --arg result "$FIXTURE_RESULT" '{workflow_runs:[{
+      id:7,run_attempt:1,run_number:4,path:".github/workflows/checks.yml",head_sha:$sha,
+      event:"push",head_branch:"aliyun-deploy",head_repository:{full_name:"FitzLeewenlei/zhentijiexi-zhejiang"},
+      status:"completed",conclusion:$result}]}';;
+  https://api.github.com/*/actions/runs/7/attempts/1/jobs\?*)
+    jq -nc --arg windows "$FIXTURE_WINDOWS" '{jobs:[{name:"verify",status:"completed",conclusion:"success"},
+      {name:"windows",status:"completed",conclusion:$windows}]}';;
+  *) exec /usr/bin/curl "$@";;
+esac
+FIXTURE
+chmod 755 "$scratch/bin/curl"
+poll() {
+  PATH="$scratch/bin:$PATH" GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="url.file://$scratch/personal.git.insteadOf" \
+    GIT_CONFIG_VALUE_0=https://github.com/FitzLeewenlei/zhentijiexi-zhejiang.git \
+    FIXTURE_RESULT="$1" FIXTURE_WINDOWS="$2" FIXTURE_SHA="$second" /usr/local/libexec/zhejiang-exam/auto-update.sh
+}
+poll failure success
 [[ "$("${client[@]}" "$base/release-id.txt")" == "$first" ]]
-"${client[@]}" -b "$scratch/cookie" "$base/api/wordbook" | jq -e '.items[0].word=="release"'
-"${client[@]}" -b "$scratch/cookie" "$base/api/settings" | jq -e '.pos=="on"'
-echo 'Verified Nginx HTTPS, systemd, atomic publish, rollback and persisted private data.'
+if poll success skipped; then echo 'Missing Windows verification should block deployment'; exit 1; fi
+poll success success
+[[ "$("${client[@]}" "$base/release-id.txt")" == "$second" ]]
+"${client[@]}" -b "$scratch/cookie" -H 'Content-Type: application/json' -d '{"word":"after-update"}' "$base/api/wordbook" >/dev/null
+"${client[@]}" -b "$scratch/cookie" -X PATCH -H 'Content-Type: application/json' -d '{"key":"sidebar","value":"collapsed"}' "$base/api/settings" >/dev/null
+./deploy/release.sh rollback "$first"
+poll success success
+sudo systemctl start zhejiang-exam-update
+[[ "$("${client[@]}" "$base/release-id.txt")" == "$first" ]]
+"${client[@]}" -b "$scratch/cookie" "$base/api/wordbook" | jq -e '[.items[].word]==["after-update","release"]'
+"${client[@]}" -b "$scratch/cookie" "$base/api/settings" | jq -e '.pos=="on" and .sidebar=="collapsed"'
+./deploy/release.sh resume
+poll success success
+[[ "$("${client[@]}" "$base/release-id.txt")" == "$second" ]]
+# The candidate must pass a read-only schema check before replacing the running version.
+git worktree add -q --detach "$scratch/incompatible" "$second"
+printf '%s\n' "throw new Error('Synthetic pending migration');" > "$scratch/incompatible/server/migrate.js"
+git -C "$scratch/incompatible" add server/migrate.js
+git -C "$scratch/incompatible" -c user.name=CI -c user.email=ci@example.invalid commit -qm 'Synthetic incompatible candidate'
+incompatible=$(git -C "$scratch/incompatible" rev-parse HEAD)
+if ./deploy/release.sh publish "$incompatible"; then echo 'Schema gate should block publication'; exit 1; fi
+[[ "$("${client[@]}" "$base/release-id.txt")" == "$second" ]]
+"${client[@]}" -b "$scratch/cookie" "$base/api/wordbook" | jq -e '.items|length==2'
+echo 'Verified checked promotion, read-only schema gate, paused rollback and persistent private data.'

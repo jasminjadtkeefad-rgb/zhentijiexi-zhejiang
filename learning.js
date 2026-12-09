@@ -90,6 +90,11 @@ const Learning = (() => {
     return state.running;
   }
   function set(key, value) {
+    if (Account.user === undefined) {
+      status.textContent = Account.error || '正在确认登录状态，请稍后重试。';
+      render();
+      return;
+    }
     if (!current.user) {
       try { localStorage.setItem(guestKey(key), value); }
       catch { status.textContent = '无法保存本机学习设置。'; }

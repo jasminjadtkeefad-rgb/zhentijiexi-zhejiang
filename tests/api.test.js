@@ -54,7 +54,7 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     return { data, cookie: response.headers.get('set-cookie')?.split(';')[0], headers: response.headers };
   }
 
-  assert.equal((await call('/health')).data.database, 'connected');
+  assert.deepEqual((await call('/health')).data, {status:'ok', database:'connected'});
   await call('/wordbook', { status: 401 });
   await call('/auth/register', { method: 'POST', body: { username: 'a!', password }, status: 400 });
   await call('/auth/register', { method: 'POST', body: { username: usernames[0], password: '中文'.repeat(15) }, status: 400 });

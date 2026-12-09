@@ -4,6 +4,12 @@ import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright-core';
 
 const base = process.env.TEST_URL || 'http://127.0.0.1:3000';
+const target = new URL(base);
+assert.ok(target.protocol === 'http:' && ['127.0.0.1','localhost','[::1]'].includes(target.hostname) &&
+  !target.username && !target.password, 'Browser acceptance requires the local dedicated test server.');
+const health = await fetch(new URL('/api/health', target), {redirect:'error', signal:AbortSignal.timeout(5000)});
+assert.ok(health.ok && (await health.json()).isolatedTest === true,
+  'Use the test server connected to zhejiang_exam_test. No browser test accounts were created.');
 const cat = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
 const lessons = Object.entries(cat).flatMap(([year, units]) => units.map(unit => ({ year, ...unit })));
 const browser = await chromium.launch({
@@ -78,6 +84,21 @@ try {
   assert.equal(await page.locator('[data-review-word=archive]').count(), 1);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('zhejiang-wordbook')).length), 2);
   await page.locator('#wordbook-close').click();
+
+  const previousGuestWords = await page.evaluate(() => localStorage.getItem('zhejiang-wordbook'));
+  await page.route('**/api/auth/me', route => route.abort());
+  await openLesson(page, 2026, 'bank');
+  await page.locator('#wordbook-open').click();
+  await page.locator('#wordbook-sync-status').filter({hasText:'无法连接服务器'}).waitFor();
+  await page.locator('#wordbook-close').click();
+  await page.locator('#lesson-content #passage button.word').first().click();
+  await page.locator('#wordbook-save').click();
+  await page.locator('#wordbook-status').filter({hasText:'无法连接服务器'}).waitFor();
+  assert.equal(await page.evaluate(() => localStorage.getItem('zhejiang-wordbook')), previousGuestWords);
+  await page.locator('#dict-close').click();
+  await page.unroute('**/api/auth/me');
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await page.getByRole('button', { name: username }).waitFor();
 
   const wordButton = page.locator('#lesson-content #passage button.word').first();
   await wordButton.click();

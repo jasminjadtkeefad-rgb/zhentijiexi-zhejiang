@@ -61,12 +61,12 @@ const Account = (() => {
     logout.disabled = busy;
   }
 
-  function setUser(next, login = false) {
+  function setUser(next, login = false, errorMessage = '') {
     const changed = next?.id !== user?.id || user === undefined || Boolean(sessionError);
-    sessionError = '';
+    sessionError = errorMessage;
     user = next;
     render();
-    if (changed) document.dispatchEvent(new CustomEvent('account-change', { detail: { login } }));
+    if (changed || errorMessage) document.dispatchEvent(new CustomEvent('account-change', { detail: { login } }));
   }
 
   async function refresh() {
@@ -77,11 +77,7 @@ const Account = (() => {
     } catch (error) {
       if (stamp !== revision) return;
       if (error.status === 401 || error.status === 404) setUser(null);
-      else {
-        if (user === undefined) setUser(null);
-        sessionError = error.message;
-        document.dispatchEvent(new Event('account-change'));
-      }
+      else setUser(undefined, false, error.message);
     }
   }
 
@@ -158,7 +154,11 @@ const Account = (() => {
     const results=await Promise.all(tasks);
     if (event?.type==='click') status.textContent=results.every(Boolean)?'单词本和学习设置已同步。':'请检查网络后重试同步。';
   }
-  if (channel) channel.onmessage = sync;
+  if (channel) channel.onmessage = () => {
+    ++revision;
+    setUser(undefined);
+    void sync();
+  };
   document.querySelector('#account-sync').addEventListener('click', sync);
   window.addEventListener('focus', sync);
   window.addEventListener('online', sync);
