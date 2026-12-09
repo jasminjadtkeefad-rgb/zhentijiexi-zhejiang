@@ -29,6 +29,7 @@ function mysqlBin(env) {
 }
 
 async function waitForDatabase(child, options, publicKey) {
+  let reason = 'starting';
   for (let i = 0; i < 120 && child.exitCode === null; i++) {
     try {
       const conn = await mysql.createConnection({...options, serverPublicKey:await readFile(publicKey), connectTimeout:1000});
@@ -36,10 +37,10 @@ async function waitForDatabase(child, options, publicKey) {
         const [[row]] = await conn.query('SELECT DATABASE() AS db, VERSION() AS version');
         if (row.db === 'zhejiang_exam_test' && row.version.startsWith('8.4.')) return;
       } finally { await conn.end(); }
-    } catch {}
+    } catch (error) { reason = error.code || error.name; }
     await delay(500);
   }
-  throw new Error('The temporary MySQL instance did not become ready.');
+  throw new Error('Temporary MySQL did not become ready (' + reason + ', process status ' + child.exitCode + ').');
 }
 
 export async function acceptance(run, env) {

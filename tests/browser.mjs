@@ -113,7 +113,7 @@ try {
   await page.route('**/api/wordbook', route =>
     route.request().method() === 'POST' ? route.abort() : route.continue());
   await page.locator('#wordbook-save').click();
-  await page.getByText('无法连接服务器，请检查网络后重试。').waitFor();
+  await page.locator('#wordbook-status').filter({hasText:'无法连接服务器，请检查网络后重试。'}).waitFor();
   assert.equal(await page.locator('#wordbook-save').getAttribute('aria-pressed'), 'false');
   await page.unroute('**/api/wordbook');
   await page.locator('#wordbook-save').click();

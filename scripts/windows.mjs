@@ -22,7 +22,7 @@ function run(program, args, env = cleanEnv) {
   return new Promise((resolve, reject) => {
     const child = spawn(program, args, {env, stdio:'inherit', windowsHide:false});
     child.on('error', reject);
-    child.on('close', (code, signal) => code === 0 ? resolve() : reject(new Error(program + ' exited with ' + (code ?? signal))));
+    child.on('close', (code, signal) => code === 0 ? resolve() : reject(new Error(program + ' ' + args[0] + ' exited with ' + (code ?? signal))));
   });
 }
 
@@ -36,12 +36,14 @@ async function dependencies() {
 }
 
 async function local() {
-  const file = parseEnv(await readOptional(process.argv[3] || '.env'));
+  const filename = process.argv[3] || '.env';
+  const file = parseEnv(filename === '.env' ? await readOptional(filename) : await readFile(filename,'utf8'));
   const settings = {DB_HOST:'127.0.0.1', DB_PORT:'3306', DB_NAME:'zhejiang_exam', DB_USER:'exam_app'};
   for (const key of [...dbKeys, 'JWT_SECRET', 'PORT']) if (file[key]) settings[key] = file[key];
   if (!['localhost','127.0.0.1','::1'].includes(settings.DB_HOST) || file.DB_SOCKET_PATH) {
     throw new Error('The Windows local launcher requires a loopback MySQL host.');
   }
+  if (settings.DB_USER !== 'exam_app') throw new Error('Use the local application account exam_app in the Windows launcher.');
   if (action === 'config') {
     const profile = createHash('sha256').update(JSON.stringify([process.cwd(), settings.DB_HOST, settings.DB_PORT,
       settings.DB_NAME, settings.DB_USER])).digest('hex').slice(0,24);
@@ -79,5 +81,6 @@ try {
   } else await local();
 } catch (error) {
   console.error(error.message);
+  if (process.env.GITHUB_ACTIONS === 'true') console.error('::error title=Windows acceptance::' + error.message.replaceAll('%','%25').replaceAll('\r','%0D').replaceAll('\n','%0A'));
   process.exitCode = 1;
 }
