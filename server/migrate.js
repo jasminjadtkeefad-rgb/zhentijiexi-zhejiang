@@ -1,30 +1,91 @@
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { connect } from './db.js';
+import { schemaInfo, userIdType, wordColumns } from './schema.js';
 
 const pool = connect();
+let db;
+let locked = false;
 try {
-  const directory = new URL('../db/', import.meta.url);
-  const files = (await readdir(directory)).filter(name => /^\d+_.*\.sql$/.test(name)).sort();
-  const client = await pool.connect();
-  try {
-    await client.query('BEGIN');
-    await client.query('SELECT pg_advisory_xact_lock(145891)');
-    await client.query('CREATE TABLE IF NOT EXISTS schema_migrations (name text PRIMARY KEY)');
-    const { rows } = await client.query('SELECT name FROM schema_migrations');
-    const applied = new Set(rows.map(row => row.name));
-    for (const name of files) {
-      if (applied.has(name)) continue;
-      await client.query(await readFile(new URL(name, directory), 'utf8'));
-      await client.query('INSERT INTO schema_migrations(name) VALUES ($1)', [name]);
-    }
-    await client.query('COMMIT');
-  } catch (error) {
-    await client.query('ROLLBACK');
-    throw error;
-  } finally {
-    client.release();
+  db = await pool.getConnection();
+  const [[lock]] = await db.query(
+    "SELECT GET_LOCK(SHA2(CONCAT(DATABASE(), ':schema'), 256), 20) AS acquired"
+  );
+  if (Number(lock.acquired) !== 1) throw new Error('Another database migration is running');
+  locked = true;
+
+  async function apply(file, idType = '') {
+    const sql = await readFile(new URL('../db/' + file, import.meta.url), 'utf8');
+    await db.query(sql.replace('{{USER_ID_TYPE}}', idType));
   }
-  console.log('Database schema ready');
+
+  let { users, words } = await schemaInfo(db);
+  if (!users.size) {
+    if (words.size) throw new Error('wordbook_items exists without users; review schema before migration');
+    await apply('001_users.sql');
+    ({ users } = await schemaInfo(db));
+  }
+
+  const idType = userIdType(users);
+  for (const column of ['username', 'password_hash', 'created_at']) {
+    if (!users.has(column)) throw new Error('Unsupported users table: missing ' + column);
+  }
+  if (words.size) {
+    if (words.get('id')?.columnKey !== 'PRI' || !words.get('id')?.extra.includes('auto_increment') ||
+        words.get('user_id')?.type !== idType ||
+        !['word', 'created_at'].every(name => words.has(name))) {
+      throw new Error('Unsupported wordbook_items table: review id, user_id, word and created_at');
+    }
+  }
+
+  const [tables] = await db.query(
+    "SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN ('users','wordbook_items')"
+  );
+  if (tables.some(table => table.engine !== 'InnoDB')) throw new Error('Existing account tables must use InnoDB');
+
+  const [uniqueUsernames] = await db.query(`
+    SELECT INDEX_NAME FROM information_schema.STATISTICS
+    WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='users' AND NON_UNIQUE=0
+    GROUP BY INDEX_NAME HAVING COUNT(*)=1 AND MAX(COLUMN_NAME)='username' AND MAX(SUB_PART) IS NULL`);
+  const ciUsername = users.get('username').collation?.endsWith('_ci');
+  if (!ciUsername || !uniqueUsernames.length) {
+    const [normalizedIndexes] = await db.query(`
+      SELECT INDEX_NAME FROM information_schema.STATISTICS
+      WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='users' AND NON_UNIQUE=0
+      GROUP BY INDEX_NAME HAVING COUNT(*)=1 AND MAX(COLUMN_NAME)='username_key' AND MAX(SUB_PART) IS NULL`);
+    if (!users.has('username_key')) {
+      await db.query(`ALTER TABLE users ADD COLUMN username_key VARCHAR(32)
+        CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_bin GENERATED ALWAYS AS (LOWER(username)) STORED,
+        ADD UNIQUE KEY users_username_key_unique (username_key)`);
+    } else if (!users.get('username_key').extra.includes('STORED GENERATED') || !normalizedIndexes.length) {
+      throw new Error('Existing users.username_key lacks the expected generated unique index');
+    }
+  }
+
+  if (!words.size) {
+    await apply('002_wordbook_items.sql', idType);
+  } else {
+    const fields = {
+      label: "VARCHAR(256) NOT NULL DEFAULT ''",
+      lemma: "VARCHAR(256) NOT NULL DEFAULT ''",
+      zh_context: 'MEDIUMTEXT NULL'
+    };
+    if (!words.has('pos')) fields.part_of_speech = "VARCHAR(64) NOT NULL DEFAULT ''";
+    if (!words.has('gloss')) fields.meaning = 'TEXT NULL';
+    const missing = Object.entries(fields).filter(([name]) => !words.has(name));
+    if (missing.length) {
+      await db.query('ALTER TABLE wordbook_items ' + missing.map(([name, type]) => 'ADD COLUMN ' + name + ' ' + type).join(', '));
+    }
+  }
+  ({ words } = await schemaInfo(db));
+  wordColumns(words);
+
+  await apply('003_sessions.sql', idType);
+  await apply('004_wordbook_imports.sql', idType);
+  console.log('MySQL schema ready');
 } finally {
+  if (db) {
+    if (locked) await db.query("DO RELEASE_LOCK(SHA2(CONCAT(DATABASE(), ':schema'), 256))");
+    db.release();
+  }
   await pool.end();
 }

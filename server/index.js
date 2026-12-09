@@ -6,6 +6,7 @@ import { rateLimit } from 'express-rate-limit';
 import { connect } from './db.js';
 import { auth } from './auth.js';
 import { wordbook } from './wordbook.js';
+import { schemaInfo, userIdType, wordColumns } from './schema.js';
 import { HttpError } from './errors.js';
 
 const secret = process.env.JWT_SECRET;
@@ -15,7 +16,11 @@ const proxyHops = Number(process.env.TRUST_PROXY_HOPS ?? 0);
 if (!Number.isInteger(proxyHops) || proxyHops < 0) throw new Error('Invalid TRUST_PROXY_HOPS');
 
 const pool = connect();
+const { users, words } = await schemaInfo(pool);
+userIdType(users);
+const columns = wordColumns(words);
 await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
+await pool.query('SELECT 1 FROM sessions LIMIT 0');
 const app = express();
 const allowedOrigins = new Set((process.env.APP_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean));
 const isAllowed = (origin, req) =>
@@ -35,8 +40,9 @@ app.use(helmet({
   strictTransportSecurity: secureCookies
 }));
 app.get('/api/health', async (_req, res) => {
-  await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
-  res.set('Cache-Control', 'no-store').json({ status: 'ok' });
+  res.set('Cache-Control', 'no-store');
+  await pool.query('SELECT 1');
+  res.json({ status: 'ok', database: 'connected' });
 });
 app.use('/api', (req, res, next) => {
   res.set('Cache-Control', 'no-store');
@@ -58,17 +64,15 @@ app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
   handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '请求过于频繁，请稍后重试。'))
 }));
-app.post('/api/wordbook/import', express.json({ limit: '8mb' }));
-app.use('/api', express.json({ limit: '128kb' }));
-const { router, requireUser } = auth(pool, { secret, secureCookies });
-app.use('/api/auth', router);
+const { router, requireUser } = auth(pool, { secret, secureCookies, usernameKey: users.has('username_key') });
+app.use('/api/auth', express.json({ limit: '8kb' }), router);
 app.use('/api/wordbook', requireUser, (req, _res, next) => {
   const expected = req.get('X-Wordbook-Account');
   if (expected && expected !== req.user.id) {
     return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
   }
   next();
-}, wordbook(pool));
+}, wordbook(pool, columns));
 app.use('/api', (_req, _res, next) => next(new HttpError(404, 'NOT_FOUND', '接口不存在。')));
 app.use(express.static(fileURLToPath(new URL('../dist/', import.meta.url))));
 app.use((error, _req, res, next) => {
@@ -79,7 +83,11 @@ app.use((error, _req, res, next) => {
   if (error.type === 'entity.parse.failed' || error.type === 'entity.too.large') {
     return res.status(error.status).json({ error: { code: 'INVALID_BODY', message: '请求数据无效或过大。' } });
   }
-  const unavailable = /^(08|53|57)/.test(error.code ?? '') || /timeout|connection/i.test(error.message ?? '');
+  if (['ER_DATA_TOO_LONG', 'ER_TRUNCATED_WRONG_VALUE_FOR_FIELD'].includes(error.code)) {
+    return res.status(400).json({ error: {code: 'INVALID_INPUT', message: '字段内容超过数据库限制。'} });
+  }
+  const unavailable = /^(PROTOCOL_|ECONN|ETIMEDOUT|ENOTFOUND|ER_LOCK_|ER_CON_COUNT_ERROR)/.test(error.code ?? '')
+    || /timeout|connection|queue limit/i.test(error.message ?? '');
   console.error('Request failed', error.code ?? error.name);
   res.status(unavailable ? 503 : 500).json({
     error: { code: unavailable ? 'UNAVAILABLE' : 'SERVER_ERROR', message: '服务暂时不可用，请稍后重试。' }

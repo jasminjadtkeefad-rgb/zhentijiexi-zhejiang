@@ -3,6 +3,7 @@ import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
 import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
+import { transaction } from './db.js';
 import { HttpError, invalid } from './errors.js';
 
 const ttlSeconds = 7 * 24 * 60 * 60;
@@ -21,7 +22,7 @@ function credentials(body) {
   return { username, password };
 }
 
-export function auth(pool, { secret, secureCookies }) {
+export function auth(pool, { secret, secureCookies, usernameKey }) {
   const router = Router();
   const cookieName = secureCookies ? '__Host-zhejiang_session' : 'zhejiang_session';
   const cookieOptions = { httpOnly: true, secure: secureCookies, sameSite: 'lax', path: '/' };
@@ -46,15 +47,14 @@ export function auth(pool, { secret, secureCookies }) {
     } catch {
       throw loginRequired();
     }
-    const { rows: [user] } = await pool.query(
-      `SELECT u.id, u.username, u.created_at AS "createdAt" FROM sessions s
-       JOIN users u ON u.id = s.user_id
-       WHERE s.id = $1 AND u.id = $2 AND s.expires_at > now()`,
+    const [[user]] = await pool.execute(
+      `SELECT CAST(u.id AS CHAR) AS id, u.username, u.created_at AS createdAt
+       FROM sessions s JOIN users u ON u.id = s.user_id
+       WHERE s.id = ? AND u.id = CAST(? AS UNSIGNED) AND s.expires_at > UTC_TIMESTAMP(3)`,
       [claims.jti, claims.sub]
     );
     if (!user) throw loginRequired();
     req.user = user;
-    req.sessionId = claims.jti;
     next();
   }
 
@@ -63,7 +63,7 @@ export function auth(pool, { secret, secureCookies }) {
     const token = jwt.sign({}, secret, {
       ...jwtOptions, algorithm: 'HS256', subject: user.id, jwtid: id, expiresIn: ttlSeconds
     });
-    await db.query('INSERT INTO sessions(id, user_id, expires_at) VALUES ($1, $2, $3)',
+    await db.execute('INSERT INTO sessions(id, user_id, expires_at) VALUES (?, ?, ?)',
       [id, user.id, new Date(Date.now() + ttlSeconds * 1000)]);
     return token;
   }
@@ -76,31 +76,28 @@ export function auth(pool, { secret, secureCookies }) {
   router.post('/register', authLimit, async (req, res) => {
     const { username, password } = credentials(req.body);
     const hash = await bcrypt.hash(password, 12);
-    const db = await pool.connect();
+    let result;
     try {
-      await db.query('BEGIN');
-      const { rows: [user] } = await db.query(
-        `INSERT INTO users(id, username, password_hash) VALUES ($1, $2, $3)
-         ON CONFLICT (username_key) DO NOTHING RETURNING id, username, created_at AS "createdAt"`,
-        [randomUUID(), username, hash]
-      );
-      if (!user) throw new HttpError(409, 'USERNAME_TAKEN', '此用户名已被注册。');
-      const token = await openSession(db, user);
-      await db.query('COMMIT');
-      respond(res, user, token, 201);
+      result = await transaction(pool, async db => {
+        await db.execute('INSERT INTO users(username, password_hash) VALUES (?, ?)', [username, hash]);
+        const [[user]] = await db.query(
+          'SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt FROM users WHERE id = LAST_INSERT_ID()'
+        );
+        return { user, token: await openSession(db, user) };
+      });
     } catch (error) {
-      await db.query('ROLLBACK');
+      if (error.code === 'ER_DUP_ENTRY') throw new HttpError(409, 'USERNAME_TAKEN', '此用户名已被注册。');
       throw error;
-    } finally {
-      db.release();
     }
+    respond(res, result.user, result.token, 201);
   });
 
   router.post('/login', authLimit, async (req, res) => {
     const { username, password } = credentials(req.body);
-    const { rows: [record] } = await pool.query(
-      `SELECT id, username, created_at AS "createdAt", password_hash
-       FROM users WHERE username_key = $1`, [username.toLowerCase()]
+    const key = usernameKey ? 'username_key' : 'username';
+    const [[record]] = await pool.execute(
+      `SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt, password_hash
+       FROM users WHERE ${key} = ?`, [username.toLowerCase()]
     );
     const { password_hash: hash, ...user } = record ?? {};
     const matches = await bcrypt.compare(password, hash ?? await dummyHash);
@@ -112,7 +109,7 @@ export function auth(pool, { secret, secureCookies }) {
   router.post('/logout', async (req, res) => {
     try {
       const claims = jwt.verify(cookieToken(req), secret, { ...jwtOptions, algorithms: ['HS256'] });
-      await pool.query('DELETE FROM sessions WHERE id = $1 AND user_id = $2', [claims.jti, claims.sub]);
+      await pool.execute('DELETE FROM sessions WHERE id = ? AND user_id = CAST(? AS UNSIGNED)', [claims.jti, claims.sub]);
     } catch (error) {
       if (!(error instanceof jwt.JsonWebTokenError)) throw error;
     }
