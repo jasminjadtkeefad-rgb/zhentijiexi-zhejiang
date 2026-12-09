@@ -12,6 +12,7 @@ const Dictionary = (() => {
   const save = $('#wordbook-save');
   const status = $('#wordbook-status');
   let activeWord;
+  let activeScope;
   let bookChanged = false;
 
   let remoteWords = [];
@@ -155,6 +156,13 @@ const Dictionary = (() => {
   document.addEventListener('account-change',event=>{
     const userId=Account.user?.id;
     if(userId!==loadedAccount){
+      if(activeScope && activeScope!==userId){
+        ++generation;
+        card.close();
+        $('#dict-content').replaceChildren();
+        activeWord=undefined;
+        activeScope=undefined;
+      }
       ++syncRevision;
       loadedAccount=userId;
       remoteWords=[];
@@ -185,7 +193,7 @@ const Dictionary = (() => {
     if(!button)return;
     try{
       const item=savedWords().find(row=>row.word===button.dataset.reviewWord);
-      if(item)openEntry(item);
+      if(item)openEntry(item,Account.user?.id);
     }catch{renderBook()}
   });
   save.addEventListener('click',async ()=>{
@@ -303,10 +311,11 @@ const Dictionary = (() => {
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
     });
   }
-  async function openEntry(item){
+  async function openEntry(item,scope){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
+    activeScope=scope;
     status.textContent='';
     updateSave();
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';

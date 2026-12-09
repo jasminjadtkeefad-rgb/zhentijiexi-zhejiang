@@ -61,13 +61,22 @@ try {
       SELECT INDEX_NAME FROM information_schema.STATISTICS
       WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='users' AND NON_UNIQUE=0
       GROUP BY INDEX_NAME HAVING COUNT(*)=1 AND MAX(COLUMN_NAME)='username_key' AND MAX(SUB_PART) IS NULL`);
-    if (!users.has('username_key')) {
-      if (usernameSize > 255) throw new Error('Review the username index for a column wider than 255 characters');
-      await db.query(`ALTER TABLE users ADD COLUMN username_key VARCHAR(${usernameSize})
-        CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_bin GENERATED ALWAYS AS (LOWER(username)) STORED,
-        ADD UNIQUE KEY users_username_key_unique (username_key)`);
-    } else if (!users.get('username_key').extra.includes('STORED GENERATED') || !normalizedIndexes.length) {
-      throw new Error('Existing users.username_key lacks the expected generated unique index');
+    if (users.has('username_key') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('username_key').extra)) {
+      throw new Error('Existing users.username_key is not a generated column');
+    }
+    if (!normalizedIndexes.length) {
+      const [conflicts] = await db.query(`
+        SELECT 1 FROM users GROUP BY CAST(LOWER(username) AS BINARY) HAVING COUNT(*) > 1 LIMIT 1
+      `);
+      if (conflicts.length) throw new Error('Existing usernames differ only in case; resolve them before migrating');
+      if (!users.has('username_key')) {
+        if (usernameSize > 255) throw new Error('Review the username index for a column wider than 255 characters');
+        await db.query(`ALTER TABLE users ADD COLUMN username_key VARCHAR(${usernameSize})
+          CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_bin GENERATED ALWAYS AS (LOWER(username)) VIRTUAL,
+          ALGORITHM=INSTANT`);
+      }
+      await db.query(`ALTER TABLE users ADD UNIQUE KEY users_username_key_unique (username_key),
+        ALGORITHM=INPLACE, LOCK=NONE`);
     }
   }
 
@@ -83,7 +92,8 @@ try {
     if (!existingDefinition(words)) fields.gloss = 'VARCHAR(255) NULL';
     const missing = Object.entries(fields).filter(([name]) => !words.has(name));
     if (missing.length) {
-      await db.query('ALTER TABLE wordbook_items ' + missing.map(([name, type]) => 'ADD COLUMN ' + name + ' ' + type).join(', '));
+      const additions = missing.map(([name, type]) => 'ADD COLUMN ' + name + ' ' + type);
+      await db.query('ALTER TABLE wordbook_items ' + additions.join(', ') + ', ALGORITHM=INSTANT');
     }
   }
   ({ words } = await schemaInfo(db));

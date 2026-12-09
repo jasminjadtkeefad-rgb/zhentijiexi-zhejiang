@@ -18,7 +18,7 @@ try {
     userIdType(users);
     const [[{ unsupportedHashes }]] = await pool.query(`
       SELECT COUNT(*) AS unsupportedHashes FROM users
-      WHERE password_hash IS NULL OR (BINARY password_hash NOT LIKE '$2a$%' AND BINARY password_hash NOT LIKE '$2b$%')`);
+      WHERE password_hash IS NULL OR NOT REGEXP_LIKE(password_hash, '^[$]2[ab][$][0-9]{2}[$][./A-Za-z0-9]{53}$', 'c')`);
     const [[{ duplicateUsernameGroups }]] = await pool.query(`
       SELECT COUNT(*) AS duplicateUsernameGroups FROM (
         SELECT 1 FROM users GROUP BY CAST(LOWER(username) AS BINARY) HAVING COUNT(*) > 1
