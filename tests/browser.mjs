@@ -1,0 +1,162 @@
+import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import { chromium } from 'playwright-core';
+
+const base = process.env.TEST_URL || 'http://127.0.0.1:3000';
+const cat = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
+const lessons = Object.entries(cat).flatMap(([year, units]) => units.map(unit => ({ year, ...unit })));
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium',
+  args: ['--disable-dev-shm-usage']
+});
+
+function lessonURL(year, id) {
+  return base + '/?year=' + year + '&unit=' + id;
+}
+async function openLesson(page, year, id) {
+  await page.goto(lessonURL(year, id), { waitUntil: 'domcontentloaded' });
+  await page.locator('#main[aria-busy="false"]').waitFor();
+}
+
+async function context(options) {
+  const device = await browser.newContext(options);
+  await device.route('https://static.cloudflareinsights.com/**', route => route.abort());
+  return device;
+}
+
+async function authenticate(page, username, register) {
+  await page.locator('#account-open').click();
+  if (register) await page.locator('#account-mode').click();
+  await page.locator('#account-form [name=username]').fill(username);
+  await page.locator('#account-form [name=password]').fill('Browser-test-password');
+  await page.locator('#account-submit').click();
+  await page.locator('#account-dialog').waitFor({ state: 'hidden' });
+  assert.equal(await page.locator('#account-open').innerText(), username);
+}
+
+try {
+  const reader = await context();
+  // The public lesson sweep is independent of account state and would otherwise consume the IP rate-limit budget.
+  await reader.route('**/api/auth/me', route => route.fulfill({
+    status: 401, json: { error: { code: 'AUTH_REQUIRED', message: '请先登录。' } }
+  }));
+  const workers = await Promise.all(Array.from({ length: 4 }, () => reader.newPage()));
+  await Promise.all(workers.map(async (page, index) => {
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    for (const { year, id, title } of lessons.filter((_item, i) => i % workers.length === index)) {
+      await openLesson(page, year, id);
+      assert.equal(await page.locator('#lesson-title').innerText(), title);
+      const content = page.locator('#lesson-content');
+      assert.equal(await content.locator('[role=alert]').count(), 0, year + '/' + id);
+      assert.ok(await content.locator('section, .editor-note').count(), year + '/' + id);
+    }
+    assert.deepEqual(errors, []);
+  }));
+  await reader.close();
+  console.log('Opened ' + lessons.length + ' lesson routes across ' + Object.keys(cat).length + ' years.');
+
+  const username = 'Browser-' + randomUUID().slice(0, 14);
+  const first = await context();
+  await first.addInitScript(() => {
+    if (!localStorage.getItem('zhejiang-wordbook')) {
+      localStorage.setItem('zhejiang-wordbook', JSON.stringify([
+        { word: 'archive', label: 'Archive', pos: 'n', lemma: 'archive', gloss: '档案' },
+        { word: 'archive', label: 'Archive', pos: 'n', lemma: 'archive', gloss: '档案' }
+      ]));
+    }
+  });
+  const page = await first.newPage();
+  await openLesson(page, 2026, 'bank');
+  await authenticate(page, username, true);
+  await page.locator('#wordbook-dialog[open]').waitFor();
+  await page.locator('#wordbook-import-button').click();
+  await page.getByText('导入完成，新增 1 个单词。').waitFor();
+  await page.getByRole('button', { name: 'Archive 档案' }).waitFor();
+  assert.equal(await page.locator('[data-review-word=archive]').count(), 1);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('zhejiang-wordbook')).length), 2);
+  await page.locator('#wordbook-close').click();
+
+  const wordButton = page.locator('#lesson-content #passage button.word').first();
+  await wordButton.click();
+  const word = (await wordButton.getAttribute('data-word')).toLowerCase().replaceAll('’', "'").replace(/^[^a-z]+|[^a-z]+$/g, '');
+  await page.locator('#dict-word').waitFor();
+  await page.route('**/api/wordbook', route =>
+    route.request().method() === 'POST' ? route.abort() : route.continue());
+  await page.locator('#wordbook-save').click();
+  await page.getByText('无法连接服务器，请检查网络后重试。').waitFor();
+  assert.equal(await page.locator('#wordbook-save').getAttribute('aria-pressed'), 'false');
+  await page.unroute('**/api/wordbook');
+  await page.locator('#wordbook-save').click();
+  await page.getByText('已同步到云端。').waitFor();
+  await page.locator('#dict-close').click();
+
+  const second = await context();
+  const other = await second.newPage();
+  await openLesson(other, 2026, 'bank');
+  await authenticate(other, username, false);
+  await other.reload({ waitUntil: 'domcontentloaded' });
+  await other.getByRole('button', { name: username }).waitFor();
+  await other.locator('#wordbook-open').click();
+  await other.locator('[data-review-word=' + JSON.stringify(word) + ']').click();
+  await other.locator('#wordbook-save[aria-pressed=true]').click();
+  await other.getByText('已移出单词本。').waitFor();
+  await other.locator('#dict-close').click();
+  await other.locator('#wordbook-close').click();
+  await other.locator('#account-open').click();
+  await other.locator('#account-logout').click();
+  await other.getByRole('button', { name: '登录 / 注册' }).waitFor();
+
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: username }).waitFor();
+  await page.locator('#wordbook-open').click();
+  await page.locator('[data-review-word=archive]').waitFor();
+  assert.equal(await page.locator('[data-review-word=' + JSON.stringify(word) + ']').count(), 0);
+  assert.equal(await page.locator('#wordbook-import-button').isVisible(), false);
+  await page.locator('#wordbook-close').click();
+
+  const oldOrigin = new URL(base);
+  oldOrigin.hostname = oldOrigin.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
+  const legacy = await context();
+  await legacy.addInitScript(() => {
+    localStorage.setItem('zhejiang-wordbook', JSON.stringify([{ word: 'portable', label: 'Portable', gloss: '便携的' }]));
+  });
+  const oldPage = await legacy.newPage();
+  await oldPage.goto(new URL('/legacy-wordbook.html', oldOrigin).href);
+  const downloadEvent = oldPage.waitForEvent('download');
+  await oldPage.locator('#legacy-wordbook-export').click();
+  const download = await downloadEvent;
+  const backup = await download.path();
+  await page.locator('#wordbook-open').click();
+  await page.locator('#wordbook-file').setInputFiles(backup);
+  await page.getByText('导入完成，新增 1 个单词。').waitFor();
+  await page.locator('[data-review-word=portable]').waitFor();
+  await page.locator('#wordbook-file').setInputFiles({
+    name: 'zhejiang-wordbook.json', mimeType: 'application/json', buffer: await readFile(backup)
+  });
+  await page.getByText('该备份已导入。').waitFor({ timeout: 5000 }).catch(async error => {
+    throw new Error((await page.locator('#wordbook-import-status').textContent()) || error.message);
+  });
+  await page.locator('#wordbook-close').click();
+
+  const mobile = await context({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const mobilePage = await mobile.newPage();
+  await openLesson(mobilePage, 2019, 'e2c');
+  await mobilePage.locator('#sidebar-toggle').click();
+  assert.equal(await mobilePage.locator('#sidebar-toggle').getAttribute('aria-expanded'), 'true');
+  await mobilePage.keyboard.press('Escape');
+  assert.equal(await mobilePage.locator('#sidebar-toggle').getAttribute('aria-expanded'), 'false');
+  await mobile.close();
+
+  const sentence = page.locator('#sentences .sentence-card').first();
+  assert.ok(await sentence.locator('.syntax-group').count());
+  assert.ok((await sentence.locator('.translation p').innerText()).trim());
+  assert.ok((await sentence.locator('.grammar-content p').innerText()).trim());
+  await page.locator('#lesson-content [data-answer]').first().evaluate(node => node.click());
+  await page.locator('#answer-dialog[open] #answer-body').waitFor();
+  assert.ok((await page.locator('#answer-body').innerText()).trim());
+  console.log('Browser account, vocabulary, legacy import, network-error retry and answer dialog passed.');
+} finally {
+  await browser.close();
+}
