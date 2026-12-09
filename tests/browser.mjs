@@ -64,7 +64,7 @@ try {
     if (!localStorage.getItem('zhejiang-wordbook')) {
       localStorage.setItem('zhejiang-wordbook', JSON.stringify([
         { word: 'archive', label: 'Archive', pos: 'n', lemma: 'archive', gloss: '档案' },
-        { word: 'archive', label: 'Archive', pos: 'n', lemma: 'archive', gloss: '档案' }
+        { word: 'archive', pos: 'n', lemma: 'archive', gloss: '档案' }
       ]));
     }
   });
@@ -124,8 +124,15 @@ try {
   await other.locator('#account-logout').click();
   await other.getByRole('button', { name: '登录 / 注册' }).waitFor();
 
-  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.route('**/api/settings', route =>
+    route.request().method() === 'PATCH' ? route.abort() : route.continue());
+  await page.locator('#pos-labels').uncheck();
+  await page.waitForFunction(() => document.querySelector('#settings-status').textContent.includes('同步失败'));
+  await page.unroute('**/api/settings');
+  await changePreference(page, () => page.reload({ waitUntil: 'domcontentloaded' }));
   await page.getByRole('button', { name: username }).waitFor();
+  await page.waitForFunction(() => !document.querySelector('#pos-labels').checked &&
+    !Object.keys(localStorage).some(key => key.startsWith('zhejiang-pending-setting:')));
   await page.locator('#wordbook-open').click();
   await page.locator('[data-review-word=archive]').waitFor();
   assert.equal(await page.locator('[data-review-word=' + JSON.stringify(word) + ']').count(), 0);
@@ -136,7 +143,7 @@ try {
   oldOrigin.hostname = oldOrigin.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
   const legacy = await context();
   await legacy.addInitScript(() => {
-    localStorage.setItem('zhejiang-wordbook', JSON.stringify([{ word: 'portable', label: 'Portable', gloss: '便携的' }]));
+    localStorage.setItem('zhejiang-wordbook', JSON.stringify([{ word: 'portable', label: 'Portable', gloss: '便携的 <b>示例</b>' }]));
   });
   const oldPage = await legacy.newPage();
   await oldPage.goto(new URL('/legacy-wordbook.html', oldOrigin).href);
@@ -147,7 +154,10 @@ try {
   await page.locator('#wordbook-open').click();
   await page.locator('#wordbook-file').setInputFiles(backup);
   await page.getByText('导入完成，新增 1 个单词。').waitFor();
-  await page.locator('[data-review-word=portable]').waitFor();
+  const portable=page.locator('[data-review-word=portable]');
+  await portable.waitFor();
+  assert.equal(await portable.locator('.wordbook-entry-gloss').textContent(),'便携的 <b>示例</b>');
+  assert.equal(await portable.locator('b').count(),0);
   await page.locator('#wordbook-file').setInputFiles({
     name: 'zhejiang-wordbook.json', mimeType: 'application/json', buffer: await readFile(backup)
   });
@@ -177,6 +187,12 @@ try {
   await guest.locator('#wordbook-login').waitFor();
   assert.equal(await guest.locator('[data-review-word=owned]').count(),0);
   assert.equal(await guest.locator('body.sidebar-collapsed').count(),0);
+  const differentOwner='00000000-0000-4000-8000-000000000002';
+  await guest.evaluate(id=>localStorage.setItem('zhejiang-local-backup:'+id,JSON.stringify({schema:1})),differentOwner);
+  await guest.route('**/api/auth/me',route=>route.fulfill({json:{user:{id:differentOwner}}}));
+  await guest.goto(base + '/legacy-wordbook.html');
+  await guest.locator('#legacy-wordbook-export').click();
+  await guest.getByText('此浏览器没有当前账号的有效旧备份。').waitFor();
   await shared.close();
 
   const sentence = page.locator('#sentences .sentence-card').first();
@@ -186,7 +202,7 @@ try {
   await page.locator('#lesson-content [data-answer]').first().evaluate(node => node.click());
   await page.locator('#answer-dialog[open] #answer-body').waitFor();
   assert.ok((await page.locator('#answer-body').innerText()).trim());
-  console.log('Browser account, vocabulary, legacy import, network-error retry and answer dialog passed.');
+  console.log('Verified accounts, vocabulary, settings on two devices, private backups, offline recovery and answer dialog.');
 } finally {
   await browser.close();
 }

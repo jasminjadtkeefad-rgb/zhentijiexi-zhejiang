@@ -12,7 +12,7 @@ document.querySelector('#legacy-wordbook-export').addEventListener('click', asyn
       if (!id) throw new Error('请先在旧站登录原账号。');
       if (id !== owner) {
         backup = JSON.parse(localStorage.getItem('zhejiang-local-backup:' + id) || 'null');
-        if (!backup) throw new Error('此浏览器没有当前账号的旧备份。');
+        if (!backup || !Array.isArray(backup.wordbook)) throw new Error('此浏览器没有当前账号的有效旧备份。');
       }
       backup = { ...backup, ownerId:id };
     }

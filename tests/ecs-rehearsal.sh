@@ -29,12 +29,16 @@ second=$(git -c user.name=CI -c user.email=ci@example.invalid commit-tree 'HEAD^
 ./deploy/release.sh publish "$first"
 base="https://$domain"
 client=(curl --noproxy '*' -fsS --cacert "$scratch/cert" --resolve "$domain:443:127.0.0.1")
+redirect=$(curl --noproxy '*' -sS -o /dev/null -w '%{http_code} %{redirect_url}' --resolve "$domain:80:127.0.0.1" "http://$domain/api/health")
+[[ "$redirect" == "301 $base/api/health" ]]
 [[ "$("${client[@]}" "$base/release-id.txt")" == "$first" ]]
+"${client[@]}" "$base/data/catalog.json" | jq -e 'length==14'
 "${client[@]}" "$base/api/health" | jq -e '.database=="connected"'
 node -e "const c=require('node:crypto'); console.log(JSON.stringify({username:'Stage-'+c.randomUUID().slice(0,12),password:c.randomBytes(20).toString('hex')}))" > "$scratch/account"
 "${client[@]}" -D "$scratch/headers" -c "$scratch/cookie" -H 'Content-Type: application/json' -H "Origin: $base" --data-binary "@$scratch/account" "$base/api/auth/register" >/dev/null
 grep -Eiq '^set-cookie: __Host-zhejiang_session=.*Secure.*' "$scratch/headers"
 grep -Eiq '^set-cookie: .*HttpOnly' "$scratch/headers"
+grep -Eiq '^set-cookie: .*SameSite=Lax' "$scratch/headers"
 "${client[@]}" -b "$scratch/cookie" -H 'Content-Type: application/json' -d '{"word":"release"}' "$base/api/wordbook" >/dev/null
 "${client[@]}" -b "$scratch/cookie" -X PATCH -H 'Content-Type: application/json' -d '{"key":"pos","value":"on"}' "$base/api/settings" >/dev/null
 ./deploy/release.sh publish "$second"

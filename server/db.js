@@ -16,9 +16,9 @@ export function connect({ migration = false } = {}) {
   const ssl = DB_CA_FILE || process.env.DB_TLS === '1'
     ? { rejectUnauthorized: true, verifyIdentity: true, ...(DB_CA_FILE && { ca: readFileSync(DB_CA_FILE, 'utf8') }) }
     : undefined;
-  if (process.env.NODE_ENV === 'production' && !ssl && !DB_SOCKET_PATH &&
+  if ((migration || process.env.NODE_ENV === 'production') && !ssl && !DB_SOCKET_PATH &&
       !['127.0.0.1', 'localhost', '::1'].includes(DB_HOST || '127.0.0.1')) {
-    throw new Error('Production MySQL TCP connections to a remote host require verified TLS');
+    throw new Error('Remote production and migration connections require verified MySQL TLS');
   }
   const pool = mysql.createPool({
     host: DB_HOST || '127.0.0.1',

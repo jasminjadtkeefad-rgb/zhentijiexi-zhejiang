@@ -133,12 +133,12 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     const result = await verifyPassword(password, hash ?? await dummyHash);
     if (!record || !result.valid) throw wrongCredentials();
     const token = await transaction(pool, async db => {
-      const [[current]] = await db.execute('SELECT password_hash FROM users WHERE id=? FOR UPDATE', [user.id]);
+      const [[current]] = await db.execute('SELECT password_hash FROM users WHERE id=CAST(? AS UNSIGNED) FOR UPDATE', [user.id]);
       if (!current) throw wrongCredentials();
       if (current.password_hash !== hash) {
         if (!(await verifyPassword(password, current.password_hash)).valid) throw wrongCredentials();
       } else if (result.upgrade) {
-        await db.execute('UPDATE users SET password_hash=? WHERE id=?', [result.upgrade, user.id]);
+        await db.execute('UPDATE users SET password_hash=? WHERE id=CAST(? AS UNSIGNED)', [result.upgrade, user.id]);
       }
       return openSession(db, user);
     });

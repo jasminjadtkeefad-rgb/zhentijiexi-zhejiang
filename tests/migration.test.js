@@ -59,25 +59,38 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
   const fixtureHash = await (await import('bcrypt')).default.hash(randomUUID(), 4);
   await pool.execute('INSERT INTO users(username,password_hash) VALUES (?,?)',[native,fixtureHash]);
   const [[before]] = await pool.execute('SELECT id,username,password_hash,created_at FROM users WHERE username=?',[native]);
+  await pool.execute('INSERT INTO wordbook_items(user_id,word,label,gloss) VALUES (?,?,?,?)',
+    [before.id,'native','Native','原有词条']);
+  const readOriginalWord = async () => (await pool.execute(
+    'SELECT id,user_id,word,label,gloss,created_at FROM wordbook_items WHERE user_id=CAST(? AS UNSIGNED)', [before.id]))[0];
   await t.test('schema dry-run is read-only, independent DDL is repeatable, original user is preserved', async () => {
     const [pre] = await pool.query('SHOW TABLES');
+    const originalWord = await readOriginalWord();
+    const inspect = () => JSON.parse(cli('server/check-db.js',[],app));
+    const originalSchema = inspect();
+    assert.equal(originalSchema.reviewPrivilegesBeyondApplicationDml,false);
+    assert.ok(originalSchema.wordbookConstraints.foreignKeys.some(key => key.onDelete==='CASCADE'));
     cli('server/migrate.js',['--dry-run'],app);
     assert.deepEqual((await pool.query('SHOW TABLES'))[0],pre);
     cli('server/migrate.js',['--apply'],{...app,MIGRATION_DB_USER:app.DB_USER,MIGRATION_DB_PASSWORD:app.DB_PASSWORD},1);
     cli('server/migrate.js',['--apply'],admin);
     assert.match(cli('server/migrate.js',['--apply'],admin),/applied 0/);
     cli('server/migrate.js',['--verify'],app);
+    assert.deepEqual(inspect().wordbookConstraints, originalSchema.wordbookConstraints);
+    assert.deepEqual(await readOriginalWord(), originalWord);
     assert.deepEqual((await pool.execute('SELECT id,username,password_hash,created_at FROM users WHERE username=?',[native]))[0][0],before);
   });
 
   const sqlLiteral = s => "'" + String(s).replaceAll("'", "''") + "'";
   const epoch = 1700000000;
-  let sql = 'PRAGMA defer_foreign_keys=TRUE;\nCREATE TABLE users(id TEXT PRIMARY KEY,username TEXT,username_norm TEXT,password_hash TEXT,email TEXT,email_verified_at INTEGER,created_at INTEGER,updated_at INTEGER,last_login_at INTEGER);\nCREATE TABLE user_data(user_id TEXT PRIMARY KEY,data_json TEXT CHECK(json_valid(data_json)),schema_version INTEGER,revision INTEGER,updated_at INTEGER);\n';
+  let sql = 'PRAGMA defer_foreign_keys=TRUE;\n' + await readFile('tests/fixtures/cloudflare-d1.sql','utf8');
   for (const [i,c] of credentials.entries()) {
-    sql += 'INSERT INTO users VALUES (' + [legacyIds[i],c.username,c.username.toLowerCase(),hashes[i],'learner'+i+'@example.invalid'].map(sqlLiteral).join(',') + ',NULL,'+epoch+','+(epoch+1)+',NULL);\n';
-    const state = {schema:1,wordbook:[{word:"can't",label:"Can’t",gloss:'不能'}],settings:{sidebar:'collapsed',pos:'on'}};
+    sql += 'INSERT INTO users(id,username,username_norm,password_hash,email,email_verified_at,created_at,updated_at,last_login_at) VALUES (' + [legacyIds[i],c.username,c.username.toLowerCase(),hashes[i],'learner'+i+'@example.invalid'].map(sqlLiteral).join(',') + ',NULL,'+epoch+','+(epoch+1)+',NULL);\n';
+    const state = {schema:1,wordbook:[{word:"can't",label:"Can’t",gloss:'不能'}, {word:'resume',label:'Resume',gloss:'继续'}],
+      settings:{sidebar:'collapsed',pos:'on'}};
     sql += 'INSERT INTO user_data VALUES ('+sqlLiteral(legacyIds[i])+','+sqlLiteral(JSON.stringify(state))+',1,7,'+(epoch+2)+');\n';
   }
+  sql += "INSERT INTO sessions VALUES ('synthetic-session-digest',"+sqlLiteral(legacyIds[0])+","+epoch+","+(epoch+60)+");\n";
   await writeFile(source,sql,{mode:0o600});
   const convert = spawnSync(process.env.PYTHON || 'python3',['scripts/migration/d1-snapshot.py',source,'--output',input],{encoding:'utf8'});
   assert.equal(convert.status,0,convert.stderr);
@@ -90,6 +103,8 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
   assert.equal(count.status,0,count.stderr);
   assert.deepEqual(JSON.parse(count.stdout),{users:2,user_data:2});
   const snapshot = JSON.parse(await readFile(input,'utf8'));
+  assert.deepEqual(Object.keys(snapshot).sort(),['format','user_data','users']);
+  assert.ok(!Object.hasOwn(snapshot.users[0],'password_reset_token_hash'));
   const command = (mode, target=input, expected=0) => JSON.parse(cli('scripts/migration/d1-import.mjs',
     ['--input',target,'--'+mode],mode==='apply'?admin:app,expected));
 
@@ -102,6 +117,15 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
     conflict.users[0].password_hash='invalid';
     await writeFile(bad,JSON.stringify(conflict));
     assert.equal(command('dry-run',bad,1).issues[0].reason,'unsupported_password_hash');
+    const wordColumn=JSON.parse(cli('server/check-db.js',[],app)).wordbookItems.find(column=>column.name==='word');
+    if (wordColumn.collation.endsWith('_ai_ci')) {
+      const colliding=structuredClone(snapshot);
+      const state=JSON.parse(colliding.user_data[0].data_json);
+      state.wordbook.push({word:'résumé',label:'Résumé'});
+      colliding.user_data[0].data_json=JSON.stringify(state);
+      await writeFile(bad,JSON.stringify(colliding));
+      assert.equal(command('dry-run',bad,1).issues[0].reason,'target_word_collation_conflict');
+    }
     assert.equal(command('dry-run').pending,2);
   });
   await t.test('full snapshot, identity mapping, times, settings and wordbook verify and replay', async () => {
@@ -133,7 +157,7 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
       const prefs=await (await fetch(url+'/settings',{headers:{Cookie:cookie}})).json();
       assert.deepEqual(prefs,{sidebar:'collapsed',pos:'on',revision:7});
       const {items}=await (await fetch(url+'/wordbook',{headers:{Cookie:cookie}})).json();
-      assert.equal(items[0].word,"can't"); assert.equal(items[0].gloss,'不能');
+      assert.deepEqual(items.map(item=>item.word),["can't",'resume']); assert.equal(items[0].gloss,'不能');
       assert.match(await hash(),i===0?/^\$2b\$12\$/:/^bcrypt-sha384-v1\$\$2b\$12\$/);
       assert.equal((await login(c,c.password+'x')).status,401);
       assert.equal((await login(c,c.password)).status,200);

@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { schemaInfo, userIdType, wordColumns, existingDefinition, requireWritable } from './schema.js';
+import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable } from './schema.js';
 
 const auxiliary = [
   ['sessions', '003_sessions.sql', ['id','user_id','expires_at'], ['id']],
@@ -59,6 +59,12 @@ export async function planSchema(db) {
     if (words.get('id')?.columnKey !== 'PRI' || !words.get('id')?.extra.includes('auto_increment') ||
         words.get('user_id')?.type !== idType || !words.has('word') || !words.has('created_at')) {
       throw new Error('Unsupported wordbook_items identity or timestamp columns');
+    }
+    const { indexes, foreignKeys } = await wordbookConstraints(db);
+    if (!indexes.some(key => !Number(key.nonUnique) && key.columnsList === 'user_id,word' && key.prefixLength === null) ||
+        !foreignKeys.some(key => key.columnName === 'user_id' && Number(key.sameDatabase) &&
+          key.targetTable === 'users' && key.targetColumn === 'id' && key.onDelete === 'CASCADE')) {
+      throw new Error('Review wordbook_items ownership foreign key and unique (user_id, word) index before migrating');
     }
     requireWritable(words, ['user_id','word','label','lemma',words.has('part_of_speech') ? 'part_of_speech' : 'pos',
       existingDefinition(words),'zh_context','created_at'], 'wordbook_items');

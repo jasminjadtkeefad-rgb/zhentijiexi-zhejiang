@@ -110,7 +110,13 @@ const Dictionary = (() => {
   function localWords(){
     const rows=Learning.source(Account.user).wordbook;
     if(!Array.isArray(rows))throw new Error('单词本格式无法读取。');
-    return rows.filter(row=>row && typeof row.word==='string' && row.word && typeof row.label==='string');
+    return rows.map(row=>{
+      if(!row || typeof row.word!=='string' || !row.word.trim() ||
+          (row.label!=null && typeof row.label!=='string')) {
+        throw new Error('本机旧单词本中有无法识别的词条，请先备份原始数据。');
+      }
+      return row.label ? row : {...row,label:row.word};
+    });
   }
   function savedWords(){
     return Account.user ? remoteWords : Account.user === null ? localWords() : [];

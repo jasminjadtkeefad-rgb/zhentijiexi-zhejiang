@@ -12,6 +12,20 @@ export async function schemaInfo(db) {
   };
 }
 
+export async function wordbookConstraints(db) {
+  const [indexes] = await db.query(`SELECT INDEX_NAME AS name, MIN(NON_UNIQUE) AS nonUnique,
+    GROUP_CONCAT(COLUMN_NAME ORDER BY SEQ_IN_INDEX) AS columnsList, MAX(SUB_PART) AS prefixLength
+    FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='wordbook_items'
+    GROUP BY INDEX_NAME ORDER BY INDEX_NAME`);
+  const [foreignKeys] = await db.query(`SELECT k.CONSTRAINT_NAME AS name, k.COLUMN_NAME AS columnName,
+    k.REFERENCED_TABLE_SCHEMA=DATABASE() AS sameDatabase, k.REFERENCED_TABLE_NAME AS targetTable,
+    k.REFERENCED_COLUMN_NAME AS targetColumn, r.DELETE_RULE AS onDelete
+    FROM information_schema.KEY_COLUMN_USAGE k JOIN information_schema.REFERENTIAL_CONSTRAINTS r
+    ON r.CONSTRAINT_SCHEMA=k.CONSTRAINT_SCHEMA AND r.CONSTRAINT_NAME=k.CONSTRAINT_NAME
+    WHERE k.TABLE_SCHEMA=DATABASE() AND k.TABLE_NAME='wordbook_items' ORDER BY k.CONSTRAINT_NAME, k.ORDINAL_POSITION`);
+  return { indexes, foreignKeys };
+}
+
 export function userIdType(users) {
   const id = users.get('id');
   if (!id || id.columnKey !== 'PRI' || !id.extra.includes('auto_increment') ||

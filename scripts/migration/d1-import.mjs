@@ -19,6 +19,13 @@ const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{1
 const digest = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const fail = reason => { throw new Error(reason); };
 
+function textRules(column) {
+  if (![column.charset, column.collation].every(name => typeof name === 'string' && /^[a-z0-9_]+$/.test(name))) {
+    fail('unknown_target_collation');
+  }
+  return { charset: column.charset, collation: column.collation };
+}
+
 function time(value, nullable = false) {
   if (value === null && nullable) return null;
   if (!Number.isSafeInteger(value) || value < 1 || value > 2147483647) fail('invalid_source_timestamp');
@@ -94,20 +101,25 @@ async function insertAccount(db, a, users, columns) {
   return id;
 }
 
-async function verifyAccount(db, id, a, columns) {
-  const [[r]] = await db.execute(`SELECT u.username AS storageName, u.password_hash, u.created_at, d.* FROM users u
-    JOIN d1_accounts d ON d.user_id=u.id WHERE u.id=?`, [id]);
+async function verifyAccount(db, id, a, columns, users) {
+  const optional = ['updated_at','email','email_verified_at'].filter(key => users.has(key))
+    .map(key => ', u.' + key + ' AS stored_' + key).join('');
+  const [[r]] = await db.execute(`SELECT u.username AS storageName, u.password_hash, u.created_at, d.*${optional} FROM users u
+    JOIN d1_accounts d ON d.user_id=u.id WHERE u.id=CAST(? AS UNSIGNED)`, [id]);
   if (!r || r.storageName !== a.alias || r.source_digest !== a.sourceDigest || r.legacy_id !== a.user.id || r.username_norm !== a.user.username_norm ||
       r.username !== a.user.username || r.email !== a.user.email ||
       +r.created_at !== +a.createdAt || +r.source_updated_at !== +a.updatedAt || +r.last_login_at !== +a.lastLoginAt ||
       +r.email_verified_at !== +a.emailVerifiedAt || +r.data_updated_at !== +a.dataAt || r.data_revision !== a.revision ||
+      (users.has('updated_at') && +r.stored_updated_at !== +a.updatedAt) ||
+      (users.has('email') && r.stored_email !== a.user.email) ||
+      (users.has('email_verified_at') && +r.stored_email_verified_at !== +a.emailVerifiedAt) ||
       r.password_hash !== a.user.password_hash) fail('destination_account_changed');
-  const [[prefs]] = await db.execute('SELECT sidebar,pos,revision FROM user_settings WHERE user_id=?', [id]);
+  const [[prefs]] = await db.execute('SELECT sidebar,pos,revision FROM user_settings WHERE user_id=CAST(? AS UNSIGNED)', [id]);
   if ((prefs?.sidebar ?? null) !== a.sidebar || (prefs?.pos ?? null) !== a.pos || (prefs?.revision ?? null) !== a.revision) {
     fail('destination_settings_changed');
   }
   const [items] = await db.execute(`SELECT word,label,lemma,${columns.partOfSpeech} AS pos,${columns.definition} AS gloss,
-    zh_context AS zhContext,created_at FROM wordbook_items WHERE user_id=? ORDER BY id DESC`, [id]);
+    zh_context AS zhContext,created_at FROM wordbook_items WHERE user_id=CAST(? AS UNSIGNED) ORDER BY id DESC`, [id]);
   if (items.length !== a.words.length || items.some((item, i) =>
     +item.created_at !== +(a.dataAt ?? a.createdAt) || Object.keys(a.words[i]).some(k => item[k] !== a.words[i][k]))) {
     fail('destination_wordbook_changed');
@@ -138,8 +150,8 @@ async function migrate(snapshot) {
     await verifySchema(db);
     const {users, words} = await schemaInfo(db);
     const columns = wordColumns(words), usernameColumn = users.get('username');
-    const charset = usernameColumn.charset, collation = usernameColumn.collation;
-    if (![charset,collation].every(name => /^[a-z0-9_]+$/.test(name))) fail('unknown_username_collation');
+    const { charset, collation } = textRules(usernameColumn);
+    const wordRules = textRules(words.get('word'));
     const seenIds = new Set(), seenNames = new Set(), storageNames = new Set();
     const pending = [];
     let mapped = 0, verified = 0;
@@ -153,11 +165,18 @@ async function migrate(snapshot) {
         const [[{ weight }]] = await db.execute(`SELECT HEX(WEIGHT_STRING(CONVERT(? USING ${charset}) COLLATE ${collation})) AS weight`, [a.alias]);
         if (storageNames.has(weight)) fail('target_username_collation_conflict');
         storageNames.add(weight);
+        if (a.words.length > 1) {
+          const [wordConflicts] = await db.execute(`SELECT 1 FROM JSON_TABLE(?, '$[*]'
+            COLUMNS (entry VARCHAR(256) CHARACTER SET utf8mb4 PATH '$')) AS source_words
+            GROUP BY CONVERT(entry USING ${wordRules.charset}) COLLATE ${wordRules.collation}
+            HAVING COUNT(*) > 1 LIMIT 1`, [JSON.stringify(a.words.map(item => item.word))]);
+          if (wordConflicts.length) fail('target_word_collation_conflict');
+        }
         const [[receipt]] = await db.execute('SELECT CAST(user_id AS CHAR) AS id,source_digest FROM d1_accounts WHERE legacy_id=?', [ref]);
         if (receipt) {
           if (receipt.source_digest !== a.sourceDigest) fail('mapped_source_changed');
           mapped++;
-          if (mode === 'verify') { await verifyAccount(db, receipt.id, a, columns); verified++; }
+          if (mode === 'verify') { await verifyAccount(db, receipt.id, a, columns, users); verified++; }
           continue;
         }
         const [names] = await db.execute('SELECT 1 FROM users WHERE username=? LIMIT 1', [a.alias]);
@@ -180,7 +199,7 @@ async function migrate(snapshot) {
       for (const a of pending) {
         try {
           const id = await insertAccount(db, a, users, columns);
-          await verifyAccount(db, id, a, columns);
+          await verifyAccount(db, id, a, columns, users);
           verified++;
         } catch (error) {
           issues.push({source:a.user.id, reason:error.code ?? error.message});

@@ -36,6 +36,8 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     source = args.source.resolve(strict=True)
+    if args.output and Path(__file__).resolve().parents[2] in args.output.resolve().parents:
+        raise ValueError("Write private snapshots outside the source checkout")
     with source.open("rb") as probe:
         is_database = probe.read(16) == b"SQLite format 3\x00"
     db = sqlite3.connect(source.as_uri() + "?mode=ro" if is_database else ":memory:", uri=is_database)
@@ -55,8 +57,13 @@ def main():
             payload = {"format": "zhejiang-d1-v1",
                        "users": [dict(row) for row in db.execute("SELECT " + USER_COLUMNS + " FROM users ORDER BY id")],
                        "user_data": [dict(row) for row in db.execute("SELECT " + DATA_COLUMNS + " FROM user_data ORDER BY user_id")]}
-            with os.fdopen(os.open(args.output, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as out:
-                json.dump(payload, out, ensure_ascii=False, separators=(",", ":"))
+            fd = os.open(args.output, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+            try:
+                with os.fdopen(fd, "w", encoding="utf-8") as out:
+                    json.dump(payload, out, ensure_ascii=False, separators=(",", ":"))
+            except BaseException:
+                args.output.unlink(missing_ok=True)
+                raise
         print(json.dumps(counts))
     finally:
         db.close()

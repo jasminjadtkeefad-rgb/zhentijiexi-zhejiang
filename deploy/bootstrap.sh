@@ -9,7 +9,7 @@ id "$operator" >/dev/null
 [[ "$domain" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*\.[a-zA-Z]{2,}$ ]] || { echo 'Invalid domain' >&2; exit 2; }
 cd "$(dirname "$0")"
 node_bin=$(command -v node)
-"$node_bin" -e 'const [major,minor]=process.versions.node.split(".").map(Number);if(major<22||(major===22&&minor<9))process.exit(1)'
+"$node_bin" -e 'const [major,minor]=process.versions.node.split(".").map(Number);if(major<22||major===23||(major===22&&minor<13))process.exit(1)'
 [[ "$node_bin" != /root/* && "$node_bin" != /home/* ]] || { echo 'Install Node in a system-readable path' >&2; exit 1; }
 command -v nginx >/dev/null
 test -r "/etc/letsencrypt/live/$domain/fullchain.pem"

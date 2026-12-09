@@ -6,9 +6,13 @@ container=zhejiang-wordbook-mysql-v2
 action=${1:-prepare}
 port=${TEST_MYSQL_PORT:-3312}
 docker_args=(--host=unix:///var/run/docker.sock)
+# A test bootstrap always targets this container, including when invoked from an operator shell.
+unset DB_HOST DB_PORT DB_NAME DB_USER DB_PASSWORD DB_TLS DB_CA_FILE DB_SOCKET_PATH DB_SERVER_PUBLIC_KEY_FILE
+unset MIGRATION_DB_USER MIGRATION_DB_PASSWORD JWT_SECRET NODE_ENV
 umask 077
 state_dir=.cloud-mysql
 mkdir -p "$state_dir"
+chmod 700 "$state_dir"
 if [[ ! -e "$state_dir/container.env" ]]; then
   node --input-type=module - "$port" <<'JS'
 import {randomBytes} from 'node:crypto';
@@ -26,7 +30,9 @@ write('init.sql', "CREATE USER 'exam_app'@'%' IDENTIFIED BY '" + app +
 write('container.env', 'MYSQL_RANDOM_ROOT_PASSWORD=yes\nMYSQL_DATABASE=zhejiang_exam_test\nMYSQL_USER=exam_migrator\nMYSQL_PASSWORD=' + admin + '\n');
 JS
 fi
+created=false
 if ! docker "${docker_args[@]}" container inspect "$container" >/dev/null 2>&1; then
+  created=true
   # docker cp keeps initialization readable by the image's mysql user while the host directory is private.
   docker "${docker_args[@]}" create --name "$container" -p "127.0.0.1:$port:3306" \
     -v "$container:/var/lib/mysql" --env-file "$state_dir/container.env" mysql:8.4 >/dev/null
@@ -50,6 +56,7 @@ case "$action" in
     node --env-file="$state_dir/migration.env" server/migrate.js --apply
     exec node --env-file="$state_dir/app.env" server/migrate.js --verify ;;
   start)
+    if [[ "$created" == true ]]; then node --env-file="$state_dir/migration.env" server/migrate.js --apply; fi
     exec node --env-file="$state_dir/app.env" server/index.js ;;
   test)
     exec node --env-file="$state_dir/app.env" --test tests/api.test.js ;;

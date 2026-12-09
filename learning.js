@@ -21,8 +21,18 @@ const Learning = (() => {
   function localSettings(user) {
     try { return source(user).settings || {}; } catch { return {}; }
   }
+  const pendingKey = (id, key) => 'zhejiang-pending-setting:' + id + ':' + key;
   function context(user) {
-    return { user, values: {}, pending: new Map(), running: null };
+    const pending = new Map();
+    if (user) {
+      try {
+        for (const key of Object.keys(valid)) {
+          const value = localStorage.getItem(pendingKey(user.id, key));
+          if (valid[key].includes(value)) pending.set(key, value);
+        }
+      } catch {}
+    }
+    return { user, values: Object.fromEntries(pending), pending, running: null };
   }
   let current = context(Account.user);
   const status = document.querySelector('#settings-status');
@@ -55,7 +65,13 @@ const Learning = (() => {
       const [key, value] = state.pending.entries().next().value;
       remote = await Account.request('/settings', {method:'PATCH', body:{key, value}});
       if (state !== current || Account.user?.id !== userId) return;
-      if (state.pending.get(key) === value) state.pending.delete(key);
+      if (state.pending.get(key) === value) {
+        state.pending.delete(key);
+        try {
+          const keyOnDevice = pendingKey(userId, key);
+          if (localStorage.getItem(keyOnDevice) === value) localStorage.removeItem(keyOnDevice);
+        } catch {}
+      }
     }
     state.values = remote;
     status.textContent = '';
@@ -81,6 +97,7 @@ const Learning = (() => {
     }
     current.values = { ...current.values, [key]:value };
     current.pending.set(key, value);
+    try { localStorage.setItem(pendingKey(current.user.id, key), value); } catch {}
     void refresh();
   }
   document.addEventListener('account-change', () => {
