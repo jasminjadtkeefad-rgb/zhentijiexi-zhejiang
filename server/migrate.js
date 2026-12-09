@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { connect } from './db.js';
-import { schemaInfo, userIdType, wordColumns } from './schema.js';
+import { schemaInfo, userIdType, wordColumns, existingDefinition, requireWritable } from './schema.js';
 
 const pool = connect();
 let db;
@@ -29,12 +29,21 @@ try {
   for (const column of ['username', 'password_hash', 'created_at']) {
     if (!users.has(column)) throw new Error('Unsupported users table: missing ' + column);
   }
+  const usernameSize = Number(users.get('username').maxLength);
+  if (usernameSize < 32 || !Number.isInteger(usernameSize)) {
+    throw new Error('users.username must accept at least 32 characters');
+  }
+  requireWritable(users, ['username', 'password_hash', 'created_at', 'updated_at'], 'users');
   if (words.size) {
     if (words.get('id')?.columnKey !== 'PRI' || !words.get('id')?.extra.includes('auto_increment') ||
         words.get('user_id')?.type !== idType ||
         !['word', 'created_at'].every(name => words.has(name))) {
       throw new Error('Unsupported wordbook_items table: review id, user_id, word and created_at');
     }
+    requireWritable(words, [
+      'user_id', 'word', 'label', 'lemma', words.has('part_of_speech') ? 'part_of_speech' : 'pos',
+      existingDefinition(words), 'zh_context', 'created_at'
+    ], 'wordbook_items');
   }
 
   const [tables] = await db.query(
@@ -47,13 +56,14 @@ try {
     WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='users' AND NON_UNIQUE=0
     GROUP BY INDEX_NAME HAVING COUNT(*)=1 AND MAX(COLUMN_NAME)='username' AND MAX(SUB_PART) IS NULL`);
   const ciUsername = users.get('username').collation?.endsWith('_ci');
-  if (!ciUsername || !uniqueUsernames.length) {
+  if (!ciUsername || !uniqueUsernames.length || users.has('username_key')) {
     const [normalizedIndexes] = await db.query(`
       SELECT INDEX_NAME FROM information_schema.STATISTICS
       WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='users' AND NON_UNIQUE=0
       GROUP BY INDEX_NAME HAVING COUNT(*)=1 AND MAX(COLUMN_NAME)='username_key' AND MAX(SUB_PART) IS NULL`);
     if (!users.has('username_key')) {
-      await db.query(`ALTER TABLE users ADD COLUMN username_key VARCHAR(32)
+      if (usernameSize > 255) throw new Error('Review the username index for a column wider than 255 characters');
+      await db.query(`ALTER TABLE users ADD COLUMN username_key VARCHAR(${usernameSize})
         CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_bin GENERATED ALWAYS AS (LOWER(username)) STORED,
         ADD UNIQUE KEY users_username_key_unique (username_key)`);
     } else if (!users.get('username_key').extra.includes('STORED GENERATED') || !normalizedIndexes.length) {
@@ -69,8 +79,8 @@ try {
       lemma: "VARCHAR(256) NOT NULL DEFAULT ''",
       zh_context: 'MEDIUMTEXT NULL'
     };
-    if (!words.has('pos')) fields.part_of_speech = "VARCHAR(64) NOT NULL DEFAULT ''";
-    if (!words.has('gloss')) fields.meaning = 'TEXT NULL';
+    if (!words.has('part_of_speech')) fields.pos = "VARCHAR(64) NOT NULL DEFAULT ''";
+    if (!existingDefinition(words)) fields.gloss = 'VARCHAR(255) NULL';
     const missing = Object.entries(fields).filter(([name]) => !words.has(name));
     if (missing.length) {
       await db.query('ALTER TABLE wordbook_items ' + missing.map(([name, type]) => 'ADD COLUMN ' + name + ' ' + type).join(', '));

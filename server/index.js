@@ -64,7 +64,10 @@ app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
   handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '请求过于频繁，请稍后重试。'))
 }));
-const { router, requireUser } = auth(pool, { secret, secureCookies, usernameKey: users.has('username_key') });
+const { router, requireUser } = auth(pool, {
+  secret, secureCookies, usernameKey: users.has('username_key'),
+  updatedAt: users.has('updated_at') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('updated_at').extra)
+});
 app.use('/api/auth', express.json({ limit: '8kb' }), router);
 app.use('/api/wordbook', requireUser, (req, _res, next) => {
   const expected = req.get('X-Wordbook-Account');
@@ -80,7 +83,8 @@ app.use((error, _req, res, next) => {
   if (error instanceof HttpError) {
     return res.status(error.status).json({ error: { code: error.code, message: error.message } });
   }
-  if (error.type === 'entity.parse.failed' || error.type === 'entity.too.large') {
+  if (['entity.parse.failed', 'entity.too.large', 'charset.unsupported', 'encoding.unsupported',
+    'request.size.invalid', 'request.aborted'].includes(error.type)) {
     return res.status(error.status).json({ error: { code: 'INVALID_BODY', message: '请求数据无效或过大。' } });
   }
   if (['ER_DATA_TOO_LONG', 'ER_TRUNCATED_WRONG_VALUE_FOR_FIELD'].includes(error.code)) {

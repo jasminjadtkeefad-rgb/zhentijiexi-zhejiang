@@ -36,7 +36,7 @@ export function wordbook(pool, { definition, partOfSpeech, limits }) {
   const projection = `CAST(id AS CHAR) AS id, word, COALESCE(NULLIF(label, ''), word) AS label,
     lemma, COALESCE(${partOfSpeech}, '') AS pos, COALESCE(${definition}, '') AS gloss,
     COALESCE(zh_context, '') AS zhContext, created_at AS createdAt`;
-  const writeColumns = `user_id, word, label, lemma, ${partOfSpeech}, ${definition}, zh_context`;
+  const writeColumns = `user_id, word, label, lemma, ${partOfSpeech}, ${definition}, zh_context, created_at`;
   const sameWord = "CAST(LOWER(REPLACE(TRIM(word), '’', CHAR(39))) AS BINARY) = CAST(? AS BINARY)";
 
   // Serializes writes for each account, including on older schemas without a vocabulary uniqueness index.
@@ -52,19 +52,19 @@ export function wordbook(pool, { definition, partOfSpeech, limits }) {
     const [[item]] = await db.execute(
       `SELECT ${projection} FROM wordbook_items WHERE user_id=CAST(? AS UNSIGNED)
        AND ${sameWord} ORDER BY id DESC LIMIT 1`, [userId, word]);
-    return item;
+    return item ? { ...item, word: canonical(item.word) } : undefined;
   }
 
   async function insert(db, userId, words) {
     const values = words.flatMap(word => [userId, ...Object.values(word)]);
-    const placeholders = words.map(() => '(?, ?, ?, ?, ?, ?, ?)').join(', ');
+    const placeholders = words.map(() => '(?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP())').join(', ');
     await db.execute(`INSERT INTO wordbook_items(${writeColumns}) VALUES ${placeholders}`, values);
   }
 
   router.get('/', async (req, res) => {
     const [items] = await pool.execute(
       `SELECT ${projection} FROM wordbook_items WHERE user_id=CAST(? AS UNSIGNED) ORDER BY id DESC`, [req.user.id]);
-    res.json({ items });
+    res.json({ items: items.map(item => ({ ...item, word: canonical(item.word) })) });
   });
 
   router.post('/', json({ limit: '400kb' }), async (req, res) => {

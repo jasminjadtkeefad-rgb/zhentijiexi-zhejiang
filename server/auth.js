@@ -22,7 +22,7 @@ function credentials(body) {
   return { username, password };
 }
 
-export function auth(pool, { secret, secureCookies, usernameKey }) {
+export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
   const router = Router();
   const cookieName = secureCookies ? '__Host-zhejiang_session' : 'zhejiang_session';
   const cookieOptions = { httpOnly: true, secure: secureCookies, sameSite: 'lax', path: '/' };
@@ -79,7 +79,11 @@ export function auth(pool, { secret, secureCookies, usernameKey }) {
     let result;
     try {
       result = await transaction(pool, async db => {
-        await db.execute('INSERT INTO users(username, password_hash) VALUES (?, ?)', [username, hash]);
+        const timestamps = updatedAt ? ', updated_at' : '';
+        const timestampValues = updatedAt ? ', UTC_TIMESTAMP()' : '';
+        await db.execute(
+          `INSERT INTO users(username, password_hash, created_at${timestamps})
+           VALUES (?, ?, UTC_TIMESTAMP()${timestampValues})`, [username, hash]);
         const [[user]] = await db.query(
           'SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt FROM users WHERE id = LAST_INSERT_ID()'
         );

@@ -69,7 +69,7 @@ const Account = (() => {
       if (stamp === revision) setUser(data.user);
     } catch (error) {
       if (stamp !== revision) return;
-      if (error.status === 401) setUser(null);
+      if (error.status === 401 || error.status === 404) setUser(null);
       else {
         sessionError = error.message;
         document.dispatchEvent(new Event('account-change'));
