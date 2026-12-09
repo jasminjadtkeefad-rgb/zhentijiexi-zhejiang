@@ -31,5 +31,6 @@ install_config "$tmp/nginx" /etc/nginx/conf.d/zhejiang-exam.conf
 nginx -t
 systemctl daemon-reload
 systemctl enable zhejiang-exam
-systemctl reload nginx
+systemctl enable nginx
+systemctl reload-or-restart nginx
 echo 'Install private environment files, run the schema checks and publish a release.'

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Runs on a disposable GitHub-hosted Ubuntu runner with a synthetic local MySQL database.
-set -euo pipefail
+set -Eeuo pipefail
+trap 'echo "::error title=ECS rehearsal::Command failed at ${BASH_SOURCE[0]} line $LINENO (exit $?)"' ERR
 [[ "${GITHUB_ACTIONS:-}" == true && -d /run/systemd/system && ! -e /srv/zhejiang-exam/current ]]
 domain=zhejiang-ci.test
 ca_dir="/etc/letsencrypt/live/$domain"
@@ -15,6 +16,7 @@ openssl req -x509 -nodes -newkey rsa:2048 -days 1 -subj "/CN=$domain" \
   -addext "subjectAltName=DNS:$domain" -keyout "$scratch/key" -out "$scratch/cert" 2>/dev/null
 sudo install -m0600 "$scratch/key" "$ca_dir/privkey.pem"
 sudo install -m0644 "$scratch/cert" "$ca_dir/fullchain.pem"
+echo "Configuring Nginx and systemd"
 sudo env PATH="$(dirname "$(command -v node)"):/usr/sbin:/usr/bin:/sbin:/bin" ./deploy/bootstrap.sh "$(id -un)" "$domain"
 sudo install -m0644 .cloud-mysql/public_key.pem /etc/zhejiang-exam/mysql.pub
 umask 077
