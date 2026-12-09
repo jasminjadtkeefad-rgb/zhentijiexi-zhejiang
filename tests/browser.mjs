@@ -92,12 +92,27 @@ try {
   await page.getByText('已同步到云端。').waitFor();
   await page.locator('#dict-close').click();
 
+  async function changePreference(page, action) {
+    const saved=page.waitForResponse(response=>response.url().endsWith('/api/settings') && response.request().method()==='PATCH' && response.ok());
+    await action();
+    await saved;
+  }
+  await changePreference(page,()=>page.locator('#sidebar-toggle').click());
+  await changePreference(page,()=>page.locator('#pos-labels').check());
+
   const second = await context();
   const other = await second.newPage();
   await openLesson(other, 2026, 'bank');
   await authenticate(other, username, false);
   await other.reload({ waitUntil: 'domcontentloaded' });
   await other.getByRole('button', { name: username }).waitFor();
+  await other.locator('body.sidebar-collapsed').waitFor();
+  await other.waitForFunction(()=>document.querySelector('#pos-labels')?.checked);
+  await changePreference(other,()=>other.locator('#sidebar-toggle').click());
+  await page.locator('#account-open').click();
+  await page.locator('#account-sync').click();
+  await page.waitForFunction(()=>!document.body.classList.contains('sidebar-collapsed'));
+  await page.locator('#account-close').click();
   await other.locator('#wordbook-open').click();
   await other.locator('[data-review-word=' + JSON.stringify(word) + ']').click();
   await other.locator('#wordbook-save[aria-pressed=true]').click();
@@ -148,6 +163,20 @@ try {
   await mobilePage.keyboard.press('Escape');
   assert.equal(await mobilePage.locator('#sidebar-toggle').getAttribute('aria-expanded'), 'false');
   await mobile.close();
+
+  const shared = await context();
+  await shared.addInitScript(() => {
+    localStorage.setItem('zhejiang-cloud-account','00000000-0000-4000-8000-000000000001');
+    localStorage.setItem('zhejiang-wordbook',JSON.stringify([{word:'owned',label:'Owned'}]));
+    localStorage.setItem('zhejiang-sidebar','collapsed');
+  });
+  const guest=await shared.newPage();
+  await openLesson(guest,2026,'bank');
+  await guest.locator('#wordbook-open').click();
+  await guest.locator('#wordbook-login').waitFor();
+  assert.equal(await guest.locator('[data-review-word=owned]').count(),0);
+  assert.equal(await guest.locator('body.sidebar-collapsed').count(),0);
+  await shared.close();
 
   const sentence = page.locator('#sentences .sentence-card').first();
   assert.ok(await sentence.locator('.syntax-group').count());

@@ -4,15 +4,23 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.9.0"
   },
   "scripts": {
     "build": "node scripts/build-site.mjs",
-    "db:migrate": "node --env-file-if-exists=.env server/migrate.js",
+    "db:migrate": "node --env-file-if-exists=.env.migration server/migrate.js --apply",
     "start": "node --env-file-if-exists=.env server/index.js",
     "test": "node --env-file-if-exists=.env --test tests/api.test.js",
     "test:browser": "node tests/browser.mjs",
-    "db:check": "node --env-file-if-exists=.env server/check-db.js"
+    "db:check": "node --env-file-if-exists=.env server/check-db.js",
+    "db:plan": "node --env-file-if-exists=.env server/migrate.js --dry-run",
+    "db:verify": "node --env-file-if-exists=.env server/migrate.js --verify",
+    "d1:plan": "node --env-file-if-exists=.env scripts/migration/d1-import.mjs --dry-run",
+    "d1:apply": "node --env-file-if-exists=.env.migration scripts/migration/d1-import.mjs --apply",
+    "d1:verify": "node --env-file-if-exists=.env scripts/migration/d1-import.mjs --verify",
+    "check": "node scripts/check.mjs",
+    "test:migration": "node --test tests/migration.test.js",
+    "lint": "eslint ."
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -24,6 +32,9 @@
     "mysql2": "^3.26.4"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
     "playwright-core": "^1.65.2"
   }
 }

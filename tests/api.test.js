@@ -93,6 +93,15 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     method: 'POST', body: { username: usernames[1], password }, status: 201
   })).cookie;
   assert.deepEqual((await call('/wordbook', { cookie: bob })).data.items, []);
+  await call('/settings',{status:401});
+  await call('/settings',{method:'PATCH',cookie:alice,body:{key:'sidebar',value:'collapsed'}});
+  await call('/settings',{method:'PATCH',cookie:otherDevice,body:{key:'pos',value:'on'}});
+  assert.deepEqual((await call('/settings',{cookie:alice})).data,{sidebar:'collapsed',pos:'on',revision:2});
+  assert.deepEqual((await call('/settings',{cookie:bob})).data,{sidebar:null,pos:null,revision:0});
+  await call('/settings',{method:'PATCH',cookie:bob,headers:{'X-Wordbook-Account':account.id},body:{key:'pos',value:'off'},status:409});
+  await call('/settings',{method:'PATCH',cookie:alice,body:{key:'pos',value:'invalid'},status:400});
+  await call('/settings',{method:'PATCH',cookie:alice,body:{key:'pos',value:'off',ifUnset:true}});
+  assert.equal((await call('/settings',{cookie:otherDevice})).data.pos,'on');
   await call('/wordbook/' + item.id, { method: 'DELETE', cookie: bob, status: 404 });
   await call('/wordbook/' + item.id, { method: 'PUT', body: entry, cookie: bob, status: 404 });
   await call('/wordbook', { cookie: bob, headers: { 'X-Wordbook-Account': account.id }, status: 409 });
@@ -118,7 +127,8 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
   await call('/wordbook/' + item.id, { method: 'DELETE', cookie: alice, status: 204 });
   assert.deepEqual((await call('/wordbook', { cookie: otherDevice })).data.items, []);
 
-  await call('/auth/logout', { method: 'POST', cookie: alice, status: 204 });
+  await call('/auth/logout', { method: 'POST', cookie: alice, status: 403 });
+  await call('/auth/logout', { method: 'POST', cookie: alice, headers: { 'X-Zhejiang-Request':'1' }, status: 204 });
   await call('/auth/me', { cookie: alice, status: 401 });
   assert.equal((await call('/auth/me', { cookie: otherDevice })).data.user.id, account.id);
 

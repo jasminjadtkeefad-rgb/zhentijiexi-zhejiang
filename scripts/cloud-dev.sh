@@ -1,53 +1,57 @@
 #!/usr/bin/env bash
-# Disposable Codex Cloud database. Local development uses the existing MySQL and .env.
+# Isolated MySQL test instance; generates separate application and migration credentials.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-container=zhejiang-wordbook-mysql
+container=zhejiang-wordbook-mysql-v2
 action=${1:-prepare}
+port=${TEST_MYSQL_PORT:-3312}
 docker_args=(--host=unix:///var/run/docker.sock)
-
+umask 077
+state_dir=.cloud-mysql
+mkdir -p "$state_dir"
+if [[ ! -e "$state_dir/container.env" ]]; then
+  node --input-type=module - "$port" <<'JS'
+import {randomBytes} from 'node:crypto';
+import {writeFileSync} from 'node:fs';
+const token = () => randomBytes(32).toString('hex');
+const app = token(), admin = token();
+const dest = '.cloud-mysql/';
+const shared = 'DB_HOST=127.0.0.1\nDB_PORT=' + process.argv[2] +
+  '\nDB_NAME=zhejiang_exam_test\nDB_USER=exam_app\nDB_SERVER_PUBLIC_KEY_FILE=' + process.cwd() + '/' + dest + 'public_key.pem\n';
+function write(name, data) { writeFileSync(dest+name, data, {flag:'wx', mode:0o600}); }
+write('app.env', shared + 'DB_PASSWORD=' + app + '\nJWT_SECRET=' + token() + '\n');
+write('migration.env', shared + 'MIGRATION_DB_USER=exam_migrator\nMIGRATION_DB_PASSWORD=' + admin + '\n');
+write('init.sql', "CREATE USER 'exam_app'@'%' IDENTIFIED BY '" + app +
+  "';\nGRANT SELECT,INSERT,UPDATE,DELETE ON zhejiang_exam_test.* TO 'exam_app'@'%';\n");
+write('container.env', 'MYSQL_RANDOM_ROOT_PASSWORD=yes\nMYSQL_DATABASE=zhejiang_exam_test\nMYSQL_USER=exam_migrator\nMYSQL_PASSWORD=' + admin + '\n');
+JS
+fi
 if ! docker "${docker_args[@]}" container inspect "$container" >/dev/null 2>&1; then
-  docker "${docker_args[@]}" run -d --name "$container" \
-    -p 127.0.0.1:3307:3306 -v "$container:/var/lib/mysql" \
-    -e MYSQL_RANDOM_ROOT_PASSWORD=yes -e MYSQL_DATABASE=zhejiang_exam_test \
-    -e MYSQL_USER=exam_app -e MYSQL_PASSWORD=local-development-only mysql:8.4
-elif [[ "$(docker "${docker_args[@]}" inspect --format '{{.State.Running}}' "$container")" != true ]]; then
+  # docker cp keeps initialization readable by the image's mysql user while the host directory is private.
+  docker "${docker_args[@]}" create --name "$container" -p "127.0.0.1:$port:3306" \
+    -v "$container:/var/lib/mysql" --env-file "$state_dir/container.env" mysql:8.4 >/dev/null
+  # The entrypoint drops privileges to mysql; the host directory is mode 0700.
+  chmod 644 "$state_dir/init.sql"
+  docker "${docker_args[@]}" cp "$state_dir/init.sql" "$container:/docker-entrypoint-initdb.d/01-accounts.sql"
+  chmod 600 "$state_dir/init.sql"
+fi
+if [[ "$(docker "${docker_args[@]}" inspect --format '{{.State.Running}}' "$container")" != true ]]; then
   docker "${docker_args[@]}" start "$container" >/dev/null
 fi
-
 until docker "${docker_args[@]}" exec "$container" mysqladmin --protocol=tcp -h127.0.0.1 ping --silent >/dev/null 2>&1; do
-  if (( SECONDS > 90 )); then
-    echo 'MySQL did not become ready within 90 seconds.' >&2
-    exit 1
-  fi
+  if (( SECONDS > 120 )); then echo 'MySQL startup timed out' >&2; exit 1; fi
   sleep 1
 done
-
-env_file=.env.cloud
-key_file=/tmp/zhejiang-wordbook-mysql.pub
-docker "${docker_args[@]}" cp "$container:/var/lib/mysql/public_key.pem" "$key_file"
-if [[ ! -e "$env_file" ]]; then
-  (
-    umask 077
-    cat > "$env_file" <<CONFIG
-NODE_ENV=development
-HOST=127.0.0.1
-PORT=3000
-DB_HOST=127.0.0.1
-DB_PORT=3307
-DB_NAME=zhejiang_exam_test
-DB_USER=exam_app
-DB_PASSWORD=local-development-only
-DB_SERVER_PUBLIC_KEY_FILE=$key_file
-JWT_SECRET=$(node -e 'process.stdout.write(require("node:crypto").randomBytes(48).toString("base64url"))')
-CONFIG
-  )
-fi
-
-node --env-file="$env_file" server/migrate.js
+docker "${docker_args[@]}" cp "$container:/var/lib/mysql/public_key.pem" "$state_dir/public_key.pem"
 case "$action" in
-  prepare) ;;
-  start) exec node --env-file="$env_file" server/index.js ;;
-  test) exec node --env-file="$env_file" --test tests/api.test.js ;;
+  bootstrap) ;;
+  prepare)
+    node --env-file="$state_dir/app.env" server/migrate.js --dry-run
+    node --env-file="$state_dir/migration.env" server/migrate.js --apply
+    exec node --env-file="$state_dir/app.env" server/migrate.js --verify ;;
+  start)
+    exec node --env-file="$state_dir/app.env" server/index.js ;;
+  test)
+    exec node --env-file="$state_dir/app.env" --test tests/api.test.js ;;
   *) echo 'Usage: scripts/cloud-dev.sh [prepare|start|test]' >&2; exit 2 ;;
 esac
