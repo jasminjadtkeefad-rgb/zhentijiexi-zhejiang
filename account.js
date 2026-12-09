@@ -17,9 +17,12 @@ const Account = (() => {
   async function request(path, { method = 'GET', body } = {}) {
     let response;
     try {
+      const headers = new Headers();
+      if (body !== undefined) headers.set('Content-Type', 'application/json');
+      if (path.startsWith('/wordbook') && user) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
-        headers: body === undefined ? undefined : { 'Content-Type': 'application/json' },
+        headers,
         body: body === undefined ? undefined : JSON.stringify(body),
         signal: AbortSignal.timeout(15000)
       });
@@ -31,6 +34,7 @@ const Account = (() => {
     if (!response.ok || !json) {
       const error = new Error(json?.error?.message || '服务暂时不可用，请稍后重试。');
       error.status = response.status;
+      error.code = json?.error?.code;
       throw error;
     }
     return json;
@@ -52,7 +56,6 @@ const Account = (() => {
 
   function setUser(next) {
     sessionError = '';
-    if (next?.id === user?.id && next === undefined) return;
     const changed = next?.id !== user?.id || user === undefined;
     user = next;
     render();

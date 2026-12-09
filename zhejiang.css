@@ -165,3 +165,6 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 #account-status:empty, #wordbook-sync-status:empty {
   display: none;
 }
+#wordbook-import-status:empty {
+  display: none;
+}

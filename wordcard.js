@@ -20,6 +20,58 @@ const Dictionary = (() => {
   let syncRevision = 0;
   let mutationPending = false;
   let loadedAccount;
+  const importPanel = $('#wordbook-import');
+  const importButton = $('#wordbook-import-button');
+  const importStatus = $('#wordbook-import-status');
+  let importing = false;
+
+  function importKey(userId){
+    return bookKey+'-import-'+userId;
+  }
+  function renderImport(){
+    const userId=Account.user?.id;
+    importPanel.hidden=true;
+    if(!userId)return;
+    try{
+      importPanel.hidden=!localWords().length || localStorage.getItem(importKey(userId))==='done';
+      importButton.disabled=importing;
+    }catch{
+      importStatus.textContent='无法读取本机旧单词，请检查浏览器的站点存储设置。';
+    }
+  }
+  importButton.addEventListener('click',async ()=>{
+    const userId=Account.user?.id;
+    if(!userId || importing)return;
+    importing=true;
+    importStatus.textContent='正在导入本机单词…';
+    renderImport();
+    let imported=false;
+    try{
+      const items=localWords();
+      const key=importKey(userId);
+      let importId=localStorage.getItem(key);
+      if(importId==='done')return;
+      if(!importId){
+        importId=crypto.randomUUID();
+        localStorage.setItem(key,importId);
+      }
+      const result=await Account.request('/wordbook/import',{method:'POST',body:{importId,items}});
+      imported=true;
+      localStorage.setItem(key,'done');
+      if(Account.user?.id===userId){
+        importStatus.textContent='导入完成，新增 '+result.added+' 个单词。';
+      }
+    }catch(error){
+      if(Account.user?.id===userId){
+        importStatus.textContent=imported?'云端已导入，但本机无法记录完成状态。':(error.message || '导入失败，请稍后重试。');
+      }
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
+    }finally{
+      importing=false;
+      renderImport();
+      void syncWords();
+    }
+  });
 
   function localWords(){
     const rows=JSON.parse(localStorage.getItem(bookKey)||'[]');
@@ -38,6 +90,7 @@ const Dictionary = (() => {
   }
   function renderBook(){
     const content=$('#wordbook-content');
+    renderImport();
     try{
       const words=savedWords();
       const message=Account.user
@@ -70,7 +123,7 @@ const Dictionary = (() => {
     }catch(error){
       if(stamp!==syncRevision || userId!==Account.user?.id)return;
       syncError=error.message;
-      if(error.status===401)void Account.refresh();
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
     }
     if(book.open)renderBook();
     updateSave();
@@ -84,6 +137,7 @@ const Dictionary = (() => {
       remoteReady=false;
       syncError='';
       status.textContent='';
+      importStatus.textContent='';
       void syncWords();
     }
     if(book.open)renderBook();
@@ -148,7 +202,7 @@ const Dictionary = (() => {
       if(activeWord===selected && Account.user?.id===userId){
         status.textContent=userId?error.message:'无法保存，请检查浏览器的站点存储设置。';
       }
-      if(error.status===401)void Account.refresh();
+      if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
     }finally{
       mutationPending=false;
       updateSave();

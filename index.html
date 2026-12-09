@@ -59,6 +59,11 @@
     <h2 id="wordbook-title">我的单词本</h2>
     <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
   </div>
+  <div id="wordbook-import" hidden>
+    <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
+    <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
+  </div>
+  <p id="wordbook-import-status" role="status"></p>
   <div id="wordbook-content"></div>
 </dialog>
 <dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">

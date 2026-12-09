@@ -54,6 +54,46 @@ export function wordbook(pool) {
     if (!existing) throw new HttpError(409, 'WORD_CHANGED', '单词已在其他设备上变更，请重试。');
     res.json({ item: existing });
   });
+  router.post('/import', async (req, res) => {
+    const { importId, items } = req.body ?? {};
+    if (typeof importId !== 'string' || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(importId)
+        || !Array.isArray(items) || !items.length || items.length > 50000) {
+      throw invalid('导入编号或单词列表格式不正确。');
+    }
+    const records = items.map(parseWord);
+    const userId = req.user.id;
+    const db = await pool.connect();
+    try {
+      await db.query('BEGIN');
+      const claim = await db.query(
+        `INSERT INTO wordbook_imports(user_id, import_id, added) VALUES ($1, $2, 0)
+         ON CONFLICT DO NOTHING RETURNING import_id`, [userId, importId]);
+      let added;
+      if (claim.rowCount) {
+        const result = await db.query(
+          `INSERT INTO wordbook(user_id, word, label, lemma, pos, gloss, zh_context)
+           SELECT $1, item->>'word', item->>'label', item->>'lemma', item->>'pos',
+             item->>'gloss', item->>'zhContext'
+           FROM jsonb_array_elements($2::jsonb) WITH ORDINALITY AS source(item, position)
+           ORDER BY position DESC ON CONFLICT (user_id, word) DO NOTHING`,
+          [userId, JSON.stringify(records)]);
+        added = result.rowCount;
+        await db.query('UPDATE wordbook_imports SET added=$3 WHERE user_id=$1 AND import_id=$2',
+          [userId, importId, added]);
+      } else {
+        const { rows: [receipt] } = await db.query(
+          'SELECT added FROM wordbook_imports WHERE user_id=$1 AND import_id=$2', [userId, importId]);
+        added = receipt.added;
+      }
+      await db.query('COMMIT');
+      res.json({ added, alreadyImported: !claim.rowCount });
+    } catch (error) {
+      await db.query('ROLLBACK');
+      throw error;
+    } finally {
+      db.release();
+    }
+  });
   router.put('/:id', async (req, res) => {
     const word = parseWord(req.body);
     try {

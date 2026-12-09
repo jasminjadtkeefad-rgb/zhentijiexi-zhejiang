@@ -15,7 +15,7 @@ const proxyHops = Number(process.env.TRUST_PROXY_HOPS ?? 0);
 if (!Number.isInteger(proxyHops) || proxyHops < 0) throw new Error('Invalid TRUST_PROXY_HOPS');
 
 const pool = connect();
-await pool.query('SELECT 1 FROM wordbook LIMIT 0');
+await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
 const app = express();
 const allowedOrigins = new Set((process.env.APP_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean));
 const isAllowed = (origin, req) =>
@@ -35,7 +35,7 @@ app.use(helmet({
   strictTransportSecurity: secureCookies
 }));
 app.get('/api/health', async (_req, res) => {
-  await pool.query('SELECT 1 FROM wordbook LIMIT 0');
+  await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
   res.set('Cache-Control', 'no-store').json({ status: 'ok' });
 });
 app.use('/api', (req, res, next) => {
@@ -58,10 +58,17 @@ app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
   handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '请求过于频繁，请稍后重试。'))
 }));
-app.use('/api', express.json({ limit: '1mb' }));
+app.post('/api/wordbook/import', express.json({ limit: '8mb' }));
+app.use('/api', express.json({ limit: '128kb' }));
 const { router, requireUser } = auth(pool, { secret, secureCookies });
 app.use('/api/auth', router);
-app.use('/api/wordbook', requireUser, wordbook(pool));
+app.use('/api/wordbook', requireUser, (req, _res, next) => {
+  const expected = req.get('X-Wordbook-Account');
+  if (expected && expected !== req.user.id) {
+    return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
+  }
+  next();
+}, wordbook(pool));
 app.use('/api', (_req, _res, next) => next(new HttpError(404, 'NOT_FOUND', '接口不存在。')));
 app.use(express.static(fileURLToPath(new URL('../dist/', import.meta.url))));
 app.use((error, _req, res, next) => {
