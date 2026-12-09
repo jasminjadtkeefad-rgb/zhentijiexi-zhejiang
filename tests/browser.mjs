@@ -30,6 +30,7 @@ async function authenticate(page, username, register) {
   if (register) await page.locator('#account-mode').click();
   await page.locator('#account-form [name=username]').fill(username);
   await page.locator('#account-form [name=password]').fill('Browser-test-password');
+  if (register) await page.locator('#account-form [name=confirmation]').fill('Browser-test-password');
   await page.locator('#account-submit').click();
   await page.locator('#account-dialog').waitFor({ state: 'hidden' });
   assert.equal(await page.locator('#account-open').innerText(), username);

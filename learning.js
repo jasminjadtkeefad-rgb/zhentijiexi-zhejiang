@@ -8,12 +8,11 @@ const Learning = (() => {
   }
   function source(user) {
     const owner = localStorage.getItem(ownerKey);
-    if (owner && user && user.legacyId !== owner) {
-      if (!user.legacyId) return { wordbook: [], settings: {} };
+    if (owner && user?.legacyId && user.legacyId !== owner) {
       const saved = JSON.parse(localStorage.getItem('zhejiang-local-backup:' + user.legacyId) || 'null');
       return saved ?? { wordbook: [], settings: {} };
     }
-    const prefix = owner && !user ? 'zhejiang-guest-' : 'zhejiang-';
+    const prefix = owner && !user?.legacyId ? 'zhejiang-guest-' : 'zhejiang-';
     return {
       wordbook: JSON.parse(localStorage.getItem(prefix + 'wordbook') || '[]'),
       settings: { sidebar: localStorage.getItem(prefix + 'sidebar'), pos: localStorage.getItem(prefix + 'pos') }
@@ -61,6 +60,7 @@ const Learning = (() => {
     state.values = remote;
     status.textContent = '';
     render();
+    return true;
   }
   function refresh() {
     const state = current;
@@ -69,6 +69,7 @@ const Learning = (() => {
       if (state !== current) return;
       status.textContent = '学习设置同步失败。' + error.message;
       if (error.status === 401 || error.code === 'ACCOUNT_CHANGED') void Account.refresh();
+      return false;
     }).finally(() => { state.running = null; });
     return state.running;
   }
@@ -91,7 +92,7 @@ const Learning = (() => {
       void refresh();
     }
   });
-  document.addEventListener('learning-refresh', refresh);
+  document.addEventListener('learning-refresh', event => event.detail.tasks.push(refresh()));
   if (current.user) void refresh();
   return { source, guestKey, values, set, refresh, importMissing };
 })();

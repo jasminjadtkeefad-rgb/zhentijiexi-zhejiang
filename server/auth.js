@@ -1,8 +1,8 @@
-import { randomUUID } from 'node:crypto';
+import { createHmac, randomUUID } from 'node:crypto';
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
 import { Router } from 'express';
-import { rateLimit } from 'express-rate-limit';
+import { ipKeyGenerator, rateLimit } from 'express-rate-limit';
 import { verifyPassword } from './passwords.js';
 import { transaction } from './db.js';
 import { HttpError, invalid } from './errors.js';
@@ -38,6 +38,19 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     legacyHeaders: false,
     handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '操作过于频繁，请稍后重试。'))
   });
+
+  async function limitName(req, username) {
+    const bucket = createHmac('sha256', secret).update('auth-rate/v1\0').update(ipKeyGenerator(req.ip))
+      .update('\0').update(username.toLowerCase()).digest();
+    const attempts = await transaction(pool, async db => {
+      await db.execute(`INSERT INTO auth_throttle(bucket,window_start,attempts) VALUES (?,UTC_TIMESTAMP(3),1)
+        ON DUPLICATE KEY UPDATE attempts=IF(window_start <= UTC_TIMESTAMP(3)-INTERVAL 15 MINUTE,1,attempts+1),
+        window_start=IF(window_start <= UTC_TIMESTAMP(3)-INTERVAL 15 MINUTE,UTC_TIMESTAMP(3),window_start)`, [bucket]);
+      const [[row]] = await db.execute('SELECT attempts FROM auth_throttle WHERE bucket=?', [bucket]);
+      return row.attempts;
+    });
+    if (attempts > 8) throw new HttpError(429, 'RATE_LIMIT', '此账号的尝试次数过多，请稍后重试。');
+  }
 
   function cookieToken(req) {
     return req.headers.cookie?.split(';').map(pair => pair.trim())
@@ -80,6 +93,7 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
 
   router.post('/register', authLimit, async (req, res) => {
     const { username, password } = credentials(req.body);
+    await limitName(req, username);
     const hash = await bcrypt.hash(password, 12);
     let result;
     try {
@@ -103,6 +117,7 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
 
   router.post('/login', authLimit, async (req, res) => {
     const { username, password } = credentials(req.body, true);
+    await limitName(req, username);
     const norm = username.toLowerCase();
     const columns = `CAST(u.id AS CHAR) AS id, COALESCE(d.username,u.username) AS username, u.created_at AS createdAt,
       d.legacy_id AS legacyId, u.password_hash`;
@@ -134,6 +149,9 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
   router.post('/logout', async (req, res) => {
     try {
       const claims = jwt.verify(cookieToken(req), secret, { ...jwtOptions, algorithms: ['HS256'] });
+      if (req.get('X-Wordbook-Account') && req.get('X-Wordbook-Account') !== claims.sub) {
+        throw new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。');
+      }
       await pool.execute('DELETE FROM sessions WHERE id = ? AND user_id = CAST(? AS UNSIGNED)', [claims.jti, claims.sub]);
     } catch (error) {
       if (!(error instanceof jwt.JsonWebTokenError)) throw error;

@@ -19,7 +19,7 @@ export async function planSchema(db) {
   const [engines] = await db.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
     WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN
-    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts')`);
+    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle')`);
   if (engines.some(table => table.engine !== 'InnoDB')) throw new Error('All account tables must use InnoDB');
   if (!users.size) {
     if (engines.length) throw new Error('Account tables exist without users; review schema');
@@ -93,6 +93,8 @@ export async function planSchema(db) {
       throw new Error('Existing ' + name + ' has incompatible columns, keys or ownership');
     }
   }
+  if (!engines.some(row => row.name === 'auth_throttle')) await create('007_auth_throttle.sql');
+  else await db.query('SELECT bucket,window_start,attempts FROM auth_throttle LIMIT 0');
   return plan;
 }
 

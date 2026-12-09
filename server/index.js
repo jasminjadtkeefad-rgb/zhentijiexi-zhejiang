@@ -24,6 +24,14 @@ await pool.query('SELECT 1 FROM wordbook_imports LIMIT 0');
 await pool.query('SELECT 1 FROM sessions LIMIT 0');
 await pool.query('SELECT user_id FROM d1_accounts LIMIT 0');
 await pool.query('SELECT revision FROM user_settings LIMIT 0');
+await pool.query('SELECT bucket FROM auth_throttle LIMIT 0');
+const cleanup = setInterval(async () => {
+  try {
+    await pool.query('DELETE FROM auth_throttle WHERE window_start < UTC_TIMESTAMP()-INTERVAL 1 DAY');
+    await pool.query('DELETE FROM sessions WHERE expires_at < UTC_TIMESTAMP()');
+  } catch (error) { console.error('Session cleanup failed', error.code); }
+}, 3600000);
+cleanup.unref();
 const app = express();
 const allowedOrigins = new Set((process.env.APP_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean));
 const isAllowed = (origin, req) =>

@@ -80,6 +80,7 @@
   <form id="account-form">
     <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
     <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    <label id="account-confirm-row" hidden>确认密码<input name="confirmation" type="password" autocomplete="new-password"></label>
     <div class="dictionary-actions">
       <button type="submit" id="account-submit">登录</button>
       <button type="button" id="account-mode">注册新账号</button>

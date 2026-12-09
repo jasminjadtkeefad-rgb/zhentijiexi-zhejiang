@@ -161,6 +161,7 @@ const Dictionary = (() => {
     }
     if(book.open)renderBook();
     updateSave();
+    return !syncError;
   }
   document.addEventListener('account-change',event=>{
     const userId=Account.user?.id;
@@ -188,7 +189,7 @@ const Dictionary = (() => {
     if(book.open)renderBook();
     updateSave();
   });
-  document.addEventListener('learning-refresh',()=>void syncWords());
+  document.addEventListener('learning-refresh',event=>event.detail.tasks.push(syncWords()));
   $('#wordbook-open').addEventListener('click',()=>{
     renderBook();
     book.showModal();

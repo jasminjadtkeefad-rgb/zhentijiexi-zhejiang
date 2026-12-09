@@ -82,6 +82,13 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
   const convert = spawnSync(process.env.PYTHON || 'python3',['scripts/migration/d1-snapshot.py',source,'--output',input],{encoding:'utf8'});
   assert.equal(convert.status,0,convert.stderr);
   assert.deepEqual(JSON.parse(convert.stdout),{users:2,user_data:2});
+  const sqlite=join(tmp,'offline.sqlite');
+  const python=process.env.PYTHON || 'python3';
+  const copy=spawnSync(python,['-c','import sqlite3,sys,pathlib; db=sqlite3.connect(sys.argv[2]); db.executescript(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")); db.close()',source,sqlite],{encoding:'utf8'});
+  assert.equal(copy.status,0,copy.stderr);
+  const count=spawnSync(python,['scripts/migration/d1-snapshot.py',sqlite],{encoding:'utf8'});
+  assert.equal(count.status,0,count.stderr);
+  assert.deepEqual(JSON.parse(count.stdout),{users:2,user_data:2});
   const snapshot = JSON.parse(await readFile(input,'utf8'));
   const command = (mode, target=input, expected=0) => JSON.parse(cli('scripts/migration/d1-import.mjs',
     ['--input',target,'--'+mode],mode==='apply'?admin:app,expected));
@@ -131,6 +138,9 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
       assert.equal((await login(c,c.password+'x')).status,401);
       assert.equal((await login(c,c.password)).status,200);
     }
+    const throttleName='Rate-'+suffix;
+    for(let i=0;i<8;i++) assert.equal((await login({username:throttleName},'unknown-password')).status,401);
+    assert.equal((await login({username:throttleName},'unknown-password')).status,429);
     assert.equal(command('apply').inserted,0);
     assert.equal(command('verify',input,1).issues[0].reason,'destination_account_changed');
   });

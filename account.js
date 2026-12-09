@@ -51,6 +51,8 @@ const Account = (() => {
     profile.hidden = !user;
     submit.textContent = title;
     mode.textContent = registering ? '已有账号，去登录' : '注册新账号';
+    document.querySelector('#account-confirm-row').hidden = !registering;
+    form.elements.confirmation.required = registering;
     form.elements.password.minLength = registering ? 8 : 1;
     if (registering) form.elements.username.setAttribute('pattern', '[A-Za-z0-9_\\-]{3,32}');
     else form.elements.username.removeAttribute('pattern');
@@ -76,6 +78,7 @@ const Account = (() => {
       if (stamp !== revision) return;
       if (error.status === 401 || error.status === 404) setUser(null);
       else {
+        if (user === undefined) setUser(null);
         sessionError = error.message;
         document.dispatchEvent(new Event('account-change'));
       }
@@ -90,7 +93,7 @@ const Account = (() => {
 
   opener.addEventListener('click', open);
   document.querySelector('#account-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => { form.elements.password.value = ''; });
+  dialog.addEventListener('close', () => { form.elements.password.value = ''; form.elements.confirmation.value = ''; });
   mode.addEventListener('click', () => {
     registering = !registering;
     form.elements.password.value = '';
@@ -101,7 +104,11 @@ const Account = (() => {
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (busy) return;
-    const body = Object.fromEntries(new FormData(form));
+    const body = { username:form.elements.username.value, password:form.elements.password.value };
+    if (registering && form.elements.confirmation.value !== body.password) {
+      status.textContent = '两次输入的密码不一致。';
+      return;
+    }
     ++revision;
     busy = true;
     status.textContent = '';
@@ -133,15 +140,23 @@ const Account = (() => {
       dialog.close();
     } catch (error) {
       status.textContent = error.message;
+      if (error.code === 'ACCOUNT_CHANGED') void refresh();
     } finally {
       busy = false;
       render();
     }
   });
-  async function sync() {
+  async function sync(event) {
     if (busy) return;
     await refresh();
-    if (user) document.dispatchEvent(new Event('learning-refresh'));
+    if (!user || sessionError) {
+      if (event?.type==='click') status.textContent=sessionError || '请先登录。';
+      return;
+    }
+    const tasks=[];
+    document.dispatchEvent(new CustomEvent('learning-refresh',{detail:{tasks}}));
+    const results=await Promise.all(tasks);
+    if (event?.type==='click') status.textContent=results.every(Boolean)?'单词本和学习设置已同步。':'请检查网络后重试同步。';
   }
   if (channel) channel.onmessage = sync;
   document.querySelector('#account-sync').addEventListener('click', sync);

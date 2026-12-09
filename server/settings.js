@@ -18,8 +18,10 @@ export function settingsRouter(pool) {
       throw invalid('设置名称或取值无效。');
     }
     const assignment = ifUnset ? `COALESCE(${key},?)` : '?';
+    const change = ifUnset ? `${key} IS NULL` : 'TRUE';
     await pool.execute(`INSERT INTO user_settings(user_id, ${key}) VALUES (?, ?)
-      ON DUPLICATE KEY UPDATE ${key}=${assignment}, revision=revision+1, updated_at=UTC_TIMESTAMP(3)`, [req.user.id, value, value]);
+      ON DUPLICATE KEY UPDATE revision=IF(${change},revision+1,revision),
+        updated_at=IF(${change},UTC_TIMESTAMP(3),updated_at), ${key}=${assignment}`, [req.user.id, value, value]);
     res.json(await readSettings(pool, req.user.id));
   });
   return router;

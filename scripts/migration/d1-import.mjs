@@ -52,6 +52,9 @@ function prepare(user, data, columns, usernameColumn) {
   const words = state.wordbook.map(item => {
     if (!item || Object.keys(item).some(key => !Object.hasOwn(columns.limits, key))) fail('unknown_word_fields');
     const parsed = parseWord(item, columns.limits);
+    for (const key of ['label','lemma','pos','gloss','zhContext']) {
+      if (typeof item[key] === 'string') parsed[key] = item[key];
+    }
     if (seen.has(parsed.word)) fail('duplicate_source_word');
     seen.add(parsed.word);
     return parsed;
@@ -92,9 +95,9 @@ async function insertAccount(db, a, users, columns) {
 }
 
 async function verifyAccount(db, id, a, columns) {
-  const [[r]] = await db.execute(`SELECT u.username, u.password_hash, u.created_at, d.* FROM users u
+  const [[r]] = await db.execute(`SELECT u.username AS storageName, u.password_hash, u.created_at, d.* FROM users u
     JOIN d1_accounts d ON d.user_id=u.id WHERE u.id=?`, [id]);
-  if (!r || r.source_digest !== a.sourceDigest || r.legacy_id !== a.user.id || r.username_norm !== a.user.username_norm ||
+  if (!r || r.storageName !== a.alias || r.source_digest !== a.sourceDigest || r.legacy_id !== a.user.id || r.username_norm !== a.user.username_norm ||
       r.username !== a.user.username || r.email !== a.user.email ||
       +r.created_at !== +a.createdAt || +r.source_updated_at !== +a.updatedAt || +r.last_login_at !== +a.lastLoginAt ||
       +r.email_verified_at !== +a.emailVerifiedAt || +r.data_updated_at !== +a.dataAt || r.data_revision !== a.revision ||
