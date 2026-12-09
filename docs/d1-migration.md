@@ -50,3 +50,12 @@ npm run d1:verify -- --input /private/backup/d1-snapshot.json
 ## 切换与回退
 
 用一份隔离副本验证旧账号登录、时间、词条和两项偏好，再在已授权的停写窗口重新取得最终快照。对已备份的生产 MySQL 重做只读计划、导入和校验，记录各计数，最后切换流量。保留旧 D1 及 RDS 恢复点。开放新站写入后，如需回退，请先保全新增用户和收藏并核对差量。用户在旧站浏览器中独有的数据需通过本人登录后的本机导入或备份文件转移。
+
+## 旧域名上仅存于浏览器的数据
+
+同一来源升级时，用原账号登录，浏览器会按旧 UUID 识别相应收藏和设置。换域名时，浏览器只能读取与当前页面来源相同的存储。已有 D1 同步记录会随上述迁移到新账号。以下步骤适用于只存在于一台设备的额外记录。
+
+1. 如果旧来源已提供 `/legacy-wordbook.html`，在原浏览器登录原账号，打开该页下载私人 JSON。在新站用同一账号登录，打开「我的单词本」导入文件。
+2. 旧站尚未提供导出页时，可保持其原部署，在原浏览器的开发者工具中打开 Application → Local Storage，选择旧站来源。无 `zhejiang-cloud-account` 标记的个人访客设备可将 `zhejiang-wordbook` 的完整数组值保存为 UTF-8 JSON 备份。
+3. 有旧账号标记的设备，先在原站登录，并在同一来源打开 `/api/auth/me` 核对本人旧 UUID。标记与本人相同才读取当前 `zhejiang-wordbook`、`zhejiang-sidebar`、`zhejiang-pos`。标记不同则仅使用 `zhejiang-local-backup:<本人旧UUID>`。将本人数据保存为包含 `schema: 1`、`ownerId`、`wordbook`、`settings` 的 JSON，`ownerId` 填本人旧 UUID。新版会检查登录账号与此 UUID 的映射。
+4. 在新站导入后，用另一设备核对收藏和设置。保留原浏览器数据和私有备份供核对。备份文件仅在本人设备之间传递。

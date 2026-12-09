@@ -4,7 +4,7 @@
 
 ## 本地开发
 
-使用现有 MySQL、Node.js 22.9+ 和锁文件运行 `npm ci`。从 `.env.example` 创建私有 `.env`，填写 `zhejiang_exam`、`exam_app` 的连接信息及随机 JWT 密钥。
+使用现有 MySQL、Node.js 22.13+ LTS 和锁文件运行 `npm ci`。从 `.env.example` 创建私有 `.env`，填写 `zhejiang_exam`、`exam_app` 的连接信息及随机 JWT 密钥。
 
 1. 运行 `npm run db:check` 和 `npm run db:plan` 只读检查现有结构。
 2. 若有待执行 DDL，先备份并在副本演练。由管理员单独配置 `.env.migration`（模板为 `.env.migration.example`），运行 `npm run db:migrate`。普通运行账号只需 SELECT、INSERT、UPDATE、DELETE。

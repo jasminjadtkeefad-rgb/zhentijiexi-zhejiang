@@ -1,6 +1,6 @@
 # API
 
-浏览器默认通过同一域名发送 `/api` 请求。对于身份验证，浏览器应发送 Cookie。`POST` 和 `PUT` 请求体使用 `application/json`。响应为 JSON，204 响应无正文。鉴权和单词本响应带 `Cache-Control: no-store`。
+浏览器默认通过同一域名发送 `/api` 请求。对于身份验证，浏览器应发送 Cookie。带正文的 `POST`、`PUT` 和 `PATCH` 使用 `application/json`。响应为 JSON，204 响应无正文。个人数据响应带 `Cache-Control: no-store`。
 
 | 方法与路径 | 请求 | 成功 |
 | --- | --- | --- |
@@ -14,7 +14,7 @@
 | PUT /api/wordbook/:id | 有效会话，完整单词对象 | 200，`{item}` |
 | DELETE /api/wordbook/:id | 有效会话 | 204 |
 | GET /api/settings | 有效会话 | 200，`{sidebar,pos,revision}`，尚未设置的字段为 null |
-| PATCH /api/settings | 有效会话，`{key,value,ifUnset?}` | 200，返回当前设置。支持 sidebar 的 expanded/collapsed 和 pos 的 on/off。按字段写入。 |
+| PATCH /api/settings | 有效会话，`{key,value,ifUnset?}` | 200，返回当前设置。支持 sidebar 的 expanded/collapsed 和 pos 的 on/off。按字段写入。网络异常时，已登录用户在此设备变更的偏好按账号暂存，重连后重试。 |
 | POST /api/wordbook/import | 有效会话，`{importId,items}` | 200，`{added,alreadyImported}` |
 
 `user` 包含 `id`、`username` 和 `createdAt`，已迁移账号还返回本人的 `legacyId`。旧用户名按原 NFKC 规则登录。新注册用户名为 3–32 位 ASCII 字母、数字、下划线或连字符，比较时忽略大小写。密码至少 8 个字符，UTF-8 最多 72 字节。服务器用 bcrypt 保存密码哈希。JWT 通过 HttpOnly、SameSite=Lax 的 Cookie 传递，有效期七天，旧 PBKDF2 密码在验证成功后升级，长密码使用带版本标识的全长预哈希。生产使用带 Secure 的 `__Host-` Cookie。注销立即撤销对应会话。

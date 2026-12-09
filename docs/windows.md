@@ -1,6 +1,6 @@
 # Windows 本地开发
 
-使用已安装的 MySQL 8.4、Node.js 22.9+ 与 VS Code。在 VS Code 中打开项目目录，使用 PowerShell 终端。下列 npm 命令使用 Windows 自带的 `npm.cmd` 入口。
+使用已安装的 MySQL 8.4、Node.js 22.13+ LTS 与 VS Code。在 VS Code 中打开项目目录，使用 PowerShell 终端。下列 npm 命令使用 Windows 自带的 `npm.cmd` 入口。
 
 ## 应用连接和只读检查
 
@@ -55,6 +55,24 @@ npm.cmd run db:verify
 ```
 
 `.env.migration` 的服务器、库名、TLS 或公钥设置应与目标库一致。`DB_USER=exam_app` 标识运行账号。`MIGRATION_DB_USER` 和 `MIGRATION_DB_PASSWORD` 填写独立数据库管理员的凭据。请通过文件 ACL 限制两个环境文件的读取。若只有应用账号，请把只读计划交给管理员。平时运行网站只使用 `.env`。
+
+## 在 Windows 演练 D1 数据导入
+
+如果旧 D1 有用户，准备仓库外的私人 SQL 或 SQLite 副本。转换器使用 Python 3 标准库。以下命令在项目目录运行，两个环境文件均应先指向同一个已完成结构验证的演练库。
+
+```powershell
+$source = Join-Path $backupDir 'source.sql'
+$snapshot = Join-Path $backupDir 'd1-snapshot.json'
+py -3 scripts/migration/d1-snapshot.py "$source" --output "$snapshot"
+if ($LASTEXITCODE -ne 0) { throw '请检查源文件及输出路径' }
+npm.cmd run d1:plan -- --input "$snapshot"
+if ($LASTEXITCODE -ne 0) { throw '请先核对预检报告与冲突账号' }
+npm.cmd run d1:apply -- --input "$snapshot"
+if ($LASTEXITCODE -ne 0) { throw '请检查迁移报告' }
+npm.cmd run d1:verify -- --input "$snapshot"
+```
+
+正式停写、获取最终快照及回退条件见 [D1 迁移说明](d1-migration.md)。
 
 ## 启动与更新
 

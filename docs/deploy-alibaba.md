@@ -18,7 +18,7 @@ Nginx 直接提供静态题库，将同一域名的 `/api/` 转发到 ECS 环回
 ## 私网、系统与凭据
 
 1. ECS 与 RDS 放入同一 VPC，RDS 白名单仅允许所需 ECS 私网来源。安全组开放 80/443，维护入口限制来源。在 RDS 建立 `zhejiang_exam`。运行账号 `exam_app` 只有本库 SELECT、INSERT、UPDATE、DELETE。另行发放仅用于建表和增量迁移的管理账号。
-2. 以下脚本面向使用 systemd 的 Ubuntu ECS。由管理员准备 Nginx、Git、curl、tar、flock 及系统可访问的 Node 22.9+（建议当前受支持的 Node 24 LTS）。建立非 root 发布账号，并为其授权有限的 `sudo systemctl restart zhejiang-exam`。Node 的安装路径需同时对服务账号可读可执行。
+2. 以下脚本面向使用 systemd 的 Ubuntu ECS。由管理员准备 Nginx、Git、curl、tar、flock 及系统可访问的 Node 22.13+ LTS（建议当前受支持的 Node 24 LTS）。建立非 root 发布账号，并为其授权有限的 `sudo systemctl restart zhejiang-exam`。Node 的安装路径需同时对服务账号可读可执行。
 3. 在 ECS 的私有目录保存应用环境和迁移环境。应用模板为 [.env.example](../.env.example)，管理模板为 [.env.migration.example](../.env.migration.example)。以 root 管理 `/etc/zhejiang-exam/server.env` 和 `/etc/zhejiang-exam/migration.env`，权限 0600。systemd 读取前者后以 `zhejiang-exam` 运行。RDS 官方 CA 文件应允许服务读取。
 4. 生产应用设置 `NODE_ENV=production`、`HOST=127.0.0.1`、`PORT=3000`、`TRUST_PROXY_HOPS=1`、`APP_ORIGINS=`、`DB_HOST=实际RDS私网主机名`、`DB_PORT=3306`、`DB_NAME=zhejiang_exam`、`DB_USER=exam_app`、`DB_TLS=1`、`DB_CA_FILE=/etc/zhejiang-exam/rds-ca.pem`，填写实际 `DB_PASSWORD` 和至少 32 字节随机 `JWT_SECRET`。密钥跨发布保持稳定。迁移配置使用相同数据库地址与 TLS 配置，并单独填写 `MIGRATION_DB_USER` 和 `MIGRATION_DB_PASSWORD`。应用进程不读取管理文件。
 5. 暂无正式域名时可用本机开发服务，或在已有 ECS 通过 SSH 本地端口转发测试。正式站点需配置域名解析、适用的备案和匹配主机名的 TLS 证书。脚本约定证书位于 `/etc/letsencrypt/live/实际域名/{fullchain.pem,privkey.pem}`，也可由管理员审阅后调整路径。
