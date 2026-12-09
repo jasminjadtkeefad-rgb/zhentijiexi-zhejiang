@@ -83,6 +83,12 @@ try {
   await wordButton.click();
   const word = (await wordButton.getAttribute('data-word')).toLowerCase().replaceAll('’', "'").replace(/^[^a-z]+|[^a-z]+$/g, '');
   await page.locator('#dict-word').waitFor();
+  await page.locator('#dict-content .phonetic-ipa').first().waitFor();
+  assert.ok((await page.locator('#dict-content .dict-sense').first().innerText()).trim());
+  assert.equal(await page.locator('#dict-content [data-voice]').count(), 2);
+  const dictionaryLink = new URL(await page.locator('#youdao-link').getAttribute('href'));
+  assert.equal(dictionaryLink.origin, 'https://dict.youdao.com');
+  assert.equal(dictionaryLink.searchParams.get('word'), word);
   await page.route('**/api/wordbook', route =>
     route.request().method() === 'POST' ? route.abort() : route.continue());
   await page.locator('#wordbook-save').click();
@@ -123,6 +129,12 @@ try {
   await other.locator('#account-open').click();
   await other.locator('#account-logout').click();
   await other.getByRole('button', { name: '登录 / 注册' }).waitFor();
+  await authenticate(other, 'Switch-' + randomUUID().slice(0, 14), true);
+  await other.waitForFunction(() => !document.querySelector('#pos-labels').checked);
+  await other.locator('#wordbook-open').click();
+  await other.getByText('还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。').waitFor();
+  assert.equal(await other.locator('[data-review-word=archive]').count(), 0);
+  await other.locator('#wordbook-close').click();
 
   await page.route('**/api/settings', route =>
     route.request().method() === 'PATCH' ? route.abort() : route.continue());
