@@ -54,12 +54,12 @@ const Account = (() => {
     logout.disabled = busy;
   }
 
-  function setUser(next) {
+  function setUser(next, login = false) {
+    const changed = next?.id !== user?.id || user === undefined || Boolean(sessionError);
     sessionError = '';
-    const changed = next?.id !== user?.id || user === undefined;
     user = next;
     render();
-    if (changed) document.dispatchEvent(new Event('account-change'));
+    if (changed) document.dispatchEvent(new CustomEvent('account-change', { detail: { login } }));
   }
 
   async function refresh() {
@@ -105,9 +105,9 @@ const Account = (() => {
       const data = await request(registering ? '/auth/register' : '/auth/login', {
         method: 'POST', body
       });
-      setUser(data.user);
       form.reset();
       dialog.close();
+      setUser(data.user, true);
     } catch (error) {
       status.textContent = error.message;
     } finally {

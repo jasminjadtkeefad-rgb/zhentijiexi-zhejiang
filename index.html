@@ -63,6 +63,10 @@
     <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
     <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
   </div>
+  <div class="dictionary-actions" id="wordbook-file-actions" hidden>
+    <button id="wordbook-file-button" type="button">导入备份文件</button>
+    <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
+  </div>
   <p id="wordbook-import-status" role="status"></p>
   <div id="wordbook-content"></div>
 </dialog>

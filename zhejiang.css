@@ -168,3 +168,6 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 #wordbook-import-status:empty {
   display: none;
 }
+#wordbook-file-actions[hidden] {
+  display: none;
+}

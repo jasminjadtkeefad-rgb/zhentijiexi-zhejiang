@@ -23,6 +23,8 @@ const Dictionary = (() => {
   const importPanel = $('#wordbook-import');
   const importButton = $('#wordbook-import-button');
   const importStatus = $('#wordbook-import-status');
+  const fileButton = $('#wordbook-file-button');
+  const fileInput = $('#wordbook-file');
   let importing = false;
 
   function importKey(userId){
@@ -31,6 +33,8 @@ const Dictionary = (() => {
   function renderImport(){
     const userId=Account.user?.id;
     importPanel.hidden=true;
+    $('#wordbook-file-actions').hidden=!userId;
+    fileButton.disabled=importing;
     if(!userId)return;
     try{
       importPanel.hidden=!localWords().length || localStorage.getItem(importKey(userId))==='done';
@@ -39,16 +43,15 @@ const Dictionary = (() => {
       importStatus.textContent='无法读取本机旧单词，请检查浏览器的站点存储设置。';
     }
   }
-  importButton.addEventListener('click',async ()=>{
-    const userId=Account.user?.id;
+  async function importWords(userId, readBackup){
     if(!userId || importing)return;
     importing=true;
-    importStatus.textContent='正在导入本机单词…';
+    importStatus.textContent='正在导入单词…';
     renderImport();
     let imported=false;
     try{
-      const items=localWords();
-      const key=importKey(userId);
+      const { items, key, local }=await readBackup();
+      if(Account.user?.id!==userId)throw new Error('当前登录账号已变更，请重试。');
       let importId=localStorage.getItem(key);
       if(importId==='done')return;
       if(!importId){
@@ -57,9 +60,9 @@ const Dictionary = (() => {
       }
       const result=await Account.request('/wordbook/import',{method:'POST',body:{importId,items}});
       imported=true;
-      localStorage.setItem(key,'done');
+      if(local)localStorage.setItem(key,'done');
       if(Account.user?.id===userId){
-        importStatus.textContent='导入完成，新增 '+result.added+' 个单词。';
+        importStatus.textContent=result.alreadyImported?'该备份已导入。':'导入完成，新增 '+result.added+' 个单词。';
       }
     }catch(error){
       if(Account.user?.id===userId){
@@ -71,6 +74,27 @@ const Dictionary = (() => {
       renderImport();
       void syncWords();
     }
+  }
+  importButton.addEventListener('click',()=>{
+    const userId=Account.user?.id;
+    void importWords(userId,()=>({ items:localWords(), key:importKey(userId), local:true }));
+  });
+  fileButton.addEventListener('click',()=>fileInput.click());
+  fileInput.addEventListener('change',()=>{
+    const [file]=fileInput.files;
+    fileInput.value='';
+    if(!file)return;
+    const userId=Account.user?.id;
+    void importWords(userId,async ()=>{
+      if(file.size>8*1024*1024)throw new Error('备份文件过大。');
+      const bytes=await file.arrayBuffer();
+      let items;
+      try{items=JSON.parse(new TextDecoder().decode(bytes));}catch{}
+      if(!Array.isArray(items) || !items.length)throw new Error('请选择包含单词的 JSON 备份。');
+      const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+      const key=importKey(userId)+'-file-'+Array.from(hash,byte=>byte.toString(16).padStart(2,'0')).join('');
+      return {items,key};
+    });
   });
 
   function localWords(){
@@ -128,7 +152,7 @@ const Dictionary = (() => {
     if(book.open)renderBook();
     updateSave();
   }
-  document.addEventListener('account-change',()=>{
+  document.addEventListener('account-change',event=>{
     const userId=Account.user?.id;
     if(userId!==loadedAccount){
       ++syncRevision;
@@ -139,6 +163,10 @@ const Dictionary = (() => {
       status.textContent='';
       importStatus.textContent='';
       void syncWords();
+    }
+    if(event.detail?.login && userId && !book.open){
+      renderImport();
+      if(!importPanel.hidden)book.showModal();
     }
     if(book.open)renderBook();
     updateSave();
