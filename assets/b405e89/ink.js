@@ -9,7 +9,8 @@ function toolbox() {
     '" aria-label="' + label + '">' + icon(glyph) + '<span>' + label + '</span></button>';
   return '<button type="button" id="ink-open" aria-controls="ink-panel" aria-expanded="false">' +
     icon('pen') + '<span>笔迹</span></button><div id="ink-panel" role="group" aria-label="笔迹工具" hidden>' +
-    '<div class="ink-head"><strong>笔迹</strong><span role="status" id="ink-status"></span>' +
+    '<div class="ink-head"><strong>笔迹</strong><span class="ink-gesture">双指移动试卷</span>' +
+    '<span role="status" id="ink-status"></span>' +
     tool('back','返回','back') + '</div>' +
     '<div class="ink-swatches">' + colors.map(([name,color],i) =>
       '<button type="button" data-color="' + i + '" aria-label="' + name + '" title="' + name +
@@ -197,11 +198,67 @@ export function createInk(paper, tools, change) {
       commit([...rows, encode(line.coords,line.color,line.width)],line);
     }
   }
+  // The first contact may already have drawn a dot or provisionally erased
+  // strokes when the second finger lands. Discard only the uncommitted edit.
+  function discardStroke() {
+    if (!active) return;
+    const line = active;
+    active = undefined;
+    cancelAnimationFrame(line.frame);
+    line.path?.remove();
+    if (line.removed?.size) redraw();
+  }
+
+  // Track touches across the paper, its margins and the floating controls,
+  // including Move mode where the drawing surface passes taps through.
+  const fingers = new Map();
+  let pan;
+  function midpoint() {
+    const [a, b] = fingers.values();
+    return (a + b) / 2;
+  }
+  function resetPan() {
+    pan = fingers.size === 2 ? {y:midpoint(), top:window.scrollY} : null;
+  }
+  const capture = {capture:true, signal:events.signal};
+  document.addEventListener('pointerdown', e => {
+    if (panel.hidden || e.pointerType !== 'touch' || !e.target.closest('#main-shell, .topbar, #ink-tools')) return;
+    if (active && active.type !== 'touch') return;
+    fingers.set(e.pointerId, e.clientY);
+    if (fingers.size > 1) {
+      discardStroke();
+      // Keep a two-finger gesture from tapping an answer or toolbar button.
+      for (const id of fingers.keys()) layer.setPointerCapture(id);
+    }
+    resetPan();
+  }, capture);
+  document.addEventListener('pointermove', e => {
+    if (!fingers.has(e.pointerId)) return;
+    fingers.set(e.pointerId, e.clientY);
+    if (pan) window.scrollTo({top:pan.top + pan.y - midpoint(), behavior:'instant'});
+  }, capture);
+  for (const name of ['pointerup','pointercancel']) {
+    document.addEventListener(name, e => {
+      if (fingers.delete(e.pointerId)) resetPan();
+    }, capture);
+  }
+  function resetGesture() {
+    fingers.clear();
+    pan = null;
+    discardStroke();
+  }
+  // Don't let the browser treat a pen stroke or two-finger pan as a fling
+  // and swallow the next tap on a tool. Leave ordinary button taps alone.
+  function preventNativeGesture(e) {
+    if (e.cancelable && (e.target === layer || (e.touches.length > 1 && fingers.size))) e.preventDefault();
+  }
+  window.addEventListener('blur', resetGesture, options);
+
   layer.addEventListener('pointerdown', e => {
-    if (active || !e.isPrimary || (e.button !== 0 && e.button !== 5)) return;
+    if (active || pan || !e.isPrimary || (e.button !== 0 && e.button !== 5)) return;
     e.preventDefault();
     layer.setPointerCapture(e.pointerId);
-    active = {id:e.pointerId,coords:[]};
+    active = {id:e.pointerId,type:e.pointerType,coords:[]};
     if (mode === 'eraser' || e.button === 5) active.removed = new Set();
     else {
       active.color = mode === 'marker' ? markerColor : penColor;
@@ -212,11 +269,18 @@ export function createInk(paper, tools, change) {
     move(e);
   },options);
   layer.addEventListener('pointermove',move,options);
-  for (const name of ['pointerup','pointercancel','lostpointercapture']) layer.addEventListener(name,finish,options);
+  layer.addEventListener('pointerup',finish,options);
+  for (const name of ['pointercancel','lostpointercapture']) layer.addEventListener(name, e => {
+    if (active?.id === e.pointerId) discardStroke();
+  },options);
 
   function toggle(open) {
     if (!open && panel.hidden) return;
     finish();
+    resetGesture();
+    document.body.classList.toggle('ink-open', open);
+    if (open) document.addEventListener('touchstart', preventNativeGesture, {...capture, passive:false});
+    else document.removeEventListener('touchstart', preventNativeGesture, true);
     panel.hidden = !open;
     opener.hidden = open;
     opener.setAttribute('aria-expanded',String(open));
@@ -258,7 +322,7 @@ export function createInk(paper, tools, change) {
   },options);
   return {
     replace(value) {
-      active = null;
+      resetGesture();
       undo = []; redo = [];
       rows = value;
       redraw();
@@ -267,6 +331,8 @@ export function createInk(paper, tools, change) {
     strokes:() => rows,
     close:() => toggle(false),
     destroy() {
+      document.body.classList.remove('ink-open');
+      resetGesture();
       observer.disconnect();
       cancelAnimationFrame(frame);
       events.abort();
