@@ -1,5 +1,6 @@
 import { createWordbook, renderExample } from './wordbook.js';
 import { nextReview } from './review.js';
+import { createWordMarks } from './word-marks.js';
 
 export const Dictionary = (() => {
   const norm = word => String(word || '').toLowerCase().replaceAll('’',"'").replace(/^[^a-z]+|[^a-z]+$/g,'');
@@ -11,6 +12,7 @@ export const Dictionary = (() => {
   const bookKey = 'zhejiang-wordbook';
   const book = $('#wordbook-dialog');
   const card = $('#dictionary-dialog');
+  const marks = createWordMarks(norm);
   const save = $('#wordbook-save');
   const status = $('#wordbook-status');
   let activeWord;
@@ -415,6 +417,7 @@ export const Dictionary = (() => {
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
+    marks.select(word);
     activeScope=fromBook ? Account.user?.id : undefined;
     status.textContent='';
     updateSave();
@@ -464,5 +467,5 @@ export const Dictionary = (() => {
     loadedAccount = Account.user.id;
     void syncWords();
   }
-  return {open,labels};
+  return {open,labels,paintMarks:marks.paint};
 })();

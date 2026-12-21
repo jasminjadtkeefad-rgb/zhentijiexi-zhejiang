@@ -21,7 +21,7 @@ const Account = (() => {
       const headers = new Headers();
       if (body !== undefined) headers.set('Content-Type', 'application/json');
       if (method !== 'GET') headers.set('X-Zhejiang-Request', '1');
-      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
+      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/word-marks' || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
         headers,
@@ -152,7 +152,7 @@ const Account = (() => {
     const tasks=[];
     document.dispatchEvent(new CustomEvent('learning-refresh',{detail:{tasks}}));
     const results=await Promise.all(tasks);
-    if (event?.type==='click') status.textContent=results.every(Boolean)?'单词本和学习设置已同步。':'请检查网络后重试同步。';
+    if (event?.type==='click') status.textContent=results.every(Boolean)?'单词本、单词标记和学习设置已同步。':'请检查网络后重试同步。';
   }
   if (channel) channel.onmessage = () => {
     ++revision;

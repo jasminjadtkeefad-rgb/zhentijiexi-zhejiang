@@ -8,6 +8,7 @@ import { auth } from './auth.js';
 import { practiceRouter } from './practice.js';
 import { settingsRouter } from './settings.js';
 import { wordbook } from './wordbook.js';
+import { wordMarksRouter } from './word-marks.js';
 import { schemaInfo, userIdType, wordColumns } from './schema.js';
 import { HttpError } from './errors.js';
 
@@ -26,6 +27,7 @@ await pool.query('SELECT 1 FROM sessions LIMIT 0');
 await pool.query('SELECT user_id FROM d1_accounts LIMIT 0');
 await pool.query('SELECT revision FROM user_settings LIMIT 0');
 await pool.query('SELECT revision, sheet FROM practice_sheets LIMIT 0');
+await pool.query('SELECT user_id, word, color FROM word_marks LIMIT 0');
 await pool.query('SELECT bucket FROM auth_throttle LIMIT 0');
 const cleanup = setInterval(async () => {
   try {
@@ -85,7 +87,7 @@ app.get('/api/health', async (_req, res) => {
   res.json({ status: 'ok', database: 'connected', ...(isolatedTest && { isolatedTest: true }) });
 });
 app.use('/api/auth', express.json({ limit: '8kb' }), router);
-app.use(['/api/wordbook', '/api/settings', '/api/practice'], requireUser, (req, _res, next) => {
+app.use(['/api/wordbook', '/api/word-marks', '/api/settings', '/api/practice'], requireUser, (req, _res, next) => {
   const expected = req.get('X-Wordbook-Account');
   if (expected && expected !== req.user.id) {
     return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
@@ -93,6 +95,7 @@ app.use(['/api/wordbook', '/api/settings', '/api/practice'], requireUser, (req, 
   next();
 });
 app.use('/api/wordbook', wordbook(pool, columns));
+app.use('/api/word-marks', wordMarksRouter(pool));
 app.use('/api/settings', settingsRouter(pool));
 app.use('/api/practice', practiceRouter(pool));
 app.use('/api', (_req, _res, next) => next(new HttpError(404, 'NOT_FOUND', '接口不存在。')));

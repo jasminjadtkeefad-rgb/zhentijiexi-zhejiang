@@ -192,12 +192,64 @@ async function verifySharedBook(first,second,word) {
   await b.close();
 }
 
+async function verifyWordMarks(page) {
+  await openLesson(page, 2026, 'bank');
+  const original = await page.locator('#lesson-content').textContent();
+  const idea = page.locator('#passage .word[data-word=idea]').first();
+  await idea.click();
+  assert.equal(await page.locator('#word-marks [data-mark]').count(), 5);
+  const shades = new Set();
+  for (const color of ['yellow','green','blue','purple','pink']) {
+    await page.locator('#word-marks [data-mark=' + color + ']').click();
+    assert.equal(await page.locator('#word-marks [aria-pressed=true]').getAttribute('data-mark'), color);
+    assert.equal(await idea.getAttribute('data-mark'), color);
+    shades.add(await idea.evaluate(el => getComputedStyle(el, '::before').backgroundColor));
+  }
+  assert.equal(shades.size, 5);
+  assert.equal(await page.locator('#wordbook-save').getAttribute('aria-pressed'), 'false');
+  await page.locator('#dict-close').click();
+  await page.locator('#passage .article [data-word=classmates]').first().click();
+  await page.locator('#word-marks [data-mark=blue]').click();
+  await page.locator('#dict-close').click();
+  await openLesson(page, 2026, 'bank');
+  await page.locator('#s-1 .syntax-words [data-word=idea][data-mark=pink]').waitFor();
+  assert.equal(await page.locator('#s-1 .sentence-line mark[data-mark=blue]').textContent(), 'classmates');
+  assert.equal(await page.locator('#key-26 .key-word mark[data-mark=pink]').textContent(), 'idea');
+  assert.equal(await page.locator('#lesson-content').textContent(), original);
+  await page.locator('#passage .answer-word mark[data-mark=pink]').first().click();
+  await page.locator('#answer-body [data-word=idea][data-mark=pink]').first().click();
+  await page.locator('#mark-clear').click();
+  await page.locator('#dict-close').click();
+  assert.equal(await page.locator('#answer-dialog [data-mark=pink], #lesson-content [data-mark=pink]').count(), 0);
+  await page.locator('[data-close=answer-dialog]').click();
+  assert.equal(await page.locator('#lesson-content').textContent(), original);
+  assert.equal(await page.locator('#s-1 .sentence-line mark[data-mark=blue]').count(), 1);
+  await openLesson(page, 2026, 'bank');
+  await page.locator('#passage [data-mark=blue]').first().waitFor();
+  assert.equal(await idea.getAttribute('data-mark'), null);
+  await openLesson(page, 2026, 'r1');
+  for (const [word, color] of [['animal','yellow'], ['the','green']]) {
+    await page.locator('#passage [data-word=' + word + ']').first().click();
+    await page.locator('#word-marks [data-mark=' + color + ']').click();
+    await page.locator('#dict-close').click();
+  }
+  assert.ok(await page.locator('#passage [data-word=animal][data-mark=yellow]').count() > 1);
+  assert.equal(await page.locator('#passage [data-word=animals]').first().getAttribute('data-mark'), null);
+  await page.goto(lessonURL(2026, 'r1') + '&province=henan');
+  await page.locator('#lesson-content [data-word=The][data-mark=green]').first().waitFor();
+  await page.locator('#lesson-content [data-word=the][data-mark=green]').first().waitFor();
+  console.log('Verified five highlight colours, exact spelling across provinces, unchanged text, reload and clearing from answer dialog.');
+}
+
 try {
   const reader = await context();
   // The public lesson sweep is independent of account state and would otherwise consume the IP rate-limit budget.
   await reader.route('**/api/auth/me', route => route.fulfill({
     status: 401, json: { error: { code: 'AUTH_REQUIRED', message: '请先登录。' } }
   }));
+  const marksPage = await reader.newPage();
+  await verifyWordMarks(marksPage);
+  await marksPage.close();
   const workers = await Promise.all(Array.from({ length: 4 }, () => reader.newPage()));
   await Promise.all(workers.map(async (page, index) => {
     const errors = [];
@@ -253,6 +305,8 @@ try {
   await page.locator('#wordbook-sync-status').filter({hasText:'无法连接服务器'}).waitFor();
   await page.locator('#wordbook-close').click();
   await page.locator('#lesson-content #passage button.word').first().click();
+  await page.locator('#mark-status').filter({hasText:'暂时无法确认登录状态'}).waitFor();
+  assert.equal(await page.locator('#word-marks button:enabled').count(), 0);
   await page.locator('#wordbook-save').click();
   await page.locator('#wordbook-status').filter({hasText:'无法连接服务器'}).waitFor();
   assert.equal(await page.evaluate(() => localStorage.getItem('zhejiang-wordbook')), previousGuestWords);
@@ -271,6 +325,17 @@ try {
   const dictionaryLink = new URL(await page.locator('#youdao-link').getAttribute('href'));
   assert.equal(dictionaryLink.origin, 'https://dict.youdao.com');
   assert.equal(dictionaryLink.searchParams.get('word'), word);
+  await page.route('**/api/word-marks', route =>
+    route.request().method() === 'PUT' ? route.abort() : route.continue());
+  await page.locator('#word-marks [data-mark=purple]').click();
+  await page.locator('#mark-status').filter({ hasText:'标记保存失败' }).waitFor();
+  assert.equal(await wordButton.getAttribute('data-mark'), null);
+  await page.unroute('**/api/word-marks');
+  const savedMark = page.waitForResponse(r => r.url().endsWith('/api/word-marks') && r.status() === 204);
+  await page.locator('#mark-retry').click();
+  await savedMark;
+  assert.equal(await wordButton.getAttribute('data-mark'), 'purple');
+  assert.equal(await page.evaluate(() => localStorage.getItem('zhejiang-guest-word-marks')), null);
   await page.route('**/api/wordbook', route =>
     route.request().method() === 'POST' ? route.abort() : route.continue());
   await page.locator('#wordbook-save').click();
@@ -332,6 +397,7 @@ try {
   await other.reload({ waitUntil: 'domcontentloaded' });
   await other.getByRole('button', { name: username }).waitFor();
   await other.locator('body.sidebar-collapsed').waitFor();
+  await other.locator('#passage [data-mark=purple]').first().waitFor();
   await accountInk(base, first, second);
   await verifySharedBook(first, second, word);
   await other.waitForFunction(()=>document.querySelector('#pos-labels')?.checked);
@@ -348,6 +414,7 @@ try {
   assert.equal(await other.locator('.plan-when .rating-again').textContent(), '不认识');
   await other.locator('[data-review-word]').click();
   await verifyExample(other.locator('#dict-content'), source, translation, label);
+  assert.equal(await other.locator('#word-marks [aria-pressed=true]').getAttribute('data-mark'), 'purple');
   await other.locator('#dict-close').click();
   await other.locator('[data-practice]').click();
   assert.equal(await other.locator('#wordbook-content .study-sentence').textContent(), source);
@@ -364,6 +431,7 @@ try {
   await other.locator('#account-open').click();
   await other.locator('#account-logout').click();
   await other.getByRole('button', { name: '登录 / 注册' }).waitFor();
+  assert.equal(await other.locator('#lesson-content [data-mark]').count(), 0);
   await authenticate(other, 'Switch-' + randomUUID().slice(0, 14), true);
   await other.waitForFunction(() => !document.querySelector('#pos-labels').checked);
   await other.locator('#wordbook-open').click();
@@ -384,6 +452,7 @@ try {
   await page.locator('[data-book-view=plan]').click();
   await page.locator('[data-review-word=archive]').waitFor();
   assert.equal(await page.locator('[data-review-word=' + JSON.stringify(word) + ']').count(), 0);
+  await page.locator('#passage [data-mark=purple]').first().waitFor();
   assert.equal(await page.locator('#wordbook-import-button').isVisible(), false);
   await page.locator('#wordbook-close').click();
 
@@ -432,6 +501,8 @@ try {
   await openLesson(mobilePage, 2026, 'bank');
   const repeated = mobilePage.locator('#passage .article [data-word="it\'s"]').nth(1);
   await repeated.click();
+  await mobilePage.locator('#word-marks [data-mark=green]').tap();
+  assert.ok(await mobilePage.locator('#passage .article .word[data-mark=green]').count() >= 2);
   await mobilePage.locator('#wordbook-save').click();
   await mobilePage.getByText('已保存到此浏览器。').waitFor();
   await mobilePage.locator('#dict-close').click();
@@ -461,6 +532,7 @@ try {
   assert.ok(await mobilePage.locator('#wordbook-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
   await mobilePage.locator('[data-review-word]').click();
   await verifyExample(mobilePage.locator('#dict-content'), sentenceText, oldTranslation, "it's");
+  assert.equal(await mobilePage.locator('#word-marks [aria-pressed=true]').getAttribute('data-mark'), 'green');
   assert.ok(await mobilePage.locator('#dictionary-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
   await mobilePage.locator('#dict-close').click();
   await mobilePage.evaluate(() => {

@@ -1,12 +1,12 @@
 import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
+import { englishWords as fallbackWords } from './word-marks.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
   ['short','简答题','short','help'],['c2e','汉译英','zh-en','translate'],
   ['e2c','英译汉','en-zh','translate'],['writing','写作','writing','pen']
 ];
-const fallbackWords=/(?:[A-Za-z]\.){2,}|[A-Za-z]+(?:[’'-][A-Za-z]+)*/g;
 const BOOKLET_TYPES = [...TYPES,
   ['form','词形转换','form','layers'], ['vocab','词汇与结构','vocab','file'],
   ['judge','判断正误','judge','check'], ['talk','对话翻译','talk','translate'],
@@ -175,6 +175,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       practice=createPractice({year, unit, sections:catalog[year], lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();
+    if(!solving)Dictionary.paintMarks($('#lesson-content'));
     if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
   }catch(error){
@@ -386,6 +387,7 @@ function openAnswer(n){
   $('#answer-title').textContent='第 '+n+' 题';
   $('#answer-result').textContent=answerLabel(q);
   $('#answer-body').innerHTML=(q.stem?'<p class="q-stem">'+words(q.stem)+'</p>':'')+explanation(q);
+  Dictionary.paintMarks($('#answer-dialog'));
   const ids=[...questions.keys()],index=ids.indexOf(n);
   $('#prev-q').disabled=!index;$('#next-q').disabled=index===ids.length-1;
   $('#locate').hidden=q.sentenceIndex==null;

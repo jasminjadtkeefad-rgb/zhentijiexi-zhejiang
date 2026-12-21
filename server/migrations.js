@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable, reviewColumns } from './schema.js';
 
 const auxiliary = [
+  ['word_marks', '009_word_marks.sql', ['user_id','word','color'], ['user_id','word']],
   ['practice_sheets', '008_practice_sheets.sql', ['user_id','exam_year','unit_id','revision','sheet','updated_at'], ['user_id','exam_year','unit_id']],
   ['sessions', '003_sessions.sql', ['id','user_id','expires_at'], ['id']],
   ['wordbook_imports', '004_wordbook_imports.sql', ['user_id','import_id','added'], ['user_id','import_id']],
@@ -20,7 +21,7 @@ export async function planSchema(db) {
   const [engines] = await db.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
     WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN
-    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets')`);
+    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets','word_marks')`);
   if (engines.some(table => table.engine !== 'InnoDB')) throw new Error('All account tables must use InnoDB');
   if (!users.size) {
     if (engines.length) throw new Error('Account tables exist without users; review schema');
@@ -97,6 +98,9 @@ export async function planSchema(db) {
       AND k.REFERENCED_TABLE_SCHEMA=DATABASE() AND k.REFERENCED_TABLE_NAME='users' AND k.REFERENCED_COLUMN_NAME='id'
       AND r.DELETE_RULE='CASCADE'`, [name]);
     if (columns.some(col => !actual.some(row => row.name === col)) ||
+        (name === 'word_marks' && (actual.find(row => row.name === 'word')?.type !== 'varchar(80)' ||
+          actual.find(row => row.name === 'color')?.type !== "enum('yellow','green','blue','purple','pink')" ||
+          keys.some(row => row.cols !== 'user_id,word'))) ||
         actual.find(row => row.name === 'user_id')?.type !== idType || !owners.length ||
         !keys.some(row => row.name === 'PRIMARY' && row.cols === primary.join(',')) ||
         (name === 'd1_accounts' && !['user_id','username_norm'].every(col => keys.some(row => row.cols === col)))) {

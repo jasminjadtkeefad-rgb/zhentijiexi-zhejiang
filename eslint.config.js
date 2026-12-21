@@ -7,7 +7,7 @@ export default [
     'no-empty':['error',{allowEmptyCatch:true}],
     'no-unused-vars':['error',{argsIgnorePattern:'^_',caughtErrors:'none',ignoreRestSiblings:true}]
   }},
-  { files:['app.js','practice.js','practice-store.js','ink.js','icons.js','wordcard.js','wordbook.js','account.js','learning.js','legacy-wordbook.js'],
+  { files:['app.js','practice.js','practice-store.js','ink.js','icons.js','wordcard.js','word-marks.js','wordbook.js','account.js','learning.js','legacy-wordbook.js'],
     languageOptions:{globals:{
       ...globals.browser, Account:'readonly', Learning:'readonly', $:'readonly',
       $$:'readonly', hydrateIcons:'readonly', escapeHTML:'readonly', icon:'readonly'

@@ -71,7 +71,19 @@
 <div class="answer-modal-footer"><button class="answer-nav-button" id="prev-q">上一题</button><button class="answer-nav-button" id="next-q">下一题</button><button class="answer-modal-sentence" id="locate">查看原句</button></div>
 </dialog>
 <dialog class="dictionary-dialog" id="dictionary-dialog" aria-labelledby="dict-word">
-  <div class="dictionary-top"><button type="button" class="icon-button" id="dict-close" aria-label="关闭单词卡"><span data-icon="close"></span></button></div>
+  <div class="dictionary-top">
+    <div id="word-marks" role="group" aria-label="单词标记">
+      <span class="mark-label"><span>单词</span>标记</span>
+      <button type="button" data-mark="yellow" aria-label="标为黄色" title="黄色"></button>
+      <button type="button" data-mark="green" aria-label="标为绿色" title="绿色"></button>
+      <button type="button" data-mark="blue" aria-label="标为蓝色" title="蓝色"></button>
+      <button type="button" data-mark="purple" aria-label="标为紫色" title="紫色"></button>
+      <button type="button" data-mark="pink" aria-label="标为粉色" title="粉色"></button>
+      <button type="button" id="mark-clear" aria-label="清除单词标记">清除</button>
+    </div>
+    <button type="button" class="icon-button" id="dict-close" aria-label="关闭单词卡" autofocus><span data-icon="close"></span></button>
+  </div>
+  <div id="mark-status" role="status" hidden><span></span> <button type="button" class="text-button" id="mark-retry">重试</button></div>
   <div id="dict-content"></div>
   <p id="wordbook-status" role="status"></p>
   <div class="dictionary-actions">

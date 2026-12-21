@@ -16,6 +16,8 @@
 | DELETE /api/wordbook/:id | 有效会话 | 204 |
 | GET /api/practice/:year/:unit | 有效会话，年份和单元必须存在于题库 | 200，`{revision,sheet:{answers,strokes}}`，首次读取版本为 0 |
 | PUT /api/practice/:year/:unit | 有效会话，`{revision,answers,strokes}` | 200，`{revision}`，有并发修改时返回 409 |
+| GET /api/word-marks | 有效会话 | 200，`{marks:[{word,color}]}`，只返回当前账号的标记 |
+| PUT /api/word-marks | 有效会话，`{word,color}` | 204，设置或替换单词颜色，传 `color:null` 清除该词的标记 |
 | GET /api/settings | 有效会话 | 200，`{sidebar,pos,revision}`，尚未设置的字段为 null |
 | PATCH /api/settings | 有效会话，`{key,value,ifUnset?}` | 200，返回当前设置。支持 sidebar 的 expanded/collapsed 和 pos 的 on/off。按字段写入。网络异常时，已登录用户在此设备变更的偏好按账号暂存，重连后重试。 |
 | POST /api/wordbook/import | 有效会话，`{importId,items}` | 200，`{added,alreadyImported}` |
@@ -27,6 +29,10 @@
 复习时传回最新的 `word` 和 `reviewCount`。自评 `rating` 可选 `again`（不认识）、`fuzzy`（模糊）、`familiar`（熟悉）。服务端按当前时间计算复习阶段 `reviewStage` 和 UTC 时间 `nextReviewAt`，递增 `reviewCount`。另一台设备先提交时返回 409 `REVIEW_CHANGED`，重新读取单词本后继续。单独设置布尔值 `starred` 可添加或取消重点标记，复习次数和时间独立保留。同一单词修改释义时保留学习记录，替换为其他单词时按新词处理。
 
 错误形如 `{"error":{"code":"AUTH_REQUIRED","message":"请先登录。"}}`。400 用于参数错误，401 用于无效会话或登录凭据错误，403 用于拒绝跨域来源，404 也用于请求非本人的词条，409 用于重复用户名、冲突或账号切换，413 用于请求过大，429 用于请求限流，503 用于数据库连接暂不可用。限流按客户端 IP，认证路径共用每 15 分钟 20 次的预算，API 通用预算为每分钟 180 次。同一 IP 与用户名组合另有 MySQL 共享的 15 分钟 8 次限制。IP 总预算在进程内计数，多实例扩容时需在入口统一配置。来源校验适用于写请求；无 Origin 的客户端发送 JSON，或在无正文 POST（如退出）中附带 `X-Zhejiang-Request: 1`。
+
+## 单词标记
+
+`word` 长度为 1 至 80，首尾须为英文字母，内部可包含英文字母、句点、连字符和撇号。存储时转换为小写并统一使用直撇号。`color` 仅接受 `yellow`、`green`、`blue`、`purple`、`pink` 或显式的 `null`。无效输入返回 400。每次只更新当前账号的一个词，同词以最后一次成功写入为准。同步请求携带 `X-Wordbook-Account`，会话账号变化时返回 409。标记无需先收藏，清除标记不删除单词本记录。
 
 ## 试卷作答与笔迹
 

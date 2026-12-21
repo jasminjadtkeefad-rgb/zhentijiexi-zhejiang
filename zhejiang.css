@@ -68,6 +68,53 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .original-prompt p+p {margin-top:7px}.original-prompt figure {margin:15px 0}
 #year option {color:#1d1d1f}
 .dict-fallback,.pronun-note {font-size:14px;line-height:1.8;color:#636369}
+/* The marker sits behind the text so the grammar colours still identify parts of speech. */
+[data-mark="yellow"] {--highlight:#ffe597;--swatch:#ffd052;--ring:#bd810e}
+[data-mark="green"]  {--highlight:#acf0cd;--swatch:#68d9a4;--ring:#17845b}
+[data-mark="blue"]   {--highlight:#b6ddff;--swatch:#7abbff;--ring:#2d74be}
+[data-mark="purple"] {--highlight:#d9c8ff;--swatch:#b79af8;--ring:#8057c9}
+[data-mark="pink"]   {--highlight:#ffc4d6;--swatch:#ff93b8;--ring:#d5497b}
+mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box-shadow:0 0 0 1px var(--highlight)}
+.word[data-mark] {color:inherit;isolation:isolate;background:transparent;box-shadow:none}
+.word[data-mark]::before {
+  content:"";position:absolute;z-index:-1;inset-inline:-1px;top:50%;transform:translateY(-50%);
+  height:1.22em;border-radius:3px;background:var(--highlight);pointer-events:none
+}
+.word[data-mark]:hover::before {box-shadow:0 0 0 1px var(--ring)}
+#dictionary-dialog .dictionary-top {
+  position:sticky;top:0;z-index:1;justify-content:space-between;background:white;padding-bottom:12px
+}
+#word-marks {display:flex;align-items:center;color:#525e71;font-size:13px;white-space:nowrap}
+.mark-label {margin-right:8px;font-weight:600}
+#word-marks [data-mark] {display:grid;place-items:center;width:38px;height:38px;border-radius:50%}
+#word-marks [data-mark]::before {
+  content:"";grid-area:1/1;width:24px;height:24px;border-radius:50%;
+  background:var(--swatch);box-shadow:inset 0 0 0 1px #0000000d
+}
+#word-marks [data-mark]:enabled:hover::before,
+#word-marks [aria-pressed=true]::before {outline:2px solid var(--ring);outline-offset:2px}
+#word-marks [aria-pressed=true]::after {
+  content:"";grid-area:1/1;width:5px;height:10px;border:solid #162944;border-width:0 2px 2px 0;
+  transform:translateY(-1px) rotate(45deg)
+}
+#mark-clear {color:#1666b5;padding:8px;margin-left:4px;border-radius:8px}
+#mark-clear:enabled:hover {background:var(--selected)}
+#mark-status {padding:0 24px 10px;color:#a33831;font-size:13px}
+#dictionary-dialog[data-mark] #dict-word {
+  width:fit-content;background:linear-gradient(transparent 65%,var(--highlight) 65% 90%,transparent 90%)
+}
+@media (max-width:425px) {
+  #dictionary-dialog .dictionary-top {padding:12px 14px 9px}
+  #word-marks [data-mark] {width:35px}
+  #word-marks [data-mark]::before {width:22px;height:22px}
+  .mark-label {margin-right:4px}
+  .mark-label span {display:none}
+  #mark-clear {padding:8px 5px;margin-left:1px}
+}
+@media (max-width:340px) {
+  .mark-label {display:none}
+  #word-marks [data-mark] {width:32px}
+}
 .wordbook-nav {margin-top:22px}
 .type-wordbook {background:var(--selected);color:#234D80}
 #wordbook-save {

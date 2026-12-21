@@ -10,6 +10,7 @@
 | `sessions`、`wordbook_imports`、`user_settings`、`d1_accounts` | 补建会话、导入回执、学习设置及旧身份映射表，使用与现有 `users.id` 匹配的 BIGINT UNSIGNED 外键。 |
 | `practice_sheets` | 由管理员增量新建，脚本为 `db/008_practice_sheets.sql`。主键是账号、年份和单元，外键类型与 `users.id` 一致。作答和笔迹以 JSON 保存，带并发版本号和更新时间。备份与恢复时一并核对行数和抽样记录。回滚应用代码时保留此表。 |
 | `auth_throttle` | 持久保存限流计数、时间窗口和 HMAC 键。 |
+| `word_marks` | 管理员通过迁移工具按需执行 `db/009_word_marks.sql`，以账号和规范化英文拼写为联合主键。每个词只有一种颜色，外键类型自动匹配 `users.id`。不回填或改写已有收藏、复习进度和笔迹。整库备份和恢复时核对本表，回滚代码时保留它。 |
 | 既有账号和词条 | 无数据回填。原用户 ID、词条 ID、时间戳、哈希和收藏保留。已有 bcrypt 的账号继续用原密码登录。 |
 
 `npm run db:check` 使用当前连接运行只读检查，输出列结构、词条表索引与外键、无法识别的密码哈希数量和大小写重名数量。`reviewPrivilegesBeyondApplicationDml` 为 true 时，请管理员检查该连接的授权范围。已有词条表的用户外键和完整 `(user_id, word)` 唯一索引会在 DDL 前核对。若结构与报告不符，工具会在原表上执行 DDL 前停止。

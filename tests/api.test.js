@@ -118,6 +118,32 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     method: 'POST', body: { username: usernames[1], password }, status: 201
   })).cookie;
   assert.deepEqual((await call('/wordbook', { cookie: bob })).data.items, []);
+  await t.test('word highlights are independent of the wordbook, scoped per user and synced per spelling', async () => {
+    const path = '/word-marks';
+    const list = async cookie => (await call(path, {cookie})).data.marks;
+    const put = (cookie, word, color, status = 204) =>
+      call(path, { method:'PUT', body:{word, color}, cookie, status });
+    await call(path, {status:401});
+    await put(null, 'sustain', 'yellow', 401);
+    await call(path, {cookie:bob, method:'PUT', headers:{'X-Wordbook-Account':account.id},
+      body:{word:'sustain', color:'pink'}, status:409});
+    for (const word of ['', 'a'.repeat(81), 'a b', '<img>', null, ['word']]) await put(alice, word, 'green', 400);
+    for (const color of [undefined, 'red', 'url(unsafe)', ['pink']]) await put(alice, 'sustain', color, 400);
+    for (const color of ['yellow','green','blue','purple','pink']) {
+      await put(alice, 'Sustain', color);
+      assert.deepEqual(await list(otherDevice), [{word:'sustain', color}]);
+    }
+    assert.deepEqual(await list(bob), []);
+    await put(bob, 'sustain', 'yellow');
+    await put(otherDevice, 'It’s', 'green');
+    assert.equal((await list(alice)).length, 2);
+    await put(alice, 'sustain', null);
+    await put(alice, 'sustain', null);
+    assert.deepEqual(await list(alice), [{word:"it's", color:'green'}]);
+    assert.deepEqual(await list(bob), [{word:'sustain', color:'yellow'}]);
+    assert.deepEqual((await call('/wordbook', {cookie:alice})).data.items, [item]);
+    assert.deepEqual((await call('/wordbook', {cookie:bob})).data.items, []);
+  });
   await t.test('practice is scoped by account, year and section, with safe retries and independent clearing', async () => {
     const path = '/practice/2026/r1';
     const answers = { 1:'B' };

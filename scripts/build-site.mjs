@@ -5,7 +5,7 @@ const output = new URL('../dist/', import.meta.url);
 await mkdir(output, { recursive: true });
 for (const name of [
   'index.html', 'icons.js', 'account.js', 'learning.js', 'app.js', 'wordcard.js', 'wordbook.js', 'review.js', 'styles.css', 'zhejiang.css',
-  'practice.js', 'practice-store.js', 'ink.js', 'practice.css',
+  'practice.js', 'practice-store.js', 'ink.js', 'practice.css', 'word-marks.js',
   'study-abroad-2019.png', 'legacy-wordbook.html', 'legacy-wordbook.js'
 ]) {
   await copyFile(new URL('../' + name, import.meta.url), new URL(name, output));
