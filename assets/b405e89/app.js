@@ -1,6 +1,7 @@
 import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
 import { englishWords as fallbackWords } from './word-marks.js';
+import { cachedJSON, canPrefetch } from './fast-data.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
@@ -18,7 +19,7 @@ const provinces=new Map(Array.from($('#province').options, option=>
   [option.value, option.label+(option.dataset.exam||'专升本')+'英语历年真题']));
 let province='zhejiang';
 const positions=new Map();
-const unitCache=new Map();
+let nextTimer;
 // Passage tokens use their original sentence index. Questions and options also need a text source.
 let wordSources = [];
 const E=escapeHTML;
@@ -36,7 +37,6 @@ function restoreSettings(prefs){
 }
 document.addEventListener('settings-render',e=>restoreSettings(e.detail));
 restoreSettings(Learning.values());
-const getJSON=async path=>{const r=await fetch(path);if(!r.ok)throw Error('无法载入试卷');return r.json()};
 const typeOf=id=>/^r[1-4]$/.test(id)?'reading':id;
 function sidebar() {
   document.body.classList.toggle('sidebar-collapsed',!mobile.matches&&collapsed);
@@ -86,10 +86,19 @@ function nav(){
     return '<div class="type-group">'+row+'<div id="reading-menu" class="reading-subnav" '+(readingMenu?'':'hidden')+'>'+passages.join('')+'</div></div>';
   }).join('');
 }
-function cachedJSON(path){
-  if(!unitCache.has(path))unitCache.set(path,getJSON(path).catch(e=>{unitCache.delete(path);throw e}));
-  return unitCache.get(path);
+function warmLesson(id) {
+  // The other five provinces already load every section for one year together.
+  if (province !== 'zhejiang' || !canPrefetch() || !catalog?.[year]?.some(row => row.id === id)) return;
+  cachedJSON('data/' + year + '/' + id + '.json', 'low').catch(() => {});
 }
+let hoverTimer;
+$('#type-nav').addEventListener('pointerover', event => {
+  const button = event.target.closest('[data-unit], [data-type]');
+  if (!button || event.pointerType !== 'mouse') return;
+  clearTimeout(hoverTimer);
+  hoverTimer=setTimeout(() => warmLesson(button.dataset.unit || button.dataset.type), 110);
+});
+$('#type-nav').addEventListener('pointerout', () => clearTimeout(hoverTimer));
 async function loadUnit(y,id){
   if(province!=='zhejiang'){
     const paper=await cachedJSON(province+'/'+y+'.json');
@@ -114,6 +123,8 @@ function displayProvince(region){
 }
 async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province}={}){
   const stamp=++generation;
+  clearTimeout(nextTimer);
+  clearTimeout(hoverTimer);
   practice?.destroy();
   practice=null;
   mode=view;
@@ -176,6 +187,8 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     }else if(booklet)renderOriginal();
     else render();
     if(!solving)Dictionary.paintMarks($('#lesson-content'));
+    const next = catalog[year][catalog[year].indexOf(target) + 1];
+    if (!booklet && next) nextTimer = setTimeout(() => warmLesson(next.id), 400);
     if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
   }catch(error){

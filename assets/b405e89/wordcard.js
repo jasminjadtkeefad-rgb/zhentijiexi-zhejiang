@@ -1,13 +1,13 @@
 import { createWordbook, renderExample } from './wordbook.js';
 import { nextReview } from './review.js';
 import { createWordMarks } from './word-marks.js';
+import { entry } from './fast-data.js';
 
 export const Dictionary = (() => {
   const norm = word => String(word || '').toLowerCase().replaceAll('’',"'").replace(/^[^a-z]+|[^a-z]+$/g,'');
   const labels = {n:'n. 名词',proper:'n. 专有名词',v:'v. 动词',aux:'aux. 助动词',adj:'adj. 形容词',adv:'adv. 副词',det:'det. 限定词',art:'art. 冠词',conj:'conj. 连词',prep:'prep. 介词',pron:'pron. 代词',to:'不定式符号',particle:'小品词',num:'num. 数词',interj:'int. 感叹词',contract:'缩写形式'};
   labels.link='v. 系动词';
   const short = {vt:'v',vi:'v',modal:'aux',int:'interj',abbr:'contract',a:'adj',excl:'interj',pl:'n'};
-  const bundles = new Map();
   let generation = 0;
   const bookKey = 'zhejiang-wordbook';
   const book = $('#wordbook-dialog');
@@ -315,12 +315,10 @@ export const Dictionary = (() => {
       void syncWords();
     }
   });
-  async function entry(word) {
-    if (!word || !/^[a-z]/.test(word)) return null;
-    const key = word[0];
-    if (!bundles.has(key)) bundles.set(key,fetch('dict/'+key+'.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>{bundles.delete(key);return {}}));
-    return (await bundles.get(key))[word];
-  }
+  document.addEventListener('pointerdown', event => {
+    const word = event.target.closest('.word[data-word]');
+    if (word) void entry(norm(word.dataset.word));
+  }, {passive:true});
   function pieces(rows) {
     const result = [];
     for (const raw of rows || []) {
