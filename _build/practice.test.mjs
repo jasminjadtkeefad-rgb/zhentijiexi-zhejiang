@@ -189,7 +189,8 @@ test('Choose one or several passages, keep their original numbers and reuse the 
   await page.locator('.paper-r4').waitFor();
   assert.deepEqual(await values(),['r2','r4','cloze']);
   await page.tap('#practice-reselect');
-  assert.deepEqual(await page.locator('[data-passage][aria-pressed=true]').allTextContents(),['Passage 2','Passage 4']);
+  assert.deepEqual(await page.locator('[data-passage][aria-pressed=true] .passage-name').allTextContents(),['Passage 2','Passage 4']);
+  assert.deepEqual(await page.locator('[data-passage][aria-pressed=true] .passage-order').allTextContents(),['1','2']);
   await page.tap('[data-passage=r2]');
   await page.tap('#setup-choices [value=cloze]');
   await page.tap('#practice-start');
@@ -200,6 +201,70 @@ test('Choose one or several passages, keep their original numbers and reuse the 
   await page.locator('#practice-setup').waitFor();
   assert.equal(await page.getAttribute('[data-passage=r4]','aria-pressed'),'true');
   await page.tap('[data-passage=r4]');
+  assert.ok(await page.isDisabled('#practice-start'));
+});
+
+test('Number taps across types and individual passages, including a full set picked out of order', async t => {
+  const page = await open(t,true);
+  const choice = key => /^r\d+$/.test(key) ? '[data-passage='+key+']' : '#setup-choices input[value='+key+']';
+  const checkRanks = async keys => {
+    for (const [i,key] of keys.entries()) {
+      const button = choice(key);
+      const badge = button + (button.includes('input') ? ' ~ .setup-tick' : ' .passage-order');
+      assert.ok(await page.isVisible(badge));
+      assert.equal(await page.textContent(badge),String(i+1));
+      assert.equal(await page.getAttribute(button,'aria-description'),'第 '+(i+1)+' 项');
+    }
+  };
+  const order = ['r4','writing','r2','r1','r3'];
+  for (const key of order) await page.tap(choice(key));
+  await checkRanks(order);
+  await page.selectOption('#practice-year','2025');
+  await checkRanks(order);
+  await page.tap('#practice-start');
+  await page.locator('.paper-r4').waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('types'),order.join(','));
+  assert.deepEqual(await page.locator('#type-nav [data-type]').evaluateAll(a=>a.map(b=>b.dataset.type)),order);
+  await page.tap('.exam-pager [data-unit=writing]');
+  await page.locator('.paper-writing').waitFor();
+  await page.tap('.exam-pager [data-unit=r2]');
+  await page.locator('.paper-r2').waitFor();
+  await page.reload();
+  await page.locator('.paper-r2').waitFor();
+  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),order);
+  await page.tap('.exam-pager [data-unit=writing]');
+  await page.locator('.paper-writing').waitFor();
+  await page.tap('#practice-reselect');
+  await checkRanks(order);
+  await page.tap(choice('writing'));
+  await checkRanks(['r4','r2','r1','r3']);
+  await page.tap(choice('r2'));
+  await page.tap(choice('writing'));
+  await page.tap(choice('r2'));
+  const edited = ['r4','r1','r3','writing','r2'];
+  await checkRanks(edited);
+  await page.tap('#practice-start');
+  await page.locator('.paper-r4').waitFor();
+  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),edited);
+});
+
+test('Select all appends missing sections and never duplicates early picks or changes their ranks', async t => {
+  const page = await open(t,false);
+  await page.goto(base+'?mode=setup&year=2026&types=writing,r1');
+  await page.click('#practice-start');
+  await page.locator('.paper-writing').waitFor();
+  await page.click('#practice-reselect');
+  await page.click('#setup-all');
+  const ranks = await page.locator('#setup-choices :is(.setup-tick,.passage-order):visible').allTextContents();
+  assert.deepEqual(ranks.map(Number).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10,11]);
+  await page.click('#practice-start');
+  await page.locator('.paper-writing').waitFor();
+  const sections = await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value));
+  assert.deepEqual(sections.slice(0,2),['writing','r1']);
+  assert.equal(sections.length,11);
+  assert.equal(new Set(sections).size,11);
+  await page.click('#practice-reselect');
+  await page.click('#setup-all');
   assert.ok(await page.isDisabled('#practice-start'));
 });
 
@@ -215,6 +280,8 @@ test('Change years and provinces without carrying unavailable passages into the 
   await page.click('[data-passage=r2]');
   await page.check('#setup-choices [value=vocab]');
   await page.click('#practice-start');
+  await page.locator('.paper-r2').waitFor();
+  await page.selectOption('#practice-jump','vocab');
   await page.locator('.paper-vocab').waitFor();
   await page.click('#practice-size');
   await page.click('[data-type=reading]');
@@ -305,13 +372,15 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
   await page.click('#setup-all');
   await choose('writing');
   await choose('reading');
+  assert.equal(await page.textContent('input[value=writing] ~ .setup-tick'),'1');
+  assert.equal(await page.textContent('input[value=reading] ~ .setup-tick'),'2');
   await page.click('#practice-start');
   await page.waitForFunction(() => !!document.fullscreenElement);
-  await page.locator('.paper-r1').waitFor();
+  await page.locator('.paper-writing').waitFor();
   assert.equal(new URL(page.url()).searchParams.get('year'),'2025');
   assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),
-    ['r1','r2','r3','r4','writing']);
-  await page.selectOption('#practice-jump','r4');
+    ['writing','r1','r2','r3','r4']);
+  await page.selectOption('#practice-jump','r1');
   await page.click('.exam-pager [data-unit=writing]');
   await page.locator('#ink-open').waitFor();
   await page.fill('textarea','Keep this draft');
@@ -321,8 +390,9 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
   await page.click('#practice-reselect');
   assert.equal(await page.locator('#practice-year').inputValue(),'2025');
   assert.equal(await page.locator('#setup-choices :checked').count(),2);
+  assert.equal(await page.textContent('input[value=reading] ~ .setup-tick'),'2');
   await page.click('#practice-start');
-  await page.selectOption('#practice-jump','writing');
+  await page.locator('.paper-writing').waitFor();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('textarea').inputValue(),'Keep this draft');
   await page.click('#practice-reselect');
@@ -379,8 +449,8 @@ test('From analysis, practice first offers a year and multiple types', async t =
   assert.equal(await page.locator('#setup-choices :checked').count(),2);
   assert.equal(await page.locator('#exam-paper').count(),0);
   await page.click('#practice-start');
-  await page.locator('.paper-cloze').waitFor();
-  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),['cloze','writing']);
+  await page.locator('.paper-writing').waitFor();
+  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),['writing','cloze']);
   await page.waitForFunction(() => !!document.fullscreenElement);
 });
 

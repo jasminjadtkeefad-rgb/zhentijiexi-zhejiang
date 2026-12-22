@@ -2,10 +2,25 @@ const E = escapeHTML;
 export const typeOf = id => /^r\d+$/.test(id) ? 'reading' : id;
 export const passageLabel = id => typeOf(id) === 'reading' ? 'Passage ' + id.slice(1) : '';
 
-// Keep old links with "reading" for a complete set. A subset uses the actual
-// paper ids (e.g. r2,r4,writing) so bookmarks and drafts retain their identity.
+const groupOf = row => row.kind || typeOf(row.id);
+const batchKey = type => type === 'reading' ? 'reading' : 'all-' + type;
+
+// One choice can stand for a whole type. Explicit passage ids stay separate,
+// even if the user eventually picks every passage in a different order.
+function orderedPicks(rows, keys) {
+  const picks = new Map(), used = new Set();
+  for (const key of keys) {
+    const group = rows.filter(row => row.id === key || batchKey(groupOf(row)) === key);
+    const remaining = group.filter(row => !used.has(row.id));
+    if (group.length > 1 && remaining.length === group.length) picks.set(key,group);
+    else for (const row of remaining) picks.set(row.id,[row]);
+    for (const row of remaining) used.add(row.id);
+  }
+  return picks;
+}
+
 export function sectionsFor(rows, keys) {
-  return rows.filter(row => keys.includes(row.id) || keys.includes(typeOf(row.id)));
+  return [...orderedPicks(rows,keys).values()].flat();
 }
 
 // Keep topics in the original catalog for analysis only. Number editions before
@@ -20,9 +35,7 @@ export function practiceSections(rows, keys) {
 export const sectionName = row => passageLabel(row.id) || row.title + (row.edition ? ' · ' + row.edition : '');
 
 export function selectionFor(rows, keys) {
-  const picked = sectionsFor(rows,keys);
-  const fullReading = rows.every(row => typeOf(row.id) !== 'reading' || picked.includes(row));
-  return [...new Set(picked.map(row => fullReading ? typeOf(row.id) : row.id))];
+  return [...orderedPicks(rows,keys).keys()];
 }
 
 export function choosePaper({root, catalog, year, selected, styles, start, onYear}) {
@@ -44,38 +57,50 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
   const chosen = new Set();
   years.value = year;
   let rows;
-  const keys = () => selectionFor(rows,[...chosen]);
+  function number(control, badge, rank) {
+    badge.textContent = rank || '';
+    if (rank) control.setAttribute('aria-description','第 ' + rank + ' 项');
+    else control.removeAttribute('aria-description');
+  }
 
   function update() {
-    let typeCount = 0;
+    const order = [...chosen];
+    let typeCount = 0, sectionCount = 0;
     for (const box of $$('input',grid)) {
       const group = groups.get(box.value);
-      const count = group.filter(row => chosen.has(row.id)).length;
+      const key = group.length > 1 ? batchKey(box.value) : group[0].id;
+      const count = chosen.has(key) ? group.length : group.filter(row => chosen.has(row.id)).length;
+      sectionCount += count;
       box.checked = count > 0;
       if (box.checked) typeCount++;
+      const badge = $('.setup-tick',box.parentElement);
+      badge.hidden = box.checked && !chosen.has(key);
+      number(box,badge,order.indexOf(key)+1);
       if (group.length === 1) continue;
       const whole = count === group.length;
       $('small',box.parentElement).textContent = (count && !whole ? count + ' / ' : '') + group.length + ' 篇';
       const panel = box.closest('.passage-group');
       $('.passage-all',panel).setAttribute('aria-pressed',String(whole));
       for (const button of $$('[data-passage]',panel)) {
-        button.setAttribute('aria-pressed',String(!whole && chosen.has(button.dataset.passage)));
+        const rank = order.indexOf(button.dataset.passage)+1;
+        button.setAttribute('aria-pressed',String(Boolean(rank)));
+        number(button,$('.passage-order',button),rank);
       }
     }
-    all.textContent = chosen.size === rows.length ? '取消全选' : '全选';
+    all.textContent = sectionCount === rows.length ? '取消全选' : '全选';
     submit.disabled = !chosen.size;
-    $('#setup-count').textContent = chosen.size ?
-      years.value + ' 年 · 已选 ' + typeCount + ' 种题型 · 共 ' + chosen.size + ' 节' : '';
+    $('#setup-count').textContent = sectionCount ?
+      years.value + ' 年 · 已选 ' + typeCount + ' 种题型 · 共 ' + sectionCount + ' 节' : '';
   }
 
   function draw(keep) {
     rows = catalog[years.value];
     groups.clear();
     chosen.clear();
-    for (const row of sectionsFor(rows,keep)) chosen.add(row.id);
+    for (const key of selectionFor(rows,keep)) chosen.add(key);
     for (const row of rows) {
       // Different editions of the same question type still have separate ids.
-      const type = row.kind || typeOf(row.id);
+      const type = groupOf(row);
       if (!groups.has(type)) groups.set(type,[]);
       groups.get(type).push(row);
     }
@@ -84,7 +109,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
       const option = '<label class="setup-option type-' + style + '">' +
         '<input type="checkbox" name="type" value="' + E(id) + '">' +
         icon(glyph) + '<span>' + E(group[0].title) + (group.length > 1 ? '<small></small>' : '') + '</span>' +
-        '<span class="setup-tick">' + icon('check') + '</span></label>';
+        '<span class="setup-tick" aria-hidden="true"></span></label>';
       if (group.length === 1) return option;
       const title = id === 'reading' ? '阅读篇目' : group[0].title + '篇目';
       return '<div class="passage-group" id="parts-' + E(id) + '" data-group="' + E(id) +
@@ -92,46 +117,64 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
         '<button type="button" class="passage-all">' + icon('check') + '全部篇目</button></div>' +
         '<div class="passage-options">' + group.map((row,i) =>
           '<button type="button" data-passage="' + E(row.id) + '">' +
-          (passageLabel(row.id) || 'Passage ' + (i+1)) + icon('check') + '</button>'
+          '<span class="passage-name">' + (passageLabel(row.id) || 'Passage ' + (i+1)) + '</span>' +
+          '<span class="passage-order" aria-hidden="true"></span></button>'
         ).join('') + '</div></div>';
     }).join('');
     update();
   }
 
-  function toggleGroup(group,checked) {
-    for (const row of group) {
-      if (checked) chosen.add(row.id);
-      else chosen.delete(row.id);
+  function toggleGroup(type,checked) {
+    const group = groups.get(type);
+    const key = batchKey(type);
+    if (!checked) {
+      chosen.delete(key);
+      for (const row of group) chosen.delete(row.id);
+    } else if (group.length > 1 && !group.some(row => chosen.has(row.id))) {
+      chosen.add(key);
+    } else {
+      for (const row of group) chosen.add(row.id);
     }
   }
-  years.onchange = () => { draw(keys()); onYear(years.value); };
+  years.onchange = () => { draw([...chosen]); onYear(years.value); };
   grid.onchange = e => {
-    toggleGroup(groups.get(e.target.value),e.target.checked);
+    toggleGroup(e.target.value,e.target.checked);
     update();
   };
   grid.onclick = e => {
     const button = e.target.closest('button');
     if (!button) return;
-    const group = groups.get(button.closest('[data-group]').dataset.group);
+    const type = button.closest('[data-group]').dataset.group;
     const id = button.dataset.passage;
     const active = button.getAttribute('aria-pressed') === 'true';
-    if (!id) toggleGroup(group,!active);
+    if (!id) toggleGroup(type,!active);
     else if (active) chosen.delete(id);
-    else {
-      // From "全部篇目", one tap selects just that passage. Subsequent taps add more.
-      if (group.every(row => chosen.has(row.id))) toggleGroup(group,false);
-      chosen.add(id);
-    }
+    else if (chosen.has(batchKey(type))) {
+      // Narrowing a whole group keeps the chosen spot in the queue.
+      const keys = [...chosen];
+      chosen.clear();
+      for (const key of keys) chosen.add(key === batchKey(type) ? id : key);
+    } else chosen.add(id);
     update();
   };
   all.onclick = () => {
-    toggleGroup(rows,chosen.size !== rows.length);
+    if (sectionsFor(rows,chosen).length === rows.length) chosen.clear();
+    else {
+      // Append only missing sections. Keep the paper order for interleaved editions.
+      for (const row of rows) {
+        const type = groupOf(row), group = groups.get(type);
+        if (chosen.has(batchKey(type))) continue;
+        const together = rows.indexOf(group.at(-1)) - rows.indexOf(group[0]) === group.length - 1;
+        if (together) toggleGroup(type,true);
+        else chosen.add(row.id);
+      }
+    }
     update();
   };
   form.onsubmit = e => {
     e.preventDefault();
-    const first = rows.find(row => chosen.has(row.id));
-    if (first) start(years.value,first.id,keys());
+    const [first] = sectionsFor(rows,chosen);
+    if (first) start(years.value,first.id,[...chosen]);
   };
   draw(selected);
 }

@@ -66,13 +66,16 @@ function nav(rows=selectedTypes.length ? practiceSections(catalog[year],selected
   for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===(choosing?'practice':mode)));
   if(choosing){$('#type-nav').replaceChildren();return}
   $('#section-label').textContent=solving?'试卷目录':'题型';
-  const entries=new Map(rows.map(u=>[typeOf(u.id),u]));
-  const types=province==='zhejiang' ? TYPES.filter(([id])=>entries.has(id)) : [...entries].map(([id,u])=>{
-    const [,,cls,ic]=BOOKLET_TYPES.find(row=>row[0]===(u.kind||id));
-    return [id,u.title,cls,ic,u.edition];
+  // A single reading submenu would move interleaved passages past other choices.
+  const split=solving && rr.length>1 && rows.indexOf(rr.at(-1))-rows.indexOf(rr[0])+1!==rr.length;
+  const navId=id=>split ? id : typeOf(id);
+  const entries=new Map(rows.map(u=>[navId(u.id),u]));
+  const types=!solving && province==='zhejiang' ? TYPES.filter(([id])=>entries.has(id)) : [...entries].map(([id,u])=>{
+    const [,,cls,ic]=BOOKLET_TYPES.find(row=>row[0]===(u.kind||typeOf(id)));
+    return [id,passageLabel(id)||u.title,cls,ic,u.edition];
   });
   $('#type-nav').innerHTML=types.map(([id,title,cls,ic,edition],i)=>{
-    const active=typeOf(unitId)===id;
+    const active=navId(unitId)===id;
     const label=E(edition ? edition+' · '+title : title);
     const row='<button class="type-link type-'+cls+(active?' active':'')+'" data-type="'+id+'" aria-label="'+label+'" title="'+label+'" '+(id==='reading'?'aria-controls="reading-menu" aria-expanded="'+readingMenu+'"':(active?'aria-current="page"':''))+'><span class="type-icon">'+icon(ic)+'</span><span class="type-card-name">'+E(title)+'</span></button>';
     if(id!=='reading'){
@@ -191,7 +194,9 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   if(mode==='setup'){
     unit=null;
     document.title='选择试卷 · '+provinces.get(province);
-    const linkedUnit=!push && validYear && sectionsFor(catalog[y],available).some(row=>row.id===id) ? id : null;
+    const request=new URLSearchParams(location.search);
+    const linkedUnit=!push && validYear && request.get('mode')==='practice' && request.get('unit')===id &&
+      sectionsFor(catalog[y],available).some(row=>row.id===id) ? id : null;
     choosePaper({root:$('#lesson-content'),catalog,year,selected:available,styles:BOOKLET_TYPES,
       onYear:y=>{year=y;$('#year').value=y},
       start:(paperYear,first,picked)=>{

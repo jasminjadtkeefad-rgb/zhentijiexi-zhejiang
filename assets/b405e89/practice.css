@@ -286,12 +286,13 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 :is(#setup-choices>.setup-option,.passage-head):has(:checked) {box-shadow:inset 0 0 0 2px #185db3}
 :is(#setup-choices>.setup-option,.passage-head):is(.type-reading,.type-zh-en):has(:checked) {box-shadow:inset 0 0 0 2px #152649}
 .setup-option:has(:focus-visible) {outline:3px solid #2979ce;outline-offset:3px}
-.setup-tick {margin-left:auto;flex:none;display:grid;place-items:center;width:21px;height:21px;border:1.5px solid currentColor;border-radius:50%;background:#ffffff7a}
-.setup-tick svg {visibility:hidden;width:16px;height:16px;stroke-width:3;color:white}
-.setup-option :checked ~ .setup-tick {background:#155ab8;border-color:#155ab8}
-.setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick {background:white;border-color:white}
-.setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick svg {color:var(--navy)}
-.setup-option :checked ~ .setup-tick svg {visibility:visible}
+.setup-option>.setup-tick,.passage-order {
+  flex:none;display:grid;place-items:center;width:23px;height:23px;border-radius:50%;
+  font-size:13px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums
+}
+.setup-tick {margin-left:auto;border:1.5px solid currentColor;background:#ffffff7a}
+.setup-option :checked ~ .setup-tick {background:#155ab8;border-color:#155ab8;color:white}
+.setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick {background:white;border-color:white;color:var(--navy)}
 .passage-group {flex:0 0 100%;min-width:0;display:flex;flex-direction:column;gap:min(10px,var(--setup-gap))}
 .passage-head {display:flex;flex:1;border-radius:13px}
 .passage-head .setup-option {flex:1;background:transparent}
@@ -308,9 +309,9 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
   position:relative;min-height:50px;border-radius:11px;padding:9px 24px;border:1px solid #dadfea;
   background:#fafbfe;color:#35445e;font-size:16px;font-weight:600
 }
-.passage-group button svg {visibility:hidden;width:17px;height:17px;stroke-width:2.5}
-.passage-group [aria-pressed=true] svg {visibility:visible}
-.passage-options svg {position:absolute;right:12px;top:50%;transform:translateY(-50%)}
+.passage-all svg {width:17px;height:17px;stroke-width:2.5}
+.passage-order {position:absolute;right:10px;top:50%;transform:translateY(-50%);background:var(--purple);color:white}
+.passage-order:empty {display:none}
 .passage-options [aria-pressed=true] {background:#f3edff;border-color:var(--purple);box-shadow:inset 0 0 0 1px var(--purple);color:var(--purple)}
 @media (hover:hover) {
   .passage-options button:hover {border-color:var(--purple);color:var(--purple)}
@@ -332,8 +333,8 @@ body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
   padding:env(safe-area-inset-top,0px) max(16px,calc((100vw - 1050px)/2)) 0
 }
 @media (max-width:720px) {
-  .passage-options button {font-size:14px;min-height:44px;padding:8px 20px}
-  .passage-options button svg {width:15px;height:15px;right:8px}
+  .passage-options button {font-size:14px;min-height:44px;padding:8px 25px 8px 13px}
+  .passage-order {width:20px;height:20px;right:7px;font-size:12px}
 }
 @media (max-width:600px) {
   #practice-setup {--setup-gap:10px;padding:18px 16px max(16px,env(safe-area-inset-bottom,0px))}
@@ -349,8 +350,7 @@ body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
   .setup-option>span {font-size:14px}
   .setup-option small {font-size:12px;margin-left:6px}
   .passage-group .passage-all {min-width:96px;font-size:13px}
-  .setup-tick {width:17px;height:17px}
-  .setup-tick svg {width:13px;height:13px}
+  .setup-option>.setup-tick {width:20px;height:20px;font-size:12px}
   .passage-options {grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row}
   .passage-options button:last-child:nth-child(odd) {grid-column:1 / -1}
   .setup-foot {display:grid;justify-content:stretch;text-align:center;margin-top:18px;padding-top:15px;gap:9px}
