@@ -39,9 +39,9 @@ export function sheetStore(year, unit, {apply, report}) {
   async function backup(draft) {
     try {
       await local(key, draft);
-      if (pending === draft && !owner) status('已保存到本机');
+      if (pending === draft && !owner) status();
     } catch {
-      if (pending === draft) status(owner ? '本机暂存失败，正在同步' : '本机保存失败，请检查存储空间', 'retry');
+      if (pending === draft) status(owner ? '本机暂存失败' : '保存失败', 'retry');
     }
   }
   function edit(sheet) {
@@ -49,7 +49,6 @@ export function sheetStore(year, unit, {apply, report}) {
     pending = {revision, token:Date.now() + '-' + Math.random(), sheet};
     void backup(pending);
     if (conflict) return;
-    status('保存中…');
     if (owner) {
       clearTimeout(timer);
       timer = setTimeout(flush, 700);
@@ -75,13 +74,13 @@ export function sheetStore(year, unit, {apply, report}) {
       }
       pending = null;
       await local(key, null, draft.token).catch(() => {});
-      if (!pending) status('已保存到云端');
+      if (!pending) status();
       return true;
     } catch (error) {
       if (!valid()) return false;
       if (error.code === 'SHEET_CHANGED') {
         conflict = true;
-        status('其他设备已更新本节，请选择要保留的版本。', 'conflict');
+        status('其他设备已更新本节', 'conflict');
       } else if (error.status === 401 || error.code === 'ACCOUNT_CHANGED') {
         void Account.refresh();
       } else {
@@ -103,16 +102,14 @@ export function sheetStore(year, unit, {apply, report}) {
       pending = draft;
       loading = false;
       apply(draft.sheet);
-      if (owner) { status('同步本机草稿…'); await flush(); }
-      else status('已保存到本机');
+      if (owner) await flush();
     } else if (owner) {
       await refresh();
     } else {
       loading = false;
       apply(empty());
-      if (storageError) status('本机存储不可用，本次作答无法保存。', 'warning');
-      else if (Account.error) status('暂时无法确认账号，当前使用本机访客记录。', 'warning');
-      else status('作答与笔迹保存在本机');
+      if (storageError) status('本机存储不可用，无法保存', 'warning');
+      else if (Account.error) status('账号暂不可用，仅本机保存', 'warning');
     }
   }
   async function refresh() {
@@ -127,7 +124,7 @@ export function sheetStore(year, unit, {apply, report}) {
         loading = false;
         apply(data.sheet);
       }
-      status('已保存到云端');
+      status();
       return true;
     } catch (error) {
       if (!valid() || pending) return false;
@@ -151,7 +148,7 @@ export function sheetStore(year, unit, {apply, report}) {
       } else {
         pending = null;
         apply(remote.sheet);
-        status('已载入云端记录');
+        status();
         await local(key, null, draft.token);
       }
     } catch (error) {

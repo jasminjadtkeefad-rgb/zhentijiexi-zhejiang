@@ -2,7 +2,7 @@ import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
 import { englishWords as fallbackWords } from './word-marks.js';
 import { cachedJSON, canPrefetch } from './fast-data.js';
-import { typeOf, choosePaper, sectionsFor, selectionFor, focusPaper, sessionBar } from './practice-setup.js';
+import { typeOf, passageLabel, choosePaper, sectionsFor, practiceSections, selectionFor, focusPaper, sessionBar } from './practice-setup.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
@@ -56,8 +56,7 @@ function toggleSidebar(){
   sidebar();
   if(mobile.matches&&drawer)$('#year').focus();
 }
-function nav(){
-  const rows=selectedTypes.length ? sectionsFor(catalog[year],selectedTypes) : catalog[year];
+function nav(rows=selectedTypes.length ? practiceSections(catalog[year],selectedTypes) : catalog[year]){
   const rr=rows.filter(u=>typeOf(u.id)==='reading');
   $('#sidebar-year-value').textContent=year;
   const solving=mode==='practice';
@@ -81,9 +80,9 @@ function nav(){
       return group+row;
     }
     const passages=rr.map((u,i)=>{
-      const titleOnly=solving || province!=='zhejiang';
-      const label=titleOnly ? E(u.topic) : 'Passage '+['One','Two','Three','Four'][i];
-      const topic=titleOnly ? '' : '<span class="reading-subnav-topic">'+E(u.topic)+'</span>';
+      const showTopic=!solving && province==='zhejiang';
+      const label=solving ? passageLabel(u.id) : showTopic ? 'Passage '+['One','Two','Three','Four'][i] : E(u.topic);
+      const topic=showTopic ? '<span class="reading-subnav-topic">'+E(u.topic)+'</span>' : '';
       return '<button class="reading-subnav-link '+(u.id===unitId?'active':'')+'" data-unit="'+u.id+'" '+
         (u.id===unitId?'aria-current="page"':'')+'><span class="reading-subnav-label">'+label+'</span>'+topic+'</button>';
     });
@@ -138,7 +137,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   $('#practice-actions').hidden=true;
   $('#ink-tools').hidden=true;
   $('#main').setAttribute('aria-busy','true');
-  $('#lesson-content').innerHTML='<p class="load-line" role="status">正在载入试卷…</p>';
+  $('#lesson-content').innerHTML=view==='analysis' ? '<p class="load-line" role="status">正在载入试卷…</p>' : '';
   if(!catalog || province!==region){
     catalog=null;
     readingMenu=false;
@@ -165,19 +164,19 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   const available=selectionFor(catalog[y],types);
   if(mode==='practice' && (!validYear || !available.length))mode='setup';
   selectedTypes=mode==='practice' ? available : [];
-  const sections=selectedTypes.length ? sectionsFor(catalog[y],selectedTypes) : catalog[y];
+  const sections=selectedTypes.length ? practiceSections(catalog[y],selectedTypes) : catalog[y];
   if(!sections.some(u=>u.id===id))id=!selectedTypes.length&&province==='zhejiang'?'bank':sections[0].id;
   year=String(y);unitId=id;
   positions.set(province,{year,id});
   if(typeOf(id)==='reading')readingMenu=true;
   if(!keepDrawer)drawer=false;
-  $('#year').value=year;sidebar();nav();
+  $('#year').value=year;sidebar();nav(sections);
   const target=sections.find(u=>u.id===id);
   sessionBar(selectedTypes.length?sections:null,id);
   $('#lesson-title').textContent=target.title;
   const solving=mode==='practice';
   $('#lesson-kicker').hidden=!solving;
-  $('#lesson-kicker').textContent=year+' 年真题  /  刷题';
+  $('#lesson-kicker').textContent=year+' 年真题';
   const booklet=province!=='zhejiang';
   document.title=year+' '+(target.edition?target.edition+' · ':'')+target.title+(solving?' · 刷题':booklet?' · 原文':' · 解析')+' · '+$('.brand-name').textContent;
   if(!initial)window.scrollTo({top:0,behavior:'instant'});
@@ -217,7 +216,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     unit=result;sentences=unit.passages.flatMap(p=>p.sentences||[]);questions=new Map((unit.questions||[]).map(q=>[q.n,q]));
     wordSources=[];
     if(solving){
-      if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+'  /  '+(unit.edition||'刷题');
+      if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+(target.edition?' · '+target.edition:'');
       practice=createPractice({year, unit, sections, lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();

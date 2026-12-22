@@ -1,5 +1,8 @@
 /* Three persistent module entries. The year and table of contents follow the selected module. */
 .topbar-actions {display:flex;align-items:center;gap:12px;flex:none}
+#account-open [data-icon],:is(.practicing,.choosing) #account-open .account-label {display:none}
+:is(.practicing,.choosing) #account-open {display:grid;place-items:center;width:36px;height:36px;padding:0;background:transparent;border:0}
+:is(.practicing,.choosing) #account-open [data-icon] {display:block;color:#53647b}
 .province-switch {display:flex;position:relative;align-items:center}
 .province-switch select {
   appearance:none;cursor:pointer;border:1px solid #d5e2f6;background:#f1f6ff;color:#195aa9;
@@ -52,7 +55,7 @@
 .practicing .lesson-hero {margin-bottom:18px;align-items:end}
 #lesson-kicker {font-size:13px;letter-spacing:.03em;color:#657085;margin-bottom:9px}
 .practicing h1 {font-size:34px;letter-spacing:-.6px;color:var(--navy)}
-#practice-actions,.exam-meta,.exam-meta>span,.exam-progress,.exam-heading,.exam-pager,.exam-end,.exam-end button,
+#practice-actions,.exam-progress,.exam-heading,.exam-pager,.exam-end,.exam-end button,
 .exam-primary,.exam-pager button,.exam-stem,.exam-result,#ink-open,.ink-head,.ink-buttons,.ink-swatches,.ink-width {
   display:flex;align-items:center
 }
@@ -65,11 +68,8 @@
 .exam-progress progress::-moz-progress-bar {background:#236bc7;border-radius:10px}
 .exam-primary {justify-content:center;gap:7px;background:#1464c4;color:white;border-radius:11px;font-size:14px;font-weight:600;padding:11px 17px}
 .exam-primary:hover {background:#0e54a5}
-.exam-primary svg,.exam-pager svg,.exam-end svg,.exam-meta svg {width:17px;height:17px}
-.exam-meta {border-top:1px solid #dcdee4;justify-content:space-between;gap:12px;padding:15px 2px;color:#616b7b;font-size:13px}
-.exam-meta>span {gap:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
-#draft-status {text-align:right;font-size:13px;line-height:1.65}
-#draft-status.warn {color:#94371c}
+.exam-primary svg,.exam-pager svg,.exam-end svg {width:17px;height:17px}
+#draft-status:not(:empty) {margin:0 0 12px;font-size:13px;line-height:1.65;color:#94371c}
 #draft-status button {margin-left:10px;font-weight:600;color:#155daf;text-decoration:underline}
 #exam-paper {position:relative;background:white;isolation:isolate;border:1px solid #e1e3e8;border-radius:20px;overflow:hidden;padding:clamp(26px,3.7vw,54px);box-shadow:var(--shadow);overflow-wrap:anywhere}
 .exam-heading {justify-content:space-between;gap:10px;color:#697487;font-size:14px;margin-bottom:24px}
@@ -142,10 +142,6 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
     overscroll-behavior:none;overflow-anchor:none;-webkit-overflow-scrolling:auto
   }
 }
-.ink-gesture {display:none}
-@media (any-pointer:coarse) {
-  .ink-gesture {display:inline;font-size:12px;color:#1156a3;white-space:nowrap}
-}
 /* Keep the overlay measurable for reflow, even while notes are tucked away. */
 .ink-layer {display:block;visibility:hidden;position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:hidden;mix-blend-mode:multiply}
 .ink-layer.ink-visible {visibility:visible}
@@ -165,7 +161,7 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 #ink-panel {margin-right:clamp(16px,2.3vw,40px);width:min(374px,calc(100vw - 24px));background:white;border:1px solid #e0e5ed;border-radius:20px;padding:14px;box-shadow:0 14px 54px #142b5026,0 2px 9px #142b5015;color:#384256;user-select:none}
 .ink-head {gap:10px;margin:0 2px 8px}
 .ink-head strong {color:var(--navy)}
-#ink-status {flex:1;min-width:0;color:#606e80;font-size:12px}
+#ink-status {flex:1;min-width:0;color:#94371c;font-size:12px}
 .ink-head button {display:flex;align-items:center;gap:4px;font-size:13px;color:#1156a3;min-height:30px}
 .ink-head svg {width:15px;height:15px}
 .ink-swatches {justify-content:space-between;padding:7px 3px 14px;gap:2px}
@@ -220,8 +216,6 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
   .exam-progress {font-size:12px;gap:3px}
   .exam-progress b {font-size:15px}
   .exam-primary {font-size:13px;padding:10px 13px;gap:4px}
-  .exam-meta {font-size:12px;padding:11px 3px}
-  #draft-status {font-size:12px}
   .exam-heading h2 {font-size:22px}
   .exam-heading {margin-bottom:16px;font-size:12px}
   #exam-paper {padding:22px 17px;border-radius:16px}
@@ -247,7 +241,7 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 }
 @media print {
   .topbar-actions {display:none}
-  #ink-tools,#practice-actions,.exam-meta,.exam-pager,.exam-end {display:none!important}
+  #ink-tools,#practice-actions,#draft-status,.exam-pager,.exam-end {display:none!important}
   #exam-paper {padding:0;border:0;box-shadow:none}
 }
 
@@ -314,7 +308,6 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
   position:relative;min-height:50px;border-radius:11px;padding:9px 24px;border:1px solid #dadfea;
   background:#fafbfe;color:#35445e;font-size:16px;font-weight:600
 }
-.passage-options small {display:block;font-size:13px;font-weight:400;margin-top:4px}
 .passage-group button svg {visibility:hidden;width:17px;height:17px;stroke-width:2.5}
 .passage-group [aria-pressed=true] svg {visibility:visible}
 .passage-options svg {position:absolute;right:12px;top:50%;transform:translateY(-50%)}

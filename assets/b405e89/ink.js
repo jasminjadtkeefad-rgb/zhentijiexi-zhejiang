@@ -9,7 +9,7 @@ function toolbox() {
     '" aria-label="' + label + '">' + icon(glyph) + '<span>' + label + '</span></button>';
   return '<button type="button" id="ink-open" aria-controls="ink-panel" aria-expanded="false">' +
     icon('pen') + '<span>笔迹</span></button><div id="ink-panel" role="group" aria-label="笔迹工具" hidden>' +
-    '<div class="ink-head"><strong>笔迹</strong><span class="ink-gesture">双指移动试卷</span>' +
+    '<div class="ink-head"><strong>笔迹</strong>' +
     '<span role="status" id="ink-status"></span>' +
     tool('back','返回','back') + '</div>' +
     '<div class="ink-swatches">' + colors.map(([name,color],i) =>
@@ -133,7 +133,7 @@ export function createInk(paper, tools, change) {
 
   function commit(next, appended) {
     if (next.length > 3000 || next.reduce((n,line) => n + line.points.length, 0) > 240000) {
-      message.textContent = '本节笔迹已满，请先擦除部分笔迹。';
+      message.textContent = '本节笔迹已满';
       redraw();
       return;
     }
@@ -366,7 +366,7 @@ export function createInk(paper, tools, change) {
       rows = value;
       redraw();
     },
-    status(text, state) { message.textContent = state ? '请查看卷首的保存提示' : text; },
+    status(text) { message.textContent = text; },
     strokes:() => rows,
     close:() => toggle(false),
     destroy() {

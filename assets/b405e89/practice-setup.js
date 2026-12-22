@@ -8,6 +8,17 @@ export function sectionsFor(rows, keys) {
   return rows.filter(row => keys.includes(row.id) || keys.includes(typeOf(row.id)));
 }
 
+// Keep topics in the original catalog for analysis only. Number editions before
+// filtering so selecting just the second edition still shows Passage 2.
+export function practiceSections(rows, keys) {
+  const editions = [...new Set(rows.map(row => row.edition).filter(Boolean))];
+  return sectionsFor(rows,keys).map(({id,title,kind,edition}) => ({
+    id, title, kind, edition:edition ? 'Passage ' + (editions.indexOf(edition)+1) : ''
+  }));
+}
+
+export const sectionName = row => passageLabel(row.id) || row.title + (row.edition ? ' · ' + row.edition : '');
+
 export function selectionFor(rows, keys) {
   const picked = sectionsFor(rows,keys);
   const fullReading = rows.every(row => typeOf(row.id) !== 'reading' || picked.includes(row));
@@ -81,8 +92,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
         '<button type="button" class="passage-all">' + icon('check') + '全部篇目</button></div>' +
         '<div class="passage-options">' + group.map((row,i) =>
           '<button type="button" data-passage="' + E(row.id) + '">' +
-          (passageLabel(row.id) || 'Passage ' + (i+1)) +
-          (row.edition ? '<small>' + E(row.edition) + '</small>' : '') + icon('check') + '</button>'
+          (passageLabel(row.id) || 'Passage ' + (i+1)) + icon('check') + '</button>'
         ).join('') + '</div></div>';
     }).join('');
     update();
@@ -172,9 +182,8 @@ export function sessionBar(rows,id) {
   }
   const menu = $('#practice-jump');
   menu.replaceChildren(...rows.map((row,i) => {
-    const suffix = row.topic || row.edition;
-    const title = passageLabel(row.id) || row.title;
-    return new Option((i+1) + ' / ' + rows.length + '　' + title + (suffix ? ' · ' + suffix : ''),row.id);
+    const position = rows.length > 1 ? (i+1) + ' / ' + rows.length + '　' : '';
+    return new Option(position + sectionName(row),row.id);
   }));
   menu.value = id;
   showFocus(document.body.classList.contains('practice-full'));

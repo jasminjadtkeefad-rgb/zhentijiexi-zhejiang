@@ -1,14 +1,12 @@
 import { sheetStore } from './practice-store.js';
 import { createInk } from './ink.js';
-import { passageLabel } from './practice-setup.js';
+import { passageLabel, sectionName } from './practice-setup.js';
 
 const E = escapeHTML;
 const ranges = {
   r1:'1–5', r2:'6–10', r3:'11–15', r4:'16–20', gap:'21–25', bank:'26–35', cloze:'36–55',
   short:'56–60', c2e:'61–65', e2c:'66–70', writing:'作文'
 };
-const sectionName = item => passageLabel(item.id) ||
-  (item.edition ? item.edition+' · ' : '') + item.title;
 
 export function questionLabel(q) {
   return q.local ? '选题 '+q.n : q.n+'.';
@@ -115,13 +113,13 @@ function answerBox(number, label='第 '+number+' 题') {
   const writing = number === 'writing';
   return '<textarea data-pin class="written-response" aria-label="' + (writing ? '作文' : label+'作答') +
     '" data-response="' + number + '" maxlength="' + (writing ? 20000 : 3000) + '" rows="' + (writing ? 17 : 3) +
-    '" placeholder="' + (writing ? '在此输入作文…' : '在此作答…') + '" spellcheck="false"></textarea>' +
+    '" spellcheck="false"></textarea>' +
     (writing ? '<div id="writing-count" aria-live="polite"></div>' : '');
 }
 function question(q, render) {
   const label=q.local ? questionLabel(q) : '第 '+q.n+' 题';
   const fix=q.correction ? '<input data-pin class="exam-fix" data-response="'+q.n+'-fix" maxlength="3000" '+
-    'aria-label="第 '+q.n+' 题改正内容" placeholder="请输入改正后的内容">' : '';
+    'aria-label="第 '+q.n+' 题改正内容" placeholder="改正">' : '';
   return '<article class="exam-question" data-question="' + q.n + '"><div class="exam-stem">' +
     '<b data-pin>' + questionLabel(q) + '</b>' + (q.stem ? '<span>' + render(q.stem) + '</span>' : '') + '</div>' +
     (q.options ? '<div class="exam-choices" role="group" aria-label="' + label + '选项">' +
@@ -133,18 +131,15 @@ function paperContent(unit, lookupText) {
   const id = unit.kind || unit.id;
   const render=lookupText || pinned;
   if (unit.note) return '<p class="exam-note" data-pin>' + E(unit.note) + '</p>';
-  const directions = unit.directions || ({
-    bank:'从词库中选择合适的单词，点击文中空格作答。',
-    gap:'从下方七个选项中选出五项，点击文中空格作答。',
-    cloze:'选择最合适的选项填入空格，可在文中或下方作答。'
-  })[id];
-  let html = directions ? '<p class="exam-direction">' + pinned(directions) + '</p>' : '';
+  let html = unit.directions ? '<p class="exam-direction">' + pinned(unit.directions) + '</p>' : '';
+  // The retired UI hint used one numbered ink anchor. Keep its slot so that
+  // old annotations on the words and blanks following it stay in position.
+  if (!unit.sheetId && !unit.directions && ['bank','gap','cloze'].includes(id)) {
+    html = '<div data-pin aria-hidden="true"></div>';
+  }
   if (unit.sheetId) {
     if (!unit.selection) html = instructions(unit);
     if (unit.groups) return html + matching(unit,render);
-    if (id==='error' && !unit.questions[0].options) {
-      html+='<p class="exam-direction">原卷未标出分项，请直接写出错误部分和改正内容。</p>';
-    }
   }
   if (id === 'writing') return html + '<div class="exam-passage">' + prompt(unit,render) + '</div>' + answerBox('writing');
   if (id === 'bank') html += optionList(unit,render);
@@ -155,9 +150,8 @@ function paperContent(unit, lookupText) {
 }
 function results(unit, answers) {
   if (unit.sheetId) {
-    const intro='<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
-    if((unit.kind||unit.id)==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
-    return intro + unit.questions.map(q=>{
+    if((unit.kind||unit.id)==='writing')return '<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
+    return unit.questions.map(q=>{
       const options=q.options||unit.options||unit.groups?.[q.group].options;
       const response=(key,label='')=>{
         const value=answers[key], option=options?.[value];
@@ -188,7 +182,7 @@ function results(unit, answers) {
       '">' + status + '</span></div>';
   });
   const score = graded ? '<p class="exam-score">答对 <b>' + correct + '</b> / ' + graded + ' 道客观题</p>' : '';
-  return score + (graded < unit.questions.length ? '<p>主观题和无确定选项的题目请对照解析，不计入自动评分。</p>' : '') + rows.join('');
+  return score + rows.join('');
 }
 
 export function createPractice({year, unit, sections, lookupText}) {
@@ -201,14 +195,13 @@ export function createPractice({year, unit, sections, lookupText}) {
   const showCheck = '<button type="button" class="exam-primary" data-check>' + icon(unit.sheetId?'file':'check') + review+'</button>';
   const navButton = (offset, text) => {
     const to = sections[index + offset];
-    return to ? '<button type="button" data-unit="' + to.id + '" title="' + sectionName(to) + '">' +
+    return to ? '<button type="button" data-unit="' + to.id + '" title="' + E(sectionName(to)) + '">' +
       (offset < 0 ? icon('back') : '') + text + (offset > 0 ? icon('arrow') : '') + '</button>' : '<span></span>';
   };
   $('#lesson-title').textContent = unit.title;
   actions.hidden = !hasQuestions;
   actions.innerHTML = '<span class="exam-progress"></span>' + showCheck;
-  root.innerHTML = '<div class="exam-meta"><span>' + icon('file') + '第 ' + (index+1) + ' / ' + sections.length +
-    ' 节</span><div id="draft-status" role="status"></div></div>' +
+  root.innerHTML = '<div id="draft-status" role="status"></div>' +
     '<section id="exam-paper" class="paper-' + unit.id + '" aria-label="真题试卷"><div class="exam-heading">' +
     '<h2 data-pin>' + (passageLabel(id) || (id === 'writing' ? 'Writing' : unit.title)) + '</h2>' +
     '<span data-pin>' + sectionRange(unit) +
@@ -262,10 +255,9 @@ export function createPractice({year, unit, sections, lookupText}) {
     dialog.showModal();
     dialog.scrollTop = 0;
   }
-  function report(message, state) {
+  function report(message = '', state) {
     const status = $('#draft-status');
-    status.textContent = message;
-    status.classList.toggle('warn', Boolean(state));
+    status.textContent = state ? message : '';
     const button = (label, action) => {
       const b = document.createElement('button');
       b.type = 'button';
@@ -278,7 +270,7 @@ export function createPractice({year, unit, sections, lookupText}) {
       button('载入云端', () => store.resolveConflict(false));
       button('保留本次', () => store.resolveConflict(true));
     }
-    pins.status(message, state);
+    pins.status(state ? message : '');
   }
   function setReady(value) {
     ready = value;
@@ -299,7 +291,7 @@ export function createPractice({year, unit, sections, lookupText}) {
     store?.destroy();
     apply({answers:{},strokes:[]});
     setReady(false);
-    report('正在载入作答…');
+    report();
     if (Account.user !== undefined || Account.error) store = sheetStore(year,unit.sheetId || id,{apply,report});
   }
   const events = new AbortController();

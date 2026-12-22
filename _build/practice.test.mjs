@@ -227,7 +227,71 @@ test('Change years and provinces without carrying unavailable passages into the 
   await page.click('#practice-start');
   await page.locator('.paper-writing-b').waitFor();
   assert.equal(await page.locator('#practice-jump option').count(),1);
-  assert.match(await page.locator('#lesson-kicker').textContent(),/网络聊天/);
+  assert.match(await page.locator('#lesson-kicker').textContent(),/Passage 2/);
+  assert.doesNotMatch([await page.title(),...await page.locator('#type-nav,#practice-jump,#lesson-kicker').allTextContents()].join(' '),/网络聊天|沉迷电子书/);
+});
+
+test('Practice hides themes and routine hints, preserves ink and leaves analysis titles intact', async t => {
+  const page = await open(t,true);
+  await page.tap('[data-passage=r1]');
+  await page.tap('[data-passage=r3]');
+  await page.tap('#setup-choices [value=bank]');
+  await page.tap('#practice-start');
+  await page.locator('#ink-open').waitFor();
+  assert.deepEqual(await page.locator('#reading-menu [data-unit]').allTextContents(),['Passage 1','Passage 3']);
+  assert.deepEqual(await page.locator('#practice-jump option').allTextContents(),
+    ['1 / 3　Passage 1','2 / 3　Passage 3','3 / 3　选词填空']);
+  const notices = [];
+  await page.exposeFunction('recordNotice', text => notices.push(text));
+  await page.evaluate(() => {
+    for (const status of document.querySelectorAll('#draft-status,#ink-status')) {
+      new MutationObserver(events => events.forEach(event => {
+        for (const el of event.addedNodes) if (el.textContent) window.recordNotice(el.textContent);
+      })).observe(status,{childList:true,subtree:true});
+    }
+  });
+  const answer = page.locator('[data-pick="1"][data-value="B"]');
+  await answer.tap();
+  await page.evaluate(() => scrollTo({top:0,behavior:'instant'}));
+  await page.tap('#ink-open');
+  assert.doesNotMatch(await page.locator('body').innerText(),/珍·古道尔与黑猩猩|双指移动|本机保存|保存中/);
+  await page.locator('.ink-layer').tap({position:{x:84,y:130}});
+  await page.locator('.ink-layer path').waitFor({state:'attached'});
+  await page.tap('[data-tool=back]');
+  assert.deepEqual(notices,[]);
+  await page.reload();
+  await page.locator('#ink-open.has-notes').waitFor();
+  assert.equal(await answer.getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await page.locator('#draft-status,#ink-status').allTextContents(),['','']);
+  await page.selectOption('#practice-jump','bank');
+  await page.locator('.paper-bank').waitFor();
+  assert.equal(await page.locator('#exam-paper .exam-direction').count(),0);
+  await page.selectOption('#practice-jump','r1');
+  await page.locator('.exam-end [data-mode=analysis]').tap();
+  await page.locator('#passage').waitFor();
+  assert.match(await page.locator('#passage h2').innerText(),/珍·古道尔与黑猩猩/);
+});
+
+test('A failed write still offers retry and a successful retry clears the warning', async t => {
+  const page = await open(t,false);
+  await page.click('[data-passage=r1]');
+  await page.click('#practice-start');
+  await page.locator('#ink-open').waitFor();
+  await page.evaluate(() => {
+    const put = IDBObjectStore.prototype.put;
+    IDBObjectStore.prototype.put = function(...args) {
+      if (this.name !== 'sheets') return put.apply(this,args);
+      IDBObjectStore.prototype.put = put;
+      throw new DOMException('Test write failure','QuotaExceededError');
+    };
+  });
+  await page.click('[data-pick="1"][data-value="A"]');
+  await page.locator('#draft-status button').click();
+  await page.locator('#draft-status:empty').waitFor({state:'attached'});
+  await page.reload();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.getAttribute('[data-pick="1"][data-value="A"]','aria-pressed'),'true');
+  assert.equal(await page.locator('#draft-status').textContent(),'');
 });
 
 test('Choose a year, filter the paper, switch sections, exit fullscreen and reselect', async t => {
@@ -249,8 +313,9 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
     ['r1','r2','r3','r4','writing']);
   await page.selectOption('#practice-jump','r4');
   await page.click('.exam-pager [data-unit=writing]');
+  await page.locator('#ink-open').waitFor();
   await page.fill('textarea','Keep this draft');
-  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  assert.equal(await page.locator('#draft-status').textContent(),'');
   await page.click('#practice-size');
   await page.waitForFunction(() => !document.fullscreenElement);
   await page.click('#practice-reselect');
