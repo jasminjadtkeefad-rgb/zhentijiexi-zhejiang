@@ -160,8 +160,11 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       return;
     }
   }
-  if(!Object.hasOwn(catalog,y))y=Object.keys(catalog).sort().at(-1);
-  selectedTypes=view==='practice' ? [...new Set(sectionsFor(catalog[y],types).map(row=>typeOf(row.id)))] : [];
+  const validYear=Object.hasOwn(catalog,y);
+  if(!validYear)y=Object.keys(catalog).sort().at(-1);
+  const available=[...new Set(sectionsFor(catalog[y],types).map(row=>typeOf(row.id)))];
+  if(mode==='practice' && (!validYear || !available.length))mode='setup';
+  selectedTypes=mode==='practice' ? available : [];
   const sections=selectedTypes.length ? sectionsFor(catalog[y],selectedTypes) : catalog[y];
   if(!sections.some(u=>u.id===id))id=!selectedTypes.length&&province==='zhejiang'?'bank':sections[0].id;
   year=String(y);unitId=id;
@@ -183,17 +186,25 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   else link.searchParams.delete('province');
   if(solving||mode==='setup')link.searchParams.set('mode',mode);
   else link.searchParams.delete('mode');
-  if((solving||mode==='setup')&&types.length)link.searchParams.set('types',types.join(','));
+  if((solving||mode==='setup')&&available.length)link.searchParams.set('types',available.join(','));
   else link.searchParams.delete('types');
-  if(push && location.href!==link.href)history.pushState(null,'',link);
+  if(push && location.href!==link.href)history.pushState(solving ? {practiceStarted:true} : null,'',link);
   if(mode==='setup'){
     unit=null;
     document.title='选择试卷 · '+provinces.get(province);
-    choosePaper({root:$('#lesson-content'),catalog,year,selected:types,styles:BOOKLET_TYPES,
+    const linkedUnit=!push && validYear && available.includes(typeOf(id)) ? id : null;
+    choosePaper({root:$('#lesson-content'),catalog,year,selected:available,styles:BOOKLET_TYPES,
       onYear:y=>{year=y;$('#year').value=y},
       start:(paperYear,first,picked)=>{
+        // Keep the settings in the preceding entry so Back edits the same paper.
+        const unchanged=paperYear===String(y) && picked.join()===available.join();
+        const startId=unchanged && linkedUnit ? linkedUnit : first;
+        link.searchParams.set('year',paperYear);
+        link.searchParams.set('unit',startId);
+        link.searchParams.set('types',picked.join(','));
+        history.replaceState(null,'',link);
         focusPaper();
-        navigate(paperYear,first,{view:'practice',types:picked});
+        navigate(paperYear,startId,{view:'practice',types:picked});
       }
     });
     $('#main').setAttribute('aria-busy','false');
@@ -415,7 +426,7 @@ function jump(id,update=true){
   target.scrollIntoView({block:'start',behavior:'instant'});
   const section=target.closest('.section-anchor')?.id||id;
   $$('.section-tabs a').forEach(a=>a.classList.toggle('active',a.hash==='#'+section));
-  if(update && location.hash!=='#'+id)history.pushState(null,'','#'+id);
+  if(update && location.hash!=='#'+id)history.pushState(history.state,'','#'+id);
 }
 function openAnswer(n){
   const q=questions.get(n);
@@ -434,10 +445,15 @@ function currentURL(){
   const p=new URLSearchParams(location.search);
   // Published lesson links keep their original analysis view and anchors.
   const home=!p.has('year')&&!p.has('unit')&&!p.has('mode')&&(!location.hash||location.hash==='#main');
-  const choosing=home||p.get('mode')==='setup'||(p.get('mode')==='practice'&&(!p.has('unit')||!p.has('year')));
-  const view=choosing?'setup':p.get('mode')==='practice'?'practice':'analysis';
-  const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
+  // Only an entry created by the Start button or its section pager can resume.
+  // A bookmark or a shared URL describes a selection, not a submitted paper.
   const types=(p.get('types')||'').split(',').filter(Boolean);
+  const practiceLink=p.get('mode')==='practice';
+  const resume=practiceLink && history.state?.practiceStarted && p.has('unit') && p.has('year') && types.length;
+  const choosing=home || p.get('mode')==='setup' || practiceLink;
+  const view=resume?'practice':choosing?'setup':'analysis';
+  if(practiceLink && !types.length && p.get('unit'))types.push(typeOf(p.get('unit')));
+  const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
   return [p.get('year'),p.get('unit')||(view!=='analysis'||region!=='zhejiang'?'r1':'bank'),view,region,types];
 }
 function openWord(button) {
@@ -465,6 +481,11 @@ document.addEventListener('click',e=>{
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
   if(!catalog)return;
   if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'setup'});return}
+  if(b.dataset.mode==='practice' && mode==='setup'){
+    if(drawer)closeDrawer();
+    $('#main').focus({preventScroll:true});
+    return;
+  }
   if(b.dataset.mode==='practice'||b.id==='practice-reselect'){navigate(year,unitId,{view:'setup',types:selectedTypes});return}
   if(b.dataset.mode){navigate(year,unitId,{view:b.dataset.mode});return}
   if(b.dataset.type){

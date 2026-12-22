@@ -247,8 +247,9 @@ export function createInk(paper, tools, change) {
     lockPaper();
     if (e.pointerType !== 'touch') return;
     if (active && active.type !== 'touch') return;
-    // Safari can lose an end event when switching apps or dismissing a menu.
-    if (e.isPrimary && fingers.size) resetGesture();
+    // WebKit may promote a different contact to primary while the first
+    // finger is still down. Count distinct contacts, not primary flags.
+    if (!fingers.size && active?.type === 'touch') discardStroke();
     fingers.set(e.pointerId, e.clientY);
     if (fingers.size > 1) {
       discardStroke();
@@ -267,6 +268,13 @@ export function createInk(paper, tools, change) {
       if (fingers.delete(e.pointerId)) resetPan();
     }, capture);
   }
+  // Clear stale contacts if Safari sends touchend without a matching pointerup.
+  for (const name of ['touchend','touchcancel']) {
+    document.addEventListener(name, e => {
+      if (e.touches.length < 2) pan = null;
+      if (!e.touches.length) fingers.clear();
+    }, capture);
+  }
   function resetGesture() {
     fingers.clear();
     pan = null;
@@ -282,7 +290,7 @@ export function createInk(paper, tools, change) {
   document.addEventListener('visibilitychange', resetGesture, options);
 
   layer.addEventListener('pointerdown', e => {
-    if (active || pan || !e.isPrimary || (e.button !== 0 && e.button !== 5)) return;
+    if (active || fingers.size > 1 || !e.isPrimary || (e.button !== 0 && e.button !== 5)) return;
     e.preventDefault();
     layer.setPointerCapture(e.pointerId);
     active = {id:e.pointerId,type:e.pointerType,coords:[]};

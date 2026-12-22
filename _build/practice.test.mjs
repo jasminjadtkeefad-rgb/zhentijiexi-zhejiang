@@ -71,6 +71,59 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
   assert.deepEqual(await page.locator('#setup-choices input').evaluateAll(a=>a.map(o=>o.value)),['vocab']);
 });
 
+test('New practice links confirm the selection; reload resumes a started session', async t => {
+  const page = await open(t,false);
+  const setup = page.locator('#practice-setup');
+  const chosen = () => page.locator('#setup-choices input:checked').evaluateAll(a=>a.map(o=>o.value));
+  const requests = [];
+  page.on('request', r => { if (r.url().includes('/data/2023/')) requests.push(r.url()); });
+  await page.goto(base+'?mode=practice&year=2023&unit=r3');
+  await setup.waitFor();
+  assert.equal(await page.locator('#exam-paper').count(),0);
+  assert.equal(await page.locator('#practice-year').inputValue(),'2023');
+  assert.deepEqual(await chosen(),['reading']);
+  assert.deepEqual(requests,[]);
+  await page.click('#practice-start');
+  await page.locator('.paper-r3').waitFor();
+  await page.waitForFunction(() => !!document.fullscreenElement);
+  await page.reload();
+  await page.locator('.paper-r3').waitFor();
+  const link = page.url();
+  await page.goto(base);
+  await page.goto(link);
+  await setup.waitFor();
+  assert.equal(await page.locator('#exam-paper').count(),0);
+  await page.selectOption('#practice-year','2024');
+  await page.check('#setup-choices input[value=writing]');
+  await page.click('#practice-start');
+  await page.locator('.paper-r1').waitFor();
+  assert.equal(await page.locator('#practice-jump option').count(),5);
+  await page.goBack();
+  await setup.waitFor();
+  assert.equal(await page.locator('#practice-year').inputValue(),'2024');
+  assert.deepEqual(await chosen(),['reading','writing']);
+  assert.equal(await page.locator('#exam-paper').count(),0);
+});
+
+test('From analysis, practice first offers a year and multiple types', async t => {
+  const page = await open(t,false);
+  await page.goto(base+'?year=2019&unit=bank');
+  await page.locator('#passage').waitFor();
+  await page.click('.mode-nav [data-mode=practice]');
+  assert.equal(await page.locator('#practice-year').inputValue(),'2019');
+  assert.equal(await page.locator('#practice-start').isDisabled(),true);
+  await page.selectOption('#practice-year','2022');
+  await page.check('#setup-choices input[value=writing]');
+  await page.check('#setup-choices input[value=cloze]');
+  await page.click('.mode-nav [data-mode=practice]');
+  assert.equal(await page.locator('#setup-choices :checked').count(),2);
+  assert.equal(await page.locator('#exam-paper').count(),0);
+  await page.click('#practice-start');
+  await page.locator('.paper-cloze').waitFor();
+  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),['cloze','writing']);
+  await page.waitForFunction(() => !!document.fullscreenElement);
+});
+
 test('Touch ink is stationary even under a scroll attempt, two fingers pan, closing restores native scroll', async t => {
   const page = await open(t,true);
   const session = await page.context().newCDPSession(page);
@@ -98,6 +151,12 @@ test('Touch ink is stationary even under a scroll attempt, two fingers pan, clos
   }
   await touch('End');
   assert.equal(await count(),1);
+  // Exercise a primary-contact change without lifting the first finger.
+  await page.evaluate(() => {
+    window.addEventListener('pointerdown',e=>{
+      if (e.pointerType==='touch' && !e.isPrimary) Object.defineProperty(e,'isPrimary',{value:true});
+    },true);
+  });
   await touch('Start',[1,115,435]);
   await touch('Move',[1,120,420]);
   await touch('Start',[1,120,420],[2,228,430]);

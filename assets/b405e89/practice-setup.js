@@ -11,7 +11,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
   root.innerHTML = '<form id="practice-setup" aria-labelledby="setup-title">' +
     '<div class="setup-heading"><span class="setup-icon">' + icon('practice') +
     '</span><h1 id="setup-title">选择试卷</h1></div>' +
-    '<div class="setup-year"><label for="practice-year">真题年份</label>' +
+    '<div class="setup-year"><label for="practice-year">选择年份</label>' +
     '<span class="setup-select">' + icon('calendar') + '<select id="practice-year">' +
     Object.keys(catalog).sort().reverse().map(y => '<option value="' + y + '">' + y + ' 年</option>').join('') +
     '</select>' + icon('chevron') + '</span></div>' +
@@ -19,7 +19,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     '<button type="button" id="setup-all" class="text-button"></button></div>' +
     '<div id="setup-choices" role="group" aria-labelledby="setup-label"></div>' +
     '<div class="setup-foot"><span role="status" id="setup-count"></span>' +
-    '<button type="submit" class="exam-primary" id="practice-start">' + icon('fullscreen') + '开始刷题</button></div></form>';
+    '<button type="submit" class="exam-primary" id="practice-start">' + icon('fullscreen') + '开始全屏刷题</button></div></form>';
   const form = $('#practice-setup'), years = $('#practice-year'), grid = $('#setup-choices');
   const all = $('#setup-all'), submit = $('#practice-start');
   years.value = year;
@@ -29,7 +29,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     all.textContent = types.length === grid.childElementCount ? '取消全选' : '全选';
     submit.disabled = types.length === 0;
     $('#setup-count').textContent = types.length ?
-      '已选 ' + types.length + ' 种题型 · 共 ' + sectionsFor(catalog[years.value],types).length + ' 节' :
+      years.value + ' 年 · 已选 ' + types.length + ' 种题型 · 共 ' + sectionsFor(catalog[years.value],types).length + ' 节' :
       '请至少选择一种题型';
   }
   function draw(keep) {
