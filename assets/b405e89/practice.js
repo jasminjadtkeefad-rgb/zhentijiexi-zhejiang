@@ -1,13 +1,13 @@
 import { sheetStore } from './practice-store.js';
 import { createInk } from './ink.js';
+import { passageLabel } from './practice-setup.js';
 
 const E = escapeHTML;
 const ranges = {
   r1:'1–5', r2:'6–10', r3:'11–15', r4:'16–20', gap:'21–25', bank:'26–35', cloze:'36–55',
   short:'56–60', c2e:'61–65', e2c:'66–70', writing:'作文'
 };
-const passages = { r1:'Passage One', r2:'Passage Two', r3:'Passage Three', r4:'Passage Four' };
-const sectionName = item => passages[item.id] ? item.title + ' ' + item.id.slice(1) :
+const sectionName = item => passageLabel(item.id) ||
   (item.edition ? item.edition+' · ' : '') + item.title;
 
 export function questionLabel(q) {
@@ -210,7 +210,7 @@ export function createPractice({year, unit, sections, lookupText}) {
   root.innerHTML = '<div class="exam-meta"><span>' + icon('file') + '第 ' + (index+1) + ' / ' + sections.length +
     ' 节</span><div id="draft-status" role="status"></div></div>' +
     '<section id="exam-paper" class="paper-' + unit.id + '" aria-label="真题试卷"><div class="exam-heading">' +
-    '<h2 data-pin>' + (passages[id] || (id === 'writing' ? 'Writing' : unit.title)) + '</h2>' +
+    '<h2 data-pin>' + (passageLabel(id) || (id === 'writing' ? 'Writing' : unit.title)) + '</h2>' +
     '<span data-pin>' + sectionRange(unit) +
     '</span></div>' + paperContent(unit,lookupText) + '<svg class="ink-layer" aria-hidden="true"></svg></section>' +
     '<nav class="exam-pager" aria-label="切换试题">' + navButton(-1,'上一节') + (hasQuestions ? showCheck :

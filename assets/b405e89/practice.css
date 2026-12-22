@@ -254,18 +254,22 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 /* Picking a year and the types to include in a focused practice session. */
 .choosing :is(.lesson-hero,.page-footer,.sidebar-year,.sidebar-year-shortcut,#type-nav,#section-label) {display:none}
 .choosing .mode-nav {border-bottom:0}
+.choosing:not(.sidebar-open) .study-sidebar {box-shadow:none}
+.choosing main {max-width:none;padding:0;margin:0}
 #practice-setup {
-  max-width:724px;margin:clamp(12px,4vh,54px) auto 32px;background:white;border:1px solid var(--line);
-  padding:clamp(22px,3.5vw,38px);border-radius:22px;box-shadow:0 6px 28px #182b4906
+  --setup-gap:clamp(12px,1.7vh,18px);
+  display:flex;flex-direction:column;background:white;margin:0;
+  min-height:calc(100vh - var(--bar-height));min-height:calc(100dvh - var(--bar-height));
+  padding:clamp(22px,3.3vh,36px) clamp(24px,3vw,54px)
 }
 .setup-heading,.setup-types,.setup-year,.setup-foot,.setup-select,.setup-option,#practice-bar,#practice-bar button {
   display:flex;align-items:center
 }
-.setup-heading {gap:13px}
+.setup-heading {gap:13px;padding-bottom:clamp(16px,2.6vh,28px);border-bottom:1px solid var(--line)}
 .setup-icon {display:grid;place-items:center;width:44px;height:44px;background:#e7f1ff;border-radius:13px;color:#145ab1}
 .setup-icon svg {width:25px;height:25px}
 #setup-title {font-size:28px;letter-spacing:0;color:var(--navy)}
-.setup-year {margin:28px 0 22px;justify-content:space-between}
+.setup-year {margin-left:auto;gap:16px}
 .setup-year label,.setup-types h2 {font-size:17px;font-weight:600;color:var(--navy)}
 .setup-select {position:relative}
 .setup-select select {
@@ -274,15 +278,16 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 }
 .setup-select svg {color:#1e60b0;position:absolute;pointer-events:none;width:18px;height:18px;left:12px}
 .setup-select svg:last-child {left:auto;right:12px}
-.setup-types {gap:10px;margin:0 0 10px}
-.setup-types>span {font-size:13px;color:#646b7b}
-.setup-types button {font-size:14px;padding:9px 0 9px 12px;margin-left:auto;color:#145ab1}
-#setup-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.setup-option {position:relative;padding:0 17px;min-height:62px;gap:12px;border-radius:13px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.setup-types {gap:10px;margin:var(--setup-gap) 0 9px}
+.setup-types button {font-size:14px;font-weight:500;padding:9px 0 9px 12px;margin-left:auto;color:#145ab1}
+#setup-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:var(--setup-gap)}
+#setup-choices:has(>:nth-child(5)) {flex:1 0 auto}
+.setup-option:only-child {grid-column:1 / -1}
+.setup-option {position:relative;padding:8px 20px;min-height:clamp(56px,8vh,86px);gap:12px;border-radius:13px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .setup-option.type-writing {background:#f2f3f6;color:#384559}
 .setup-option>svg {flex:none}
-.setup-option>span {font-size:16px;font-weight:600}
-.setup-option small {margin-left:9px;font-size:12px;font-weight:400}
+.setup-option>span {font-size:17px;font-weight:600}
+.setup-option small {margin-left:10px;font-size:13px;font-weight:400}
 .setup-option input {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
 .setup-option:has(:checked) {box-shadow:inset 0 0 0 2px #185db3}
 .setup-option:is(.type-reading,.type-zh-en):has(:checked) {box-shadow:inset 0 0 0 2px #152649}
@@ -293,9 +298,26 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 .setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick {background:white;border-color:white}
 .setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick svg {color:var(--navy)}
 .setup-option :checked ~ .setup-tick svg {visibility:visible}
-.setup-foot {margin-top:28px;padding-top:22px;border-top:1px solid var(--line);justify-content:space-between;gap:12px}
+.passage-group .passage-all {display:flex;align-items:center;gap:5px;color:var(--purple)}
+.passage-group .passage-all[aria-pressed=true] {font-weight:600}
+.passage-options {display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:var(--setup-gap)}
+.passage-options button {
+  position:relative;min-height:50px;border-radius:11px;padding:9px 24px;border:1px solid #dadfea;
+  background:#fafbfe;color:#35445e;font-size:16px;font-weight:600
+}
+.passage-options small {display:block;font-size:13px;font-weight:400;margin-top:4px}
+.passage-group svg {visibility:hidden;width:17px;height:17px;stroke-width:2.5}
+.passage-group [aria-pressed=true] svg {visibility:visible}
+.passage-options svg {position:absolute;right:12px;top:50%;transform:translateY(-50%)}
+.passage-options [aria-pressed=true] {background:#f3edff;border-color:var(--purple);box-shadow:inset 0 0 0 1px var(--purple);color:var(--purple)}
+@media (hover:hover) {
+  .passage-options button:hover {border-color:var(--purple);color:var(--purple)}
+  .setup-option:hover {filter:brightness(.97)}
+}
+#setup-passages {margin-bottom:auto}
+.setup-foot {margin-top:clamp(20px,3vh,32px);padding-top:clamp(16px,2.5vh,26px);border-top:1px solid var(--line);gap:12px}
 #setup-count {font-size:14px;color:#5c687b}
-#practice-start {padding:14px 26px;font-size:16px;gap:9px}
+#practice-start {margin-left:auto;min-width:clamp(170px,16vw,240px);padding:14px 26px;font-size:16px}
 #practice-start:disabled {background:#e4eaf2;color:#68788d;opacity:1}
 #practice-bar {padding-bottom:20px;gap:14px;justify-content:space-between}
 #practice-bar button {min-height:40px;gap:5px;color:#18599f;font-weight:600;font-size:14px;flex:none}
@@ -308,23 +330,30 @@ body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
   position:fixed;inset:0 0 auto;z-index:30;height:var(--bar-height);background:white;border-bottom:1px solid #dfe4ed;
   padding:env(safe-area-inset-top,0px) max(16px,calc((100vw - 1050px)/2)) 0
 }
+@media (max-width:720px) {
+  .passage-options button {font-size:14px;min-height:44px;padding:8px 20px}
+  .passage-options svg {width:15px;height:15px;right:8px}
+}
 @media (max-width:600px) {
-  .choosing main {padding:14px 12px}
-  #practice-setup {margin:0 auto 18px;padding:20px 16px;border-radius:18px}
+  #practice-setup {--setup-gap:10px;padding:18px 16px max(16px,env(safe-area-inset-bottom,0px))}
+  .setup-heading {gap:10px;padding-bottom:16px}
   #setup-title {font-size:23px}
   .setup-icon {height:38px;width:38px}
-  .setup-year {margin:20px 0 12px}
-  .setup-types {margin-bottom:7px}
+  .setup-year label {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .setup-types {margin-bottom:6px}
+  .setup-types h2 {font-size:16px}
   .setup-select select {padding-block:9px}
-  #setup-choices {gap:10px}
-  .setup-option {padding:8px 10px;min-height:58px;gap:7px}
+  .setup-option {padding:8px 12px;min-height:56px;gap:8px}
   .setup-option>svg {width:17px;height:17px}
   .setup-option>span {font-size:14px}
   .setup-option small {display:block;font-size:11px;margin:3px 0 0}
   .setup-tick {width:17px;height:17px}
   .setup-tick svg {width:13px;height:13px}
-  .setup-foot {display:grid;justify-content:stretch;text-align:center;margin-top:19px;padding-top:16px}
-  #setup-count {font-size:13px}
+  .passage-options {grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row}
+  .passage-options button:last-child:nth-child(odd) {grid-column:1 / -1}
+  .setup-foot {display:grid;justify-content:stretch;text-align:center;margin-top:18px;padding-top:15px;gap:9px}
+  #setup-count {font-size:13px;min-height:19px}
+  #practice-start {margin:0;min-width:0;padding:13px 16px}
   #practice-bar {gap:7px;padding-bottom:14px}
   .practice-full #practice-bar {padding-inline:10px}
   #practice-jump {font-size:13px;flex:1;padding:9px 5px}
@@ -332,6 +361,28 @@ body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
 }
 @media (max-width:375px) {
   .setup-option>svg {display:none}
+  .setup-select select {padding-inline:32px}
+  .setup-select svg {left:9px}
+  .setup-select svg:last-child {right:9px}
+  .setup-icon {width:32px;height:32px}
+  #setup-title {font-size:21px}
+}
+@media (max-width:600px) and (max-height:740px) {
+  #practice-setup {--setup-gap:8px;padding-top:12px;padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}
+  .setup-heading {padding-bottom:10px}
+  .setup-types {margin-block:4px}
+  .setup-option {min-height:50px;padding-block:6px}
+  .setup-foot {margin-top:12px;padding-top:10px;gap:6px}
+  #practice-start {padding-block:10px}
+}
+@media (max-width:600px) and (max-height:650px) {
+  #practice-setup {--setup-gap:6px;padding:8px 12px max(8px,env(safe-area-inset-bottom,0px))}
+  .setup-heading {padding-bottom:8px}
+  .setup-select select {padding-block:6px}
+  .setup-types {margin-block:0}
+  .setup-types button {padding-block:6px}
+  .setup-option {min-height:44px;padding-block:3px}
+  .setup-foot {margin-top:7px;padding-top:7px;gap:5px}
 }
 @media print {
   #practice-bar {display:none!important}

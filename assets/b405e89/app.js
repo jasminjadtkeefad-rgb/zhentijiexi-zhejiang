@@ -2,7 +2,7 @@ import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
 import { englishWords as fallbackWords } from './word-marks.js';
 import { cachedJSON, canPrefetch } from './fast-data.js';
-import { typeOf, choosePaper, sectionsFor, focusPaper, sessionBar } from './practice-setup.js';
+import { typeOf, choosePaper, sectionsFor, selectionFor, focusPaper, sessionBar } from './practice-setup.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
@@ -162,7 +162,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   }
   const validYear=Object.hasOwn(catalog,y);
   if(!validYear)y=Object.keys(catalog).sort().at(-1);
-  const available=[...new Set(sectionsFor(catalog[y],types).map(row=>typeOf(row.id)))];
+  const available=selectionFor(catalog[y],types);
   if(mode==='practice' && (!validYear || !available.length))mode='setup';
   selectedTypes=mode==='practice' ? available : [];
   const sections=selectedTypes.length ? sectionsFor(catalog[y],selectedTypes) : catalog[y];
@@ -192,7 +192,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   if(mode==='setup'){
     unit=null;
     document.title='选择试卷 · '+provinces.get(province);
-    const linkedUnit=!push && validYear && available.includes(typeOf(id)) ? id : null;
+    const linkedUnit=!push && validYear && sectionsFor(catalog[y],available).some(row=>row.id===id) ? id : null;
     choosePaper({root:$('#lesson-content'),catalog,year,selected:available,styles:BOOKLET_TYPES,
       onYear:y=>{year=y;$('#year').value=y},
       start:(paperYear,first,picked)=>{
@@ -493,7 +493,10 @@ document.addEventListener('click',e=>{
     if(id==='reading'){
       if(collapsed&&!mobile.matches)toggleSidebar();
       if(typeOf(unitId)==='reading'){readingMenu=!readingMenu;nav()}
-      else{readingMenu=true;navigate(year,'r1',{keepDrawer:mobile.matches,types:selectedTypes})}
+      else{
+        readingMenu=true;
+        navigate(year,$('#reading-menu [data-unit]').dataset.unit,{keepDrawer:mobile.matches,types:selectedTypes});
+      }
     }else{readingMenu=false;navigate(year,id,{types:selectedTypes})}
     return;
   }

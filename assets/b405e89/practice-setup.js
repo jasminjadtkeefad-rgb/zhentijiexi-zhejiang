@@ -1,62 +1,130 @@
 const E = escapeHTML;
-export const typeOf = id => /^r[1-4]$/.test(id) ? 'reading' : id;
+export const typeOf = id => /^r\d+$/.test(id) ? 'reading' : id;
+export const passageLabel = id => typeOf(id) === 'reading' ? 'Passage ' + id.slice(1) : '';
 
-// The catalog is the source of truth for both the picker and the pager.
-// A reading choice covers every passage; different editions keep their own ids.
-export function sectionsFor(rows, types) {
-  return rows.filter(row => types.includes(typeOf(row.id)));
+// Keep old links with "reading" for a complete set. A subset uses the actual
+// paper ids (e.g. r2,r4,writing) so bookmarks and drafts retain their identity.
+export function sectionsFor(rows, keys) {
+  return rows.filter(row => keys.includes(row.id) || keys.includes(typeOf(row.id)));
+}
+
+export function selectionFor(rows, keys) {
+  const picked = sectionsFor(rows,keys);
+  const fullReading = rows.every(row => typeOf(row.id) !== 'reading' || picked.includes(row));
+  return [...new Set(picked.map(row => fullReading ? typeOf(row.id) : row.id))];
 }
 
 export function choosePaper({root, catalog, year, selected, styles, start, onYear}) {
   root.innerHTML = '<form id="practice-setup" aria-labelledby="setup-title">' +
     '<div class="setup-heading"><span class="setup-icon">' + icon('practice') +
-    '</span><h1 id="setup-title">选择试卷</h1></div>' +
+    '</span><h1 id="setup-title">选择试卷</h1>' +
     '<div class="setup-year"><label for="practice-year">选择年份</label>' +
     '<span class="setup-select">' + icon('calendar') + '<select id="practice-year">' +
     Object.keys(catalog).sort().reverse().map(y => '<option value="' + y + '">' + y + ' 年</option>').join('') +
-    '</select>' + icon('chevron') + '</span></div>' +
-    '<div class="setup-types"><h2 id="setup-label">选择题型</h2><span>可多选</span>' +
+    '</select>' + icon('chevron') + '</span></div></div>' +
+    '<div class="setup-types"><h2 id="setup-label">选择题型</h2>' +
     '<button type="button" id="setup-all" class="text-button"></button></div>' +
     '<div id="setup-choices" role="group" aria-labelledby="setup-label"></div>' +
+    '<div id="setup-passages"></div>' +
     '<div class="setup-foot"><span role="status" id="setup-count"></span>' +
-    '<button type="submit" class="exam-primary" id="practice-start">' + icon('fullscreen') + '开始全屏刷题</button></div></form>';
+    '<button type="submit" class="exam-primary" id="practice-start">开始做题</button></div></form>';
   const form = $('#practice-setup'), years = $('#practice-year'), grid = $('#setup-choices');
-  const all = $('#setup-all'), submit = $('#practice-start');
+  const all = $('#setup-all'), submit = $('#practice-start'), passages = $('#setup-passages');
+  const groups = new Map();
+  const chosen = new Set();
   years.value = year;
-  const picked = () => $$('input:checked',grid).map(box => box.value);
+  let rows;
+  const keys = () => selectionFor(rows,[...chosen]);
+
   function update() {
-    const types = picked();
-    all.textContent = types.length === grid.childElementCount ? '取消全选' : '全选';
-    submit.disabled = types.length === 0;
-    $('#setup-count').textContent = types.length ?
-      years.value + ' 年 · 已选 ' + types.length + ' 种题型 · 共 ' + sectionsFor(catalog[years.value],types).length + ' 节' :
-      '请至少选择一种题型';
+    let typeCount = 0;
+    for (const box of $$('input',grid)) {
+      const group = groups.get(box.value);
+      const count = group.filter(row => chosen.has(row.id)).length;
+      box.checked = count > 0;
+      if (box.checked) typeCount++;
+      if (group.length === 1) continue;
+      const whole = count === group.length;
+      $('small',box.parentElement).textContent = (count && !whole ? count + ' / ' : '') + group.length + ' 篇';
+      const panel = document.getElementById('parts-' + box.value);
+      $('.passage-all',panel).setAttribute('aria-pressed',String(whole));
+      for (const button of $$('[data-passage]',panel)) {
+        button.setAttribute('aria-pressed',String(!whole && chosen.has(button.dataset.passage)));
+      }
+    }
+    all.textContent = chosen.size === rows.length ? '取消全选' : '全选';
+    submit.disabled = !chosen.size;
+    $('#setup-count').textContent = chosen.size ?
+      years.value + ' 年 · 已选 ' + typeCount + ' 种题型 · 共 ' + chosen.size + ' 节' : '';
   }
+
   function draw(keep) {
-    const rows = catalog[years.value];
-    const groups = new Map(rows.map(row => [typeOf(row.id),row]));
-    grid.innerHTML = [...groups].map(([id,row]) => {
-      const [,,style,glyph] = styles.find(s => s[0] === (row.kind || id));
-      const count = id === 'reading' ? sectionsFor(rows,[id]).length + ' 篇' : row.edition;
+    rows = catalog[years.value];
+    groups.clear();
+    chosen.clear();
+    for (const row of sectionsFor(rows,keep)) chosen.add(row.id);
+    for (const row of rows) {
+      // Different editions of the same question type still have separate ids.
+      const type = row.kind || typeOf(row.id);
+      if (!groups.has(type)) groups.set(type,[]);
+      groups.get(type).push(row);
+    }
+    grid.innerHTML = [...groups].map(([id,group]) => {
+      const [,,style,glyph] = styles.find(s => s[0] === id);
       return '<label class="setup-option type-' + style + '">' +
-        '<input type="checkbox" name="type" value="' + E(id) + '"' + (keep.includes(id) ? ' checked' : '') + '>' +
-        icon(glyph) + '<span>' + E(row.title) + (count ? '<small>' + E(count) + '</small>' : '') + '</span>' +
+        '<input type="checkbox" name="type" value="' + E(id) + '">' +
+        icon(glyph) + '<span>' + E(group[0].title) + (group.length > 1 ? '<small></small>' : '') + '</span>' +
         '<span class="setup-tick">' + icon('check') + '</span></label>';
+    }).join('');
+    passages.innerHTML = [...groups].map(([id,group]) => {
+      if (group.length === 1) return '';
+      const title = id === 'reading' ? '阅读篇目' : group[0].title + '篇目';
+      return '<div class="passage-group" id="parts-' + E(id) + '" data-group="' + E(id) +
+        '" role="group" aria-label="' + E(title) + '"><div class="setup-types"><h2>' + E(title) + '</h2>' +
+        '<button type="button" class="passage-all">' + icon('check') + '全部篇目</button></div>' +
+        '<div class="passage-options">' + group.map((row,i) =>
+          '<button type="button" data-passage="' + E(row.id) + '">' +
+          (passageLabel(row.id) || 'Passage ' + (i+1)) +
+          (row.edition ? '<small>' + E(row.edition) + '</small>' : '') + icon('check') + '</button>'
+        ).join('') + '</div></div>';
     }).join('');
     update();
   }
-  years.onchange = () => { draw(picked()); onYear(years.value); };
-  grid.onchange = update;
+
+  function toggleGroup(group,checked) {
+    for (const row of group) {
+      if (checked) chosen.add(row.id);
+      else chosen.delete(row.id);
+    }
+  }
+  years.onchange = () => { draw(keys()); onYear(years.value); };
+  grid.onchange = e => {
+    toggleGroup(groups.get(e.target.value),e.target.checked);
+    update();
+  };
+  passages.onclick = e => {
+    const button = e.target.closest('button');
+    if (!button) return;
+    const group = groups.get(button.closest('[data-group]').dataset.group);
+    const id = button.dataset.passage;
+    const active = button.getAttribute('aria-pressed') === 'true';
+    if (!id) toggleGroup(group,!active);
+    else if (active) chosen.delete(id);
+    else {
+      // From "全部篇目", one tap selects just that passage. Subsequent taps add more.
+      if (group.every(row => chosen.has(row.id))) toggleGroup(group,false);
+      chosen.add(id);
+    }
+    update();
+  };
   all.onclick = () => {
-    const check = picked().length !== grid.childElementCount;
-    for (const box of $$('input',grid)) box.checked = check;
+    toggleGroup(rows,chosen.size !== rows.length);
     update();
   };
   form.onsubmit = e => {
     e.preventDefault();
-    const types = picked();
-    const first = sectionsFor(catalog[years.value],types)[0];
-    if (first) start(years.value, first.id, types);
+    const first = rows.find(row => chosen.has(row.id));
+    if (first) start(years.value,first.id,keys());
   };
   draw(selected);
 }
@@ -108,7 +176,8 @@ export function sessionBar(rows,id) {
   const menu = $('#practice-jump');
   menu.replaceChildren(...rows.map((row,i) => {
     const suffix = row.topic || row.edition;
-    return new Option((i+1) + ' / ' + rows.length + '　' + row.title + (suffix ? ' · ' + suffix : ''),row.id);
+    const title = passageLabel(row.id) || row.title;
+    return new Option((i+1) + ' / ' + rows.length + '　' + title + (suffix ? ' · ' + suffix : ''),row.id);
   }));
   menu.value = id;
   showFocus(document.body.classList.contains('practice-full'));

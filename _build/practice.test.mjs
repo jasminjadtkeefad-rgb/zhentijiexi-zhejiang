@@ -135,6 +135,90 @@ test('Touch marks stay on the same occurrence across practice and original text'
   assert.equal(await page.locator('#lesson-content [data-mark]').count(),0);
 });
 
+test('The practice picker fills the available pane and has a text-only start control', async t => {
+  const page = await open(t,false);
+  const picker = page.locator('#practice-setup');
+  assert.doesNotMatch(await picker.innerText(),/可多选|请至少选择一种题型/);
+  assert.equal(await page.locator('#practice-start').innerText(),'开始做题');
+  assert.equal(await page.locator('#practice-start svg').count(),0);
+  assert.equal(await page.locator('#setup-count').textContent(),'');
+  for (const [width,height] of [[1366,842],[1024,768],[768,1024],[390,844],[320,568]]) {
+    await page.setViewportSize({width,height});
+    await page.waitForFunction(() => {
+      const rect = sel => document.querySelector(sel).getBoundingClientRect();
+      const panel = rect('#practice-setup');
+      return panel.left === (innerWidth>960 ? rect('#study-sidebar').right : 0) &&
+        panel.top === rect('.topbar').bottom && panel.right === innerWidth &&
+        panel.bottom >= innerHeight && rect('#practice-start').bottom <= innerHeight &&
+        document.documentElement.scrollWidth === innerWidth;
+    });
+  }
+});
+
+test('Choose one or several passages, keep their original numbers and reuse the selection', async t => {
+  const page = await open(t,true);
+  const choices = page.locator('#parts-reading [data-passage]');
+  const values = () => page.locator('#practice-jump option').evaluateAll(o => o.map(x=>x.value));
+  assert.deepEqual(await choices.allTextContents(),['Passage 1','Passage 2','Passage 3','Passage 4']);
+  await page.tap('#setup-choices [value=reading]');
+  assert.equal(await page.getAttribute('.passage-all','aria-pressed'),'true');
+  await page.tap('[data-passage=r2]');
+  assert.equal(await page.locator('#setup-count').textContent(),'2026 年 · 已选 1 种题型 · 共 1 节');
+  await page.tap('[data-passage=r4]');
+  await page.tap('#setup-choices [value=cloze]');
+  await page.selectOption('#practice-year','2025');
+  await page.tap('#practice-start');
+  await page.locator('.paper-r2').waitFor();
+  assert.equal(await page.locator('.exam-heading h2').textContent(),'Passage 2');
+  assert.deepEqual(await values(),['r2','r4','cloze']);
+  assert.equal(await page.locator('.exam-pager [data-unit]').count(),1);
+  await page.tap('.exam-pager [data-unit=r4]');
+  await page.locator('.paper-r4').waitFor();
+  await page.reload();
+  await page.locator('.paper-r4').waitFor();
+  assert.deepEqual(await values(),['r2','r4','cloze']);
+  await page.tap('#practice-reselect');
+  assert.deepEqual(await page.locator('[data-passage][aria-pressed=true]').allTextContents(),['Passage 2','Passage 4']);
+  await page.tap('[data-passage=r2]');
+  await page.tap('#setup-choices [value=cloze]');
+  await page.tap('#practice-start');
+  await page.locator('.paper-r4').waitFor();
+  assert.deepEqual(await values(),['r4']);
+  assert.equal(await page.locator('.exam-pager [data-unit]').count(),0);
+  await page.goBack();
+  await page.locator('#practice-setup').waitFor();
+  assert.equal(await page.getAttribute('[data-passage=r4]','aria-pressed'),'true');
+  await page.tap('[data-passage=r4]');
+  assert.ok(await page.isDisabled('#practice-start'));
+});
+
+test('Change years and provinces without carrying unavailable passages into the paper', async t => {
+  const page = await open(t,false);
+  await page.selectOption('#province','shandong');
+  await page.locator('#parts-reading [data-passage=r3]').waitFor();
+  assert.equal(await page.locator('[data-passage]').count(),3);
+  await page.click('[data-passage=r3]');
+  await page.selectOption('#practice-year','2004');
+  assert.deepEqual(await page.locator('[data-passage]').allTextContents(),['Passage 1','Passage 2']);
+  assert.ok(await page.isDisabled('#practice-start'));
+  await page.click('[data-passage=r2]');
+  await page.check('#setup-choices [value=vocab]');
+  await page.click('#practice-start');
+  await page.locator('.paper-vocab').waitFor();
+  await page.click('#practice-size');
+  await page.click('[data-type=reading]');
+  await page.locator('.paper-r2').waitFor();
+  assert.equal(await page.locator('#reading-menu [data-unit]').count(),1);
+  await page.click('#practice-reselect');
+  await page.selectOption('#province','jiangsu');
+  await page.selectOption('#practice-year','2012');
+  await page.click('[data-passage=writing-b]');
+  await page.click('#practice-start');
+  await page.locator('.paper-writing-b').waitFor();
+  assert.equal(await page.locator('#practice-jump option').count(),1);
+  assert.match(await page.locator('#lesson-kicker').textContent(),/网络聊天/);
+});
+
 test('Choose a year, filter the paper, switch sections, exit fullscreen and reselect', async t => {
   const page = await open(t,false);
   const choose = value => page.locator('#setup-choices input[value="'+value+'"]').check();
