@@ -1,1 +1,12 @@
-{"private":true,"type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"esbuild":"0.28.2"}}
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test practice.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2"
+  }
+}

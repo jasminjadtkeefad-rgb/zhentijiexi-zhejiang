@@ -2,6 +2,7 @@ import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
 import { englishWords as fallbackWords } from './word-marks.js';
 import { cachedJSON, canPrefetch } from './fast-data.js';
+import { typeOf, choosePaper, sectionsFor, focusPaper, sessionBar } from './practice-setup.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
@@ -25,7 +26,7 @@ let wordSources = [];
 const E=escapeHTML;
 const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
-let mode='analysis', practice;
+let mode='analysis', practice, selectedTypes=[];
 let collapsed=false,drawer=false,readingMenu=false,showLabels=false;
 function restoreSettings(prefs){
   collapsed=prefs.sidebar==='collapsed';
@@ -37,7 +38,6 @@ function restoreSettings(prefs){
 }
 document.addEventListener('settings-render',e=>restoreSettings(e.detail));
 restoreSettings(Learning.values());
-const typeOf=id=>/^r[1-4]$/.test(id)?'reading':id;
 function sidebar() {
   document.body.classList.toggle('sidebar-collapsed',!mobile.matches&&collapsed);
   document.body.classList.toggle('sidebar-open',mobile.matches&&drawer);
@@ -57,14 +57,18 @@ function toggleSidebar(){
   if(mobile.matches&&drawer)$('#year').focus();
 }
 function nav(){
-  const rr=(catalog[year]||[]).filter(u=>typeOf(u.id)==='reading');
+  const rows=selectedTypes.length ? sectionsFor(catalog[year],selectedTypes) : catalog[year];
+  const rr=rows.filter(u=>typeOf(u.id)==='reading');
   $('#sidebar-year-value').textContent=year;
   const solving=mode==='practice';
+  const choosing=mode==='setup';
   document.body.classList.toggle('practicing',solving);
-  for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
+  document.body.classList.toggle('choosing',choosing);
+  for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===(choosing?'practice':mode)));
+  if(choosing){$('#type-nav').replaceChildren();return}
   $('#section-label').textContent=solving?'试卷目录':'题型';
-  const entries=new Map(catalog[year].map(u=>[typeOf(u.id),u]));
-  const types=province==='zhejiang' ? TYPES : [...entries].map(([id,u])=>{
+  const entries=new Map(rows.map(u=>[typeOf(u.id),u]));
+  const types=province==='zhejiang' ? TYPES.filter(([id])=>entries.has(id)) : [...entries].map(([id,u])=>{
     const [,,cls,ic]=BOOKLET_TYPES.find(row=>row[0]===(u.kind||id));
     return [id,u.title,cls,ic,u.edition];
   });
@@ -121,13 +125,14 @@ function displayProvince(region){
   $('.type-card-name',link).textContent=label;
   document.title=name;
 }
-async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province}={}){
+async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[]}={}){
   const stamp=++generation;
   clearTimeout(nextTimer);
   clearTimeout(hoverTimer);
   practice?.destroy();
   practice=null;
   mode=view;
+  if(view!=='practice')sessionBar(null);
   $('#check-dialog').close();
   $('#check-dialog').replaceChildren();
   $('#practice-actions').hidden=true;
@@ -151,18 +156,21 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       if(stamp!==generation)return;
       $('#main').setAttribute('aria-busy','false');
       $('#lesson-content').innerHTML='<p role="alert">试卷目录暂未载入。 <button class="text-button" id="retry-catalog">重新载入</button></p>';
-      $('#retry-catalog').onclick=()=>navigate(y,id,{push,region,view,anchor});
+      $('#retry-catalog').onclick=()=>navigate(y,id,{push,region,view,anchor,types});
       return;
     }
   }
   if(!Object.hasOwn(catalog,y))y=Object.keys(catalog).sort().at(-1);
-  if(!catalog[y].some(u=>u.id===id))id=province==='zhejiang'?'bank':catalog[y][0].id;
+  selectedTypes=view==='practice' ? [...new Set(sectionsFor(catalog[y],types).map(row=>typeOf(row.id)))] : [];
+  const sections=selectedTypes.length ? sectionsFor(catalog[y],selectedTypes) : catalog[y];
+  if(!sections.some(u=>u.id===id))id=!selectedTypes.length&&province==='zhejiang'?'bank':sections[0].id;
   year=String(y);unitId=id;
   positions.set(province,{year,id});
   if(typeOf(id)==='reading')readingMenu=true;
   if(!keepDrawer)drawer=false;
   $('#year').value=year;sidebar();nav();
-  const target=catalog[year].find(u=>u.id===id);
+  const target=sections.find(u=>u.id===id);
+  sessionBar(selectedTypes.length?sections:null,id);
   $('#lesson-title').textContent=target.title;
   const solving=mode==='practice';
   $('#lesson-kicker').hidden=!solving;
@@ -173,9 +181,25 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   const link=new URL(location.href);link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
   if(booklet)link.searchParams.set('province',province);
   else link.searchParams.delete('province');
-  if(solving)link.searchParams.set('mode','practice');
+  if(solving||mode==='setup')link.searchParams.set('mode',mode);
   else link.searchParams.delete('mode');
+  if((solving||mode==='setup')&&types.length)link.searchParams.set('types',types.join(','));
+  else link.searchParams.delete('types');
   if(push && location.href!==link.href)history.pushState(null,'',link);
+  if(mode==='setup'){
+    unit=null;
+    document.title='选择试卷 · '+provinces.get(province);
+    choosePaper({root:$('#lesson-content'),catalog,year,selected:types,styles:BOOKLET_TYPES,
+      onYear:y=>{year=y;$('#year').value=y},
+      start:(paperYear,first,picked)=>{
+        focusPaper();
+        navigate(paperYear,first,{view:'practice',types:picked});
+      }
+    });
+    $('#main').setAttribute('aria-busy','false');
+    if(!initial)$('#main').focus({preventScroll:true});
+    return;
+  }
   try{
     const result=await loadUnit(year,id);
     if(stamp!==generation)return;
@@ -183,11 +207,11 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     wordSources=[];
     if(solving){
       if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+'  /  '+(unit.edition||'刷题');
-      practice=createPractice({year, unit, sections:catalog[year], lookupText:booklet ? words : null});
+      practice=createPractice({year, unit, sections, lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();
     if(!solving)Dictionary.paintMarks($('#lesson-content'));
-    const next = catalog[year][catalog[year].indexOf(target) + 1];
+    const next = sections[sections.indexOf(target) + 1];
     if (!booklet && next) nextTimer = setTimeout(() => warmLesson(next.id), 400);
     if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
@@ -410,9 +434,11 @@ function currentURL(){
   const p=new URLSearchParams(location.search);
   // Published lesson links keep their original analysis view and anchors.
   const home=!p.has('year')&&!p.has('unit')&&!p.has('mode')&&(!location.hash||location.hash==='#main');
-  const view=home||p.get('mode')==='practice'?'practice':'analysis';
+  const choosing=home||p.get('mode')==='setup'||(p.get('mode')==='practice'&&(!p.has('unit')||!p.has('year')));
+  const view=choosing?'setup':p.get('mode')==='practice'?'practice':'analysis';
   const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
-  return [p.get('year'),p.get('unit')||(view==='practice'||region!=='zhejiang'?'r1':'bank'),view,region];
+  const types=(p.get('types')||'').split(',').filter(Boolean);
+  return [p.get('year'),p.get('unit')||(view!=='analysis'||region!=='zhejiang'?'r1':'bank'),view,region,types];
 }
 function openWord(button) {
   let source = wordSources[Number(button.dataset.sid)];
@@ -438,19 +464,20 @@ document.addEventListener('click',e=>{
   if(b.id==='sidebar-toggle'||b.id==='sidebar-year-shortcut'){toggleSidebar();return}
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
   if(!catalog)return;
-  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'practice'});return}
+  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'setup'});return}
+  if(b.dataset.mode==='practice'||b.id==='practice-reselect'){navigate(year,unitId,{view:'setup',types:selectedTypes});return}
   if(b.dataset.mode){navigate(year,unitId,{view:b.dataset.mode});return}
   if(b.dataset.type){
     const id=b.dataset.type;
     if(id==='reading'){
       if(collapsed&&!mobile.matches)toggleSidebar();
       if(typeOf(unitId)==='reading'){readingMenu=!readingMenu;nav()}
-      else{readingMenu=true;navigate(year,'r1',{keepDrawer:mobile.matches})}
-    }else{readingMenu=false;navigate(year,id)}
+      else{readingMenu=true;navigate(year,'r1',{keepDrawer:mobile.matches,types:selectedTypes})}
+    }else{readingMenu=false;navigate(year,id,{types:selectedTypes})}
     return;
   }
-  if(b.dataset.unit){navigate(year,b.dataset.unit);return}
-  if(b.id==='retry-unit'){navigate(year,unitId,{push:false});return}
+  if(b.dataset.unit){navigate(year,b.dataset.unit,{types:selectedTypes});return}
+  if(b.id==='retry-unit'){navigate(year,unitId,{push:false,types:selectedTypes});return}
   if(b.dataset.word){openWord(b);return}
   if(b.dataset.answer){openAnswer(Number(b.dataset.answer));return}
   if(b.dataset.target){jump('tr-'+b.dataset.target);return}
@@ -466,22 +493,23 @@ document.addEventListener('change',e=>{
   if(e.target.id==='province'){
     const region=e.target.value;
     const last=positions.get(region);
-    navigate(last?.year||year,last?.id||unitId,{region});
+    navigate(last?.year||year,last?.id||unitId,{region,view:mode==='analysis'?'analysis':'setup'});
   }
-  if(e.target.id==='year')navigate(e.target.value,unit?.kind||unitId,{keepDrawer:true});
+  if(e.target.id==='practice-jump')navigate(year,e.target.value,{types:selectedTypes});
+  if(e.target.id==='year')navigate(e.target.value,unit?.kind||unitId,{keepDrawer:mode==='analysis',view:mode==='analysis'?'analysis':'setup',types:selectedTypes});
   if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);Learning.set('pos',showLabels?'on':'off')}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
 window.addEventListener('popstate',()=>{
-  const [y,id,view,region]=currentURL();
-  if(catalog && region===province && y===year && id===unitId && view===mode)jump(location.hash.slice(1)||'main',false);
-  else navigate(y,id,{view,region,push:false,anchor:location.hash});
+  const [y,id,view,region,types]=currentURL();
+  if(catalog && view==='analysis' && region===province && y===year && id===unitId && view===mode)jump(location.hash.slice(1)||'main',false);
+  else navigate(y,id,{view,region,types,push:false,anchor:location.hash});
 });
 mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 async function start(){
   hydrateIcons();sidebar();
-  const [y,id,view,region]=currentURL();
-  if(region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
-  await navigate(y,id,{view,region,push:false,anchor:location.hash,initial:true});
+  const [y,id,view,region,types]=currentURL();
+  if(view!=='setup' && region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
+  await navigate(y,id,{view,region,types,push:false,anchor:location.hash,initial:true});
 }
 start();

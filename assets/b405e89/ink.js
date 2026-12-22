@@ -212,18 +212,43 @@ export function createInk(paper, tools, change) {
   // Track touches across the paper, its margins and the floating controls,
   // including Move mode where the drawing surface passes taps through.
   const fingers = new Map();
+  const shell = paper.closest('#main-shell');
+  let locked = false;
+  // A touch device can keep scrolling the document after pointer capture,
+  // particularly during Safari's momentum scroll. Keep the physical page
+  // fixed and pan only the independently clipped exam while ink is open.
+  function lockPaper() {
+    if (locked || !shell) return;
+    const top = Math.max(0, window.scrollY);
+    locked = true;
+    document.documentElement.classList.add('ink-locked');
+    shell.scrollTop = top;
+  }
+  function unlockPaper() {
+    if (!locked) return;
+    const top = shell.scrollTop;
+    locked = false;
+    document.documentElement.classList.remove('ink-locked');
+    shell.scrollTop = 0;
+    window.scrollTo({top, behavior:'instant'});
+  }
   let pan;
   function midpoint() {
     const [a, b] = fingers.values();
     return (a + b) / 2;
   }
   function resetPan() {
-    pan = fingers.size === 2 ? {y:midpoint(), top:window.scrollY} : null;
+    pan = fingers.size === 2 ? {y:midpoint(), top:shell.scrollTop} : null;
   }
   const capture = {capture:true, signal:events.signal};
   document.addEventListener('pointerdown', e => {
-    if (panel.hidden || e.pointerType !== 'touch' || !e.target.closest('#main-shell, .topbar, #ink-tools')) return;
+    if (panel.hidden || !['touch','pen'].includes(e.pointerType) ||
+        !e.target.closest('#main-shell, .topbar, #ink-tools, #practice-bar')) return;
+    lockPaper();
+    if (e.pointerType !== 'touch') return;
     if (active && active.type !== 'touch') return;
+    // Safari can lose an end event when switching apps or dismissing a menu.
+    if (e.isPrimary && fingers.size) resetGesture();
     fingers.set(e.pointerId, e.clientY);
     if (fingers.size > 1) {
       discardStroke();
@@ -235,7 +260,7 @@ export function createInk(paper, tools, change) {
   document.addEventListener('pointermove', e => {
     if (!fingers.has(e.pointerId)) return;
     fingers.set(e.pointerId, e.clientY);
-    if (pan) window.scrollTo({top:pan.top + pan.y - midpoint(), behavior:'instant'});
+    if (pan && fingers.size === 2 && !active) shell.scrollTop = pan.top + pan.y - midpoint();
   }, capture);
   for (const name of ['pointerup','pointercancel']) {
     document.addEventListener(name, e => {
@@ -250,9 +275,11 @@ export function createInk(paper, tools, change) {
   // Don't let the browser treat a pen stroke or two-finger pan as a fling
   // and swallow the next tap on a tool. Leave ordinary button taps alone.
   function preventNativeGesture(e) {
-    if (e.cancelable && (e.target === layer || (e.touches.length > 1 && fingers.size))) e.preventDefault();
+    if (!e.cancelable || e.target.closest('dialog, #study-sidebar')) return;
+    if (e.type === 'touchmove' || e.target === layer || (e.touches.length > 1 && fingers.size)) e.preventDefault();
   }
   window.addEventListener('blur', resetGesture, options);
+  document.addEventListener('visibilitychange', resetGesture, options);
 
   layer.addEventListener('pointerdown', e => {
     if (active || pan || !e.isPrimary || (e.button !== 0 && e.button !== 5)) return;
@@ -279,8 +306,12 @@ export function createInk(paper, tools, change) {
     finish();
     resetGesture();
     document.body.classList.toggle('ink-open', open);
-    if (open) document.addEventListener('touchstart', preventNativeGesture, {...capture, passive:false});
-    else document.removeEventListener('touchstart', preventNativeGesture, true);
+    if (open && navigator.maxTouchPoints) lockPaper();
+    if (!open) unlockPaper();
+    for (const type of ['touchstart','touchmove']) {
+      if (open) document.addEventListener(type, preventNativeGesture, {...capture, passive:false});
+      else document.removeEventListener(type, preventNativeGesture, true);
+    }
     panel.hidden = !open;
     opener.hidden = open;
     opener.setAttribute('aria-expanded',String(open));
@@ -332,6 +363,7 @@ export function createInk(paper, tools, change) {
     close:() => toggle(false),
     destroy() {
       document.body.classList.remove('ink-open');
+      unlockPaper();
       resetGesture();
       observer.disconnect();
       cancelAnimationFrame(frame);

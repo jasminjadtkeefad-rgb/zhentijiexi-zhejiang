@@ -133,7 +133,15 @@
 .exam-result .wrong {background:var(--error-bg);color:#af3030}
 
 /* Leave the sidebar and dialogs independently scrollable. */
-body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools) {touch-action:none}
+body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {touch-action:none}
+@media screen {
+  html.ink-locked,html.ink-locked body {overflow:hidden;overscroll-behavior:none;scroll-behavior:auto}
+  html.ink-locked body {position:fixed;inset:0}
+  html.ink-locked #main-shell {
+    position:fixed;inset:var(--bar-height) 0 0;overflow:hidden;scroll-behavior:auto;
+    overscroll-behavior:none;overflow-anchor:none;-webkit-overflow-scrolling:auto
+  }
+}
 .ink-gesture {display:none}
 @media (any-pointer:coarse) {
   .ink-gesture {display:inline;font-size:12px;color:#1156a3;white-space:nowrap}
@@ -241,4 +249,90 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools) {touch-action:none
   .topbar-actions {display:none}
   #ink-tools,#practice-actions,.exam-meta,.exam-pager,.exam-end {display:none!important}
   #exam-paper {padding:0;border:0;box-shadow:none}
+}
+
+/* Picking a year and the types to include in a focused practice session. */
+.choosing :is(.lesson-hero,.page-footer,.sidebar-year,.sidebar-year-shortcut,#type-nav,#section-label) {display:none}
+.choosing .mode-nav {border-bottom:0}
+#practice-setup {
+  max-width:724px;margin:clamp(12px,4vh,54px) auto 32px;background:white;border:1px solid var(--line);
+  padding:clamp(22px,3.5vw,38px);border-radius:22px;box-shadow:0 6px 28px #182b4906
+}
+.setup-heading,.setup-types,.setup-year,.setup-foot,.setup-select,.setup-option,#practice-bar,#practice-bar button {
+  display:flex;align-items:center
+}
+.setup-heading {gap:13px}
+.setup-icon {display:grid;place-items:center;width:44px;height:44px;background:#e7f1ff;border-radius:13px;color:#145ab1}
+.setup-icon svg {width:25px;height:25px}
+#setup-title {font-size:28px;letter-spacing:0;color:var(--navy)}
+.setup-year {margin:28px 0 22px;justify-content:space-between}
+.setup-year label,.setup-types h2 {font-size:17px;font-weight:600;color:var(--navy)}
+.setup-select {position:relative}
+.setup-select select {
+  padding:10px 39px;appearance:none;background:#f7faff;border:1px solid #d6e3f3;
+  color:#164d91;font-weight:600;font-size:16px;cursor:pointer;border-radius:11px
+}
+.setup-select svg {color:#1e60b0;position:absolute;pointer-events:none;width:18px;height:18px;left:12px}
+.setup-select svg:last-child {left:auto;right:12px}
+.setup-types {gap:10px;margin:0 0 10px}
+.setup-types>span {font-size:13px;color:#646b7b}
+.setup-types button {font-size:14px;padding:9px 0 9px 12px;margin-left:auto;color:#145ab1}
+#setup-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.setup-option {position:relative;padding:0 17px;min-height:62px;gap:12px;border-radius:13px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.setup-option.type-writing {background:#f2f3f6;color:#384559}
+.setup-option>svg {flex:none}
+.setup-option>span {font-size:16px;font-weight:600}
+.setup-option small {margin-left:9px;font-size:12px;font-weight:400}
+.setup-option input {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+.setup-option:has(:checked) {box-shadow:inset 0 0 0 2px #185db3}
+.setup-option:is(.type-reading,.type-zh-en):has(:checked) {box-shadow:inset 0 0 0 2px #152649}
+.setup-option:has(:focus-visible) {outline:3px solid #2979ce;outline-offset:3px}
+.setup-tick {margin-left:auto;flex:none;display:grid;place-items:center;width:21px;height:21px;border:1.5px solid currentColor;border-radius:50%;background:#ffffff7a}
+.setup-tick svg {visibility:hidden;width:16px;height:16px;stroke-width:3;color:white}
+.setup-option :checked ~ .setup-tick {background:#155ab8;border-color:#155ab8}
+.setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick {background:white;border-color:white}
+.setup-option:is(.type-reading,.type-zh-en) :checked ~ .setup-tick svg {color:var(--navy)}
+.setup-option :checked ~ .setup-tick svg {visibility:visible}
+.setup-foot {margin-top:28px;padding-top:22px;border-top:1px solid var(--line);justify-content:space-between;gap:12px}
+#setup-count {font-size:14px;color:#5c687b}
+#practice-start {padding:14px 26px;font-size:16px;gap:9px}
+#practice-start:disabled {background:#e4eaf2;color:#68788d;opacity:1}
+#practice-bar {padding-bottom:20px;gap:14px;justify-content:space-between}
+#practice-bar button {min-height:40px;gap:5px;color:#18599f;font-weight:600;font-size:14px;flex:none}
+#practice-bar svg {width:17px;height:17px}
+#practice-jump {color:var(--navy);width:min(44%,340px);min-width:0;padding:8px 10px;background:#f4f7fb;border:1px solid #e1e7ee;border-radius:10px;text-overflow:ellipsis}
+body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
+.practice-full :is(.topbar,.study-sidebar,.sidebar-backdrop) {display:none}
+.practice-full #main-shell {margin-left:0;transition:none}
+.practice-full #practice-bar {
+  position:fixed;inset:0 0 auto;z-index:30;height:var(--bar-height);background:white;border-bottom:1px solid #dfe4ed;
+  padding:env(safe-area-inset-top,0px) max(16px,calc((100vw - 1050px)/2)) 0
+}
+@media (max-width:600px) {
+  .choosing main {padding:14px 12px}
+  #practice-setup {margin:0 auto 18px;padding:20px 16px;border-radius:18px}
+  #setup-title {font-size:23px}
+  .setup-icon {height:38px;width:38px}
+  .setup-year {margin:20px 0 12px}
+  .setup-types {margin-bottom:7px}
+  .setup-select select {padding-block:9px}
+  #setup-choices {gap:10px}
+  .setup-option {padding:8px 10px;min-height:58px;gap:7px}
+  .setup-option>svg {width:17px;height:17px}
+  .setup-option>span {font-size:14px}
+  .setup-option small {display:block;font-size:11px;margin:3px 0 0}
+  .setup-tick {width:17px;height:17px}
+  .setup-tick svg {width:13px;height:13px}
+  .setup-foot {display:grid;justify-content:stretch;text-align:center;margin-top:19px;padding-top:16px}
+  #setup-count {font-size:13px}
+  #practice-bar {gap:7px;padding-bottom:14px}
+  .practice-full #practice-bar {padding-inline:10px}
+  #practice-jump {font-size:13px;flex:1;padding:9px 5px}
+  #practice-bar button {font-size:13px;gap:3px}
+}
+@media (max-width:375px) {
+  .setup-option>svg {display:none}
+}
+@media print {
+  #practice-bar {display:none!important}
 }

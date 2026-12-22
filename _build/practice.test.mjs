@@ -1,0 +1,121 @@
+import {after, test} from 'node:test';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+import {chromium} from 'playwright-core';
+
+const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || '/usr/bin/chromium'});
+after(() => browser.close());
+const base = 'https://exam.test/zhentijiexi-zhejiang/';
+
+async function open(t, mobile) {
+  const context = await browser.newContext({
+    serviceWorkers:'block', hasTouch:mobile, isMobile:mobile,
+    viewport:mobile ? {width:390,height:844} : {width:1280,height:890}
+  });
+  const errors = [];
+  t.after(async () => {
+    await context.close();
+    assert.deepEqual(errors,[]);
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(5000);
+  page.on('pageerror', e => errors.push(e.message));
+  await page.route('**/*', route => {
+    const url = route.request().url();
+    if (!url.startsWith(base)) return route.abort();
+    const name = new URL(url).pathname.slice(new URL(base).pathname.length) || 'index.html';
+    if (name.includes('..') || !/^[a-z0-9_./-]+$/.test(name)) return route.abort();
+    return route.fulfill({path:fileURLToPath(new URL('../'+name,import.meta.url))});
+  });
+  if (mobile) await page.addInitScript(() => {
+    Element.prototype.requestFullscreen = () => Promise.reject(new Error('No element fullscreen'));
+  });
+  await page.goto(base);
+  await page.locator('#practice-setup').waitFor();
+  return page;
+}
+
+test('Choose a year, filter the paper, switch sections, exit fullscreen and reselect', async t => {
+  const page = await open(t,false);
+  const choose = value => page.locator('#setup-choices input[value="'+value+'"]').check();
+  assert.equal(await page.locator('#exam-paper').count(),0);
+  assert.equal(await page.locator('#practice-start').isDisabled(),true);
+  await page.selectOption('#practice-year','2025');
+  await page.click('#setup-all');
+  assert.equal(await page.locator('#setup-choices :checked').count(),8);
+  await page.click('#setup-all');
+  await choose('writing');
+  await choose('reading');
+  await page.click('#practice-start');
+  await page.waitForFunction(() => !!document.fullscreenElement);
+  await page.locator('.paper-r1').waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('year'),'2025');
+  assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),
+    ['r1','r2','r3','r4','writing']);
+  await page.selectOption('#practice-jump','r4');
+  await page.click('.exam-pager [data-unit=writing]');
+  await page.fill('textarea','Keep this draft');
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  await page.click('#practice-size');
+  await page.waitForFunction(() => !document.fullscreenElement);
+  await page.click('#practice-reselect');
+  assert.equal(await page.locator('#practice-year').inputValue(),'2025');
+  assert.equal(await page.locator('#setup-choices :checked').count(),2);
+  await page.click('#practice-start');
+  await page.selectOption('#practice-jump','writing');
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('textarea').inputValue(),'Keep this draft');
+  await page.click('#practice-reselect');
+  await page.selectOption('#province','sichuan');
+  await page.selectOption('#practice-year','2026');
+  assert.deepEqual(await page.locator('#setup-choices input').evaluateAll(a=>a.map(o=>o.value)),['vocab']);
+});
+
+test('Touch ink is stationary even under a scroll attempt, two fingers pan, closing restores native scroll', async t => {
+  const page = await open(t,true);
+  const session = await page.context().newCDPSession(page);
+  const touch = async (action,...points) => {
+    await session.send('Input.dispatchTouchEvent',{
+      type:'touch'+action, touchPoints:points.map(([id,x,y])=>({id,x,y}))
+    });
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>resolve())));
+  };
+  const top = () => page.locator('#exam-paper').evaluate(p=>p.getBoundingClientRect().top);
+  const count = () => page.locator('.ink-layer path').count();
+  await page.tap('#setup-choices input[value=reading]');
+  await page.tap('#practice-start');
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('.topbar').isVisible(),false);
+  await page.evaluate(()=>scrollTo({top:320,behavior:'instant'}));
+  const initial = await top();
+  await page.tap('#ink-open');
+  assert.equal(await top(),initial);
+  await touch('Start',[1,184,480]);
+  for (const y of [445,415,380,336]) {
+    await touch('Move',[1,184,y]);
+    await page.evaluate(()=>scrollBy({top:85,behavior:'instant'}));
+    assert.equal(await top(),initial);
+  }
+  await touch('End');
+  assert.equal(await count(),1);
+  await touch('Start',[1,115,435]);
+  await touch('Move',[1,120,420]);
+  await touch('Start',[1,120,420],[2,228,430]);
+  await touch('Move',[1,120,300],[2,228,310]);
+  assert.equal(await top(),initial-120);
+  await touch('End',[2,228,310]);
+  await touch('Move',[1,120,238]);
+  await touch('End');
+  assert.equal(await top(),initial-120);
+  assert.equal(await count(),1);
+  await page.tap('[data-tool=back]');
+  assert.equal(await top(),initial-120);
+  await touch('Start',[1,112,480]);
+  for (const y of [430,390,350,300]) await touch('Move',[1,112,y]);
+  await touch('End');
+  await page.waitForFunction(()=>scrollY>500);
+  await page.tap('#ink-open');
+  await page.tap('#practice-reselect');
+  await page.locator('#practice-setup').waitFor();
+  assert.equal(await page.locator('html.ink-locked,body.ink-open,body.practice-full').count(),0);
+});

@@ -3,6 +3,7 @@ const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => [...root.querySelectorAll(q)];
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paths = {
+ fullscreen:'M9 3H4a1 1 0 0 0-1 1v5m12-6h5a1 1 0 0 1 1 1v5M3 15v5a1 1 0 0 0 1 1h5m6 0h5a1 1 0 0 0 1-1v-5',
  sidebarClose:'M9 3H3v18h18V3H9Zm0 0v18m7-13-4 4 4 4',
  sidebarOpen:'M9 3H3v18h18V3H9Zm0 0v18m4-13 4 4-4 4',
  calendar:'M4 5h16v16H4V5Zm3-3v6m10-6v6M4 10h16M8 14h1m6 0h1M8 17h1',

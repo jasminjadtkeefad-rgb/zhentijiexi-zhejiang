@@ -51,6 +51,11 @@
   <p role="status" id="settings-status"></p>
 </aside>
 <div class="app-shell" id="main-shell"><main id="main" tabindex="-1" aria-busy="true">
+<nav id="practice-bar" aria-label="本次刷题" hidden>
+  <button type="button" id="practice-reselect"><span data-icon="back"></span>重新选题</button>
+  <select id="practice-jump" aria-label="切换所选试题"></select>
+  <button type="button" id="practice-size">全屏</button>
+</nav>
 <div class="lesson-hero">
   <div><p id="lesson-kicker" hidden></p><h1 id="lesson-title">历年真题</h1></div>
   <div id="practice-actions" hidden></div>
