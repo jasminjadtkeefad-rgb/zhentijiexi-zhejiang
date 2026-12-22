@@ -152,6 +152,12 @@ test('The practice picker fills the available pane and has a text-only start con
         panel.bottom >= innerHeight && rect('#practice-start').bottom <= innerHeight &&
         document.documentElement.scrollWidth === innerWidth;
     });
+    const reading = await page.locator('#setup-choices [value=reading]').boundingBox();
+    const passages = await page.locator('#parts-reading .passage-options').boundingBox();
+    const next = await page.locator('#setup-choices [value=gap]').boundingBox();
+    const spacing = passages.y - (reading.y + reading.height);
+    assert.ok(spacing >= 0 && spacing <= 12,'Passage buttons immediately follow reading at width '+width);
+    assert.ok(passages.y + passages.height <= next.y,'Passages appear before the next question type');
   }
 });
 
@@ -164,6 +170,11 @@ test('Choose one or several passages, keep their original numbers and reuse the 
   assert.equal(await page.getAttribute('.passage-all','aria-pressed'),'true');
   await page.tap('[data-passage=r2]');
   assert.equal(await page.locator('#setup-count').textContent(),'2026 年 · 已选 1 种题型 · 共 1 节');
+  await page.tap('#parts-reading .passage-all');
+  assert.equal(await page.locator('#setup-count').textContent(),'2026 年 · 已选 1 种题型 · 共 4 节');
+  await page.tap('#parts-reading .passage-all');
+  assert.ok(await page.isDisabled('#practice-start'));
+  await page.tap('[data-passage=r2]');
   await page.tap('[data-passage=r4]');
   await page.tap('#setup-choices [value=cloze]');
   await page.selectOption('#practice-year','2025');

@@ -25,11 +25,10 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     '<div class="setup-types"><h2 id="setup-label">选择题型</h2>' +
     '<button type="button" id="setup-all" class="text-button"></button></div>' +
     '<div id="setup-choices" role="group" aria-labelledby="setup-label"></div>' +
-    '<div id="setup-passages"></div>' +
     '<div class="setup-foot"><span role="status" id="setup-count"></span>' +
     '<button type="submit" class="exam-primary" id="practice-start">开始做题</button></div></form>';
   const form = $('#practice-setup'), years = $('#practice-year'), grid = $('#setup-choices');
-  const all = $('#setup-all'), submit = $('#practice-start'), passages = $('#setup-passages');
+  const all = $('#setup-all'), submit = $('#practice-start');
   const groups = new Map();
   const chosen = new Set();
   years.value = year;
@@ -46,7 +45,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
       if (group.length === 1) continue;
       const whole = count === group.length;
       $('small',box.parentElement).textContent = (count && !whole ? count + ' / ' : '') + group.length + ' 篇';
-      const panel = document.getElementById('parts-' + box.value);
+      const panel = box.closest('.passage-group');
       $('.passage-all',panel).setAttribute('aria-pressed',String(whole));
       for (const button of $$('[data-passage]',panel)) {
         button.setAttribute('aria-pressed',String(!whole && chosen.has(button.dataset.passage)));
@@ -71,16 +70,14 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     }
     grid.innerHTML = [...groups].map(([id,group]) => {
       const [,,style,glyph] = styles.find(s => s[0] === id);
-      return '<label class="setup-option type-' + style + '">' +
+      const option = '<label class="setup-option type-' + style + '">' +
         '<input type="checkbox" name="type" value="' + E(id) + '">' +
         icon(glyph) + '<span>' + E(group[0].title) + (group.length > 1 ? '<small></small>' : '') + '</span>' +
         '<span class="setup-tick">' + icon('check') + '</span></label>';
-    }).join('');
-    passages.innerHTML = [...groups].map(([id,group]) => {
-      if (group.length === 1) return '';
+      if (group.length === 1) return option;
       const title = id === 'reading' ? '阅读篇目' : group[0].title + '篇目';
       return '<div class="passage-group" id="parts-' + E(id) + '" data-group="' + E(id) +
-        '" role="group" aria-label="' + E(title) + '"><div class="setup-types"><h2>' + E(title) + '</h2>' +
+        '" role="group" aria-label="' + E(title) + '"><div class="passage-head type-' + style + '">' + option +
         '<button type="button" class="passage-all">' + icon('check') + '全部篇目</button></div>' +
         '<div class="passage-options">' + group.map((row,i) =>
           '<button type="button" data-passage="' + E(row.id) + '">' +
@@ -102,7 +99,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     toggleGroup(groups.get(e.target.value),e.target.checked);
     update();
   };
-  passages.onclick = e => {
+  grid.onclick = e => {
     const button = e.target.closest('button');
     if (!button) return;
     const group = groups.get(button.closest('[data-group]').dataset.group);
