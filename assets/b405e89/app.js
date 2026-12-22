@@ -221,7 +221,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       practice=createPractice({year, unit, sections, lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();
-    if(!solving)Dictionary.paintMarks($('#lesson-content'));
+    if(!solving || booklet)Dictionary.paintMarks($('#lesson-content'),[province,year,id],mode);
     const next = sections[sections.indexOf(target) + 1];
     if (!booklet && next) nextTimer = setTimeout(() => warmLesson(next.id), 400);
     if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
@@ -435,7 +435,7 @@ function openAnswer(n){
   $('#answer-title').textContent='第 '+n+' 题';
   $('#answer-result').textContent=answerLabel(q);
   $('#answer-body').innerHTML=(q.stem?'<p class="q-stem">'+words(q.stem)+'</p>':'')+explanation(q);
-  Dictionary.paintMarks($('#answer-dialog'));
+  Dictionary.paintMarks($('#answer-dialog'),[province,year,unitId],'answer-'+n);
   const ids=[...questions.keys()],index=ids.indexOf(n);
   $('#prev-q').disabled=!index;$('#next-q').disabled=index===ids.length-1;
   $('#locate').hidden=q.sentenceIndex==null;

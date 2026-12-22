@@ -1,5 +1,5 @@
 // Only anonymous static resources in this particular Pages project are eligible.
-const release = 'be2b9cd68f6c5e46';
+const release = 'a71120b70c223260';
 const root = new URL(self.registration.scope);
 const prefix = 'exam-static:' + root.pathname + ':';
 const name = prefix + release;

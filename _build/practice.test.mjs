@@ -35,6 +35,106 @@ async function open(t, mobile) {
   return page;
 }
 
+test('Colors belong to individual occurrences and survive reload without recoloring other lessons', async t => {
+  const page = await open(t,false);
+  const legacy = JSON.stringify([{word:'the',color:'blue'}]);
+  await page.evaluate(value => localStorage.setItem('zhejiang-guest-word-marks',value),legacy);
+  const lesson = base+'?year=2026&unit=r1';
+  await page.goto(lesson);
+  const tokens = page.locator('#passage .article .word[data-word=the]');
+  const marked = page.locator('#lesson-content [data-mark]');
+  const colors = () => tokens.evaluateAll(words => words.map(b => b.dataset.mark || null));
+  await tokens.first().waitFor();
+  const original = await page.locator('#lesson-content').textContent();
+  const expected = Array(await tokens.count()).fill(null);
+  assert.ok(expected.length > 4);
+  assert.equal(await marked.count(),0);
+  await tokens.nth(3).click();
+  for (const color of ['yellow','green','blue','purple','pink']) {
+    await page.click('#word-marks [data-mark='+color+']');
+    expected[3] = color;
+    assert.deepEqual(await colors(),expected);
+    assert.equal(await marked.count(),1);
+  }
+  await page.click('#dict-close');
+  await tokens.nth(1).click();
+  assert.ok(await page.isDisabled('#mark-clear'));
+  await page.click('#word-marks [data-mark=green]');
+  expected[1] = 'green';
+  await page.click('#dict-close');
+  await page.reload();
+  await tokens.first().waitFor();
+  assert.deepEqual(await colors(),expected);
+  assert.equal(await marked.count(),2);
+  await tokens.nth(3).click();
+  await page.click('#mark-clear');
+  await page.click('#dict-close');
+  expected[3] = null;
+  assert.deepEqual(await colors(),expected);
+  assert.equal(await marked.count(),1);
+  assert.equal(await page.locator('#lesson-content').textContent(),original);
+  assert.equal(await page.evaluate(() => localStorage.getItem('zhejiang-guest-word-marks')),legacy);
+  for (const query of ['?year=2026&unit=r2','?year=2025&unit=r1','?province=henan&year=2026&unit=r1']) {
+    await page.goto(base+query);
+    await page.locator('#lesson-content .word[data-word=the]').first().waitFor();
+    assert.equal(await marked.count(),0);
+  }
+  await page.goto(lesson);
+  await tokens.first().waitFor();
+  assert.deepEqual(await colors(),expected);
+
+  // Spelling-only marks can still be used on the wordbook card.
+  await tokens.nth(1).click();
+  await page.click('#wordbook-save');
+  await page.locator('#wordbook-save[aria-pressed=true]').waitFor();
+  await page.click('#dict-close');
+  await page.click('#wordbook-open');
+  await page.click('[data-reveal]');
+  await page.click('[data-dictionary]');
+  assert.equal(await page.getAttribute('#word-marks [data-mark=blue]','aria-pressed'),'true');
+  await page.click('#mark-clear');
+  await page.click('#dict-close');
+  await page.click('#wordbook-close');
+  assert.deepEqual(await colors(),expected);
+});
+
+test('Marking a word in an answer dialog affects only this question and location', async t => {
+  const page = await open(t,false);
+  await page.goto(base+'?year=2026&unit=r1');
+  await page.locator('#questions [data-answer]').first().click();
+  const word = page.locator('#answer-body .word').first();
+  await word.click();
+  await page.click('#word-marks [data-mark=yellow]');
+  await page.click('#dict-close');
+  assert.equal(await page.locator('#answer-body [data-mark]').count(),1);
+  assert.equal(await page.locator('#lesson-content [data-mark]').count(),0);
+  await page.click('#next-q');
+  assert.equal(await page.locator('#answer-body [data-mark]').count(),0);
+  await page.click('#prev-q');
+  assert.equal(await word.getAttribute('data-mark'),'yellow');
+});
+
+test('Touch marks stay on the same occurrence across practice and original text', async t => {
+  const page = await open(t,true);
+  const lesson = base+'?year=2026&province=henan&unit=r1';
+  await page.goto(lesson+'&mode=practice');
+  await page.tap('#practice-start');
+  const word = page.locator('.exam-passage .word[data-word=the]').nth(2);
+  await word.tap();
+  await page.tap('#word-marks [data-mark=blue]');
+  await page.tap('#dict-close');
+  assert.equal(await word.getAttribute('data-mark'),'blue');
+  assert.equal(await page.locator('#exam-paper [data-mark]').count(),1);
+  await page.goto(lesson);
+  await word.waitFor();
+  assert.equal(await word.getAttribute('data-mark'),'blue');
+  assert.equal(await page.locator('#lesson-content [data-mark]').count(),1);
+  await word.tap();
+  await page.tap('#mark-clear');
+  await page.tap('#dict-close');
+  assert.equal(await page.locator('#lesson-content [data-mark]').count(),0);
+});
+
 test('Choose a year, filter the paper, switch sections, exit fullscreen and reselect', async t => {
   const page = await open(t,false);
   const choose = value => page.locator('#setup-choices input[value="'+value+'"]').check();

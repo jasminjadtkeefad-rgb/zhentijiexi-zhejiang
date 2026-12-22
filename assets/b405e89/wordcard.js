@@ -396,7 +396,7 @@ export const Dictionary = (() => {
       word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext:source?.zh || '',
       ...sourceFor(button, source, offset),
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
-    });
+    }, {button});
   }
   async function lookup({word, lemma, pos}) {
     const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
@@ -411,11 +411,11 @@ export const Dictionary = (() => {
     return renderSenses(e, b, word, pos, zhContext, gloss) ||
       '<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
   }
-  async function openEntry(item, { fromBook = false } = {}){
+  async function openEntry(item, { fromBook = false, button } = {}){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
-    marks.select(word);
+    marks.select(word,button);
     activeScope=fromBook ? Account.user?.id : undefined;
     status.textContent='';
     updateSave();

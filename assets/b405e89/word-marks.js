@@ -1,7 +1,7 @@
-// Use the same token boundaries for plain explanations and the clickable text.
+// Fallback tokenization for text without a supplied vocabulary index.
 export const englishWords = /(?:[A-Za-z]\.){2,}|[A-Za-z]+(?:[’'-][A-Za-z]+)*/g;
-const plainText = '.sentence-line, .explanation p, .grammar-content p, .editor-note, .answer-word, .key-word, #answer-result';
 const guestKey = 'zhejiang-guest-word-marks';
+const positionKey = () => Account.user ? 'zhejiang-word-positions:' + Account.user.id : 'zhejiang-guest-word-positions';
 const validWord = /^[a-z](?:[a-z.'-]{0,78}[a-z])?$/;
 
 export function createWordMarks(normalize) {
@@ -11,7 +11,11 @@ export function createWordMarks(normalize) {
   const clear = $('#mark-clear');
   const status = $('#mark-status');
   const retry = $('#mark-retry');
-  let selected = '';
+  const locations = new WeakMap();
+  let selected;
+  let positions = new Map();
+  // Existing spelling-only marks have no location. Keep them for wordbook
+  // cards, but never apply them to an arbitrary occurrence in a paper.
   let marks = new Map();
   let revision = 0;
   let ready = false;
@@ -19,58 +23,71 @@ export function createWordMarks(normalize) {
   let failure;
 
   function controls() {
-    const color = marks.get(selected);
+    const color = selected?.location ? positions.get(selected.location) : marks.get(selected?.word);
     if (color) card.dataset.mark = color;
     else delete card.dataset.mark;
-    const disabled = !ready || saving || !validWord.test(selected);
+    const disabled = !ready || saving || !selected?.key || !validWord.test(selected.word);
     $('#word-marks').setAttribute('aria-busy', String(saving || (!ready && !failure)));
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.mark === color));
       button.disabled = disabled;
     }
     clear.disabled = disabled || !color;
-    const error = failure && (!failure.word || failure.word === selected);
+    const error = failure && (!failure.key || failure.key === selected?.key);
     status.hidden = !error;
     $('span', status).textContent = error ? failure.message : '';
   }
 
-  function paint(root) {
-    if (!marks.size && !root.querySelector('[data-mark]')) return;
-    for (const button of $$('.word[data-word]', root)) {
-      const color = marks.get(normalize(button.dataset.word));
+  function paint(root, lesson, view) {
+    const words = $$('.word[data-word]', root);
+    if (lesson) {
+      // Each rendered section has its own token order. The same sentence can
+      // also occur in the syntax view, a question and several answer dialogs.
+      const counters = new Map();
+      const paragraphs = new Map($$('.exam-passage > p', root).map((p,i)=>[p,i]));
+      const prefix = lesson.join('/') + '/';
+      for (const button of words) {
+        const paragraph = button.closest('.exam-passage > p');
+        let slot;
+        if (paragraph) {
+          // Booklet passages use the same paragraph and character offsets in
+          // practice and original text, even where one view has blanks.
+          slot = 'text/' + paragraphs.get(paragraph) + '/' + button.dataset.offset;
+        } else {
+          const section = button.closest('.section-anchor')?.id || 'body';
+          const index = counters.get(section) || 0;
+          counters.set(section,index+1);
+          slot = view + '/' + section + '/' + index;
+        }
+        locations.set(button,prefix + slot + '/' + normalize(button.dataset.word));
+      }
+    }
+    for (const button of words) {
+      const color = positions.get(locations.get(button));
       if (color === button.dataset.mark) continue;
       if (color) button.dataset.mark = color;
       else delete button.dataset.mark;
-    }
-    // Keep the original summary/answer controls intact, including their focus and open state.
-    for (const line of $$(plainText, root)) {
-      if (line.querySelector(':scope > :not(mark[data-mark])')) continue;
-      const text = line.textContent;
-      const answer = line.matches('.answer-word, .key-word, #answer-result');
-      const parts = [];
-      let start = 0;
-      for (const match of text.matchAll(englishWords)) {
-        if (answer && match[0].length === 1 && /^[A-Z]$/.test(match[0])) continue;
-        const color = marks.get(normalize(match[0]));
-        if (!color) continue;
-        const mark = document.createElement('mark');
-        mark.dataset.mark = color;
-        mark.textContent = match[0];
-        parts.push(text.slice(start, match.index), mark);
-        start = match.index + match[0].length;
-      }
-      if (parts.length || line.childElementCount) line.replaceChildren(...parts, text.slice(start));
     }
   }
 
   function repaint() {
     controls();
-    if (!document.body.classList.contains('practicing')) paint($('#lesson-content'));
+    paint($('#lesson-content'));
     paint($('#answer-dialog'));
   }
 
   function readGuest() {
     return JSON.parse(localStorage.getItem(guestKey) || '[]');
+  }
+
+  function readPositions() {
+    const rows = JSON.parse(localStorage.getItem(positionKey()) || '[]');
+    const result = new Map();
+    for (const [location, color] of rows) {
+      if (typeof location !== 'string' || !colors.has(color)) throw new Error();
+      result.set(location,color);
+    }
+    return result;
   }
 
   function parse(rows) {
@@ -93,6 +110,7 @@ export function createWordMarks(normalize) {
       const rows = Account.user ? (await Account.request('/word-marks')).marks : readGuest();
       if (stamp !== revision) return false;
       marks = parse(rows);
+      positions = readPositions();
       ready = true;
       failure = null;
       repaint();
@@ -108,13 +126,22 @@ export function createWordMarks(normalize) {
   }
 
   async function change(color) {
-    if (saving || !ready || !validWord.test(selected)) return;
-    const word = selected;
+    if (saving || !ready || !selected?.key || !validWord.test(selected.word)) return;
+    const {word, location, key} = selected;
     const stamp = ++revision;
     failure = null;
     saving = true;
     const previous = marks;
     try {
+      if (location) {
+        const next = readPositions();
+        if (color === null) next.delete(location);
+        else next.set(location,color);
+        localStorage.setItem(positionKey(), JSON.stringify([...next]));
+        positions = next;
+        repaint();
+        return;
+      }
       // Re-read guest storage so two open tabs can mark different words.
       const next = Account.user ? new Map(marks) : parse(readGuest());
       if (color === null) next.delete(word);
@@ -128,7 +155,7 @@ export function createWordMarks(normalize) {
     } catch (error) {
       if (stamp !== revision) return;
       marks = previous;
-      failure = { word, color, message:Account.user ? '标记保存失败，请检查网络。' : '标记未保存，请检查浏览器存储空间。' };
+      failure = { key, color, message:Account.user && !location ? '标记保存失败，请检查网络。' : '标记未保存，请检查浏览器存储空间。' };
       repaint();
       checkSession(error);
     } finally {
@@ -143,6 +170,7 @@ export function createWordMarks(normalize) {
     // Invalidate reads and writes from the previous account before showing any new data.
     ++revision;
     marks = new Map();
+    positions = new Map();
     failure = Account.error ? { message:'暂时无法确认登录状态，单词标记已暂停。' } : null;
     ready = saving = false;
     repaint();
@@ -153,14 +181,22 @@ export function createWordMarks(normalize) {
   clear.addEventListener('click', () => change(null));
   retry.addEventListener('click', () => {
     if (Account.user === undefined) void Account.refresh();
-    else if (failure?.word === selected) void change(failure.color);
+    else if (failure?.key && failure.key === selected?.key) void change(failure.color);
     else void refresh();
   });
   window.addEventListener('storage', event => {
-    if (Account.user === null && (event.key === guestKey || event.key === null)) void refresh();
+    if (event.key === positionKey() || event.key === null || (Account.user === null && event.key === guestKey)) void refresh();
   });
   document.addEventListener('account-change', reset);
   document.addEventListener('learning-refresh', event => event.detail.tasks.push(refresh()));
   reset();
-  return { select(word) { selected = normalize(word); controls(); }, paint };
+  return {
+    select(value,button) {
+      const word = normalize(value);
+      const location = button && locations.get(button);
+      selected = {word, location, key:button ? location : word};
+      controls();
+    },
+    paint
+  };
 }
