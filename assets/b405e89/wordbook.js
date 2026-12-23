@@ -118,6 +118,9 @@ function planEntry(item, now) {
 
 export function createWordbook({ change, prepare, definition, openDictionary }) {
   const book = $('#wordbook-page');
+  const heading = $('.wordbook-heading', book);
+  const overview = $('#wordbook-overview');
+  const actions = $('.book-views', book);
   const content = $('#wordbook-content');
   const error = $('#wordbook-study-error');
   const views = $$('[data-book-view]', book);
@@ -128,29 +131,36 @@ export function createWordbook({ change, prepare, definition, openDictionary }) 
 
   function switchView(view) {
     book.dataset.view = view;
-    for (const button of views) button.setAttribute('aria-pressed', String(button.dataset.bookView === view));
+    const home = view === 'overview';
+    const target = home ? overview : heading;
+    if (actions.parentNode !== target) target.append(actions);
+    for (const button of views) {
+      if (home) button.removeAttribute('aria-pressed');
+      else button.setAttribute('aria-pressed', String(button.dataset.bookView === view));
+    }
     if (!book.hidden) window.scrollTo({ top:0, behavior:'instant' });
   }
 
-  function start(cards = null) {
+  function start(cards = null, view = 'learn') {
     // A selected group is a snapshot. A new rating must not put the same card back into that round.
     group = cards && new Map(cards.map(item => [keyOf(item), item.reviewCount]));
     completed = 0;
     current = null;
     revealed = false;
     graded = false;
-    switchView('learn');
+    switchView(view);
   }
 
-  function reset(view = 'learn') {
+  function reset(view = 'overview') {
     clearTimeout(timer);
     words.clear();
     visible = [];
     pending = null;
     ready = false;
     filter = 'all';
-    start();
-    if (view !== 'learn') switchView(view);
+    start(null, view);
+    overview.hidden = true;
+    $('#book-studied').textContent = $('#book-total').textContent = '0';
     content.replaceChildren();
     content.removeAttribute('aria-busy');
     error.textContent = '';
@@ -168,7 +178,16 @@ export function createWordbook({ change, prepare, definition, openDictionary }) 
 
   function draw() {
     clearTimeout(timer);
+    overview.hidden = !ready || book.dataset.view !== 'overview';
     if (!ready) {
+      content.replaceChildren();
+      return;
+    }
+    if (!overview.hidden) {
+      let studied = 0;
+      for (const item of words.values()) if (item.reviewCount > 0) studied++;
+      $('#book-studied').textContent = String(studied);
+      $('#book-total').textContent = String(words.size);
       content.replaceChildren();
       return;
     }
@@ -303,6 +322,7 @@ export function createWordbook({ change, prepare, definition, openDictionary }) 
   book.addEventListener('click', event => {
     const button = event.target.closest('button');
     if (!button || pending) return;
+    const previous = book.dataset.view;
     const data = button.dataset;
     if (data.bookView || button.hasAttribute('data-plan')) {
       switchView(data.bookView || 'plan');
@@ -333,6 +353,10 @@ export function createWordbook({ change, prepare, definition, openDictionary }) 
       return;
     } else return;
     draw();
+    if (previous !== book.dataset.view) {
+      book.dispatchEvent(new CustomEvent('wordbook-view', { detail:book.dataset.view }));
+      if (previous === 'overview') button.focus({ preventScroll:true });
+    }
   });
 
   reset();

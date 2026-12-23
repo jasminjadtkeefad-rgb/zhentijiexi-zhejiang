@@ -66,9 +66,15 @@
   <div class="wordbook-heading">
     <button type="button" class="icon-button" id="wordbook-close" aria-label="返回" title="返回"><span data-icon="back"></span></button>
     <h1 id="wordbook-title">我的单词本</h1>
+  </div>
+  <div id="wordbook-overview" hidden>
+    <dl class="book-stats">
+      <div><dt>已背单词</dt><dd id="book-studied">0</dd></div>
+      <div><dt>已加入单词</dt><dd id="book-total">0</dd></div>
+    </dl>
     <div class="book-views" role="group" aria-label="单词本视图">
-      <button type="button" data-book-view="learn" aria-pressed="true"><span data-icon="layers"></span>学习</button>
-      <button type="button" data-book-view="plan" aria-pressed="false"><span data-icon="calendar"></span>计划</button>
+      <button type="button" data-book-view="learn"><span data-icon="layers"></span>学习</button>
+      <button type="button" data-book-view="plan"><span data-icon="calendar"></span>计划</button>
     </div>
   </div>
   <div id="wordbook-content"></div>

@@ -140,8 +140,16 @@ function bookProvince(region){
   displayProvince(region);
   document.title='我的单词本 · '+provinces.get(region);
 }
-function returnFromBook(){
-  if(history.state?.bookFrom)history.back();
+// Keep one history entry for the open section, even when switching between tabs.
+$('#wordbook-page').addEventListener('wordbook-view',({detail:bookView})=>{
+  const state={...history.state,bookView};
+  if(history.state?.bookView)history.replaceState(state,'');
+  else history.pushState(state,'');
+});
+function returnFromBook(toLesson=false){
+  if(history.state?.bookView)history.go(toLesson ? -2 : -1);
+  else if(!toLesson && $('#wordbook-page').dataset.view!=='overview')Dictionary.openBook();
+  else if(history.state?.bookFrom)history.back();
   else navigate(null,'r1',{view:'setup'});
 }
 function rememberLesson(region){
@@ -151,7 +159,7 @@ function rememberLesson(region){
   history.replaceState({...history.state,beforeBook},'');
   history.pushState({bookFrom:mode,fromProvince:province},'',bookURL(region));
 }
-async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[],bookTab='learn'}={}){
+async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[],bookTab}={}){
   const stamp=++generation;
   clearTimeout(nextTimer);
   clearTimeout(hoverTimer);
@@ -187,7 +195,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     bookProvince(region);
     sidebar();
     nav([]);
-    Dictionary.openBook(bookTab);
+    Dictionary.openBook(bookTab ?? history.state?.bookView);
     $('#main').setAttribute('aria-busy','false');
     if(!initial){
       window.scrollTo({top:0,behavior:'instant'});
@@ -562,13 +570,16 @@ document.addEventListener('click',e=>{
     if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button!==0)return;
     e.preventDefault();
     if(mode!=='wordbook')navigate(year,unitId,{view:'wordbook'});
-    else if(drawer)closeDrawer();
+    else {
+      if(drawer)closeDrawer();
+      if($('#wordbook-page').dataset.view!=='overview')returnFromBook();
+    }
     return;
   }
   if(mode==='wordbook' && b.dataset.mode && history.state?.fromProvince===province){
     const from=history.state.bookFrom;
     if(b.dataset.mode===from || (b.dataset.mode==='practice' && from==='setup')){
-      returnFromBook();
+      returnFromBook(true);
       return;
     }
   }
@@ -624,7 +635,10 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
 window.addEventListener('popstate',()=>{
-  const [y,id,view,region,types]=currentURL();
+  const [y,id,view,urlRegion,types]=currentURL();
+  // A province change inside a shared wordbook also applies to its overview.
+  const region=mode==='wordbook' && view==='wordbook' ? province : urlRegion;
+  if(region!==urlRegion)history.replaceState(history.state,'',bookURL(region));
   if(catalog && view==='analysis' && region===province && y===year && id===unitId && view===mode)jump(location.hash.slice(1)||'main',false);
   else navigate(y,id,{view,region,types,push:false,anchor:location.hash});
 });

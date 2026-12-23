@@ -37,6 +37,16 @@ async function open(t, mobile) {
   return page;
 }
 
+async function overview(page,studied,total) {
+  const home=page.locator('#wordbook-overview');
+  await home.waitFor();
+  assert.deepEqual(await home.locator('dt').allTextContents(),['已背单词','已加入单词']);
+  assert.deepEqual(await home.locator('dd').allTextContents(),[String(studied),String(total)]);
+  assert.deepEqual(await home.locator('button:visible').allTextContents(),['学习','计划']);
+  assert.equal(await page.locator('#wordbook-content > *, .wordbook-heading .book-views').count(),0);
+  assert.equal(await page.locator('#wordbook-page button:visible').count(),3);
+}
+
 test('Colors belong to individual occurrences and survive reload without recoloring other lessons', async t => {
   const page = await open(t,false);
   const legacy = JSON.stringify([{word:'the',color:'blue'}]);
@@ -91,11 +101,15 @@ test('Colors belong to individual occurrences and survive reload without recolor
   await page.locator('#wordbook-save[aria-pressed=true]').waitFor();
   await page.click('#dict-close');
   await page.click('#wordbook-open');
+  await overview(page,0,1);
+  await page.click('[data-book-view=learn]');
   await page.click('[data-reveal]');
   await page.click('[data-dictionary]');
   assert.equal(await page.getAttribute('#word-marks [data-mark=blue]','aria-pressed'),'true');
   await page.click('#mark-clear');
   await page.click('#dict-close');
+  await page.click('#wordbook-close');
+  await overview(page,0,1);
   await page.click('#wordbook-close');
   await page.locator('#passage').waitFor();
   assert.deepEqual(await colors(),expected);
@@ -118,7 +132,14 @@ test('Wordbook is a standalone page; return restores the expanded analysis and s
   assert.equal(await page.locator('.mode-nav [aria-current=page]').getAttribute('id'),'wordbook-open');
   assert.equal(await page.locator('.mode-nav [aria-pressed=true]').count(),0);
   assert.equal(await page.evaluate(()=>scrollY),0);
-  assert.ok(await page.isVisible('#wordbook-page .study-empty'));
+  await overview(page,0,0);
+  for (const view of ['learn','plan']) {
+    await page.click('[data-book-view='+view+']');
+    assert.ok(await page.isVisible('#wordbook-page .study-empty'));
+    assert.equal(await page.isVisible('#wordbook-overview'),false);
+    await page.goBack();
+    await overview(page,0,0);
+  }
   await page.click('#wordbook-close');
   await page.locator('#s-3[open]').waitFor();
   assert.equal(page.url(),previous);
@@ -139,6 +160,49 @@ test('Wordbook is a standalone page; return restores the expanded analysis and s
   assert.equal(await page.getAttribute('.section-tabs a.active','href'),'#answers');
 });
 
+test('Wordbook counts distinct graded words across sessions, repeat reviews and removals', async t => {
+  const page=await open(t,false);
+  const nextReviewAt='2099-01-01T00:00:00Z';
+  const words=[
+    {word:'time',label:'time',reviewCount:7,rating:'again',reviewStage:0,nextReviewAt},
+    {word:'different',label:'different',reviewCount:1,rating:'fuzzy',reviewStage:1,nextReviewAt},
+    {word:'difficult',label:'difficult',reviewCount:5,rating:'familiar',reviewStage:4,nextReviewAt},
+    {word:'school',label:'school',starred:true}
+  ];
+  await page.evaluate(data=>localStorage.setItem('zhejiang-wordbook',data),JSON.stringify(words));
+  await page.goto(base+'wordbook.html');
+  await overview(page,3,4);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('zhejiang-wordbook')),JSON.stringify(words));
+  await page.click('[data-book-view=learn]');
+  assert.equal(await page.innerText('.study-prompt h3'),'school');
+  await page.click('[data-reveal]');
+  await page.goBack();
+  await overview(page,3,4);
+  await page.goForward();
+  await page.click('[data-grade=again]');
+  await page.locator('.study-result').waitFor();
+  await page.click('#wordbook-close');
+  await overview(page,4,4);
+  await page.reload();
+  await overview(page,4,4);
+  await page.click('[data-book-view=plan]');
+  assert.equal(await page.locator('.study-prompt').count(),0);
+  assert.equal(await page.locator('.wordbook-entry').count(),4);
+  await page.click('[data-practice]');
+  assert.equal(await page.innerText('.study-prompt h3'),'time');
+  await page.click('[data-grade=familiar]');
+  await page.locator('.study-result').waitFor();
+  await page.click('#wordbook-open');
+  await overview(page,4,4);
+  await page.click('[data-book-view=plan]');
+  await page.click('[data-review-word=time]');
+  await page.click('#wordbook-save');
+  await page.locator('#wordbook-save[aria-pressed=false]').waitFor();
+  await page.click('#dict-close');
+  await page.click('#wordbook-close');
+  await overview(page,3,3);
+});
+
 test('Mobile wordbook keeps the shared collection, examples, ratings and plan when switching provinces', async t => {
   const page = await open(t,true);
   const saved = {word:'learn',label:'learn',pos:'v',gloss:'学习',sourceSentence:'We learn together.',zhContext:'我们一起学习。'};
@@ -146,6 +210,8 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   const requests = [];
   page.on('request',r=>{if (/\/(data|henan)\/\d{4}/.test(r.url())) requests.push(r.url());});
   await page.goto(base+'?mode=wordbook&province=henan');
+  await overview(page,0,1);
+  await page.tap('[data-book-view=learn]');
   assert.equal(await page.innerText('.study-prompt strong'),saved.label);
   assert.equal(await page.locator('#wordbook-open').evaluate(a=>a.href),base+'wordbook.html?province=henan');
   assert.deepEqual(requests,[]);
@@ -167,11 +233,16 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   await page.tap('#dict-close');
   await page.tap('#sidebar-toggle');
   await page.tap('#wordbook-open');
+  await overview(page,1,1);
   assert.equal(await page.getAttribute('#sidebar-toggle','aria-expanded'),'false');
+  assert.equal(await page.inputValue('#province'),'zhejiang');
   await page.reload();
+  await overview(page,1,1);
   await page.tap('[data-book-view=plan]');
   assert.equal(await page.getAttribute('[data-star]','aria-pressed'),'true');
   assert.equal(await page.innerText('.plan-when .rating-fuzzy'),'模糊');
+  await page.tap('#wordbook-close');
+  await overview(page,1,1);
   await page.tap('#wordbook-close');
   await page.locator('#practice-setup').waitFor();
   assert.equal(new URL(page.url()).pathname,new URL(base).pathname);
@@ -205,6 +276,9 @@ test('A slow dictionary or translation does not hold back a saved meaning or sen
   const warm=page.waitForRequest('**/lexicon/*.json');
   await page.tap('#sidebar-toggle');
   await page.tap('#wordbook-open');
+  await overview(page,0,1);
+  assert.equal(requests,0);
+  await page.tap('[data-book-view=learn]');
   await warm;
   assert.equal(await page.locator('.study-definition').count(),0);
   const first=await page.evaluate(()=>{
@@ -240,6 +314,9 @@ test('Prime only the active and next words, fetch the base in parallel and ignor
   });
   const warming=Promise.all([page.waitForRequest(base+first),page.waitForRequest(base+baseForm),page.waitForResponse(base+next)]);
   await page.click('#wordbook-open');
+  await overview(page,0,3);
+  assert.deepEqual(hits,[]);
+  await page.click('[data-book-view=learn]');
   await warming;
   assert.deepEqual(hits.slice().sort(),[first,baseForm,next].sort());
   await page.click('[data-reveal]');
@@ -273,6 +350,7 @@ test('Data saver postpones dictionary downloads until reveal; failed requests ca
   await page.route('**/lexicon/*.json',route=>++calls===1 ? route.abort() : route.fallback());
   await page.route('**/dict/l.json',route=>route.abort());
   await page.click('#wordbook-open');
+  await page.click('[data-book-view=learn]');
   await page.locator('[data-reveal]').waitFor();
   assert.equal(calls,0);
   await page.click('[data-reveal]');
@@ -337,6 +415,8 @@ test('The dedicated URL escapes an old cached homepage, upgrades the worker and 
   await follow('?mode=wordbook');
   assert.equal(await page.title(),'old homepage');
   await follow('wordbook.html');
+  await overview(page,0,1);
+  await page.click('[data-book-view=learn]');
   assert.equal(await page.innerText('#wordbook-page .study-prompt h3'),'learn');
   await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL.endsWith(
     '?v='+document.querySelector('meta[name=exam-release]').content));
@@ -345,6 +425,8 @@ test('The dedicated URL escapes an old cached homepage, upgrades the worker and 
   assert.equal(await page.inputValue('#province'),'henan');
   await context.setOffline(true);
   await page.reload();
+  await overview(page,0,1);
+  await page.click('[data-book-view=learn]');
   assert.equal(await page.innerText('#wordbook-page .study-prompt h3'),'learn');
   await page.click('[data-reveal]');
   assert.match(await page.innerText('.study-definition .dict-sense'),/学习/);
@@ -377,6 +459,7 @@ test('Opening the wordbook from the picker and a live paper retains tap order, a
   await page.locator('.ink-layer').tap({position:{x:84,y:130}});
   await page.locator('.ink-layer path').waitFor({state:'attached'});
   await book();
+  await page.tap('[data-book-view=plan]');
   await page.tap('#sidebar-toggle');
   await page.tap('.mode-nav [data-mode=practice]');
   await page.locator('#ink-open.has-notes').waitFor();
