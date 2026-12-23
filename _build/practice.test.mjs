@@ -1,5 +1,7 @@
 import {after, test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createServer} from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright-core';
 
@@ -108,12 +110,13 @@ test('Wordbook is a standalone page; return restores the expanded analysis and s
   const top = await page.evaluate(()=>scrollY);
   assert.ok(top>0);
   await page.click('#wordbook-open');
-  assert.equal(page.url(),base+'?mode=wordbook');
+  assert.equal(page.url(),base+'wordbook.html');
   assert.match(await page.title(),/^我的单词本/);
   assert.equal(await page.locator('main h1:visible').innerText(),'我的单词本');
   assert.equal(await page.locator('dialog[open],#passage,#exam-paper,#practice-setup').count(),0);
   assert.equal(await page.locator('.lesson-hero:visible,#year:visible,#type-nav:visible,#practice-bar:visible,#ink-tools:visible').count(),0);
-  assert.equal(await page.locator('.mode-nav [aria-pressed=true]').getAttribute('id'),'wordbook-open');
+  assert.equal(await page.locator('.mode-nav [aria-current=page]').getAttribute('id'),'wordbook-open');
+  assert.equal(await page.locator('.mode-nav [aria-pressed=true]').count(),0);
   assert.equal(await page.evaluate(()=>scrollY),0);
   assert.ok(await page.isVisible('#wordbook-page .study-empty'));
   await page.click('#wordbook-close');
@@ -144,6 +147,7 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   page.on('request',r=>{if (/\/(data|henan)\/\d{4}/.test(r.url())) requests.push(r.url());});
   await page.goto(base+'?mode=wordbook&province=henan');
   assert.equal(await page.innerText('.study-prompt strong'),saved.label);
+  assert.equal(await page.locator('#wordbook-open').evaluate(a=>a.href),base+'wordbook.html?province=henan');
   assert.deepEqual(requests,[]);
   assert.equal(await page.locator('#wordbook-page dialog,#practice-setup,#exam-paper,#passage').count(),0);
   await page.tap('[data-reveal]');
@@ -154,7 +158,7 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   await page.tap('[data-book-view=plan]');
   await page.tap('[data-filter=starred]');
   await page.selectOption('#province','zhejiang');
-  assert.equal(page.url(),base+'?mode=wordbook');
+  assert.equal(page.url(),base+'wordbook.html');
   assert.equal(await page.getAttribute('[data-book-view=plan]','aria-pressed'),'true');
   assert.equal(await page.innerText('.wordbook-entry-word'),saved.label);
   assert.equal(await page.innerText('.plan-when .rating-fuzzy'),'模糊');
@@ -170,6 +174,71 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   assert.equal(await page.innerText('.plan-when .rating-fuzzy'),'模糊');
   await page.tap('#wordbook-close');
   await page.locator('#practice-setup').waitFor();
+  assert.equal(new URL(page.url()).pathname,new URL(base).pathname);
+  await page.reload();
+  await page.locator('#practice-setup').waitFor();
+});
+
+test('The dedicated URL escapes an old cached homepage, upgrades the worker and survives offline reloads', async t => {
+  const file = name => readFile(new URL('../'+name,import.meta.url),'utf8');
+  const [home,book,worker] = await Promise.all(['index.html','wordbook.html','sw.js'].map(file));
+  assert.equal(book,home);
+  // Requests intercepted by Playwright routing disable the real HTTP cache.
+  // Exercise ordinary link navigation on a private loopback origin instead.
+  const prefix = new URL(base).pathname;
+  const legacy = `
+    self.onactivate = event => event.waitUntil(self.clients.claim());
+    self.onfetch = event => {
+      if (new URL(event.request.url).pathname === new URL(self.registration.scope).pathname)
+        event.respondWith(new Response('<title>old homepage</title>',{headers:{'Content-Type':'text/html'}}));
+    };
+  `;
+  let navigations = 0;
+  const server = createServer((req,res)=>{
+    const url = new URL(req.url,base);
+    const path = url.pathname.slice(prefix.length);
+    const js = path==='sw.js';
+    const body = js ? (url.search ? worker : legacy) :
+      path==='wordbook.html' ? book : path==='start.html' ? '<title>start</title>' : path==='' ? home : null;
+    if (path==='wordbook.html') navigations++;
+    res.writeHead(body ? 200 : 404,{
+      'Content-Type':js?'application/javascript':'text/html; charset=utf-8',
+      'Content-Security-Policy':"script-src 'self' 'unsafe-inline'",
+      'Cache-Control':'max-age=600'
+    });
+    res.end(body || '');
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const context = await browser.newContext({serviceWorkers:'allow'});
+  t.after(async()=>{await context.close();server.close()});
+  const page = await context.newPage();
+  page.setDefaultTimeout(10000);
+  const root = 'http://127.0.0.1:'+server.address().port+prefix;
+  const follow = path => Promise.all([page.waitForNavigation(),page.evaluate(href=>{
+    const a=document.createElement('a');
+    a.href=href;
+    document.body.append(a);
+    a.click();
+  },root+path)]);
+  await page.goto(root+'start.html');
+  await page.evaluate(async()=>{
+    localStorage.setItem('zhejiang-wordbook',JSON.stringify([{word:'learn',label:'learn'}]));
+    await navigator.serviceWorker.register('sw.js');
+  });
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  await follow('?mode=wordbook');
+  assert.equal(await page.title(),'old homepage');
+  await follow('wordbook.html');
+  assert.equal(await page.innerText('#wordbook-page .study-prompt h3'),'learn');
+  await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL.endsWith(
+    '?v='+document.querySelector('meta[name=exam-release]').content));
+  await follow('wordbook.html?province=henan');
+  assert.equal(navigations,2);
+  assert.equal(await page.inputValue('#province'),'henan');
+  await context.setOffline(true);
+  await page.reload();
+  assert.equal(await page.innerText('#wordbook-page .study-prompt h3'),'learn');
+  assert.equal(await page.locator('dialog[open],#exam-paper,#passage').count(),0);
 });
 
 test('Opening the wordbook from the picker and a live paper retains tap order, answers and ink', async t => {

@@ -79,6 +79,9 @@ for (const file of [...files,'study-abroad-2019.png','word-sources.json']) {
 const release=fingerprint.digest('hex').slice(0,16);
 const html=template.replace('__RELEASE__',release);
 writeFileSync('index.html',html);
+// A real file bypasses older workers that map every homepage query to a cached index.
+// Both entry points run the same code and share the same origin and study data.
+writeFileSync('wordbook.html',html);
 writeFileSync('sw.js',worker.replace('__RELEASE__',release));
 writeFileSync('version.json',JSON.stringify({...version,release})+'\n');
 console.log('Static release',release,'home gzip bytes',gzipSync(html).length,'dictionary words',Object.keys(entries).length,'shards',shards.length);

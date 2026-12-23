@@ -40,9 +40,9 @@
     <button class="type-link" type="button" data-mode="analysis" title="历年真题解析" aria-label="历年真题解析">
       <span class="type-icon" data-icon="reading"></span><span class="type-card-name">历年真题解析</span>
     </button>
-    <button type="button" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" data-mode="wordbook" aria-controls="wordbook-page">
+    <a href="./wordbook.html" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" data-mode="wordbook">
       <span class="type-icon" data-icon="book"></span><span class="type-card-name">我的单词本</span>
-    </button>
+    </a>
   </nav>
   <div class="sidebar-year"><label for="year">年份</label><div class="select-wrap"><select id="year" aria-label="选择真题年份"></select><span class="year-chevron" aria-hidden="true">⌄</span></div></div>
   <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
@@ -135,7 +135,10 @@
 <script>
   window.addEventListener('load', () => {
     if ('serviceWorker' in navigator && window.isSecureContext) {
-      navigator.serviceWorker.register('./sw.js', { scope:'./', updateViaCache:'none' }).catch(() => {});
+      // A new release must update the existing registration even on browsers
+      // that defer rechecking an unchanged worker URL.
+      const release = document.querySelector('meta[name=exam-release]').content;
+      navigator.serviceWorker.register('./sw.js?v='+release, { scope:'./', updateViaCache:'none' }).catch(() => {});
     }
     const source = document.querySelector('#analytics').content.querySelector('script');
     const beacon = document.createElement('script');

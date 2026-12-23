@@ -43,9 +43,9 @@
 .study-sidebar {padding-top:16px}
 .mode-nav {display:grid;gap:4px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:17px}
 .mode-nav .type-link {min-height:44px;border-radius:11px;color:#40495b}
-.mode-nav .type-link:hover {background:#f4f6fa;box-shadow:none;transform:none}
-.mode-nav .type-link[aria-pressed=true] {background:#e8f1ff;color:#145ab1}
-.mode-nav .type-link[aria-pressed=true] svg {stroke-width:2}
+.mode-nav .type-link:hover {background:#f4f6fa;box-shadow:none;transform:none;text-decoration:none}
+.mode-nav .type-link:is([aria-pressed=true],[aria-current=page]) {background:#e8f1ff;color:#145ab1}
+.mode-nav .type-link:is([aria-pressed=true],[aria-current=page]) svg {stroke-width:2}
 .mode-nav .type-card-name {font-size:15px}
 .sidebar-year {display:flex;align-items:center;gap:14px;margin-bottom:17px}
 .sidebar-year .select-wrap {flex:1}

@@ -54,7 +54,7 @@ function toggleSidebar(){
   if(mobile.matches)drawer=!drawer;
   else {collapsed=!collapsed;Learning.set('sidebar',collapsed?'collapsed':'expanded')}
   sidebar();
-  if(mobile.matches&&drawer)$('.mode-nav [aria-pressed=true]')?.focus({preventScroll:true});
+  if(mobile.matches&&drawer)$('.mode-nav :is([aria-pressed=true],[aria-current=page])')?.focus({preventScroll:true});
 }
 function nav(rows=selectedTypes.length ? practiceSections(catalog[year],selectedTypes) : catalog[year]){
   const solving=mode==='practice';
@@ -62,7 +62,8 @@ function nav(rows=selectedTypes.length ? practiceSections(catalog[year],selected
   document.body.classList.toggle('practicing',solving);
   document.body.classList.toggle('choosing',choosing);
   document.body.classList.toggle('viewing-book',mode==='wordbook');
-  for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===(choosing?'practice':mode)));
+  for(const button of $$('.mode-nav button[data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===(choosing?'practice':mode)));
+  $('#wordbook-open').setAttribute('aria-current',mode==='wordbook'?'page':'false');
   if(choosing || mode==='wordbook'){$('#type-nav').replaceChildren();return}
   const rr=rows.filter(u=>typeOf(u.id)==='reading');
   $('#sidebar-year-value').textContent=year;
@@ -117,6 +118,7 @@ async function loadUnit(y,id){
 }
 function displayProvince(region){
   province=region;
+  $('#wordbook-open').href=bookURL(region);
   $('#province').value=province;
   const name=provinces.get(province);
   $('.brand-name').textContent=name;
@@ -129,9 +131,7 @@ function displayProvince(region){
   document.title=name;
 }
 function bookURL(region){
-  const link=new URL(location.href);
-  link.hash='';
-  link.search='?mode=wordbook';
+  const link=new URL('wordbook.html',location.href);
   if(region!=='zhejiang')link.searchParams.set('province',region);
   return link;
 }
@@ -237,7 +237,9 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   const booklet=province!=='zhejiang';
   document.title=year+' '+(target.edition?target.edition+' · ':'')+target.title+(solving?' · 刷题':booklet?' · 原文':' · 解析')+' · '+$('.brand-name').textContent;
   if(!initial)window.scrollTo({top:0,behavior:'instant'});
-  const link=new URL(location.href);link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
+  const link=new URL(location.href);
+  if(link.pathname.endsWith('/wordbook.html'))link.pathname=new URL('./',link).pathname;
+  link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
   if(booklet)link.searchParams.set('province',province);
   else link.searchParams.delete('province');
   if(solving||mode==='setup')link.searchParams.set('mode',mode);
@@ -524,7 +526,8 @@ function currentURL(){
   const practiceLink=p.get('mode')==='practice';
   const resume=practiceLink && history.state?.practiceStarted && p.has('unit') && p.has('year') && types.length;
   const choosing=home || p.get('mode')==='setup' || practiceLink;
-  const view=p.get('mode')==='wordbook'?'wordbook':resume?'practice':choosing?'setup':'analysis';
+  const book=location.pathname.endsWith('/wordbook.html') || p.get('mode')==='wordbook';
+  const view=book?'wordbook':resume?'practice':choosing?'setup':'analysis';
   if(practiceLink && !types.length && p.get('unit'))types.push(typeOf(p.get('unit')));
   const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
   return [p.get('year'),p.get('unit')||(view!=='analysis'||region!=='zhejiang'?'r1':'bank'),view,region,types];
@@ -556,6 +559,8 @@ document.addEventListener('click',e=>{
   if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'setup'});return}
   if(b.id==='wordbook-close'){returnFromBook();return}
   if(b.dataset.mode==='wordbook'){
+    if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button!==0)return;
+    e.preventDefault();
     if(mode!=='wordbook')navigate(year,unitId,{view:'wordbook'});
     else if(drawer)closeDrawer();
     return;
