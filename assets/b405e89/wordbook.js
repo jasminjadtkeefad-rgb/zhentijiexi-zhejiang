@@ -51,19 +51,25 @@ export async function renderExample(target, item, translated = true) {
   let en = typeof item.sourceSentence === 'string' ? item.sourceSentence : '';
   let zh = typeof item.zhContext === 'string' ? item.zhContext : '';
   if (!en && !zh) return;
+  // Show a saved sentence immediately, even if its translation needs the index.
+  let sentence = en && highlightedSentence(en, item);
+  if (sentence) target.append(sentence);
   let offline = false;
   if (!en || (translated && !zh)) {
     try {
       const { byEn, byZh } = await sourceIndex();
-      en ||= byZh.get(zh);
+      if (!target.isConnected) return;
+      if (!en) {
+        en = byZh.get(zh);
+        sentence = en && highlightedSentence(en, item);
+        if (sentence) target.append(sentence);
+      }
       zh ||= byEn.get(en);
     } catch {
       offline = true;
     }
   }
   if (!target.isConnected) return;
-  const sentence = en && highlightedSentence(en, item);
-  if (sentence) target.append(sentence);
   if (!translated || (!zh && !sentence)) return;
   const translation = document.createElement('p');
   translation.className = 'example-translation';
@@ -110,14 +116,14 @@ function planEntry(item, now) {
     '<small>' + time + '</small></span></button>' + starButton(item) + '</li>';
 }
 
-export function createWordbook({ change, definition, openDictionary }) {
+export function createWordbook({ change, prepare, definition, openDictionary }) {
   const book = $('#wordbook-page');
   const content = $('#wordbook-content');
   const error = $('#wordbook-study-error');
   const views = $$('[data-book-view]', book);
   let words = new Map();
   let ready = false;
-  let filter, group, completed, current, revealed, graded, pending, timer;
+  let filter, group, completed, current, remaining, revealed, graded, pending, timer;
   let visible = [];
 
   function switchView(view) {
@@ -197,11 +203,16 @@ export function createWordbook({ change, definition, openDictionary }) {
       current = active;
     }
     if (!current) current = queue[0];
-    if (current) renderCard(queue.length, now);
-    else renderFinish(upcoming, now, due.length + fresh.length);
+    if (!current) return renderFinish(upcoming, now, due.length + fresh.length);
+    remaining = queue.length;
+    renderCard(now);
+    // Fetch at most the current and next cards, never the whole collection.
+    if (!revealed) prepare(current);
+    const next = queue.find(item => keyOf(item) !== keyOf(current));
+    if (next) prepare(next);
   }
 
-  function renderCard(remaining, now) {
+  function renderCard(now) {
     const item = current;
     const total = completed + remaining;
     const position = graded ? completed : completed + 1;
@@ -213,20 +224,18 @@ export function createWordbook({ change, definition, openDictionary }) {
     content.innerHTML = '<div class="study-progress"><span>' + label + '</span><progress aria-label="当前词卡" max="' + total +
       '" value="' + position + '"></progress><span>' + position + ' / ' + total + '</span>' + starButton(item) + '</div>' +
       '<div class="study-prompt" aria-live="polite"><h3 lang="en">' + escapeHTML(item.label) + '</h3></div>' +
-      (revealed ? '<div class="study-answer"><div class="study-definition" role="status">正在加载释义…</div>' +
+      (revealed ? '<div class="study-answer"><div class="study-definition" role="status"></div>' +
         '<div class="word-example"></div>' +
         '<button class="study-link" type="button" data-dictionary>查看词卡' + icon('arrow') + '</button></div>'
         : '<button class="study-reveal" type="button" data-reveal>' + icon('eye') + '查看释义</button>') +
       actions;
-    void renderExample($(revealed ? '.word-example' : '.study-prompt', content), item, revealed);
     if (revealed) {
       const target = $('.study-definition', content);
-      definition(item).then(html => {
-        if (target.isConnected) target.innerHTML = html;
-      }).catch(() => {
-        target.textContent = item.gloss || '词典暂时无法加载。';
+      definition(item, target).catch(() => {
+        if (target.isConnected && !target.querySelector('.dict-sense')) target.textContent = item.gloss || '词典暂时无法加载。';
       });
     }
+    void renderExample($(revealed ? '.word-example' : '.study-prompt', content), item, revealed);
   }
 
   function renderFinish(upcoming, now, available) {
@@ -284,6 +293,13 @@ export function createWordbook({ change, definition, openDictionary }) {
     }
   }
 
+  book.addEventListener('pointerdown', event => {
+    const button=event.target.closest('[data-review-word]');
+    if (!button) return;
+    const item=visible.find(row=>row.word===button.dataset.reviewWord);
+    if (item) prepare(item);
+  }, {passive:true});
+
   book.addEventListener('click', event => {
     const button = event.target.closest('button');
     if (!button || pending) return;
@@ -298,6 +314,8 @@ export function createWordbook({ change, definition, openDictionary }) {
       start();
     } else if (button.hasAttribute('data-reveal')) {
       revealed = true;
+      // The queue is unchanged. Avoid sorting every review date on this tap.
+      return renderCard(Date.now());
     } else if (button.hasAttribute('data-next')) {
       current = null;
       revealed = false;

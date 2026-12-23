@@ -55,6 +55,14 @@ for (const word of Object.keys(entries).sort()) {
 flush();
 const merged = Object.assign({},...shards.map(([,name])=>readJSON('lexicon/'+name+'.json')));
 assert.deepEqual(merged,entries);
+// Most inflections share a file with the base form. Only the exceptions
+// need a hint to start both requests in the same network round trip.
+const part = word => shards.findLastIndex(([first])=>first<=word);
+const otherBases = {};
+for (const [word,row] of Object.entries(entries)) {
+  const base = row.prototype?.toLowerCase();
+  if (base && Object.hasOwn(entries,base) && part(word)!==part(base)) otherBases[word]=base;
+}
 const compact = {target:'es2020',minify:true,charset:'utf8',legalComments:'none'};
 const css = (await transform(['styles','zhejiang','practice'].map(n=>read(assets+n+'.css')).join('\n'),
   {...compact,loader:'css'})).code;
@@ -66,12 +74,12 @@ const globals = ['icons','account','legacy-wordbook','learning'].map(n=>read(ass
 const code = (await transform('(()=>{\n'+globals+'\n'+modules.outputFiles[0].text+'\n})();',compact)).code;
 assert.doesNotMatch(code,/<\/script/i);
 assert.doesNotMatch(css,/<\/style/i);
-const embedded = JSON.stringify({lessons,shards}).replaceAll('<','\\u003c');
+const embedded = JSON.stringify({lessons,shards,otherBases}).replaceAll('<','\\u003c');
 const template=read('_build/template.html')
   .replace('/* INLINE_CSS */',()=>css)
   .replace('<!-- LESSONS -->',()=>embedded)
   .replace('/* INLINE_APP */',()=>code);
-const worker=read('_build/worker.js');
+const worker=read('_build/worker.js').replace('__LEXICON_KEYS__',JSON.stringify(shards.map(([,key])=>key)));
 const fingerprint=createHash('sha256').update(template).update(worker);
 for (const file of [...files,'study-abroad-2019.png','word-sources.json']) {
   fingerprint.update(file).update(readFileSync(file));

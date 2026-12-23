@@ -179,6 +179,109 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   await page.locator('#practice-setup').waitFor();
 });
 
+async function dictionaryFiles(page,words) {
+  return page.evaluate(list=>{
+    const {shards}=JSON.parse(document.getElementById('initial-exams').textContent);
+    return list.map(word=>'lexicon/'+shards.findLast(([key])=>key<=word)[1]+'.json');
+  },words);
+}
+
+test('A slow dictionary or translation does not hold back a saved meaning or sentence', async t => {
+  const page=await open(t,true);
+  const pending=Promise.withResolvers();
+  t.after(()=>pending.resolve());
+  const item={word:'experience',label:'experience',pos:'n',gloss:'经历',sourceSentence:'I have experience.'};
+  await page.evaluate(item=>localStorage.setItem('zhejiang-wordbook',JSON.stringify([item])),item);
+  let requests=0;
+  await page.route('**/lexicon/*.json',async route=>{
+    requests++;
+    await pending.promise;
+    await route.fallback();
+  });
+  await page.route('**/word-sources.json',async route=>{
+    await pending.promise;
+    await route.fulfill({json:{'我有经验。':item.sourceSentence}});
+  });
+  const warm=page.waitForRequest('**/lexicon/*.json');
+  await page.tap('#sidebar-toggle');
+  await page.tap('#wordbook-open');
+  await warm;
+  assert.equal(await page.locator('.study-definition').count(),0);
+  const first=await page.evaluate(()=>{
+    document.querySelector('[data-reveal]').click();
+    return [document.querySelector('.study-definition').textContent,document.querySelector('.word-example strong').textContent];
+  });
+  assert.match(first[0],/名词.*经历/);
+  assert.equal(first[1],'experience');
+  pending.resolve();
+  await page.locator('.study-definition').filter({hasText:'经验'}).waitFor();
+  assert.equal(await page.innerText('.word-example .example-translation'),'我有经验。');
+  assert.equal(await page.locator('.word-example .study-sentence').count(),1);
+  assert.equal(requests,1);
+});
+
+test('Prime only the active and next words, fetch the base in parallel and ignore late answers', async t => {
+  const page=await open(t,false);
+  const primary=Promise.withResolvers();
+  const pending=Promise.withResolvers();
+  t.after(()=>{primary.resolve();pending.resolve()});
+  const words=['took','important','experience'];
+  await page.evaluate(words=>localStorage.setItem('zhejiang-wordbook',JSON.stringify(
+    words.map(word=>({word,label:word})))),words);
+  const [first,baseForm,next,third]=await dictionaryFiles(page,['took','take','important','experience']);
+  assert.notEqual(first,baseForm);
+  const hits=[];
+  await page.route('**/lexicon/*.json',async route=>{
+    const path=route.request().url().slice(base.length);
+    hits.push(path);
+    if(path===first)await primary.promise;
+    if(path===baseForm)await pending.promise;
+    await route.fallback();
+  });
+  const warming=Promise.all([page.waitForRequest(base+first),page.waitForRequest(base+baseForm),page.waitForResponse(base+next)]);
+  await page.click('#wordbook-open');
+  await warming;
+  assert.deepEqual(hits.slice().sort(),[first,baseForm,next].sort());
+  await page.click('[data-reveal]');
+  primary.resolve();
+  assert.match(await page.innerText('.study-definition .dict-sense'),/拿/);
+  await page.click('[data-grade=fuzzy]');
+  const thirdReady=page.waitForRequest(base+third);
+  await page.click('[data-next]');
+  await thirdReady;
+  const meaning=await page.evaluate(()=>{
+    document.querySelector('[data-reveal]').click();
+    return document.querySelector('.study-definition').textContent;
+  });
+  assert.match(meaning,/重要/);
+  const late=page.waitForResponse(base+baseForm);
+  pending.resolve();
+  await late;
+  await page.click('[data-dictionary]');
+  assert.equal(await page.innerText('#dict-word'),'important');
+  assert.equal(await page.textContent('.study-definition'),meaning);
+  assert.equal(hits.length,4);
+});
+
+test('Data saver postpones dictionary downloads until reveal; failed requests can be retried', async t => {
+  const page=await open(t,false);
+  await page.evaluate(()=>{
+    Object.defineProperty(navigator,'connection',{value:{saveData:true},configurable:true});
+    localStorage.setItem('zhejiang-wordbook',JSON.stringify([{word:'learn',label:'learn'}]));
+  });
+  let calls=0;
+  await page.route('**/lexicon/*.json',route=>++calls===1 ? route.abort() : route.fallback());
+  await page.route('**/dict/l.json',route=>route.abort());
+  await page.click('#wordbook-open');
+  await page.locator('[data-reveal]').waitFor();
+  assert.equal(calls,0);
+  await page.click('[data-reveal]');
+  await page.locator('.study-definition .dict-fallback').waitFor();
+  await page.click('[data-dictionary]');
+  assert.match(await page.innerText('#dict-content .dict-senses'),/学习/);
+  assert.equal(calls,2);
+});
+
 test('The dedicated URL escapes an old cached homepage, upgrades the worker and survives offline reloads', async t => {
   const file = name => readFile(new URL('../'+name,import.meta.url),'utf8');
   const [home,book,worker] = await Promise.all(['index.html','wordbook.html','sw.js'].map(file));
@@ -221,6 +324,11 @@ test('The dedicated URL escapes an old cached homepage, upgrades the worker and 
     a.click();
   },root+path)]);
   await page.goto(root+'start.html');
+  const [filename]=await dictionaryFiles(await open(t,false),['learn']);
+  await page.evaluate(async ({directory,filename,body})=>{
+    const cache=await caches.open('exam-static:'+directory+':previous');
+    await cache.put(filename,new Response(body,{headers:{'Content-Type':'application/json'}}));
+  },{directory:prefix,filename,body:await file(filename)});
   await page.evaluate(async()=>{
     localStorage.setItem('zhejiang-wordbook',JSON.stringify([{word:'learn',label:'learn'}]));
     await navigator.serviceWorker.register('sw.js');
@@ -238,6 +346,8 @@ test('The dedicated URL escapes an old cached homepage, upgrades the worker and 
   await context.setOffline(true);
   await page.reload();
   assert.equal(await page.innerText('#wordbook-page .study-prompt h3'),'learn');
+  await page.click('[data-reveal]');
+  assert.match(await page.innerText('.study-definition .dict-sense'),/学习/);
   assert.equal(await page.locator('dialog[open],#exam-paper,#passage').count(),0);
 });
 

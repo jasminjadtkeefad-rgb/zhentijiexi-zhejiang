@@ -1,7 +1,7 @@
 import { createWordbook, renderExample } from './wordbook.js';
 import { nextReview } from './review.js';
 import { createWordMarks } from './word-marks.js';
-import { entry } from './fast-data.js';
+import { cachedEntry, canPrefetch, entry, entryKeys } from './fast-data.js';
 
 export const Dictionary = (() => {
   const norm = word => String(word || '').toLowerCase().replaceAll('’',"'").replace(/^[^a-z]+|[^a-z]+$/g,'');
@@ -32,6 +32,7 @@ export const Dictionary = (() => {
   const fileInput = $('#wordbook-file');
   const study = createWordbook({
     change: changeProgress,
+    prepare: item => { if (canPrefetch()) void lookup(item,{priority:'low'}); },
     definition: studyDefinition,
     openDictionary: item => openEntry(item, { fromBook:true })
   });
@@ -396,18 +397,43 @@ export const Dictionary = (() => {
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
     }, {button});
   }
-  async function lookup({word, lemma, pos}) {
-    const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
+  function cachedLookup({word, lemma, pos}) {
+    const found=cachedEntry(word);
     const e=(pos==='proper'&&found?.properEntry)||found||{};
-    const prototype=norm(e.prototype);
-    const b=(prototype && prototype!==(lemma||word) ? await entry(prototype) : base)||base||{};
+    const b=cachedEntry(norm(e.prototype))||cachedEntry(lemma||word)||{};
     return { e, b };
   }
-  async function studyDefinition(item) {
-    const { word, pos, zhContext, gloss } = item;
-    const { e, b } = await lookup(item);
-    return renderSenses(e, b, word, pos, zhContext, gloss) ||
-      '<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
+  async function lookup(item, {priority, onHeadword}={}) {
+    const requested=entryKeys(item.word,item.lemma);
+    await Promise.all([...requested].map(async key=>{
+      const row=await entry(key,priority);
+      // A slower base-form response should not block the word's own senses.
+      if (row && key===item.word && requested.size>1) onHeadword?.();
+    }));
+    const pair=cachedLookup(item);
+    const base=norm(pair.e.prototype);
+    if (!base || requested.has(base) || cachedEntry(base)!==undefined) return pair;
+    await entry(base,priority);
+    return cachedLookup(item);
+  }
+  function quickSenses(item) {
+    const {e,b}=cachedLookup(item);
+    return renderSenses(e,b,item.word,item.pos,item.zhContext,item.gloss);
+  }
+  async function studyDefinition(item,target) {
+    let preview=quickSenses(item);
+    if (preview) target.innerHTML=preview;
+    else target.textContent='正在加载释义…';
+    const { e, b } = await lookup(item,{onHeadword(){
+      if (!preview && target.isConnected) {
+        preview=quickSenses(item);
+        if (preview) target.innerHTML=preview;
+      }
+    }});
+    if (!target.isConnected) return;
+    const complete=renderSenses(e,b,item.word,item.pos,item.zhContext,item.gloss);
+    if (complete && complete!==preview) target.innerHTML=complete;
+    else if (!complete && !preview) target.innerHTML='<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
   }
   async function openEntry(item, { fromBook = false, button } = {}){
     const stamp=++generation;
@@ -418,14 +444,25 @@ export const Dictionary = (() => {
     status.textContent='';
     updateSave();
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
-    const immediate=renderSenses(null,null,word,pos,zhContext,gloss);
+    const immediate=quickSenses(item);
     const content=$('#dict-content');
     content.innerHTML=heading+(immediate?'<div class="dict-senses">'+immediate+'</div>':'')+
-      '<p class="dict-fallback" role="status">正在加载词典…</p>';
+      (immediate?'':'<p class="dict-fallback" role="status">正在加载词典…</p>');
+    const example=fromBook ? document.createElement('div') : null;
+    if(example){
+      example.className='word-example';
+      content.append(example);
+      void renderExample(example,item);
+    }
     $('#youdao-link').href='https://dict.youdao.com/result?word='+encodeURIComponent(word)+'&lang=en';
     if(!card.open)card.showModal();
     card.scrollTop=0;
-    const { e, b } = await lookup(item);
+    const { e, b } = await lookup(item,{onHeadword(){
+      if (immediate || stamp!==generation || !card.open) return;
+      const senses=quickSenses(item);
+      const loading=$('.dict-fallback',content);
+      if (senses && loading) loading.outerHTML='<div class="dict-senses">'+senses+'</div>';
+    }});
     if(stamp!==generation || !card.open)return;
     const exact=Boolean(e.uk||e.us||e.phone),pron=exact?e:(e.basePronunciation||b);
     const ipa=[['英',pron.uk],['美',pron.us],...(!pron.uk&&!pron.us?[['音标',pron.phone]]:[])].filter(x=>x[1]);
@@ -433,12 +470,7 @@ export const Dictionary = (() => {
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
     const senses=renderSenses(e,b,word,pos,zhContext,gloss);
     content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
-    if(fromBook){
-      const example=document.createElement('div');
-      example.className='word-example';
-      content.append(example);
-      void renderExample(example,item);
-    }
+    if(example)content.append(example);
   }
   let player;
   document.addEventListener('click',event=>{

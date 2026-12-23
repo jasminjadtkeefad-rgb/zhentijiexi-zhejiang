@@ -3,6 +3,8 @@ const release = '__RELEASE__';
 const root = new URL(self.registration.scope);
 const prefix = 'exam-static:' + root.pathname + ':';
 const name = prefix + release;
+const dictionaryName = 'exam-lexicon:' + root.pathname;
+const shards = new Set(__LEXICON_KEYS__.map(key=>new URL('lexicon/'+key+'.json',root).href));
 
 async function save(cache, key, response, home = false) {
   if (!cache || !response.ok || response.redirected) return;
@@ -29,8 +31,21 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     try {
+      // Shard filenames are hashes of the public JSON. Keep unchanged files
+      // across site releases, including files saved by the previous worker.
+      const dictionary = await caches.open(dictionaryName);
+      for (const request of await dictionary.keys()) {
+        if (!shards.has(request.url)) await dictionary.delete(request);
+      }
       for (const key of await caches.keys()) {
-        if (key.startsWith(prefix) && key!==name) await caches.delete(key);
+        if (!key.startsWith(prefix) || key===name) continue;
+        const previous = await caches.open(key);
+        for (const request of await previous.keys()) {
+          if (!shards.has(request.url)) continue;
+          const response = await previous.match(request);
+          if (response) await save(dictionary,request,response);
+        }
+        await caches.delete(key);
       }
     } catch {}
     await self.clients.claim();
@@ -45,7 +60,7 @@ self.addEventListener('fetch', event => {
   const home = request.mode==='navigate' && (path==='' || path==='index.html' || path==='wordbook.html');
   if (!home && (url.search || !/^(?:(?:data\/(?:\d{4}\/)?|henan\/|shandong\/|sichuan\/|liaoning\/|jiangsu\/|lexicon\/|dict\/)[\w-]+\.json|word-sources\.json|study-abroad-2019\.png)$/.test(path))) return;
   const key = home ? root.href : url.href;
-  const cache = caches.open(name).catch(()=>null);
+  const cache = caches.open(shards.has(key) ? dictionaryName : name).catch(()=>null);
   const cached = cache.then(store=>store?.match(key)).catch(()=>undefined);
   const reload = ['reload','no-cache'].includes(request.cache);
   // Both entry files contain the same app and route from location. Revalidate
