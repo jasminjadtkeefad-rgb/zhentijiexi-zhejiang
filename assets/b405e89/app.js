@@ -26,7 +26,7 @@ let wordSources = [];
 const E=escapeHTML;
 const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
-let mode='analysis', practice, selectedTypes=[];
+let mode='analysis', practice, selectedTypes=[], readSelection;
 let collapsed=false,drawer=false,readingMenu=false,showLabels=false;
 function restoreSettings(prefs){
   collapsed=prefs.sidebar==='collapsed';
@@ -54,17 +54,18 @@ function toggleSidebar(){
   if(mobile.matches)drawer=!drawer;
   else {collapsed=!collapsed;Learning.set('sidebar',collapsed?'collapsed':'expanded')}
   sidebar();
-  if(mobile.matches&&drawer)$('#year').focus();
+  if(mobile.matches&&drawer)$('.mode-nav [aria-pressed=true]')?.focus({preventScroll:true});
 }
 function nav(rows=selectedTypes.length ? practiceSections(catalog[year],selectedTypes) : catalog[year]){
-  const rr=rows.filter(u=>typeOf(u.id)==='reading');
-  $('#sidebar-year-value').textContent=year;
   const solving=mode==='practice';
   const choosing=mode==='setup';
   document.body.classList.toggle('practicing',solving);
   document.body.classList.toggle('choosing',choosing);
+  document.body.classList.toggle('viewing-book',mode==='wordbook');
   for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===(choosing?'practice':mode)));
-  if(choosing){$('#type-nav').replaceChildren();return}
+  if(choosing || mode==='wordbook'){$('#type-nav').replaceChildren();return}
+  const rr=rows.filter(u=>typeOf(u.id)==='reading');
+  $('#sidebar-year-value').textContent=year;
   $('#section-label').textContent=solving?'试卷目录':'题型';
   // A single reading submenu would move interleaved passages past other choices.
   const split=solving && rr.length>1 && rows.indexOf(rr.at(-1))-rows.indexOf(rr[0])+1!==rr.length;
@@ -127,20 +128,73 @@ function displayProvince(region){
   $('.type-card-name',link).textContent=label;
   document.title=name;
 }
-async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[]}={}){
+function bookURL(region){
+  const link=new URL(location.href);
+  link.hash='';
+  link.search='?mode=wordbook';
+  if(region!=='zhejiang')link.searchParams.set('province',region);
+  return link;
+}
+function bookProvince(region){
+  if(region!==province)catalog=null;
+  displayProvince(region);
+  document.title='我的单词本 · '+provinces.get(region);
+}
+function returnFromBook(){
+  if(history.state?.bookFrom)history.back();
+  else navigate(null,'r1',{view:'setup'});
+}
+function rememberLesson(region){
+  // History only needs UI state. Drafts and vocabulary stay in their existing stores.
+  const expanded=$$('#lesson-content details').flatMap((el,i)=>el.open?[i]:[]);
+  const beforeBook={top:window.scrollY,expanded,paper:readSelection?.()};
+  history.replaceState({...history.state,beforeBook},'');
+  history.pushState({bookFrom:mode,fromProvince:province},'',bookURL(region));
+}
+async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[],bookTab='learn'}={}){
   const stamp=++generation;
   clearTimeout(nextTimer);
   clearTimeout(hoverTimer);
   practice?.destroy();
   practice=null;
+  const historyLoad=initial && performance.getEntriesByType('navigation')[0]?.type==='back_forward';
+  const resume=!push && (mode==='wordbook' || historyLoad) ? history.state?.beforeBook : null;
+  // Let the browser finish restoring any URL fragment before restoring the exact reading position.
+  function restoreScroll(){
+    requestAnimationFrame(()=>{
+      if(stamp===generation)window.scrollTo({top:resume.top,behavior:'instant'});
+    });
+  }
+  if(resume?.paper && view==='setup'){
+    y=resume.paper.year;
+    types=resume.paper.types;
+  }
+  if(view==='wordbook' && push)rememberLesson(region);
+  readSelection=null;
+  if(mode==='wordbook')Dictionary.closeBook();
   mode=view;
   if(view!=='practice')sessionBar(null);
-  $('#check-dialog').close();
+  for(const dialog of $$('dialog[open]'))dialog.close();
   $('#check-dialog').replaceChildren();
   $('#practice-actions').hidden=true;
   $('#ink-tools').hidden=true;
   $('#main').setAttribute('aria-busy','true');
   $('#lesson-content').innerHTML=view==='analysis' ? '<p class="load-line" role="status">正在载入试卷…</p>' : '';
+  if(view==='wordbook'){
+    drawer=false;
+    unit=null;
+    selectedTypes=[];
+    bookProvince(region);
+    sidebar();
+    nav([]);
+    Dictionary.openBook(bookTab);
+    $('#main').setAttribute('aria-busy','false');
+    if(!initial){
+      window.scrollTo({top:0,behavior:'instant'});
+      $('#main').focus({preventScroll:true});
+    }
+    return;
+  }
   if(!catalog || province!==region){
     catalog=null;
     readingMenu=false;
@@ -197,7 +251,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     const request=new URLSearchParams(location.search);
     const linkedUnit=!push && validYear && request.get('mode')==='practice' && request.get('unit')===id &&
       sectionsFor(catalog[y],available).some(row=>row.id===id) ? id : null;
-    choosePaper({root:$('#lesson-content'),catalog,year,selected:available,styles:BOOKLET_TYPES,
+    readSelection=choosePaper({root:$('#lesson-content'),catalog,year,selected:available,styles:BOOKLET_TYPES,
       onYear:y=>{year=y;$('#year').value=y},
       start:(paperYear,first,picked)=>{
         // Keep the settings in the preceding entry so Back edits the same paper.
@@ -212,6 +266,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       }
     });
     $('#main').setAttribute('aria-busy','false');
+    if(resume)restoreScroll();
     if(!initial)$('#main').focus({preventScroll:true});
     return;
   }
@@ -228,7 +283,13 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     if(!solving || booklet)Dictionary.paintMarks($('#lesson-content'),[province,year,id],mode);
     const next = sections[sections.indexOf(target) + 1];
     if (!booklet && next) nextTimer = setTimeout(() => warmLesson(next.id), 400);
-    if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
+    if(resume){
+      if(anchor)highlightSection(document.getElementById(anchor.replace(/^#/,'')));
+      $$('#lesson-content details').forEach((el,i)=>{el.open=resume.expanded.includes(i)});
+      if($('#expand-all') && !$('.sentence-card:not([open])'))$('#expand-all').innerHTML='全部收起 '+icon('expand');
+      restoreScroll();
+      $('#main').focus({preventScroll:true});
+    }else if(anchor)requestAnimationFrame(()=>{if(stamp===generation)jump(anchor.replace(/^#/,''),false)});
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
   }catch(error){
     if(stamp!==generation)return;
@@ -423,14 +484,22 @@ function render(){
   $('#lesson-content').innerHTML=tabs+content;
   $('#lesson-content').classList.toggle('show-pos',showLabels);
 }
+function highlightSection(target){
+  if(!target)return;
+  const section=target.closest('.section-anchor')?.id||target.id;
+  $$('.section-tabs a').forEach(a=>a.classList.toggle('active',a.hash==='#'+section));
+}
 function jump(id,update=true){
   const target=document.getElementById(id);
   if(!target)return;
   if(target.matches('details'))target.open=true;
   target.scrollIntoView({block:'start',behavior:'instant'});
-  const section=target.closest('.section-anchor')?.id||id;
-  $$('.section-tabs a').forEach(a=>a.classList.toggle('active',a.hash==='#'+section));
-  if(update && location.hash!=='#'+id)history.pushState(history.state,'','#'+id);
+  highlightSection(target);
+  if(update && location.hash!=='#'+id){
+    const state={...history.state};
+    delete state.beforeBook;
+    history.pushState(state,'','#'+id);
+  }
 }
 function openAnswer(n){
   const q=questions.get(n);
@@ -455,7 +524,7 @@ function currentURL(){
   const practiceLink=p.get('mode')==='practice';
   const resume=practiceLink && history.state?.practiceStarted && p.has('unit') && p.has('year') && types.length;
   const choosing=home || p.get('mode')==='setup' || practiceLink;
-  const view=resume?'practice':choosing?'setup':'analysis';
+  const view=p.get('mode')==='wordbook'?'wordbook':resume?'practice':choosing?'setup':'analysis';
   if(practiceLink && !types.length && p.get('unit'))types.push(typeOf(p.get('unit')));
   const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
   return [p.get('year'),p.get('unit')||(view!=='analysis'||region!=='zhejiang'?'r1':'bank'),view,region,types];
@@ -476,6 +545,7 @@ function openWord(button) {
   Dictionary.open(button, source, offset);
 }
 function closeDrawer(){drawer=false;sidebar();$('#sidebar-toggle').focus({preventScroll:true})}
+document.addEventListener('wordbook-import-needed',()=>navigate(year,unitId,{view:'wordbook',bookTab:'plan'}));
 document.addEventListener('click',e=>{
   const b=e.target.closest('button,a');
   if(!b){if(e.target.matches('dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}return}
@@ -483,8 +553,20 @@ document.addEventListener('click',e=>{
   if(b.id==='dict-close'){$('#dictionary-dialog').close();return}
   if(b.id==='sidebar-toggle'||b.id==='sidebar-year-shortcut'){toggleSidebar();return}
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
-  if(!catalog)return;
   if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'setup'});return}
+  if(b.id==='wordbook-close'){returnFromBook();return}
+  if(b.dataset.mode==='wordbook'){
+    if(mode!=='wordbook')navigate(year,unitId,{view:'wordbook'});
+    else if(drawer)closeDrawer();
+    return;
+  }
+  if(mode==='wordbook' && b.dataset.mode && history.state?.fromProvince===province){
+    const from=history.state.bookFrom;
+    if(b.dataset.mode===from || (b.dataset.mode==='practice' && from==='setup')){
+      returnFromBook();
+      return;
+    }
+  }
   if(b.dataset.mode==='practice' && mode==='setup'){
     if(drawer)closeDrawer();
     $('#main').focus({preventScroll:true});
@@ -492,6 +574,7 @@ document.addEventListener('click',e=>{
   }
   if(b.dataset.mode==='practice'||b.id==='practice-reselect'){navigate(year,unitId,{view:'setup',types:selectedTypes});return}
   if(b.dataset.mode){navigate(year,unitId,{view:b.dataset.mode});return}
+  if(!catalog)return;
   if(b.dataset.type){
     const id=b.dataset.type;
     if(id==='reading'){
@@ -521,6 +604,13 @@ document.addEventListener('change',e=>{
   if(e.target.id==='province'){
     const region=e.target.value;
     const last=positions.get(region);
+    if(mode==='wordbook'){
+      bookProvince(region);
+      year=last?.year;
+      unitId=last?.id || (region==='zhejiang'?'bank':'r1');
+      history.replaceState(history.state,'',bookURL(region));
+      return;
+    }
     navigate(last?.year||year,last?.id||unitId,{region,view:mode==='analysis'?'analysis':'setup'});
   }
   if(e.target.id==='practice-jump')navigate(year,e.target.value,{types:selectedTypes});
@@ -537,7 +627,7 @@ mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 async function start(){
   hydrateIcons();sidebar();
   const [y,id,view,region,types]=currentURL();
-  if(view!=='setup' && region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
+  if(view!=='setup' && view!=='wordbook' && region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
   await navigate(y,id,{view,region,types,push:false,anchor:location.hash,initial:true});
 }
 start();

@@ -177,6 +177,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     if (first) start(years.value,first.id,[...chosen]);
   };
   draw(selected);
+  return () => ({year:years.value,types:[...chosen]});
 }
 
 const bar = $('#practice-bar');

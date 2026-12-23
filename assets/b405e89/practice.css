@@ -1,8 +1,8 @@
 /* Three persistent module entries. The year and table of contents follow the selected module. */
 .topbar-actions {display:flex;align-items:center;gap:12px;flex:none}
-#account-open [data-icon],:is(.practicing,.choosing) #account-open .account-label {display:none}
-:is(.practicing,.choosing) #account-open {display:grid;place-items:center;width:36px;height:36px;padding:0;background:transparent;border:0}
-:is(.practicing,.choosing) #account-open [data-icon] {display:block;color:#53647b}
+#account-open [data-icon],:is(.practicing,.choosing,.viewing-book) #account-open .account-label {display:none}
+:is(.practicing,.choosing,.viewing-book) #account-open {display:grid;place-items:center;width:36px;height:36px;padding:0;background:transparent;border:0}
+:is(.practicing,.choosing,.viewing-book) #account-open [data-icon] {display:block;color:#53647b}
 .province-switch {display:flex;position:relative;align-items:center}
 .province-switch select {
   appearance:none;cursor:pointer;border:1px solid #d5e2f6;background:#f1f6ff;color:#195aa9;
@@ -44,7 +44,7 @@
 .mode-nav {display:grid;gap:4px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:17px}
 .mode-nav .type-link {min-height:44px;border-radius:11px;color:#40495b}
 .mode-nav .type-link:hover {background:#f4f6fa;box-shadow:none;transform:none}
-.mode-nav .type-link[aria-pressed=true],body:has(#wordbook-dialog[open]) #wordbook-open {background:#e8f1ff;color:#145ab1}
+.mode-nav .type-link[aria-pressed=true] {background:#e8f1ff;color:#145ab1}
 .mode-nav .type-link[aria-pressed=true] svg {stroke-width:2}
 .mode-nav .type-card-name {font-size:15px}
 .sidebar-year {display:flex;align-items:center;gap:14px;margin-bottom:17px}
@@ -246,10 +246,11 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 }
 
 /* Picking a year and the types to include in a focused practice session. */
-.choosing :is(.lesson-hero,.page-footer,.sidebar-year,.sidebar-year-shortcut,#type-nav,#section-label) {display:none}
-.choosing .mode-nav {border-bottom:0}
-.choosing:not(.sidebar-open) .study-sidebar {box-shadow:none}
-.choosing main {max-width:none;padding:0;margin:0}
+:is(.choosing,.viewing-book) :is(.lesson-hero,.page-footer,.sidebar-year,.sidebar-year-shortcut,#type-nav,#section-label) {display:none}
+:is(.choosing,.viewing-book) .mode-nav {border-bottom:0}
+:is(.choosing,.viewing-book):not(.sidebar-open) .study-sidebar {box-shadow:none}
+:is(.choosing,.viewing-book) main {max-width:none;padding:0;margin:0}
+.viewing-book #lesson-content {display:none}
 #practice-setup {
   --setup-gap:clamp(12px,1.7vh,18px);
   display:flex;flex-direction:column;background:white;margin:0;

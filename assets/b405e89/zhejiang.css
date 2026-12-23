@@ -139,19 +139,29 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
   border-bottom:1px solid var(--line);
 }
 .wordbook-heading h2 {font-size:22px}
-#wordbook-dialog {width:608px;--book-gutter:28px}
-#wordbook-dialog .wordbook-heading {padding:19px var(--book-gutter);gap:18px;z-index:2}
-#wordbook-title,.book-views,.book-views button,.study-link,.study-primary,.study-reveal,.study-result,
+#wordbook-page {
+  --book-gutter:clamp(24px,3vw,54px);
+  min-height:calc(100vh - var(--bar-height));min-height:calc(100dvh - var(--bar-height));
+  background:white;padding:0 var(--book-gutter) max(28px,env(safe-area-inset-bottom,0px))
+}
+#wordbook-page .wordbook-heading {
+  display:flex;align-items:center;top:var(--bar-height);z-index:2;gap:13px;
+  padding:clamp(19px,3vh,32px) 0
+}
+#wordbook-close {width:40px;height:40px;border-radius:12px;background:#e7f1ff;color:#145ab1}
+#wordbook-close:hover {background:#d9eaff}
+#wordbook-close svg {width:21px;height:21px}
+.book-views,.book-views button,.study-link,.study-primary,.study-reveal,.study-result,
 .study-ratings span,.plan-intervals summary,.study-progress,.study-empty,#wordbook-sync-status {
   display:flex;
   align-items:center;
 }
-#wordbook-title {gap:9px;font-size:20px;margin-right:auto}
-#wordbook-title svg {width:23px;height:23px;color:#2265ab}
+#wordbook-title {font-size:28px;margin-right:auto;letter-spacing:0;color:var(--navy)}
 .book-views {background:#f0f1f5;border-radius:11px;padding:4px;gap:2px}
 .book-views button {justify-content:center;gap:6px;border-radius:8px;color:#60616a;font-size:14px;padding:7px 17px;line-height:1.4}
 .book-views button[aria-pressed=true] {background:white;color:#145da6;font-weight:600;box-shadow:0 1px 4px #22396022}
-#wordbook-content {padding:18px var(--book-gutter) 26px;overflow-wrap:anywhere}
+#wordbook-content {max-width:800px;margin:auto;padding:clamp(22px,4vh,42px) 0 26px;overflow-wrap:anywhere}
+#wordbook-page .study-empty {padding-top:clamp(80px,20vh,220px)}
 #wordbook-content:empty,#wordbook-study-error:empty {display:none}
 #wordbook-content[aria-busy] button {pointer-events:none;opacity:.65}
 #wordbook-study-error {font-size:14px;color:var(--red);padding:0 var(--book-gutter) 18px}
@@ -238,26 +248,34 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
 .wordbook-entry-gloss {color:#636369;font-size:14px;line-height:1.6;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .plan-when {flex-shrink:0;display:grid;justify-items:end;gap:5px}
 .plan-when small {font-size:12px;line-height:1.4;color:#636369;font-variant-numeric:tabular-nums}
-#wordbook-dialog[data-view=learn] :is(#wordbook-file-actions,#wordbook-import,#wordbook-import-status) {display:none}
-#wordbook-dialog .dictionary-actions {position:static;padding:13px var(--book-gutter);color:#1466b8;font-size:14px}
+#wordbook-page[data-view=learn] :is(#wordbook-file-actions,#wordbook-import,#wordbook-import-status) {display:none}
+#wordbook-page .dictionary-actions {position:static;padding:13px var(--book-gutter);color:#1466b8;font-size:14px}
 #wordbook-import {background:#f1f6fd;padding:15px var(--book-gutter);font-size:14px;line-height:1.7}
 #wordbook-import .dictionary-actions {padding:8px 0 0;justify-content:flex-start;background:transparent;border:0;font-weight:600}
 #wordbook-import-status {font-size:14px;line-height:1.6;padding:12px var(--book-gutter)}
-#wordbook-dialog #wordbook-sync-status:not(:empty) {font-size:13px;line-height:1.7;padding:14px var(--book-gutter);gap:10px;background:#fafafc;border-top:1px solid var(--line);color:#616674;justify-content:space-between}
+#wordbook-page #wordbook-sync-status:not(:empty) {font-size:13px;line-height:1.7;padding:14px var(--book-gutter);gap:10px;background:#fafafc;border-top:1px solid var(--line);color:#616674;justify-content:space-between}
 #wordbook-sync-status button {flex-shrink:0;color:#1466b8}
+@media(min-width:721px) {
+  .study-prompt {padding-top:clamp(36px,7vh,76px)}
+  .study-prompt h3 {font-size:52px}
+  .study-prompt .study-sentence {max-width:680px;margin:28px auto 0;font-size:22px}
+  .study-reveal {margin:36px auto 44px;font-size:15px;padding:12px 21px}
+  .study-ratings {gap:18px;padding-top:28px}
+  .study-ratings button {padding:17px 8px}
+}
 @media(max-width:540px){
-  #wordbook-dialog {--book-gutter:18px;max-height:92dvh}
-  #wordbook-dialog .wordbook-heading {flex-wrap:wrap;gap:14px;padding:15px var(--book-gutter)}
-  #wordbook-title {font-size:18px}
-  .book-views {order:3;width:100%}
-  .book-views button {flex:1;padding:7px 10px}
-  #wordbook-content {padding-block:12px 19px}
-  .study-prompt {padding:20px 1px 0}
+  #wordbook-page {--book-gutter:16px}
+  #wordbook-page .wordbook-heading {gap:9px;padding:16px 0}
+  #wordbook-close {width:34px;height:34px;border-radius:10px}
+  #wordbook-title {font-size:clamp(18px,5.1vw,22px)}
+  .book-views button {padding:8px 10px;gap:4px}
+  #wordbook-content {padding-block:18px 19px}
+  .study-prompt {padding:clamp(20px,calc(12vh - 52px),58px) 1px 0}
   .study-sentence {font-size:18px;line-height:1.6;margin-top:17px}
   .study-ratings {gap:7px;padding-top:16px}
   .study-ratings span {font-size:15px;gap:3px}
   .study-ratings svg {height:16px;width:16px}
-  .study-reveal {margin:21px auto 24px}
+  .study-reveal {margin:clamp(21px,4vh,35px) auto}
   .study-answer {padding:12px}
   .study-result {justify-content:center}
   .study-result .study-primary {width:100%}
@@ -268,6 +286,7 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
   .plan-when small {font-size:11px}
 }
 @media(max-width:360px){
+  .book-views [data-icon] {display:none}
   .plan-filters button {grid-column:span 6}
   .study-ratings svg {display:none}
 }

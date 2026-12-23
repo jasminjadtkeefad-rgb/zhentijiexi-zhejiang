@@ -111,7 +111,7 @@ function planEntry(item, now) {
 }
 
 export function createWordbook({ change, definition, openDictionary }) {
-  const book = $('#wordbook-dialog');
+  const book = $('#wordbook-page');
   const content = $('#wordbook-content');
   const error = $('#wordbook-study-error');
   const views = $$('[data-book-view]', book);
@@ -123,7 +123,7 @@ export function createWordbook({ change, definition, openDictionary }) {
   function switchView(view) {
     book.dataset.view = view;
     for (const button of views) button.setAttribute('aria-pressed', String(button.dataset.bookView === view));
-    book.scrollTop = 0;
+    if (!book.hidden) window.scrollTo({ top:0, behavior:'instant' });
   }
 
   function start(cards = null) {
@@ -168,7 +168,7 @@ export function createWordbook({ change, definition, openDictionary }) {
     }
     if (!words.size) {
       content.innerHTML = '<div class="study-empty">' + icon('book') +
-        '<p class="wordbook-empty">还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。</p></div>';
+        '<p class="wordbook-empty">暂无收藏单词</p></div>';
       return;
     }
     const now = Date.now();
@@ -302,7 +302,7 @@ export function createWordbook({ change, definition, openDictionary }) {
       current = null;
       revealed = false;
       graded = false;
-      book.scrollTop = 0;
+      window.scrollTo({ top:0, behavior:'instant' });
     } else if (data.grade && current && !graded) {
       return void saveProgress(current, { rating: data.grade });
     } else if (data.star) {

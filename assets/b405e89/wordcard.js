@@ -10,7 +10,7 @@ export const Dictionary = (() => {
   const short = {vt:'v',vi:'v',modal:'aux',int:'interj',abbr:'contract',a:'adj',excl:'interj',pl:'n'};
   let generation = 0;
   const bookKey = 'zhejiang-wordbook';
-  const book = $('#wordbook-dialog');
+  const book = $('#wordbook-page');
   const card = $('#dictionary-dialog');
   const marks = createWordMarks(norm);
   const save = $('#wordbook-save');
@@ -150,10 +150,9 @@ export const Dictionary = (() => {
     const sync = $('#wordbook-sync-status');
     const message = Account.user
       ? syncError || (!remoteReady ? '正在加载云端单词本…' : '')
-      : Account.error || (Account.user === undefined ? '正在检查登录状态…' : '学习进度仅保存在本机');
+      : Account.error || (Account.user === undefined ? '正在检查登录状态…' : '');
     sync.innerHTML = (message ? '<span>' + escapeHTML(message) + '</span>' : '') +
-      (syncError || Account.error ? '<button id="wordbook-retry" type="button">重试</button>' : '') +
-      (Account.user === null ? '<button id="wordbook-login" type="button">保存说明</button>' : '');
+      (syncError || Account.error ? '<button id="wordbook-retry" type="button">重试</button>' : '');
     try{
       study.render(savedWords(), Account.user === null || remoteReady);
     }catch{
@@ -217,7 +216,7 @@ export const Dictionary = (() => {
       syncError=error.message;
       if(error.status===401 || error.code==='ACCOUNT_CHANGED')void Account.refresh();
     }
-    if(book.open)renderBook();
+    if(!book.hidden)renderBook();
     updateSave();
     return !syncError;
   }
@@ -244,26 +243,25 @@ export const Dictionary = (() => {
     if(event.detail?.login && userId){
       renderImport();
       if(!importPanel.hidden){
-        study.reset('plan');
-        if(!book.open)book.showModal();
+        if(book.hidden) document.dispatchEvent(new Event('wordbook-import-needed'));
+        else study.reset('plan');
       }
     }
-    if(book.open)renderBook();
+    if(!book.hidden)renderBook();
     updateSave();
   });
   document.addEventListener('learning-refresh',event=>event.detail.tasks.push(syncWords()));
-  $('#wordbook-open').addEventListener('click',()=>{
-    study.reset();
+  function openBook(tab) {
+    study.reset(tab);
+    book.hidden=false;
     renderBook();
-    book.showModal();
     void syncWords();
-  });
-  $('#wordbook-close').addEventListener('click',()=>book.close());
-  book.addEventListener('close', () => {
-    if (!book.open) study.reset();
-  });
+  }
+  function closeBook() {
+    book.hidden=true;
+    study.reset();
+  }
   $('#wordbook-sync-status').addEventListener('click',event=>{
-    if(event.target.closest('#wordbook-login'))return Account.open();
     if(event.target.closest('#wordbook-retry'))return Account.error ? void Account.refresh() : void syncWords();
   });
   save.addEventListener('click',async ()=>{
@@ -303,7 +301,7 @@ export const Dictionary = (() => {
       if(activeWord===selected && Account.user?.id===userId){
         status.textContent=existing?'已移出单词本。':userId?'已同步到云端。':'已保存到此浏览器。';
       }
-      bookChanged=book.open;
+      bookChanged=!book.hidden;
     }catch(error){
       if(activeWord===selected && Account.user?.id===userId){
         status.textContent=userId?error.message:'无法保存，请检查浏览器的站点存储设置。';
@@ -455,9 +453,9 @@ export const Dictionary = (() => {
   card.addEventListener('close',()=>{
     player?.pause();
     if(!card.open)$('#dict-content').replaceChildren();
-    if(bookChanged && book.open){
+    if(bookChanged && !book.hidden){
       renderBook();
-      $('#wordbook-close').focus();
+      $('#wordbook-close').focus({preventScroll:true});
     }
     bookChanged=false;
   });
@@ -465,5 +463,5 @@ export const Dictionary = (() => {
     loadedAccount = Account.user.id;
     void syncWords();
   }
-  return {open,labels,paintMarks:marks.paint};
+  return {open,openBook,closeBook,labels,paintMarks:marks.paint};
 })();

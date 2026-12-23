@@ -40,7 +40,7 @@
     <button class="type-link" type="button" data-mode="analysis" title="历年真题解析" aria-label="历年真题解析">
       <span class="type-icon" data-icon="reading"></span><span class="type-card-name">历年真题解析</span>
     </button>
-    <button type="button" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
+    <button type="button" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" data-mode="wordbook" aria-controls="wordbook-page">
       <span class="type-icon" data-icon="book"></span><span class="type-card-name">我的单词本</span>
     </button>
   </nav>
@@ -62,6 +62,28 @@
 </div>
 <div id="lesson-content"><p role="status">正在载入试卷…</p></div>
 <footer class="page-footer"><a href="#main">回到顶部</a></footer>
+<section id="wordbook-page" hidden aria-labelledby="wordbook-title">
+  <div class="wordbook-heading">
+    <button type="button" class="icon-button" id="wordbook-close" aria-label="返回" title="返回"><span data-icon="back"></span></button>
+    <h1 id="wordbook-title">我的单词本</h1>
+    <div class="book-views" role="group" aria-label="单词本视图">
+      <button type="button" data-book-view="learn" aria-pressed="true"><span data-icon="layers"></span>学习</button>
+      <button type="button" data-book-view="plan" aria-pressed="false"><span data-icon="calendar"></span>计划</button>
+    </div>
+  </div>
+  <div id="wordbook-content"></div>
+  <p id="wordbook-study-error" role="alert"></p>
+  <div id="wordbook-sync-status" role="status"></div>
+  <div id="wordbook-import" hidden>
+    <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
+    <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
+  </div>
+  <div class="dictionary-actions" id="wordbook-file-actions" hidden>
+    <button id="wordbook-file-button" type="button">导入备份文件</button>
+    <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
+  </div>
+  <p id="wordbook-import-status" role="status"></p>
+</section>
 </main></div>
 <div id="ink-tools" hidden></div>
 <dialog class="answer-dialog" id="check-dialog" aria-labelledby="check-title"></dialog>
@@ -90,28 +112,6 @@
     <button type="button" id="wordbook-save" aria-pressed="false">加入单词本</button>
     <a id="youdao-link" target="_blank" rel="noopener noreferrer">有道词典 <span data-icon="external"></span></a>
   </div>
-</dialog>
-<dialog class="dictionary-dialog" id="wordbook-dialog" aria-labelledby="wordbook-title">
-  <div class="dictionary-top wordbook-heading">
-    <h2 id="wordbook-title"><span data-icon="book"></span>我的单词本</h2>
-    <div class="book-views" role="group" aria-label="单词本视图">
-      <button type="button" data-book-view="learn" aria-pressed="true"><span data-icon="layers"></span>学习</button>
-      <button type="button" data-book-view="plan" aria-pressed="false"><span data-icon="calendar"></span>计划</button>
-    </div>
-    <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
-  </div>
-  <div id="wordbook-content"></div>
-  <p id="wordbook-study-error" role="alert"></p>
-  <div id="wordbook-sync-status" role="status"></div>
-  <div id="wordbook-import" hidden>
-    <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
-    <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
-  </div>
-  <div class="dictionary-actions" id="wordbook-file-actions" hidden>
-    <button id="wordbook-file-button" type="button">导入备份文件</button>
-    <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
-  </div>
-  <p id="wordbook-import-status" role="status"></p>
 </dialog>
 <dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">
   <div class="dictionary-top wordbook-heading">
