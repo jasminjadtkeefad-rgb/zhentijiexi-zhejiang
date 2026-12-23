@@ -190,13 +190,19 @@ function word(en,t,idx=-1,gloss=''){
   if(!/[a-z]/i.test(label)||/^\d/.test(label))return E(label);
   return '<button type="button" class="word" lang="en" '+(province!=='zhejiang'&&mode==='practice'?'data-pin ':'')+'data-word="'+E(label)+'" data-lemma="'+E(lemma||label)+'" data-pos="'+E(pos||'')+'" data-sid="'+idx+'" data-offset="'+(t[7]??a)+'"'+(gloss?' data-gloss="'+E(gloss)+'"':'')+'>'+E(label)+'</button>';
 }
+// Keep punctuation with the preceding button or syntax token, outside the hit area.
+function withPunctuation(token, gap) {
+  const tail = token && gap.match(/^[.,!?;:’”")，。？！；：、）]+/);
+  if (!tail) return token + E(gap);
+  return '<span class="word-tail">' + token + E(tail[0]) + '</span>' + E(gap.slice(tail[0].length));
+}
 function words(text,tokens=null,sid=-1,low=0,high=text.length){
   const rows=tokens||unit.lex?.[text]||[...text.matchAll(fallbackWords)].map(m=>{
     const key=m[0].toLowerCase();
     const lemma=unit.lemmas && Object.hasOwn(unit.lemmas,key) ? unit.lemmas[key] : m[0];
     return [m.index,m.index+m[0].length,'',lemma];
   });
-  let cursor=low,out='';
+  let cursor=low,out='',previous='';
   const original=sentences[sid];
   const gs=(original?.en===text?original.gloss:null)||unit.lexGloss?.[text]||{};
   if (rows.length && rows[0][5] == null && original?.en !== text) {
@@ -206,9 +212,11 @@ function words(text,tokens=null,sid=-1,low=0,high=text.length){
   for(const t of rows){
     if(t[0]<low||t[1]>high)continue;
     const index=t[5]??sid;
-    out+=E(text.slice(cursor,t[0]))+word(text,t,index,t[6]||gs[t[0]]||'');cursor=t[1];
+    out+=withPunctuation(previous,text.slice(cursor,t[0]));
+    previous=word(text,t,index,t[6]||gs[t[0]]||'');
+    cursor=t[1];
   }
-  return out+E(text.slice(cursor,high));
+  return out+withPunctuation(previous,text.slice(cursor,high));
 }
 function answerLabel(q) {
   if(!q.a)return q.answerText||'见解析';
@@ -306,7 +314,7 @@ function syntax(s,i){
     const end=n+1<s.tokens.length?s.tokens[n+1][0]:s.en.length;
     const token='<span class="token pos-'+family(t[2])+'">'+word(s.en,t,i,s.gloss?.[t[0]]||'')+'<small class="token-pos">'+E(posName(t[2]).replace(/^[a-z]+\. /,''))+'</small></span>';
     const prefix=n===0?E(s.en.slice(0,t[0])):'';
-    groups.at(-1).items.push(prefix+token+E(s.en.slice(t[1],end)));
+    groups.at(-1).items.push(prefix+withPunctuation(token,s.en.slice(t[1],end)));
   }
   return groups.map(g=>'<span class="syntax-group role-'+roleClass(g.role)+'"><span class="syntax-words" lang="en">'+g.items.join('')+'</span><span class="syntax-label">'+E(g.role)+'</span></span>').join('');
 }
