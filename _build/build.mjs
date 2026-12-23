@@ -64,7 +64,10 @@ for (const [word,row] of Object.entries(entries)) {
   if (base && Object.hasOwn(entries,base) && part(word)!==part(base)) otherBases[word]=base;
 }
 const compact = {target:'es2020',minify:true,charset:'utf8',legalComments:'none'};
-const css = (await transform(['styles','zhejiang','practice'].map(n=>read(assets+n+'.css')).join('\n'),
+const fontFiles = [...read('font-faces.css').matchAll(/url\("(fonts\/[a-z0-9-]+\.woff2)"\)/g)].map(match=>match[1]);
+assert.ok(fontFiles.length > 0, 'Missing local fonts');
+const styles = ['font-faces.css', ...['styles','zhejiang','practice'].map(n=>assets+n+'.css'), 'typography.css'];
+const css = (await transform(styles.map(read).join('\n'),
   {...compact,loader:'css'})).code;
 const modules = await build({
   absWorkingDir:process.cwd(),
@@ -79,10 +82,13 @@ const template=read('_build/template.html')
   .replace('/* INLINE_CSS */',()=>css)
   .replace('<!-- LESSONS -->',()=>embedded)
   .replace('/* INLINE_APP */',()=>code);
-const worker=read('_build/worker.js').replace('__LEXICON_KEYS__',JSON.stringify(shards.map(([,key])=>key)));
+const worker=read('_build/worker.js').replace('__LEXICON_KEYS__',JSON.stringify(shards.map(([,key])=>key)))
+  .replace('__FONT_FILES__',JSON.stringify(fontFiles));
 const fingerprint=createHash('sha256').update(template).update(worker);
-for (const file of [...files,'study-abroad-2019.png','word-sources.json']) {
-  fingerprint.update(file).update(readFileSync(file));
+for (const file of [...files,...fontFiles,'study-abroad-2019.png','word-sources.json']) {
+  const data=readFileSync(file);
+  if (file.endsWith('.woff2')) assert.equal(data.toString('ascii',0,4),'wOF2',file);
+  fingerprint.update(file).update(data);
 }
 const release=fingerprint.digest('hex').slice(0,16);
 const html=template.replace('__RELEASE__',release);

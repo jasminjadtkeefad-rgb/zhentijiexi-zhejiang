@@ -5,6 +5,7 @@ const prefix = 'exam-static:' + root.pathname + ':';
 const name = prefix + release;
 const dictionaryName = 'exam-lexicon:' + root.pathname;
 const shards = new Set(__LEXICON_KEYS__.map(key=>new URL('lexicon/'+key+'.json',root).href));
+const fonts = new Set(__FONT_FILES__.map(key=>new URL(key,root).href));
 
 async function save(cache, key, response, home = false) {
   if (!cache || !response.ok || response.redirected) return;
@@ -13,6 +14,8 @@ async function save(cache, key, response, home = false) {
     if (!type.startsWith('text/html')) return;
     const content = await response.clone().text();
     if (!content.includes('<meta name="exam-release" content="' + release + '">')) return;
+  } else if (fonts.has(key)) {
+    if (!type.startsWith('font/woff2')) return;
   } else if (!type.startsWith('application/json') && !type.startsWith('image/png')) return;
   await cache.put(key, response);
 }
@@ -58,7 +61,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return;
   const path = url.pathname.slice(root.pathname.length);
   const home = request.mode==='navigate' && (path==='' || path==='index.html' || path==='wordbook.html');
-  if (!home && (url.search || !/^(?:(?:data\/(?:\d{4}\/)?|henan\/|shandong\/|sichuan\/|liaoning\/|jiangsu\/|lexicon\/|dict\/)[\w-]+\.json|word-sources\.json|study-abroad-2019\.png)$/.test(path))) return;
+  if (!home && !fonts.has(url.href) && (url.search || !/^(?:(?:data\/(?:\d{4}\/)?|henan\/|shandong\/|sichuan\/|liaoning\/|jiangsu\/|lexicon\/|dict\/)[\w-]+\.json|word-sources\.json|study-abroad-2019\.png)$/.test(path))) return;
   const key = home ? root.href : url.href;
   const cache = caches.open(shards.has(key) ? dictionaryName : name).catch(()=>null);
   const cached = cache.then(store=>store?.match(key)).catch(()=>undefined);

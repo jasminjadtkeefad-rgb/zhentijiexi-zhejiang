@@ -37,6 +37,84 @@ async function open(t, mobile) {
   return page;
 }
 
+for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(mobile?'mobile':'desktop'), async t=>{
+  const page=await open(t,mobile);
+  const size=(desktop,phone)=>mobile?phone:desktop;
+  const check=async (selector,px,family,line,weight)=>{
+    const style=await page.locator(selector).first().evaluate(el=>{
+      const s=getComputedStyle(el);
+      return [s.fontFamily,s.fontSize,parseFloat(s.lineHeight),Number(s.fontWeight)];
+    });
+    assert.match(style[0],family,selector);
+    assert.equal(style[1],px+'px',selector);
+    if (line) assert.ok(Math.abs(style[2]-px*line)<0.05,selector+' line height');
+    if (weight) assert.equal(style[3],weight,selector+' weight');
+  };
+  const han=/Source Han Sans SC/, english=/^Georgia, "Times New Roman"/;
+  await check('.brand-name',size(24,20),han);
+  await check('#practice-year',size(16,15),han);
+  await page.evaluate(()=>document.fonts.ready);
+  const loaded=await page.evaluate(()=>[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family));
+  assert.ok(loaded.some(f=>f.includes('Source Han Sans SC')));
+  assert.ok(!loaded.some(f=>f.includes('Inter')));
+  await page.click('[data-passage=r1]');
+  await page.click('#practice-start');
+  await check('.exam-heading h2',size(22,20),english,1.3,700);
+  await check('.exam-passage',size(20,18),english,1.8);
+  await check('.exam-stem',size(19,18),english,1.65);
+  await check('.exam-choices button',size(19,18),english,1.65);
+  await page.goto(base+'?year=2026&unit=r1');
+  await check('.reading-subnav-label',size(22,20),english,1.3,700);
+  await check('.article .word',size(20,18),english,1.8);
+  await check('.sentence-line',size(20,18),english,1.8);
+  await check('.choice-text',size(19,18),english,1.65);
+  await check('.grammar-content p',16,han,1.8,400);
+  await check('.explanation p',16,han,1.8,400);
+  await check('.translation p',size(17,16),han,1.8);
+  await check('.key-word',size(18,17),english);
+  assert.equal(await page.locator('.article p+p').first().evaluate(el=>getComputedStyle(el).marginTop),'16px');
+  await page.locator('#passage .word[data-word=behavior]').first().click();
+  await check('#dict-word',size(26,24),/^Inter/,1.3,600);
+  await check('.phonetic-ipa',size(16,15),/^Arial/);
+  await check('.dict-sense',16,han,1.8);
+  await page.click('#wordbook-save');
+  await page.click('#dict-close');
+  if (mobile) await page.click('#sidebar-toggle');
+  await page.click('#wordbook-open');
+  await page.click('[data-book-view=learn]');
+  await check('.study-prompt h3',size(26,24),/^Inter/,1.3,600);
+  await check('.study-sentence',size(20,18),english,1.8);
+  await page.click('[data-book-view=plan]');
+  await check('.wordbook-entry-word',size(26,24),/^Inter/,1.3,600);
+  await page.evaluate(()=>document.fonts.ready);
+  assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Inter')&&f.status==='loaded')));
+  assert.ok(await page.evaluate(()=>performance.getEntriesByType('resource')
+    .filter(r=>r.initiatorType==='css' || r.name.endsWith('.woff2')).every(r=>r.name.startsWith(location.origin+'/'))));
+});
+
+test('Narrow screens keep matching sentences inline and word banks inside their columns',async t=>{
+  const page=await open(t,true);
+  for (const width of [320,390,768]) {
+    await page.setViewportSize({width,height:844});
+    for (const path of ['?province=shandong&year=2009&unit=match','?year=2013&unit=bank','?year=2026&unit=bank']) {
+      await page.goto(base+path);
+      await page.locator('.matching-group,.word-bank').first().waitFor();
+      const clipped=await page.evaluate(async()=>{
+        await document.fonts.ready;
+        const elems=document.querySelectorAll('.word-bank-wrap,.matching-group,.bank-item,.bank-item .word,.matching-row,.exam-pool b');
+        return [...elems].filter(el=>el.clientWidth && el.scrollWidth>el.clientWidth+2).map(el=>el.textContent.slice(0,40));
+      });
+      assert.deepEqual(clipped,[],width+' '+path);
+    }
+  }
+  await page.goto(base+'?year=2026&unit=r1');
+  const end=page.locator('#s-1 .word-tail').filter({hasText:'activist'}).first();
+  await end.scrollIntoViewIfNeeded();
+  assert.equal(await end.locator('.word').textContent(),'activist');
+  assert.ok((await end.textContent()).endsWith(','));
+  assert.equal(await end.evaluate(el=>el.getClientRects().length),1);
+});
+
 async function overview(page,studied,total) {
   const home=page.locator('#wordbook-overview');
   await home.waitFor();
