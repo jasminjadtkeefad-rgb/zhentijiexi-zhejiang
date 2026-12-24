@@ -52,6 +52,8 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
     if (weight) assert.equal(style[3],weight,selector+' weight');
   };
   const han=/Source Han Sans SC/, english=/^Georgia, "Times New Roman"/;
+  const headerHeight=size(56,52);
+  assert.equal((await page.locator('.topbar').boundingBox()).height,headerHeight);
   await check('.brand-name',size(24,20),han);
   await check('#practice-year',size(16,15),han);
   await page.evaluate(()=>document.fonts.ready);
@@ -61,6 +63,11 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
   await page.click('[data-passage=r1]');
   await page.click('#practice-start');
   await check('.exam-heading h2',size(22,20),english,1.3,700);
+  assert.equal((await page.locator('#practice-bar').boundingBox()).height,46);
+  for (const selector of ['#practice-size','#practice-reselect','#practice-jump']) {
+    const {y,height}=await page.locator(selector).boundingBox();
+    assert.ok(y>=0 && y+height<=46 && height>=(selector==='#practice-jump'?36:44),selector);
+  }
   await check('.exam-passage',size(20,18),english,1.8);
   await check('.exam-stem',size(19,18),english,1.65);
   await check('.exam-choices button',size(19,18),english,1.65);
@@ -74,6 +81,10 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
   await check('.translation p',size(17,16),han,1.8);
   await check('.key-word',size(18,17),english);
   assert.equal(await page.locator('.article p+p').first().evaluate(el=>getComputedStyle(el).marginTop),'16px');
+  await page.click('.section-tabs a[href="#sentences"]');
+  const top=(await page.locator('#sentences').boundingBox()).y;
+  assert.ok(Math.abs(top-headerHeight-16)<1,'Only one header offset above the selected section');
+  await page.click('.section-tabs a[href="#passage"]');
   await page.locator('#passage .word[data-word=behavior]').first().click();
   await check('#dict-word',size(26,24),/^Inter/,1.3,600);
   await check('.phonetic-ipa',size(16,15),/^Arial/);
