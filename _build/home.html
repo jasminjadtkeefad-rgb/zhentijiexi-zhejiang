@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F5F7">
+  <meta name="description" content="浙江、河南、山东、四川、辽宁专升本和江苏专转本英语历年真题及选编，在线刷题、手写标记、查词和复习。浙江卷另含答案、逐句语法分析与中文翻译。">
+  <title>专升本英语历年真题</title>
+  <link rel="icon" href="data:,">
+  <meta name="exam-release" content="__RELEASE__">
+  <style>/* LANDING */</style>
+</head>
+<body style="margin:0">
+<!-- ENTRANCE -->
+<noscript>请启用 JavaScript 以查看试卷。</noscript>
+
+<!-- Cloudflare Web Analytics -->
+<template id="analytics">
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2c5b4fe329f4d2c8c8d6b870d7a2ad1"}'></script>
+</template>
+<!-- End Cloudflare Web Analytics -->
+<script>
+  window.addEventListener('load', () => {
+    if ('serviceWorker' in navigator && window.isSecureContext) {
+      // A new release must update the existing registration even on browsers
+      // that defer rechecking an unchanged worker URL.
+      const release = document.querySelector('meta[name=exam-release]').content;
+      navigator.serviceWorker.register('./sw.js?v='+release, { scope:'./', updateViaCache:'none' }).catch(() => {});
+    }
+  }, {once:true});
+  window.addEventListener('study-ready', () => {
+    if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
+      navigator.serviceWorker.ready.then(r=>r.active?.postMessage('study-ready')).catch(()=>{});
+    }
+    const source = document.querySelector('#analytics').content.querySelector('script');
+    const beacon = document.createElement('script');
+    for (const attr of source.attributes) beacon.setAttribute(attr.name, attr.value);
+    beacon.async = true;
+    beacon.fetchPriority = 'low';
+    document.head.append(beacon);
+  }, { once:true });
+</script>
+<script data-font="__FONT__" data-study="__STUDY__" data-integrity="__INTEGRITY__">/* BOOT */</script>
+</body></html>

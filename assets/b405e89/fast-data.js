@@ -1,7 +1,5 @@
-// The Pages build embeds the home lesson and the six small navigation indexes.
-// An older, still-cached HTML page can continue loading individual JSON files.
 const payload = document.getElementById('initial-exams');
-const { lessons = {}, shards = [], otherBases = {} } = payload ? JSON.parse(payload.textContent) : {};
+const { shards = [], otherBases = {} } = payload ? JSON.parse(payload.textContent) : {};
 const requests = new Map();
 const dictionary = new Map();
 
@@ -11,8 +9,7 @@ export function canPrefetch() {
     !['slow-2g', '2g'].includes(net?.effectiveType);
 }
 
-export function cachedJSON(path, priority = 'auto') {
-  if (Object.hasOwn(lessons, path)) return Promise.resolve(lessons[path]);
+function cachedJSON(path, priority = 'auto') {
   if (!requests.has(path)) {
     const task = fetch(path, { priority }).then(async response => {
       if (!response.ok) throw new Error('无法载入学习资料');

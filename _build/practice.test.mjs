@@ -33,6 +33,7 @@ async function open(t, mobile) {
     Element.prototype.requestFullscreen = () => Promise.reject(new Error('No element fullscreen'));
   });
   await page.goto(base);
+  await page.click('[data-region=zhejiang]');
   await page.locator('#practice-setup').waitFor();
   return page;
 }
@@ -440,7 +441,7 @@ test('Data saver postpones dictionary downloads until reveal; failed requests ca
 
 test('The dedicated URL escapes an old cached homepage, upgrades the worker and survives offline reloads', async t => {
   const file = name => readFile(new URL('../'+name,import.meta.url),'utf8');
-  const [home,book,worker] = await Promise.all(['index.html','wordbook.html','sw.js'].map(file));
+  const [home,book,worker,study] = await Promise.all(['index.html','wordbook.html','sw.js','study.js'].map(file));
   assert.equal(book,home);
   // Requests intercepted by Playwright routing disable the real HTTP cache.
   // Exercise ordinary link navigation on a private loopback origin instead.
@@ -457,11 +458,11 @@ test('The dedicated URL escapes an old cached homepage, upgrades the worker and 
     const url = new URL(req.url,base);
     const path = url.pathname.slice(prefix.length);
     const js = path==='sw.js';
-    const body = js ? (url.search ? worker : legacy) :
+    const body = js ? (url.search ? worker : legacy) : path==='study.js' ? study :
       path==='wordbook.html' ? book : path==='start.html' ? '<title>start</title>' : path==='' ? home : null;
     if (path==='wordbook.html') navigations++;
     res.writeHead(body ? 200 : 404,{
-      'Content-Type':js?'application/javascript':'text/html; charset=utf-8',
+      'Content-Type':(js || path==='study.js')?'application/javascript':'text/html; charset=utf-8',
       'Content-Security-Policy':"script-src 'self' 'unsafe-inline'",
       'Cache-Control':'max-age=600'
     });

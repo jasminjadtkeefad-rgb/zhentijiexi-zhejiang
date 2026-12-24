@@ -392,3 +392,13 @@ body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
 @media print {
   #practice-bar {display:none!important}
 }
+
+#lesson-content > :is(.load-line,p[role=alert]) {padding:24px;line-height:1.8}
+
+.browse-index .passage-group .setup-option {cursor:default;filter:none}
+.browse-index .passage-options button {padding-inline:3px}
+@media (max-width:520px) {
+  .browse-index .passage-options {grid-auto-flow:row;grid-template-columns:1fr 1fr}
+  .browse-index #setup-title {font-size:18px}
+  .browse-index .setup-icon {display:none}
+}

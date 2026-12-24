@@ -38,7 +38,7 @@ export function createWordMarks(normalize) {
     $('span', status).textContent = error ? failure.message : '';
   }
 
-  function paint(root, lesson, view) {
+  function paint(root, lesson, view, start=0) {
     const words = $$('.word[data-word]', root);
     if (lesson) {
       // Each rendered section has its own token order. The same sentence can
@@ -55,7 +55,7 @@ export function createWordMarks(normalize) {
           slot = 'text/' + paragraphs.get(paragraph) + '/' + button.dataset.offset;
         } else {
           const section = button.closest('.section-anchor')?.id || 'body';
-          const index = counters.get(section) || 0;
+          const index = counters.get(section) ?? start;
           counters.set(section,index+1);
           slot = view + '/' + section + '/' + index;
         }

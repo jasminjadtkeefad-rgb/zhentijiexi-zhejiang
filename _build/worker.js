@@ -5,6 +5,7 @@ const prefix = 'exam-static:' + root.pathname + ':';
 const name = prefix + release;
 const dictionaryName = 'exam-lexicon:' + root.pathname;
 const shards = new Set(__LEXICON_KEYS__.map(key=>new URL('lexicon/'+key+'.json',root).href));
+const study = new URL('__STUDY__',root).href;
 const fonts = new Set(__FONT_FILES__.map(key=>new URL(key,root).href));
 
 async function save(cache, key, response, home = false) {
@@ -13,7 +14,9 @@ async function save(cache, key, response, home = false) {
   if (home) {
     if (!type.startsWith('text/html')) return;
     const content = await response.clone().text();
-    if (!content.includes('<meta name="exam-release" content="' + release + '">')) return;
+    if (!content.includes('<meta name="exam-release" content="' + release + '">')) return false;
+  } else if (key===study) {
+    if(!type.includes('javascript'))return;
   } else if (fonts.has(key)) {
     if (!type.startsWith('font/woff2')) return;
   } else if (!type.startsWith('application/json') && !type.startsWith('image/png')) return;
@@ -24,9 +27,11 @@ self.addEventListener('install', event => {
   event.waitUntil((async () => {
     try {
       const cache = await caches.open(name);
-      const shell = new URL('?v='+release,root);
-      const response = await fetch(shell,{cache:'no-cache',credentials:'omit'});
-      await save(cache,root.href,response,true);
+      // Reuse the HTTP cache instead of redownloading the HTML under a new query.
+      const response = await fetch(root.href,{cache:'force-cache'});
+      if(await save(cache,root.href,response,true)===false){
+        await save(cache,root.href,await fetch(root.href,{cache:'no-cache'}),true);
+      }
     } catch { /* Optional cache. The application can always load over HTTP. */ }
     await self.skipWaiting();
   })());
@@ -61,14 +66,13 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return;
   const path = url.pathname.slice(root.pathname.length);
   const home = request.mode==='navigate' && (path==='' || path==='index.html' || path==='wordbook.html');
-  if (!home && !fonts.has(url.href) && (url.search || !/^(?:(?:data\/(?:\d{4}\/)?|henan\/|shandong\/|sichuan\/|liaoning\/|jiangsu\/|lexicon\/|dict\/)[\w-]+\.json|word-sources\.json|study-abroad-2019\.png)$/.test(path))) return;
+  if (!home && url.href!==study && !fonts.has(url.href) && (url.search || !/^(?:(?:lexicon\/|dict\/)[\w-]+\.json|word-sources\.json|study-abroad-2019\.png)$/.test(path))) return;
   const key = home ? root.href : url.href;
   const cache = caches.open(shards.has(key) ? dictionaryName : name).catch(()=>null);
   const cached = cache.then(store=>store?.match(key)).catch(()=>undefined);
   const reload = ['reload','no-cache'].includes(request.cache);
-  // Both entry files contain the same app and route from location. Revalidate
-  // HTML on navigation, even when the browser has not yet updated this worker.
-  // Keep the fast cache-first path for lessons, dictionaries and images.
+  // Serve a matching shell immediately, revalidate in the background. A changed
+  // release installs a new worker/cache. Reload explicitly waits for fresh HTML.
   const network = cached.then(hit => {
     if (!home && hit && !reload) return null;
     return fetch(request,home ? {cache:'no-cache'} : {}).then(response=>({response,copy:response.clone()}));
@@ -80,8 +84,9 @@ self.addEventListener('fetch', event => {
     try {
       // A slow connection must not block offline study. Explicit reloads
       // wait for the server, with the same fallback on failure.
-      const result=hit && !reload ? await Promise.race([
-        network, new Promise(resolve=>{timer=setTimeout(()=>resolve(null),1500);})
+      if(hit && !reload)return hit;
+      const result=hit ? await Promise.race([
+        network, new Promise(resolve=>{timer=setTimeout(()=>resolve(null),5000);})
       ]) : await network;
       if (!result || (!result.response.ok && hit)) return hit;
       return result.response;
@@ -93,6 +98,19 @@ self.addEventListener('fetch', event => {
     }
   })());
   event.waitUntil(network.then(async pair=>{
-    if (pair) await save(await cache,key,pair.copy,home);
+    if(pair && await save(await cache,key,pair.copy,home)===false && home){
+      await self.registration.update().catch(()=>{});
+    }
   }).catch(()=>{}));
+});
+
+// First visit via a deep link: the study bundle can finish before the worker takes control.
+self.addEventListener('message',event=>{
+  if(event.data!=='study-ready')return;
+  event.waitUntil((async()=>{
+    const cache=await caches.open(name);
+    if(!await cache.match(study)){
+      await save(cache,study,await fetch(study,{cache:'force-cache'}));
+    }
+  })().catch(()=>{}));
 });

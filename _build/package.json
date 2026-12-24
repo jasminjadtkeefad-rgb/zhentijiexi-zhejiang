@@ -3,7 +3,8 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test practice.test.mjs"
+    "test": "node --test --test-concurrency=1 practice.test.mjs provinces.test.mjs",
+    "benchmark": "node benchmark.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

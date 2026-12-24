@@ -38,7 +38,7 @@ export function selectionFor(rows, keys) {
   return [...orderedPicks(rows,keys).keys()];
 }
 
-export function choosePaper({root, catalog, year, selected, styles, start, onYear}) {
+export function choosePaper({root, catalog, year, selected, styles, start, onYear, onSelection, browse}) {
   root.innerHTML = '<form id="practice-setup" aria-labelledby="setup-title">' +
     '<div class="setup-heading"><span class="setup-icon">' + icon('practice') +
     '</span><h1 id="setup-title">选择试卷</h1>' +
@@ -53,6 +53,13 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     '<button type="submit" class="exam-primary" id="practice-start">开始做题</button></div></form>';
   const form = $('#practice-setup'), years = $('#practice-year'), grid = $('#setup-choices');
   const all = $('#setup-all'), submit = $('#practice-start');
+  if(browse){
+    form.classList.add('browse-index');
+    $('#setup-title').textContent=browse.title;
+    $('.setup-icon',form).innerHTML=icon('reading');
+    $('.setup-foot',form).remove();
+    all.remove();
+  }
   const groups = new Map();
   const chosen = new Set();
   years.value = year;
@@ -63,8 +70,9 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     else control.removeAttribute('aria-description');
   }
 
-  function update() {
+  function update(notify=true) {
     const order = [...chosen];
+    if(notify)onSelection(years.value,order);
     let typeCount = 0, sectionCount = 0;
     for (const box of $$('input',grid)) {
       const group = groups.get(box.value);
@@ -93,7 +101,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
       years.value + ' 年 · 已选 ' + typeCount + ' 种题型 · 共 ' + sectionCount + ' 节' : '';
   }
 
-  function draw(keep) {
+  function draw(keep,notify=true) {
     rows = catalog[years.value];
     groups.clear();
     chosen.clear();
@@ -103,6 +111,17 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
       const type = groupOf(row);
       if (!groups.has(type)) groups.set(type,[]);
       groups.get(type).push(row);
+    }
+    if(browse){
+      grid.innerHTML=[...groups].map(([id,group])=>{
+        const [,,style,glyph]=styles.find(row=>row[0]===id);
+        const label=icon(glyph)+'<span>'+E(group[0].title)+'</span>';
+        if(group.length===1)return '<button type="button" class="setup-option type-'+style+'" data-browse="'+group[0].id+'">'+label+'</button>';
+        return '<div class="passage-group"><div class="setup-option type-'+style+'">'+label+'</div>'+
+          '<div class="passage-options">'+group.map((row,i)=>'<button type="button" data-browse="'+row.id+'">'+
+            '<span class="passage-name">'+(passageLabel(row.id)||'Passage '+(i+1))+'</span></button>').join('')+'</div></div>';
+      }).join('');
+      return;
     }
     grid.innerHTML = [...groups].map(([id,group]) => {
       const [,,style,glyph] = styles.find(s => s[0] === id);
@@ -121,7 +140,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
           '<span class="passage-order" aria-hidden="true"></span></button>'
         ).join('') + '</div></div>';
     }).join('');
-    update();
+    update(notify);
   }
 
   function toggleGroup(type,checked) {
@@ -144,6 +163,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
   grid.onclick = e => {
     const button = e.target.closest('button');
     if (!button) return;
+    if(browse)return browse.open(years.value,button.dataset.browse);
     const type = button.closest('[data-group]').dataset.group;
     const id = button.dataset.passage;
     const active = button.getAttribute('aria-pressed') === 'true';
@@ -176,7 +196,7 @@ export function choosePaper({root, catalog, year, selected, styles, start, onYea
     const [first] = sectionsFor(rows,chosen);
     if (first) start(years.value,first.id,[...chosen]);
   };
-  draw(selected);
+  draw(selected,false);
   return () => ({year:years.value,types:[...chosen]});
 }
 

@@ -1,30 +1,10 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F5F5F7">
-  <meta name="description" content="浙江、河南、山东、四川、辽宁专升本和江苏专转本英语历年真题及选编，在线刷题、手写标记、查词和复习。浙江卷另含答案、逐句语法分析与中文翻译。">
-  <title>浙江省专升本英语历年真题</title>
-  <link rel="icon" href="data:,">
-  <meta name="exam-release" content="__RELEASE__">
-  <style>/* INLINE_CSS */</style>
-</head>
-<body>
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="topbar">
   <div class="topbar-inner">
     <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题</span></a></div>
     <div class="topbar-actions">
       <label class="province-switch">
-        <select id="province" aria-label="选择省份">
-          <option value="zhejiang">浙江省</option>
-          <option value="henan">河南省</option>
-          <option value="shandong">山东省</option>
-          <option value="sichuan">四川省</option>
-          <option value="liaoning">辽宁省</option>
-          <option value="jiangsu" data-exam="专转本">江苏省</option>
-        </select>
+        <select id="province" aria-label="选择省份"><!-- OPTIONS --></select>
         <span data-icon="chevron" aria-hidden="true"></span>
       </label>
       <button type="button" class="account-button" id="account-open" aria-label="本机保存说明" aria-haspopup="dialog" aria-controls="account-dialog"><span data-icon="info"></span><span class="account-label">本机保存</span></button>
@@ -130,28 +110,3 @@
   <p id="legacy-wordbook-status" role="status"></p></div>
   <div class="dictionary-actions"><button class="text-button" type="button" id="legacy-wordbook-export">下载单词本备份</button></div>
 </dialog>
-<noscript><p>请启用 JavaScript 以查看试卷。</p></noscript>
-<script type="application/json" id="initial-exams"><!-- LESSONS --></script>
-<script>/* INLINE_APP */</script>
-<!-- Cloudflare Web Analytics -->
-<template id="analytics">
-<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2c5b4fe329f4d2c8c8d6b870d7a2ad1"}'></script>
-</template>
-<!-- End Cloudflare Web Analytics -->
-<script>
-  window.addEventListener('load', () => {
-    if ('serviceWorker' in navigator && window.isSecureContext) {
-      // A new release must update the existing registration even on browsers
-      // that defer rechecking an unchanged worker URL.
-      const release = document.querySelector('meta[name=exam-release]').content;
-      navigator.serviceWorker.register('./sw.js?v='+release, { scope:'./', updateViaCache:'none' }).catch(() => {});
-    }
-    const source = document.querySelector('#analytics').content.querySelector('script');
-    const beacon = document.createElement('script');
-    for (const attr of source.attributes) beacon.setAttribute(attr.name, attr.value);
-    beacon.async = true;
-    beacon.fetchPriority = 'low';
-    document.head.append(beacon);
-  }, { once:true });
-</script>
-</body></html>
