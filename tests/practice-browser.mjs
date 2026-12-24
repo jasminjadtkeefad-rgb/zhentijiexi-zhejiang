@@ -150,6 +150,9 @@ export async function guestInk(base, context) {
     await page.locator('[data-passage=r1]').click();
     await page.locator('#practice-start').click();
     await page.locator('#ink-open').waitFor();
+    assert.equal(await page.locator('html').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(245, 245, 247)');
+    assert.ok(await page.locator('#exam-paper').isVisible());
+    assert.ok(await page.locator('#practice-size').isVisible());
     await page.locator('#practice-size').click();
     await page.locator('#profile-toggle').waitFor();
   }

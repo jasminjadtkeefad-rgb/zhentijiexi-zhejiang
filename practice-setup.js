@@ -209,14 +209,14 @@ function showFocus(focus) {
 function nativeElement() {
   return document.fullscreenElement || document.webkitFullscreenElement;
 }
-// Call directly from the user's tap, before any fetch. On iPhones without
-// element fullscreen the same controls stay available within the viewport.
+// Keep Safari and iOS WebViews in the page. Switching their native fullscreen
+// surface while the picker is replaced by the paper can leave a black screen.
 export function focusPaper() {
   showFocus(true);
+  if (navigator.vendor === 'Apple Computer, Inc.' || CSS.supports('-webkit-touch-callout','none')) return;
   const root = document.documentElement;
-  const request = root.requestFullscreen || root.webkitRequestFullscreen;
-  if (request && !nativeElement()) {
-    try { request.call(root)?.catch(() => {}); } catch {}
+  if (root.requestFullscreen && document.fullscreenEnabled !== false && !nativeElement()) {
+    try { root.requestFullscreen()?.catch(() => {}); } catch {}
   }
 }
 export function leavePaper() {
