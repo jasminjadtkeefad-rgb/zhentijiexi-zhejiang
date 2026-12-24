@@ -948,6 +948,42 @@ test('A failed write still offers retry and a successful retry clears the warnin
   assert.equal(await page.locator('#draft-status').textContent(),'');
 });
 
+test('WebKit keeps a visible viewport during loading, fullscreen toggles and ink', async t => {
+  const page = await open(t,true);
+  await page.emulateMedia({colorScheme:'dark'});
+  await page.evaluate(() => {
+    Object.defineProperty(navigator,'vendor',{value:'Apple Computer, Inc.'});
+    window.fullscreenRequests = 0;
+    Element.prototype.requestFullscreen = () => { window.fullscreenRequests++; };
+  });
+  const load = Promise.withResolvers();
+  await page.route('**/data/2026/r1.json*',async route => {
+    await load.promise;
+    await route.fallback();
+  });
+  await page.tap('[data-passage=r1]');
+  await page.tap('#practice-start');
+  try {
+    await page.locator('.load-line').waitFor();
+    assert.equal(await page.evaluate(()=>window.fullscreenRequests),0);
+    assert.equal(await page.locator('html').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(245, 245, 247)');
+    assert.equal(await page.locator('#practice-size').isVisible(),true);
+  } finally { load.resolve(); }
+  await page.locator('#ink-open').waitFor();
+  await page.tap('#practice-size');
+  await page.locator('.topbar').waitFor();
+  await page.tap('#practice-size');
+  await page.locator('.topbar').waitFor({state:'hidden'});
+  assert.equal(await page.evaluate(()=>window.fullscreenRequests),0);
+  const paperOnTop = () => page.evaluate(()=>!!document.elementFromPoint(innerWidth/2,innerHeight/2)?.closest('#exam-paper'));
+  assert.ok(await paperOnTop());
+  await page.tap('#ink-open');
+  assert.ok(await paperOnTop());
+  await page.tap('[data-tool=back]');
+  await page.keyboard.press('Escape');
+  await page.locator('.topbar').waitFor();
+});
+
 test('Choose a year, filter the paper, switch sections, exit fullscreen and reselect', async t => {
   const page = await open(t,false);
   const choose = value => page.locator('#setup-choices input[value="'+value+'"]').check();
@@ -964,6 +1000,8 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
   await page.click('#practice-start');
   await page.waitForFunction(() => !!document.fullscreenElement);
   await page.locator('.paper-writing').waitFor();
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.fullscreenElement).backgroundColor),'rgb(245, 245, 247)');
+  assert.ok(await page.locator('#practice-size').isVisible());
   assert.equal(new URL(page.url()).searchParams.get('year'),'2025');
   assert.deepEqual(await page.locator('#practice-jump option').evaluateAll(a=>a.map(o=>o.value)),
     ['writing','r1','r2','r3','r4']);

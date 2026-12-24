@@ -327,7 +327,14 @@ body.ink-open :is(#main-shell,#exam-paper,.topbar,#ink-tools,#practice-bar) {tou
 #practice-bar button {min-height:40px;gap:5px;color:#18599f;font-weight:600;font-size:14px;flex:none}
 #practice-bar svg {width:17px;height:17px}
 #practice-jump {color:var(--navy);width:min(44%,340px);min-width:0;padding:8px 10px;background:#f4f7fb;border:1px solid #e1e7ee;border-radius:10px;text-overflow:ellipsis}
-body.practice-full {--bar-height:calc(58px + env(safe-area-inset-top,0px))}
+/* Paint the viewport even while the first paper is still loading. Keep dialog backdrops separate. */
+:root:has(> body.practice-full) {background:var(--paper);color-scheme:only light}
+:root:fullscreen {background:var(--paper);color-scheme:only light}
+:root::backdrop {background:var(--paper,#f5f5f7)}
+body.practice-full {
+  --bar-height:calc(58px + env(safe-area-inset-top,0px));
+  min-height:100vh;min-height:100dvh
+}
 .practice-full :is(.topbar,.study-sidebar,.sidebar-backdrop) {display:none}
 .practice-full #main-shell {margin-left:0;transition:none}
 .practice-full #practice-bar {
