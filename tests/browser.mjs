@@ -155,8 +155,8 @@ async function verifyEditions(page) {
 
 async function verifySharedBook(first,second,word) {
   const a=await first.newPage(), b=await second.newPage();
-  await a.goto(base);
-  await a.locator('#ink-open').waitFor();
+  await a.goto(base+'/?province=zhejiang');
+  await a.locator('#practice-setup').waitFor();
   const sources=[
     ['henan','companions','Trees are close companions in our daily life.'],
     ['shandong','situation','Almost everyone has faced this situation.'],
@@ -166,7 +166,13 @@ async function verifySharedBook(first,second,word) {
   ];
   for (const [province,token] of sources) {
     await a.selectOption('#province',province);
+    await a.locator('#practice-setup').waitFor();
+    const firstReading=a.locator('[data-passage=r1]');
+    if(await firstReading.count())await firstReading.click();
+    else await a.locator('#setup-choices input').first().check();
+    await a.locator('#practice-start').click();
     await a.locator('#ink-open').waitFor();
+    await a.locator('#practice-size').click();
     await a.locator('#exam-paper [data-word='+token+']').first().click();
     await a.locator('#dict-content .dict-sense').first().waitFor();
     await a.locator('#wordbook-save').click();
@@ -348,7 +354,9 @@ try {
 
   const sentenceId = Number(await wordButton.getAttribute('data-sid'));
   const source = await page.locator('#sentences .sentence-line').nth(sentenceId).textContent();
-  const translation = await page.locator('#sentences .translation p').nth(sentenceId).textContent();
+  const sourceCard=page.locator('#sentences .sentence-card').nth(sentenceId);
+  if(!await sourceCard.evaluate(row=>row.open))await sourceCard.locator('summary').click();
+  const translation = await sourceCard.locator('.translation p').textContent();
   const label = await wordButton.textContent();
   await page.locator('#wordbook-open').click();
   const card = page.locator('#wordbook-content');

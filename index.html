@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#F5F5F7">
   <meta name="description" content="浙江、河南、山东、四川、辽宁专升本和江苏专转本英语历年真题及选编，在线刷题、手写标记、查词和复习。浙江卷另含答案、逐句语法分析与中文翻译。">
   <title>浙江省专升本英语历年真题</title>
-  <link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="zhejiang.css">
   <link rel="stylesheet" href="practice.css">
@@ -24,14 +23,7 @@
     <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题</span></a></div>
     <div class="topbar-actions">
       <label class="province-switch">
-        <select id="province" aria-label="选择省份">
-          <option value="zhejiang">浙江省</option>
-          <option value="henan">河南省</option>
-          <option value="shandong">山东省</option>
-          <option value="sichuan">四川省</option>
-          <option value="liaoning">辽宁省</option>
-          <option value="jiangsu" data-exam="专转本">江苏省</option>
-        </select>
+        <select id="province" aria-label="选择省份"><!-- OPTIONS --></select>
         <span data-icon="chevron" aria-hidden="true"></span>
       </label>
       <button type="button" class="account-button" id="account-open" aria-haspopup="dialog" aria-controls="account-dialog">登录 / 注册</button>
@@ -58,6 +50,11 @@
   <p role="status" id="settings-status"></p>
 </aside>
 <div class="app-shell" id="main-shell"><main id="main" tabindex="-1" aria-busy="true">
+<nav id="practice-bar" aria-label="本次刷题" hidden>
+  <button type="button" id="practice-reselect"><span data-icon="back"></span>重新选题</button>
+  <select id="practice-jump" aria-label="切换所选试题"></select>
+  <button type="button" id="practice-size">全屏</button>
+</nav>
 <div class="lesson-hero">
   <div><p id="lesson-kicker" hidden></p><h1 id="lesson-title">历年真题</h1></div>
   <div id="practice-actions" hidden></div>

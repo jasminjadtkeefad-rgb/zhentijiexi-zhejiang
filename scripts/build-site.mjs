@@ -1,11 +1,14 @@
 import { cp, mkdir, copyFile, readFile, readdir, writeFile } from 'node:fs/promises';
+import { buildProvinces } from './province-data.mjs';
+import { fileURLToPath } from 'node:url';
+import { buildEntrance } from './build-entrance.mjs';
 import { bookletRegions } from '../server/booklets.js';
 
 const output = new URL('../dist/', import.meta.url);
 await mkdir(output, { recursive: true });
 for (const name of [
   'index.html', 'icons.js', 'account.js', 'learning.js', 'app.js', 'wordcard.js', 'wordbook.js', 'review.js', 'styles.css', 'zhejiang.css',
-  'practice.js', 'practice-store.js', 'ink.js', 'practice.css', 'word-marks.js',
+  'province-data.js', 'practice-setup.js', 'practice.js', 'practice-store.js', 'ink.js', 'practice.css', 'word-marks.js',
   'font-faces.css', 'typography.css',
   'study-abroad-2019.png', 'legacy-wordbook.html', 'legacy-wordbook.js'
 ]) {
@@ -70,3 +73,6 @@ for (const region of bookletRegions) {
     await writeFile(file, JSON.stringify(paper));
   }
 }
+
+const versions = buildProvinces(fileURLToPath(output));
+await buildEntrance(output,versions);

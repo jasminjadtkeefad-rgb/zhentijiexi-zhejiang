@@ -14,3 +14,5 @@
 
 - SourceHanSansCN-VF.ttf `25a01e41b5cc99893eb35a6cd2cc7611841dc19eb03cbaf7f0c1de8210f2ba0b`
 - NotoSans-Regular.ttf `89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d`
+
+入口页的 entrance.woff2 从现有 han-00 分包中提取省名和公共标题所需的字形，沿用 OFL-Han.txt 授权。学习界面继续使用原有分包。

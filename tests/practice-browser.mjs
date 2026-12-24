@@ -71,6 +71,10 @@ export async function guestInk(base, context) {
   const errors = [];
   page.on('pageerror',e => errors.push(e.message));
   await page.goto(base);
+  await page.locator('[data-region=zhejiang]').click();
+  await page.locator('#practice-setup').waitFor();
+  assert.equal(await page.locator('#exam-paper').count(),0);
+  await page.goto(practiceURL(base,2026,'r1'));
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('.brand-name').textContent(),'浙江省专升本英语历年真题');
   assert.deepEqual(await page.locator('.mode-nav .type-card-name').allTextContents(),['刷题','历年真题解析','我的单词本']);
@@ -121,7 +125,17 @@ export async function guestInk(base, context) {
   assert.equal(await lines(page).count(),1);
   assert.ok(await lines(page).first().isHidden());
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'B');
-  await page.selectOption('#province','henan');
+  async function switchToReading(region){
+    await page.selectOption('#province',region);
+    await page.locator('#practice-setup').waitFor();
+    assert.equal(await page.locator('#exam-paper').count(),0);
+    await page.locator('[data-passage=r1]').click();
+    await page.locator('#practice-start').click();
+    await page.locator('#ink-open').waitFor();
+    await page.locator('#practice-size').click();
+    await page.locator('#province').waitFor();
+  }
+  await switchToReading('henan');
   await page.locator('.exam-passage [data-word=Trees]').first().waitFor();
   await page.locator('#ink-open').waitFor();
   assert.equal(await lines(page).count(),0);
@@ -132,14 +146,18 @@ export async function guestInk(base, context) {
   await page.locator('#check-dialog').getByText(/暂不评分/).waitFor();
   await page.locator('#check-dialog [data-close]').first().click();
   await page.goBack();
+  await page.locator('#practice-setup').waitFor();
+  await page.goBack();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('#province').inputValue(),'zhejiang');
   assert.equal(await lines(page).count(),1);
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'B');
   await page.goForward();
+  await page.locator('#practice-setup').waitFor();
+  await page.goForward();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'C');
-  await page.selectOption('#province','shandong');
+  await switchToReading('shandong');
   await page.locator('#ink-open').waitFor();
   assert.equal(await lines(page).count(),0);
   assert.equal(await page.locator('[data-pick][aria-pressed=true]').count(),0);
@@ -163,7 +181,7 @@ export async function guestInk(base, context) {
   await page.locator('[data-type=reading]').click();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('[data-pick="11"][aria-pressed=true]').getAttribute('data-value'),'D');
-  await page.selectOption('#province','zhejiang');
+  await switchToReading('zhejiang');
   await page.locator('#ink-open').waitFor();
   await page.setViewportSize({width:390,height:844});
   await page.waitForFunction(() => {
