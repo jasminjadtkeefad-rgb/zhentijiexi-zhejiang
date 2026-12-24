@@ -41,6 +41,10 @@ async function open(t, mobile) {
 for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(mobile?'mobile':'desktop'), async t=>{
   const page=await open(t,mobile);
   const size=(desktop,phone)=>mobile?phone:desktop;
+  const justified=async selector=>{
+    const align=await page.locator(selector).first().evaluate(el=>getComputedStyle(el).textAlign);
+    assert.equal(align,'justify',selector);
+  };
   const check=async (selector,px,family,line,weight)=>{
     const style=await page.locator(selector).first().evaluate(el=>{
       const s=getComputedStyle(el);
@@ -71,6 +75,14 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
   await check('.exam-passage',size(20,18),english,1.8);
   await check('.exam-stem',size(19,18),english,1.65);
   await check('.exam-choices button',size(19,18),english,1.65);
+  for (const selector of ['.exam-passage p','.exam-stem > span','.exam-choices button > span']) await justified(selector);
+  const gaps=await page.locator('.exam-passage p').first().evaluate(p=>{
+    const edge=p.getBoundingClientRect().right;
+    const words=[...p.querySelectorAll(':scope > [data-pin]')].map(el=>el.getBoundingClientRect());
+    const firstLine=words.filter(r=>Math.abs(r.top-words[0].top)<2);
+    return [edge-firstLine.at(-1).right,edge-words.at(-1).right];
+  });
+  assert.ok(Math.abs(gaps[0])<1 && gaps[1]>1,'Align the first line and keep the final line natural');
   await page.goto(base+'?year=2026&unit=r1');
   await check('.reading-subnav-label',size(22,20),english,1.3,700);
   await check('.article .word',size(20,18),english,1.8);
@@ -80,6 +92,14 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
   await check('.explanation p',16,han,1.8,400);
   await check('.translation p',size(17,16),han,1.8);
   await check('.key-word',size(18,17),english);
+  for (const selector of ['.article p','.choice-text','.sentence-line','.grammar-content p','.explanation p','.translation p']) await justified(selector);
+  const answerOffset=await page.locator('.comprehension-answer-letter').first().evaluate(el=>{
+    const range=document.createRange();
+    range.selectNodeContents(el);
+    const letter=range.getBoundingClientRect(),box=el.getBoundingClientRect();
+    return (letter.left+letter.right-box.left-box.right)/2;
+  });
+  assert.ok(Math.abs(answerOffset)<1,'The answer letter stays centered over its underline');
   assert.equal(await page.locator('.article p+p').first().evaluate(el=>getComputedStyle(el).marginTop),'16px');
   await page.click('.section-tabs a[href="#sentences"]');
   const top=(await page.locator('#sentences').boundingBox()).y;
@@ -96,6 +116,7 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
   await page.click('[data-book-view=learn]');
   await check('.study-prompt h3',size(26,24),/^Inter/,1.3,600);
   await check('.study-sentence',size(20,18),english,1.8);
+  await justified('.study-sentence');
   await page.click('[data-book-view=plan]');
   await check('.wordbook-entry-word',size(26,24),/^Inter/,1.3,600);
   await page.evaluate(()=>document.fonts.ready);
@@ -894,6 +915,64 @@ test('Change years and provinces without carrying unavailable passages into the 
   assert.equal(await page.locator('#practice-jump option').count(),1);
   assert.match(await page.locator('#lesson-kicker').textContent(),/Passage 2/);
   assert.doesNotMatch([await page.title(),...await page.locator('#type-nav,#practice-jump,#lesson-kicker').allTextContents()].join(' '),/网络聊天|沉迷电子书/);
+});
+
+test('Justified passages preserve saved paragraph pins and attach new ink to words', async t=>{
+  const page=await open(t,true);
+  await page.goto(base+'?year=2026&unit=r1&province=henan&mode=practice');
+  await page.tap('#practice-start');
+  await page.locator('#ink-open').waitFor();
+  // Seed an old-style horizontal stroke against the left-aligned first paragraph.
+  const old=await page.evaluate(async()=>{
+    await document.fonts.ready;
+    const p=document.querySelector('.exam-passage p');
+    const pins=[...document.querySelectorAll('#exam-paper [data-pin]')];
+    const words=[...p.querySelectorAll('.word')];
+    const left=words.map(el=>el.getBoundingClientRect().left);
+    p.style.textAlign='start';
+    const i=words.findIndex((el,i)=>left[i]-el.getBoundingClientRect().left>6);
+    if(i<0)throw new Error('Test needs a word shifted by justification');
+    const r=words[i].getBoundingClientRect(),box=p.getBoundingClientRect();
+    const scale=1000/parseFloat(getComputedStyle(p).fontSize);
+    const x=Math.round((r.left-box.left)*scale),y=Math.round((r.top+r.height/2-box.top)*scale);
+    p.style.removeProperty('text-align');
+    const stroke={pin:pins.indexOf(p),color:0,width:2,points:[x,y,x+Math.round(r.width*scale),y+10]};
+    await new Promise((resolve,reject)=>{
+      const db=indexedDB.open('zhejiang-practice');
+      db.onsuccess=()=>{
+        const tx=db.result.transaction('sheets','readwrite');
+        tx.objectStore('sheets').put({revision:0,sheet:{answers:{},strokes:[stroke]}},'guest/practice/2026/hn-r1');
+        tx.oncomplete=()=>{db.result.close();resolve()};
+        tx.onabort=()=>reject(tx.error);
+      };
+      db.onerror=()=>reject(db.error);
+    });
+    return {i,stroke};
+  });
+  await page.reload();
+  await page.waitForSelector('#ink-open.has-notes');
+  await page.evaluate(()=>document.fonts.ready);
+  await page.tap('#ink-open');
+  const word=page.locator('.exam-passage p').first().locator('.word').nth(old.i);
+  const box=await word.boundingBox();
+  const path=await page.locator('.ink-layer path').first().boundingBox();
+  assert.ok(Math.abs(path.x-box.x)<2 && Math.abs(path.y-box.y-box.height/2)<2);
+  await page.mouse.move(box.x+1,box.y+4);
+  await page.mouse.down();
+  await page.mouse.move(box.x+box.width-1,box.y+6,{steps:5});
+  await page.mouse.up();
+  await page.tap('[data-tool=back]');
+  const saved=await page.evaluate(()=>new Promise((resolve,reject)=>{
+    const db=indexedDB.open('zhejiang-practice');
+    db.onsuccess=()=>{
+      const read=db.result.transaction('sheets').objectStore('sheets').get('guest/practice/2026/hn-r1');
+      read.onsuccess=()=>{db.result.close();resolve(read.result.sheet.strokes)};
+      read.onerror=()=>reject(read.error);
+    };
+    db.onerror=()=>reject(db.error);
+  }));
+  assert.deepEqual(saved[0],old.stroke);
+  assert.equal(saved[1].pin,await word.evaluate(w=>[...document.querySelectorAll('#exam-paper [data-pin]')].indexOf(w)));
 });
 
 test('Practice hides themes and routine hints, preserves ink and leaves analysis titles intact', async t => {

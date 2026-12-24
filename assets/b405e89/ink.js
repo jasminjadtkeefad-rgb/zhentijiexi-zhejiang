@@ -49,6 +49,8 @@ function touches(points, x, y, radius) {
 export function createInk(paper, tools, change) {
   const layer = $('.ink-layer', paper);
   const anchors = $$('[data-pin]', paper);
+  // Keep paragraph indices for saved ink, but pin new strokes to the words inside them.
+  const paragraphs = new Set($$('.exam-passage p[data-pin]', paper).filter(p => p.querySelector('[data-pin]')));
   tools.innerHTML = toolbox();
   const panel = $('#ink-panel', tools), opener = $('#ink-open', tools), message = $('#ink-status', tools);
   let mode = 'pen', penColor = 0, markerColor = 5, width = 2, active;
@@ -84,29 +86,77 @@ export function createInk(paper, tools, change) {
     const scale = parseFloat(getComputedStyle(el).fontSize) || 16;
     return {x:r.left - rect.left, y:r.top - rect.top, sx:(box ? r.width : scale)/1000, sy:(box ? r.height : scale)/1000};
   }
-  function encode(coords, color, size) {
-    const rect = layer.getBoundingClientRect();
+  function center(coords) {
     let left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
     for (let i=0;i<coords.length;i+=2) {
       left = Math.min(left, coords[i]); right = Math.max(right, coords[i]);
       top = Math.min(top, coords[i+1]); bottom = Math.max(bottom, coords[i+1]);
     }
-    const x = rect.left + (left+right)/2, y = rect.top + (top+bottom)/2;
+    return [(left+right)/2, (top+bottom)/2];
+  }
+  function nearest(items, x, y, boxes) {
     let best = Infinity, pin = 0;
-    for (let i=0; i<anchors.length; i++) {
-      const r = anchors[i].getBoundingClientRect();
+    for (let i=0; i<items.length; i++) {
+      if (paragraphs.has(items[i])) continue;
+      const r = boxes ? boxes[i] : items[i].getBoundingClientRect();
       if (!r.width || !r.height) continue;
       const dist = Math.max(0,r.left-x,x-r.right)**2 + Math.max(0,r.top-y,y-r.bottom)**2;
       if (dist < best) { pin = i; best = dist; }
       if (!best) break;
     }
+    return pin;
+  }
+  function encode(coords, color, size) {
+    const rect = layer.getBoundingClientRect();
+    const [x,y] = center(coords);
+    const pin = nearest(anchors, rect.left+x, rect.top+y);
     const base = origin(anchors[pin],rect);
     const points = coords.map((n,i) => Math.round(i%2 ? (n-base.y)/base.sy : (n-base.x)/base.sx));
     return {pin, color, width:size, points};
   }
 
+  // Older booklets stored paragraph-relative coordinates without the word index.
+  // Measure only affected paragraphs in their previous layout, then restore the
+  // justified layout before painting. Never rewrite a saved stroke or its pin.
+  function legacyOffsets() {
+    const offsets = new Map();
+    if (!paragraphs.size || !rows.length) return offsets;
+    const affected = new Map();
+    for (const row of rows) {
+      const p = anchors[row.pin];
+      if (!paragraphs.has(p)) continue;
+      if (!affected.has(p)) affected.set(p, []);
+      affected.get(p).push(row);
+    }
+    if (!affected.size) return offsets;
+    for (const p of affected.keys()) p.style.textAlign = 'start';
+    try {
+      for (const [p, strokes] of affected) {
+        const words = $$('[data-pin]', p);
+        const boxes = words.map(word => word.getBoundingClientRect());
+        const box = p.getBoundingClientRect();
+        const scale = parseFloat(getComputedStyle(p).fontSize)/1000;
+        for (const row of strokes) {
+          const [x,y] = center(row.points);
+          const i = nearest(words, box.left+x*scale, box.top+y*scale, boxes);
+          offsets.set(row,{p,word:words[i],left:boxes[i].left-box.left,top:boxes[i].top-box.top});
+        }
+      }
+    } finally {
+      for (const p of affected.keys()) p.style.removeProperty('text-align');
+    }
+    for (const offset of offsets.values()) {
+      const r = offset.word.getBoundingClientRect();
+      const box = offset.p.getBoundingClientRect();
+      offset.dx = r.left-box.left-offset.left;
+      offset.dy = r.top-box.top-offset.top;
+    }
+    return offsets;
+  }
+
   function redraw() {
     if (active) return;
+    const offsets = legacyOffsets();
     const rect = layer.getBoundingClientRect();
     const homes = new Map();
     const fragment = document.createDocumentFragment();
@@ -116,7 +166,8 @@ export function createInk(paper, tools, change) {
       if (!el) continue;
       if (!homes.has(el)) homes.set(el, origin(el, rect));
       const base = homes.get(el);
-      const xy = row.points.map((n,i) => i%2 ? base.y + n*base.sy : base.x + n*base.sx);
+      const {dx=0,dy=0} = offsets.get(row) || {};
+      const xy = row.points.map((n,i) => i%2 ? base.y + dy + n*base.sy : base.x + dx + n*base.sx);
       const path = strokePath(row.color, row.width);
       path.setAttribute('d',pathData(xy));
       fragment.append(path);
