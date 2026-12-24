@@ -93,6 +93,65 @@ for (const mobile of [false,true]) test('Local fonts and reading metrics on '+(m
     .filter(r=>r.initiatorType==='css' || r.name.endsWith('.woff2')).every(r=>r.name.startsWith(location.origin+'/'))));
 });
 
+test('My settings keep the existing collapsed preference and local wordbook export', async t=>{
+  const page=await open(t,false);
+  assert.equal(await page.locator('.topbar #province,.topbar #account-open').count(),0);
+  assert.equal(await page.locator('#wordbook-open + #profile-toggle').innerText(),'我的');
+  assert.equal(await page.locator('#province').isVisible(),false);
+  await page.click('#sidebar-toggle');
+  await page.waitForSelector('body.sidebar-collapsed');
+  await page.getByRole('button',{name:'我的',exact:true}).click();
+  await page.waitForSelector('#profile-settings:not([hidden])');
+  assert.equal(await page.getAttribute('#profile-toggle','aria-expanded'),'true');
+  assert.equal(await page.getByRole('combobox',{name:'地区更改'}).inputValue(),'zhejiang');
+  assert.equal(await page.locator('#province option').count(),6);
+  await page.getByRole('button',{name:'本地记录保存'}).click();
+  await page.waitForSelector('#account-dialog[open]');
+  assert.equal(await page.innerText('#account-title'),'本地记录保存');
+  const data=[{word:'book',label:'book',gloss:'书'}];
+  await page.evaluate(words=>localStorage.setItem('zhejiang-wordbook',JSON.stringify(words)),data);
+  const event=page.waitForEvent('download');
+  await page.click('#legacy-wordbook-export');
+  const download=await event;
+  const backup=JSON.parse(await readFile(await download.path(),'utf8'));
+  assert.deepEqual(backup.wordbook,data);
+  assert.equal(backup.settings.sidebar,'collapsed');
+  await page.keyboard.press('Escape');
+  await page.locator('#account-dialog').waitFor({state:'hidden'});
+  assert.equal(await page.locator('#province').isVisible(),true);
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('body.sidebar-collapsed');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'profile-toggle');
+  assert.equal(await page.getAttribute('#profile-toggle','aria-expanded'),'false');
+  await page.click('#profile-toggle');
+  await page.selectOption('#province','jiangsu');
+  await page.waitForSelector('body.sidebar-collapsed #practice-setup');
+  assert.match(await page.innerText('.brand-name'),/江苏省专转本/);
+  await page.reload();
+  await page.waitForSelector('body.sidebar-collapsed #practice-setup');
+  assert.equal(await page.inputValue('#province'),'jiangsu');
+  assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('zhejiang-wordbook'))),data);
+});
+
+test('Mobile settings are reachable without clipping and close with the sidebar',async t=>{
+  const page=await open(t,true);
+  for(const width of [320,390,768]){
+    await page.setViewportSize({width,height:568});
+    await page.tap('#sidebar-toggle');
+    await page.tap('#profile-toggle');
+    assert.ok(await page.locator('#profile-settings').evaluate(async el=>{
+      await document.fonts.ready;
+      return [el,...el.children].every(row=>row.clientWidth>=row.scrollWidth && row.clientHeight>=44);
+    }));
+    await page.tap('.local-records');
+    await page.waitForSelector('#account-dialog[open]');
+    await page.tap('[data-close=account-dialog]');
+    await page.tap('#sidebar-backdrop',{position:{x:width-12,y:20}});
+    assert.equal(await page.getAttribute('#profile-toggle','aria-expanded'),'false');
+    assert.equal(await page.getAttribute('#sidebar-toggle','aria-expanded'),'false');
+  }
+});
+
 test('Narrow screens keep matching sentences inline and word banks inside their columns',async t=>{
   const page=await open(t,true);
   for (const width of [320,390,768]) {
@@ -302,7 +361,10 @@ test('Mobile wordbook keeps the shared collection, examples, ratings and plan wh
   await page.locator('.study-result').waitFor();
   await page.tap('[data-book-view=plan]');
   await page.tap('[data-filter=starred]');
+  await page.tap('#sidebar-toggle');
+  await page.tap('#profile-toggle');
   await page.selectOption('#province','zhejiang');
+  assert.equal(await page.getAttribute('#sidebar-toggle','aria-expanded'),'false');
   assert.equal(page.url(),base+'wordbook.html');
   assert.equal(await page.getAttribute('[data-book-view=plan]','aria-pressed'),'true');
   assert.equal(await page.innerText('.wordbook-entry-word'),saved.label);
@@ -719,6 +781,7 @@ test('Select all appends missing sections and never duplicates early picks or ch
 
 test('Change years and provinces without carrying unavailable passages into the paper', async t => {
   const page = await open(t,false);
+  await page.click('#profile-toggle');
   await page.selectOption('#province','shandong');
   await page.locator('#parts-reading [data-passage=r3]').waitFor();
   assert.equal(await page.locator('[data-passage]').count(),3);
@@ -737,6 +800,7 @@ test('Change years and provinces without carrying unavailable passages into the 
   await page.locator('.paper-r2').waitFor();
   assert.equal(await page.locator('#reading-menu [data-unit]').count(),1);
   await page.click('#practice-reselect');
+  await page.click('#profile-toggle');
   await page.selectOption('#province','jiangsu');
   await page.selectOption('#practice-year','2012');
   await page.click('[data-passage=writing-b]');
@@ -845,6 +909,7 @@ test('Choose a year, filter the paper, switch sections, exit fullscreen and rese
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('textarea').inputValue(),'Keep this draft');
   await page.click('#practice-reselect');
+  await page.click('#profile-toggle');
   await page.selectOption('#province','sichuan');
   await page.selectOption('#practice-year','2026');
   assert.deepEqual(await page.locator('#setup-choices input').evaluateAll(a=>a.map(o=>o.value)),['vocab']);

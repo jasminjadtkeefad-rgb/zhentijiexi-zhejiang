@@ -55,6 +55,11 @@ async function choose(p,key){
   await picked(p);
 }
 
+async function switchRegion(p,key){
+  await p.click('#profile-toggle');
+  await p.selectOption('#province',key);
+}
+
 test('An undecided homepage never starts the study application or downloads any exam data',async t=>{
   const p=await fresh(t,true,true);
   await p.goto(base);
@@ -132,9 +137,9 @@ test('Switching while a catalog or a lesson is pending cannot overwrite a newer 
     await p.route('**/'+path+'.json?*',async r=>{await until;await r.continue().catch(()=>{})});
   }
   const sent=p.waitForRequest('**/henan/catalog-v1.json?*');
-  await p.selectOption('#province','henan');
+  await switchRegion(p,'henan');
   await sent;
-  await p.selectOption('#province','zhejiang');
+  await switchRegion(p,'zhejiang');
   await picked(p);
   await p.click('[data-mode=analysis]');
   await p.waitForSelector('[data-browse=r1]');
@@ -144,14 +149,14 @@ test('Switching while a catalog or a lesson is pending cannot overwrite a newer 
   const slow=p.waitForRequest('**/data/2026/r1.json?*');
   await p.click('[data-browse=r1]');
   await slow;
-  for(const region of ['shandong','sichuan','jiangsu','liaoning'])await p.selectOption('#province',region);
+  for(const region of ['shandong','sichuan','jiangsu','liaoning'])await switchRegion(p,region);
   await picked(p);
   resume();
   await p.waitForTimeout(400);
   assert.equal(await p.inputValue('#province'),'liaoning');
   assert.match(await p.title(),/辽宁/);
   assert.equal(await p.locator('#passage,.original-sheet,#exam-paper').count(),0);
-  await p.selectOption('#province','zhejiang');
+  await switchRegion(p,'zhejiang');
   await picked(p);
   await p.click('[data-browse=r1]');
   await p.waitForSelector('#passage');
