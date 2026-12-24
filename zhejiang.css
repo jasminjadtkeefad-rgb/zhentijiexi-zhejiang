@@ -19,7 +19,6 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .answer-word {margin:0 .05em}
 .question-index {min-width:1.6em;font-size:20px}
 .section-heading {padding:30px 0 15px}
-.section-anchor {scroll-margin-top:calc(var(--bar-height) + 16px)}
 .sentence-card {content-visibility:auto;contain-intrinsic-size:auto 76px}
 .sentence-no {font-size:14px;color:#8164A2;font-variant-numeric:tabular-nums;align-self:flex-start;padding-top:.4em}
 .sentence-line {font:19px/1.65 Georgia,"Times New Roman",serif;flex:1;min-width:0}

@@ -200,7 +200,7 @@
   .exam-pool>div {gap:4px}
 }
 @media (max-width:560px) {
-  .topbar-inner {padding-inline:10px;gap:6px}
+  .topbar-inner {padding-inline:10px;gap:4px}
   .topbar-brand-group {gap:4px}
   .topbar-actions {gap:6px}
   .topbar .sidebar-toggle {width:30px}
@@ -235,6 +235,13 @@
   .ink-swatches button {width:clamp(27px,8vw,32px)}
   .ink-swatches button:before {width:19px;height:19px}
   .ink-width button:before {width:var(--size);height:var(--size)}
+}
+/* Leave room for the account button alongside the full site name. */
+@media (max-width:385px) {
+  .topbar-inner {padding-inline:6px}
+}
+@media (max-width:374px) {
+  :root {--bar-height:56px}
 }
 @media (max-width:370px) {
   #practice-actions {flex-direction:column;gap:4px;align-items:end}
@@ -335,11 +342,14 @@
 :root:fullscreen {background:var(--paper);color-scheme:only light}
 :root::backdrop {background:var(--paper,#f5f5f7)}
 body.practice-full {
-  --bar-height:calc(58px + env(safe-area-inset-top,0px));
+  --bar-height:calc(46px + env(safe-area-inset-top,0px));
   min-height:100vh;min-height:100dvh
 }
 .practice-full :is(.topbar,.study-sidebar,.sidebar-backdrop) {display:none}
 .practice-full #main-shell {margin-left:0;transition:none}
+.practice-full main {padding-top:18px}
+.practice-full #practice-bar button {align-self:stretch}
+.practice-full #practice-jump {padding-block:5px;min-height:36px}
 .practice-full #practice-bar {
   position:fixed;inset:0 0 auto;z-index:30;height:var(--bar-height);background:white;border-bottom:1px solid #dfe4ed;
   padding:env(safe-area-inset-top,0px) max(16px,calc((100vw - 1050px)/2)) 0
@@ -369,6 +379,7 @@ body.practice-full {
   #setup-count {font-size:13px;min-height:19px}
   #practice-start {margin:0;min-width:0;padding:13px 16px}
   #practice-bar {gap:7px;padding-bottom:14px}
+  .practice-full main {padding-top:14px}
   .practice-full #practice-bar {padding-inline:10px}
   #practice-jump {font-size:13px;flex:1;padding:9px 5px}
   #practice-bar button {font-size:13px;gap:3px}

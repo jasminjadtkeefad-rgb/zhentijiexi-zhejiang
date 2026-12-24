@@ -73,6 +73,7 @@ export async function guestInk(base, context) {
   await page.goto(base);
   await page.locator('[data-region=zhejiang]').click();
   await page.locator('#practice-setup').waitFor();
+  assert.equal((await page.locator('.topbar').boundingBox()).height,56);
   assert.equal(await page.locator('#exam-paper').count(),0);
   await page.goto(practiceURL(base,2026,'r1'));
   await page.locator('#ink-open').waitFor();
@@ -153,6 +154,8 @@ export async function guestInk(base, context) {
     assert.equal(await page.locator('html').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(245, 245, 247)');
     assert.ok(await page.locator('#exam-paper').isVisible());
     assert.ok(await page.locator('#practice-size').isVisible());
+    assert.equal((await page.locator('#practice-bar').boundingBox()).height,46);
+    assert.ok((await page.locator('#practice-size').boundingBox()).height>=44);
     await page.locator('#practice-size').click();
     await page.locator('#profile-toggle').waitFor();
   }
