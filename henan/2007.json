@@ -1,0 +1,1177 @@
+{
+  "year": 2007,
+  "title": "2007 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "hn-form",
+      "title": "词形转换",
+      "heading": "Part I Word Formation (10 points)",
+      "directions": "Directions: There are 10 incomplete statements in this part. You should fill in each blank with the proper form of the given word, and write the right answer in the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "All the men were under heavy ______ working day and night. (press)"
+        },
+        {
+          "n": 2,
+          "stem": "The young industrial engineer did everything in a ______ way. (leisure)"
+        },
+        {
+          "n": 3,
+          "stem": "These activities help to greatly ______ the ties among the club members. (strong)"
+        },
+        {
+          "n": 4,
+          "stem": "She repeated his name ______, too shocked to say more. (help)"
+        },
+        {
+          "n": 5,
+          "stem": "Many foreign words and phrases have ______ the English Language. (rich)"
+        },
+        {
+          "n": 6,
+          "stem": "Nowadays, we are in a very ______ business environment. (competition)"
+        },
+        {
+          "n": 7,
+          "stem": "As a college student, you should aim for an ______ of knowledge well beyond your area of specialization. (expand)"
+        },
+        {
+          "n": 8,
+          "stem": "In our ______, the laboring people are masters of country. (social)"
+        },
+        {
+          "n": 9,
+          "stem": "She is always ______ to help others. (will)"
+        },
+        {
+          "n": 10,
+          "stem": "His stories written in her later years were not interesting because of his ______ of imagination. (poor)"
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure (40 points)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "One of the requirements for a fire is that the material ______ to its burning temperature.",
+          "options": {
+            "A": "is heated",
+            "B": "will be heated",
+            "C": "be heated",
+            "D": "would be heated"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "I have to ______ my expenditure to my income.",
+          "options": {
+            "A": "transfer",
+            "B": "adjust",
+            "C": "direct",
+            "D": "add"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "If he had been in better health, he ______ more books.",
+          "options": {
+            "A": "can write",
+            "B": "could have written",
+            "C": "could write",
+            "D": "have written"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "With the development of industry, this region will surely ______.",
+          "options": {
+            "A": "develop",
+            "B": "profit",
+            "C": "succeed",
+            "D": "thrive"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "I'm going to spend the winter vacation in Shanghai, ______ I have relatives.",
+          "options": {
+            "A": "which",
+            "B": "nevertheless",
+            "C": "where",
+            "D": "when"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "The new campus is ______ as the old one.",
+          "options": {
+            "A": "twice as big",
+            "B": "as twice big",
+            "C": "twice big",
+            "D": "big as twice"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "If ______ to speak, he has no problem expressing himself.",
+          "options": {
+            "A": "asked",
+            "B": "asking",
+            "C": "ask",
+            "D": "to be asked"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Mum is getting old, so her memory is not very ______ these days.",
+          "options": {
+            "A": "true",
+            "B": "forgettable",
+            "C": "reliable",
+            "D": "credit"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Which door does this key ______ to?",
+          "options": {
+            "A": "set",
+            "B": "fit",
+            "C": "become",
+            "D": "belong"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "Much ______ my regret, I am unable to accept your kind invitation.",
+          "options": {
+            "A": "to",
+            "B": "at",
+            "C": "with",
+            "D": "by"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "It ought to be you ______ me that sign the letter.",
+          "options": {
+            "A": "but",
+            "B": "in spite of",
+            "C": "rather",
+            "D": "rather than"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Literature must consist of words, ______ music must consist of sounds.",
+          "options": {
+            "A": "even though",
+            "B": "so that",
+            "C": "just as",
+            "D": "ever since"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "If the building project ______ by the end of this month is delayed, the construction company will be fined.",
+          "options": {
+            "A": "being completed",
+            "B": "is completed",
+            "C": "to be completed",
+            "D": "completed"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "I prefer walking ______.",
+          "options": {
+            "A": "to drive",
+            "B": "to driving",
+            "C": "than drive",
+            "D": "than driving"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "The committee ______ a conclusion only after days of discussion.",
+          "options": {
+            "A": "achieved",
+            "B": "reached",
+            "C": "arrived",
+            "D": "completed"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "Asia is ______ among the seven continents.",
+          "options": {
+            "A": "largest",
+            "B": "the largest",
+            "C": "larger",
+            "D": "the larger"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "You ______ me because I didn't say that.",
+          "options": {
+            "A": "must understand",
+            "B": "must be understanding",
+            "C": "must have understood",
+            "D": "had to misunderstand"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Generally speaking, nodding your head is ______ to saying yes.",
+          "options": {
+            "A": "contrary",
+            "B": "equivalent",
+            "C": "secondary",
+            "D": "relevant"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I have been to the West Lake three times ______ 1970.",
+          "options": {
+            "A": "since",
+            "B": "until",
+            "C": "from",
+            "D": "after"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "______ gathering and storing information, the computer can also solve complicated problems.",
+          "options": {
+            "A": "Not only",
+            "B": "Unless",
+            "C": "Except",
+            "D": "Besides"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Seldom ______ in such a rude way.",
+          "options": {
+            "A": "we have been treated",
+            "B": "have we been treated",
+            "C": "we have treated",
+            "D": "have we treated"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "______, that step is not safe!",
+          "options": {
+            "A": "Look around",
+            "B": "Look up",
+            "C": "Look out",
+            "D": "Look down"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "He went on to say that it was as important to respect others as ______ by others.",
+          "options": {
+            "A": "to be respected",
+            "B": "to respect",
+            "C": "being respected",
+            "D": "respected"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "I saw a traffic ______ this morning.",
+          "options": {
+            "A": "event",
+            "B": "conflict",
+            "C": "damage",
+            "D": "accident"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "______ you ought to do is to see a doctor.",
+          "options": {
+            "A": "How",
+            "B": "What",
+            "C": "Which",
+            "D": "That"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Every means ______ but without much result.",
+          "options": {
+            "A": "have been tried",
+            "B": "has been tried",
+            "C": "have tried",
+            "D": "has tried"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Finding it difficult to ______ to the climate in the city, he decided to move to the north.",
+          "options": {
+            "A": "fit",
+            "B": "adopt",
+            "C": "suit",
+            "D": "adapt"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "We must begin testing this instrument, no matter ______ difficult it is.",
+          "options": {
+            "A": "however",
+            "B": "how",
+            "C": "whatever",
+            "D": "what"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "He climbed up into the tree and picked all the fruit ______ reach.",
+          "options": {
+            "A": "within",
+            "B": "beyond",
+            "C": "off",
+            "D": "inside"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "The man ______ was stolen called the police.",
+          "options": {
+            "A": "his wallet",
+            "B": "the wallet of his",
+            "C": "whose wallet",
+            "D": "the wallet of whom"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "Those opinions are now out of ______.",
+          "options": {
+            "A": "order",
+            "B": "form",
+            "C": "mood",
+            "D": "fashion"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "Neither Mary nor her sister ______ to the party.",
+          "options": {
+            "A": "go",
+            "B": "are going",
+            "C": "have gone",
+            "D": "is going"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Any student ______ in swimming can apply for membership.",
+          "options": {
+            "A": "having a keen interest",
+            "B": "with a keen interesting",
+            "C": "who is keenly interesting",
+            "D": "has a keen interest"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Just because he failed once, it does not ______ that he will fail every time.",
+          "options": {
+            "A": "follow",
+            "B": "happen",
+            "C": "appear",
+            "D": "seem"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "He plays not only the piano, ______ the violin.",
+          "options": {
+            "A": "and also",
+            "B": "but also",
+            "C": "but as well as",
+            "D": "but as well"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "The population of the world is growing at a dangerous ______.",
+          "options": {
+            "A": "step",
+            "B": "measure",
+            "C": "rate",
+            "D": "progress"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "______ him do this job by himself?",
+          "options": {
+            "A": "Why don't let",
+            "B": "Why not letting",
+            "C": "Why not let",
+            "D": "Why you not to let"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "He speaks English ______ better than I.",
+          "options": {
+            "A": "very",
+            "B": "much",
+            "C": "too",
+            "D": "so"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "There can be no doubt ______ someone had visited the house before they arrived.",
+          "options": {
+            "A": "why",
+            "B": "whether",
+            "C": "how",
+            "D": "that"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "He grew more and more absorbed in his work, ______ he almost forgot his meals.",
+          "options": {
+            "A": "that to such an extent",
+            "B": "to an extent such that",
+            "C": "to such an extent",
+            "D": "such that to an extent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Advertising follows us everywhere. Whenever we turn on the television, listen to the radio or open a newspaper or a magazine, we are bombarded with advertisements. They invite us to try a new type of orange juice, wear X-brand jeans or watch the latest film. They beg us to notice the difference and discover the advantages. They exist to make us want what they are selling.",
+          "spans": []
+        },
+        {
+          "en": "Strangely, the more we are exposed to advertising, the less we notice it. We get so used to seeing advertisements everywhere that they become largely invisible, as if they were another part of our everyday lives. But does that mean that we are no longer affected by them?",
+          "spans": []
+        },
+        {
+          "en": "One advertising expert believes that the special power of advertising lies in the fact that we do not pay much attention to it. Dr. Krugman, who was head of research for a major advertising company for many years, says that the less we notice ads, the more we are affected by them. Dr. Krugman believes that when we stop noticing advertisements, we lower our defenses, allowing the messages of the advertisements to be",
+          "spans": []
+        },
+        {
+          "en": "taken in and stored, ready to be triggered into action at the right moment. He says that the effects of advertising on the individual are small, but over a period of time they have a powerful effect on the masses.",
+          "spans": []
+        },
+        {
+          "en": "A market analyst says that all advertising, no matter how innocent, is misleading in some way.",
+          "spans": []
+        },
+        {
+          "en": "When asked about the power of advertising in research surveys, most people agree that it works, but not on them. Almost everyone believes that they have complete control over how thousands of ads they see every day affect them.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Ads exist to make people want ______.",
+          "options": {
+            "A": "a new type of orange juice",
+            "B": "X-brand jeans",
+            "C": "to watch the latest film",
+            "D": "what they advertise"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "The more we see ads, the less we ______.",
+          "options": {
+            "A": "pay attention to them",
+            "B": "feel tired of them",
+            "C": "neglect them",
+            "D": "put up with them"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "Although we may think we are not affected by them, Dr. Krugman believes that advertisements affect ______.",
+          "options": {
+            "A": "all of us",
+            "B": "most of us",
+            "C": "some of us",
+            "D": "a few individuals"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "Dr. Krugman believes that when we stop noticing ads, we begin to ______.",
+          "options": {
+            "A": "like them",
+            "B": "be on guard against them",
+            "C": "accept them",
+            "D": "dislike them"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "When asked about the power of ads, most people agree that ads are ineffective on ______.",
+          "options": {
+            "A": "individuals",
+            "B": "masses",
+            "C": "others",
+            "D": "them"
+          }
+        }
+      ],
+      "topic": "无处不在的广告",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Like most people, I was brought up to look upon life as a process of getting. It was not until in my late thirties that I made this important discovery: giving away makes life so much more exciting. You need not worry if you lack money. This is how I experimented with giving away. If an idea for improving the window display of a neighborhood store flashes to me, I step in and make the suggestion to the storekeeper. One discovery I made about giving away is that it is almost impossible to give away anything in this world without getting something back, though the return often comes in an unexpected form. One Sunday morning the local post office delivered an important special delivery letter to my home, though it was addressed to me at my office. I wrote the postmaster a note of appreciation. More than a year later I needed a post office box for a new business I was starting. I was told at the window that there were no boxes left, and that my name would have to go on a long waiting list. As I was about to leave, the postmaster appeared in the doorway. He had overheard our conversation. \"Wasn't it you that wrote us that letter a year ago about delivering a special delivery to your home?\" I said yes. \"Well, you certainly are going to have a box in this post office if we have to make one for you. You don't know what a letter like that means to us. We usually get nothing but complaints.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "From the passage, we understand that ______.",
+          "options": {
+            "A": "the author did not understand the importance of giving until he was in late thirties",
+            "B": "the author was like most people who were mostly receivers rather than givers",
+            "C": "the author received the same education as most people during his childhood",
+            "D": "the author liked most people as they looked upon life as a process of getting"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "According to the author ______.",
+          "options": {
+            "A": "giving means you will lack money",
+            "B": "the excitement of giving can bring you money",
+            "C": "you don't have to be rich in order to give",
+            "D": "when you give away money, you will be rich"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "The author wrote a note of appreciation to the post office because ______.",
+          "options": {
+            "A": "he knew what such a note would mean to the post office",
+            "B": "he had discovered giving-away made life more exciting",
+            "C": "he believed he would get something back by doing so",
+            "D": "the postman delivered an important letter in time"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "When the author needed a post office box, ______.",
+          "options": {
+            "A": "he had to put his name on a waiting list",
+            "B": "he wrote the postmaster a note of appreciation",
+            "C": "many people had applied for post-office boxes before him",
+            "D": "he asked the postmaster to make one for him"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "In reply to the postmaster's question, the author said ______.",
+          "options": {
+            "A": "it was the special delivery",
+            "B": "it was the post-office box",
+            "C": "it was the note of appreciation he wrote",
+            "D": "it was he who wrote him a letter a year ago"
+          }
+        }
+      ],
+      "topic": "给予和获得",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Generations of Americans have been brought up to believe that a good breakfast is one of life's essentials. Eating breakfast at the start of the day, we have all been told, is as necessary as putting gasoline in the family car before starting a trip.",
+          "spans": []
+        },
+        {
+          "en": "But for many people the thought of food first thing in the morning is by no means a pleasure. So despite all the efforts, they still take no breakfast. Between 1977 and 1983, the latest years for which figures are available, the number of people who didn't have breakfast increased by 33 percent—from 8.8 million to 11.7 million—according to the Chicago-based Market Research Corporation of America.",
+          "spans": []
+        },
+        {
+          "en": "For those who feel pain or guilt about not eating breakfast, however, there is some good news. Several studies in the last few years indicate that, for adults especially, there may be nothing wrong with omitting breakfast. \"Going without breakfast does not affect performance.\" said Arnold E. Bender, the former professor of nutrition at Queen Elizabeth College in London, \"nor does giving people breakfast improve performance.\"",
+          "spans": []
+        },
+        {
+          "en": "Scientific evidence linking breakfast to better health or better performance is surprisingly inadequate, and most of the recent work involves children, not adults. \"The literature,\" says one researcher, Dr. Ernesto Pollitt at the University of Texas, \"is poor\".",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "The passage is mainly concerned with ______.",
+          "options": {
+            "A": "a study of the Chicago-based Market Research Corporation",
+            "B": "one of life's essentials",
+            "C": "latest figures of people who don't eat breakfast",
+            "D": "breakfast and human health"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "For those who do not take breakfast, the good news is that ______.",
+          "options": {
+            "A": "several studies have been done in the past few years",
+            "B": "not eating breakfast does no harm to one's health",
+            "C": "adults have especially made studies in this field",
+            "D": "eating little in the morning may be good for health"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "In the third paragraph, “nor does giving people breakfast improve performance” means ______.",
+          "options": {
+            "A": "anyone without breakfast does improve his performance",
+            "B": "not giving people breakfast improves performance",
+            "C": "people having breakfast do improve their performance",
+            "D": "having breakfast does not improve performance, either"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "The word “literature” in the last sentence refers to ______.",
+          "options": {
+            "A": "stories about breakfast",
+            "B": "written works on a particular subject",
+            "C": "any printed materials",
+            "D": "the modern novels of American"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "What is implied but not stated by the author is that ______.",
+          "options": {
+            "A": "not eating breakfast might affect the health of children",
+            "B": "breakfast does not affect performance",
+            "C": "Professor Bender once taught college courses in nutrition in London",
+            "D": "People who don't eat breakfast have increased"
+          }
+        }
+      ],
+      "topic": "早餐与健康",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Each day, computers help millions of people do their jobs more effectively. For example, they can help managers decide on a future course of action, and they can then help with the follow-up checks on performance to see if planned goals are being achieved. By using accurate and timely facts supplied by data base management software, a manager can do a better job of identifying problems and opportunities. And managers may not need to spend as much time in controlling when a computer can respond with a triggered report if actual performance varies from what was planned. The time saved in controlling may allow managers to give more attention to employees' concerns, and this, in turn, may result in improved morale (士气).",
+          "spans": []
+        },
+        {
+          "en": "But employment benefits certainly aren't restricted to managers. Health care researchers and other scientists also use computers to conduct research into complex problem areas that couldn't otherwise be studied. Lawyers use online legal data banks to locate precedent (先前的) cases in order to serve clients better. Salespeople can receive more timely information about products in stock, can promise customers that their sales orders will be handled promptly, and can thus improve their sales performance because of the computer system. And the job duties of some office and factory workers have changed from routine, repetitive operations to more varied and appealing tasks through computer usage. For example, office workers who understand text processing, computing, and data communication usually have vital roles and are given critical office functions to perform.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "Which of the following examples shows the controlling function of a computer?",
+          "options": {
+            "A": "Helping managers decide on a future course of action.",
+            "B": "Helping managers check if planned goals are reached.",
+            "C": "Helping managers save time in writing a report.",
+            "D": "Helping managers design a spreadsheet package."
+          }
+        },
+        {
+          "n": 67,
+          "stem": "Employees may have better morale if ______.",
+          "options": {
+            "A": "they have more time to rest",
+            "B": "a computer is used in their work",
+            "C": "the manager spends more time with them",
+            "D": "the managers pay more attention to them"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "Which of the following is the most essential to a successful businessman?",
+          "options": {
+            "A": "He can use computers in his work.",
+            "B": "He can handle orders promptly.",
+            "C": "He can get timely information.",
+            "D": "He can improve his sales performance."
+          }
+        },
+        {
+          "n": 69,
+          "stem": "The office duties used to be ______.",
+          "options": {
+            "A": "difficult",
+            "B": "boring",
+            "C": "heavy",
+            "D": "appealing"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "Which of the following is the best suggested title?",
+          "options": {
+            "A": "Computers and Management",
+            "B": "Computer Functions",
+            "C": "Computer and Work Performance",
+            "D": "Employment Benefits by a Computer"
+          }
+        }
+      ],
+      "topic": "电脑与工作效率",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part IV Cloze (1×20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "We got up early this morning and __71__ a long walk after breakfast. We walked __72__ the business section of the city. I told you yesterday that the city __73__ larger than I thought it would be. Well, the business section is smaller than I thought it would be. I suppose that's __74__ Washington is a special kind of city. __75__ of the people in Washington work for the government.",
+          "spans": [
+            [
+              33,
+              39,
+              71
+            ],
+            [
+              79,
+              85,
+              72
+            ],
+            [
+              155,
+              161,
+              73
+            ],
+            [
+              280,
+              286,
+              74
+            ],
+            [
+              325,
+              331,
+              75
+            ]
+          ]
+        },
+        {
+          "en": "About 9:30 we went to the White House. It's __76__ the public from 10 __77__ 12, and there was a long line of people __78__ to get in. We didn't have to wait very long, because the line moved pretty quickly.",
+          "spans": [
+            [
+              44,
+              50,
+              76
+            ],
+            [
+              70,
+              76,
+              77
+            ],
+            [
+              117,
+              123,
+              78
+            ]
+          ]
+        },
+        {
+          "en": "The White House is really white. It __79__ every year. And it seems very white, because it's got beautiful lawns __80__ around it, with many trees and shrubs. The grounds __81__ about four square blocks. I mean, they're about two blocks long __82__ each side.",
+          "spans": [
+            [
+              36,
+              42,
+              79
+            ],
+            [
+              113,
+              119,
+              80
+            ],
+            [
+              171,
+              177,
+              81
+            ],
+            [
+              242,
+              248,
+              82
+            ]
+          ]
+        },
+        {
+          "en": "Of course, we didn't see the whole building. The part __83__ the President lives and works is not open to the public. But the part we saw was beautiful. We went through five of the main rooms. One of __84__ was the library, on the ground floor. On the next floor, there are three rooms named __85__ the colors that are used in them: the Red Room, the Blue Room, and the Green Room. The walls are covered with silk __86__. There are __87__ old furniture, from the time __88__ the White House was __89__ built. And everywhere there are paintings and statues of former presidents and __90__ famous people from history.",
+          "spans": [
+            [
+              54,
+              60,
+              83
+            ],
+            [
+              200,
+              206,
+              84
+            ],
+            [
+              292,
+              298,
+              85
+            ],
+            [
+              414,
+              420,
+              86
+            ],
+            [
+              432,
+              438,
+              87
+            ],
+            [
+              468,
+              474,
+              88
+            ],
+            [
+              495,
+              501,
+              89
+            ],
+            [
+              581,
+              587,
+              90
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "",
+          "options": {
+            "A": "made",
+            "B": "took",
+            "C": "did",
+            "D": "set"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "",
+          "options": {
+            "A": "among",
+            "B": "through",
+            "C": "between",
+            "D": "upon"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "",
+          "options": {
+            "A": "was",
+            "B": "is",
+            "C": "has been",
+            "D": "should be"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "",
+          "options": {
+            "A": "reason",
+            "B": "for",
+            "C": "because",
+            "D": "since"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "",
+          "options": {
+            "A": "Amounts",
+            "B": "Much",
+            "C": "A great deal",
+            "D": "Most"
+          }
+        },
+        {
+          "n": 76,
+          "stem": "",
+          "options": {
+            "A": "open to",
+            "B": "opened to",
+            "C": "open for",
+            "D": "opened for"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "",
+          "options": {
+            "A": "near",
+            "B": "since",
+            "C": "towards",
+            "D": "till"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "",
+          "options": {
+            "A": "waited",
+            "B": "wait",
+            "C": "waiting",
+            "D": "to wait"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "",
+          "options": {
+            "A": "was painted",
+            "B": "has painted",
+            "C": "is painted",
+            "D": "paints"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "",
+          "options": {
+            "A": "all",
+            "B": "whole",
+            "C": "every",
+            "D": "each"
+          }
+        },
+        {
+          "n": 81,
+          "stem": "",
+          "options": {
+            "A": "cover",
+            "B": "make",
+            "C": "cost",
+            "D": "spend"
+          }
+        },
+        {
+          "n": 82,
+          "stem": "",
+          "options": {
+            "A": "about",
+            "B": "on",
+            "C": "in",
+            "D": "for"
+          }
+        },
+        {
+          "n": 83,
+          "stem": "",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "where",
+            "D": "what"
+          }
+        },
+        {
+          "n": 84,
+          "stem": "",
+          "options": {
+            "A": "that",
+            "B": "theirs",
+            "C": "it",
+            "D": "them"
+          }
+        },
+        {
+          "n": 85,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "by",
+            "C": "with",
+            "D": "after"
+          }
+        },
+        {
+          "n": 86,
+          "stem": "",
+          "options": {
+            "A": "cloth",
+            "B": "clothes",
+            "C": "clothing",
+            "D": "dressing"
+          }
+        },
+        {
+          "n": 87,
+          "stem": "",
+          "options": {
+            "A": "many pieces of",
+            "B": "many bits of",
+            "C": "a great many",
+            "D": "many a"
+          }
+        },
+        {
+          "n": 88,
+          "stem": "",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "when",
+            "D": "where"
+          }
+        },
+        {
+          "n": 89,
+          "stem": "",
+          "options": {
+            "A": "firstly",
+            "B": "first",
+            "C": "at first",
+            "D": "early"
+          }
+        },
+        {
+          "n": 90,
+          "stem": "",
+          "options": {
+            "A": "the other",
+            "B": "other",
+            "C": "others",
+            "D": "another"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part V Translation (20 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from Chinese into English.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "他一直全身心地扑在工作上。"
+        },
+        {
+          "n": 92,
+          "stem": "一天，苏珊(Susan) 在浏览书籍时，被一个真实故事吸引住了。"
+        },
+        {
+          "n": 93,
+          "stem": "和远方的朋友保持联系不是一件容易的事。"
+        },
+        {
+          "n": 94,
+          "stem": "邻居们都不能容忍他那样对年迈的父亲说话。"
+        },
+        {
+          "n": 95,
+          "stem": "李大伯自己虽不富裕，但在别人需要帮助时，他从不犹豫。"
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part V Translation (20 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from English into Chinese.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 96,
+          "stem": "Whether we like it or not, the world we live in has changed a great deal in the last hundred years."
+        },
+        {
+          "n": 97,
+          "stem": "The key to our room is attached to a large plastic block with the room number on it."
+        },
+        {
+          "n": 98,
+          "stem": "As I viewed these once familiar surroundings, images of myself as a child there came to my mind."
+        },
+        {
+          "n": 99,
+          "stem": "Over years, I have written extensively about animal-intelligence experiments."
+        },
+        {
+          "n": 100,
+          "stem": "You'd better open a savings account at the bank near the university."
+        }
+      ],
+      "subheading": "Section B"
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write a composition on the topic \"Why I Attended College?\" You should write at least 100 words, and your composition should be based on the description given in Chinese below.",
+        "1. 你为什么会选择上大学?",
+        "2. 你认为上大学是否值得?"
+      ]
+    }
+  ]
+}

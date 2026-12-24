@@ -1,0 +1,28 @@
+{
+  "year": 2021,
+  "title": "2021 年江苏省普通高校专转本英语",
+  "selection": "教材选题",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "js-vocab",
+      "title": "词汇与语法",
+      "heading": "2021 年江苏省普通高校专转本英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "His paintings have been __________ in art galleries all over the world.",
+          "options": {
+            "A": "exposed",
+            "B": "exhibited",
+            "C": "revealed",
+            "D": "demonstrated"
+          }
+        }
+      ]
+    }
+  ]
+}

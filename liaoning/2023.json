@@ -1,0 +1,40 @@
+{
+  "year": 2023,
+  "title": "2023 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2023 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "This dictionary doesn't belong to (I) __________."
+        },
+        {
+          "n": 48,
+          "stem": "(fortunate) __________, I was in time for the interview."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2023 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "中国文化日邀请信",
+        "你是王强。请用英文写信邀请 Jack 于本周六下午 1 点到学校的学生活动中心参加“中国文化日”。",
+        "写明活动的目的、时间和地点，介绍京剧演出、国画展和“讲好中国故事”系列讲座，并表示期待尽早收到回复。"
+      ]
+    }
+  ]
+}

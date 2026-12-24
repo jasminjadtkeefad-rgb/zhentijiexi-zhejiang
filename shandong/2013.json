@@ -1,0 +1,607 @@
+{
+  "year": 2013,
+  "title": "2013 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "注意事项\n一、本试卷分为试卷一、试卷二两部分。\n二、将自己的姓名、准考证号码写在试卷和答题卡的相应位置上。考试结束后，把试卷和答题卡放在桌上。教师收卷后才可以离开考场。试卷和答题卡均不得带走。\n三、仔细读懂题目的说明。\n四、在120分钟内答完全部试题，不得拖延时间。\n五、试卷的答案必须填涂在答题卡上，凡写在试卷上的答案一律无效；试卷上所有题目必须在试卷上作答。\n第一部分：听力理解（本大题共20小题，每小题1分，共20分）    略\t试卷一\nSection B    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II   Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "You ________ that office building after dark.",
+          "options": {
+            "A": "have no business for entrance",
+            "B": "have no business entering",
+            "C": "have not the business to enter",
+            "D": "do not have business to entering"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "It’s necessary that the president ________ in time to attend the meeting.",
+          "options": {
+            "A": "came",
+            "B": "will come",
+            "C": "come",
+            "D": "comes"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "This test is for students ________ native language is not English.",
+          "options": {
+            "A": "whose",
+            "B": "that",
+            "C": "of whom",
+            "D": "which"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "________ he retires, Prof. Baker will have taught in the university for almost forty years.",
+          "options": {
+            "A": "By this time",
+            "B": "At the time",
+            "C": "At the same time",
+            "D": "By the time"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "The commercial center ________ will be the most magnificent one in the city.",
+          "options": {
+            "A": "built",
+            "B": "to be built",
+            "C": "be building",
+            "D": "having been built"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "You ________ to town to see the movie yesterday. It will be on TV tonight.",
+          "options": {
+            "A": "needn't go",
+            "B": "should not go",
+            "C": "had better not go",
+            "D": "needn't have gone"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Across the river ________.",
+          "options": {
+            "A": "lies a new built bridge",
+            "B": "lies a newly built bridge",
+            "C": "a new built bridge lies",
+            "D": "a newly built bridge lies"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "We've all heard of Thomas Edison, ________ who invented the electric light and many other things.",
+          "options": {
+            "A": "man",
+            "B": "a man",
+            "C": "the man",
+            "D": "men"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Our aim is to make the electricity ________ the people better.",
+          "options": {
+            "A": "serve",
+            "B": "served",
+            "C": "to serve",
+            "D": "serve for"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "I would have told him the answer had it been possible, but I ________ so busy then.",
+          "options": {
+            "A": "had been",
+            "B": "were",
+            "C": "was",
+            "D": "would be"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "We must improve the farming method ________ we may get high yields.",
+          "options": {
+            "A": "in order to",
+            "B": "in order that",
+            "C": "since",
+            "D": "as"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "PTO stands ________ “Please turn over the page”, of course.",
+          "options": {
+            "A": "for",
+            "B": "like",
+            "C": "as",
+            "D": "by"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "Though normally I can walk for miles without taking any rest, I found today’s walk to the zoo very ________.",
+          "options": {
+            "A": "tired",
+            "B": "tiring",
+            "C": "tire",
+            "D": "tiresome"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "This passage is ________ too difficult for the juniors and ________ too easy for the seniors.",
+          "options": {
+            "A": "rather... rather",
+            "B": "rather... fairly",
+            "C": "fairly... fairly",
+            "D": "fairly... rather"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "To our surprise, Jack scored 400 ________ an average of 250 in a recent English competition.",
+          "options": {
+            "A": "toward",
+            "B": "for",
+            "C": "against",
+            "D": "with"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "This weather is ________ we had this time last year.",
+          "options": {
+            "A": "worse of what",
+            "B": "worse than",
+            "C": "worse as",
+            "D": "worse that"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "The oxygen in the air we breathe mixes ________ our blood and gives us life.",
+          "options": {
+            "A": "in",
+            "B": "with",
+            "C": "up",
+            "D": "on"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Dick, something important has happened. I wish to ________.",
+          "options": {
+            "A": "talk it over with you",
+            "B": "talk over it",
+            "C": "talk over",
+            "D": "talk you with it"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "________ we know, there are 107 elements found in nature.",
+          "options": {
+            "A": "So long as",
+            "B": "As far",
+            "C": "So far as",
+            "D": "Just as"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Frank had worked for three years to be a technician, but found his progress ________.",
+          "options": {
+            "A": "discouraging and unsatisfied",
+            "B": "discouraging and dissatisfied",
+            "C": "discouraged and dissatisfied",
+            "D": "unsatisfactory and discouraging"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "John dreamed of getting a better ________ and could earn more money.",
+          "options": {
+            "A": "job",
+            "B": "work",
+            "C": "employ",
+            "D": "employment"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "On his way home, he was killed in a car ________.",
+          "options": {
+            "A": "blow",
+            "B": "shock",
+            "C": "crash",
+            "D": "hit"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "On my journey by car across the European Continent, I enjoyed looking at the ________ of the various countries.",
+          "options": {
+            "A": "scenery",
+            "B": "sceneries",
+            "C": "scenes",
+            "D": "views"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "She hadn’t eaten breakfast; ________, she was hungry by noon.",
+          "options": {
+            "A": "furthermore",
+            "B": "therefore",
+            "C": "as well as",
+            "D": "still"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "This group is ________ a nonprofit organization.",
+          "options": {
+            "A": "periodically",
+            "B": "readily",
+            "C": "practically",
+            "D": "roughly"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "The police were given an order that the stolen documents must be recovered at all ________.",
+          "options": {
+            "A": "accounts",
+            "B": "conditions",
+            "C": "payments",
+            "D": "costs"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "This new instrument is far superior ________ the old one we bought three years ago.",
+          "options": {
+            "A": "than",
+            "B": "to",
+            "C": "over",
+            "D": "of"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The teacher has his students ________ a composition every other week.",
+          "options": {
+            "A": "to write",
+            "B": "written",
+            "C": "writing",
+            "D": "write"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "When and where the new hospital will be built ________ a mystery.",
+          "options": {
+            "A": "to remain",
+            "B": "remains",
+            "C": "remain",
+            "D": "is remaining"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "My next door neighbor Johnson seems to have ________ opinion on the show last night.",
+          "options": {
+            "A": "rather the strong",
+            "B": "rather strong",
+            "C": "a rather strong",
+            "D": "the rather strong"
+          }
+        }
+      ],
+      "directions": "Directions: For each of the following items, there are four choices marked A), B), C), D). Decide which is the best answer and mark the corresponding letter on the ANSWER SHEET with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "俄罗斯芭蕾训练",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Ballet training in Russia begins at age nine or ten. Whatever the limitations of ballet in the Soviet Union, it is no wonder that Russian ballet dancers perform with ease leaps and lifts seldom attempted elsewhere, and that the standard of dancing in a Russian corps de ballet is far above that usually seen in other countries — nine years of ballet discipline is almost unheard-of outside Russia.",
+          "spans": []
+        },
+        {
+          "en": "The period devoted to dance class increases gradually from two or three hours a day to five or six. As in other institutions of higher learning, ballet students receive monthly government stipends in their last four years, varying from 160 to 200 rubles ($16 to $20). Of the thirty pupils to begin ballet each year, fewer than twenty-five usually graduate; the others drop out because of poor health or lack of ability.",
+          "spans": []
+        },
+        {
+          "en": "Upon graduation, the starting salary for members of a corps de ballet is 100 rubles a month, while prima ballerinas receive 6 000. Russia’s most famous ballet company, the Bolshoi, has first pick of each graduating class, but few dancers have the good fortune to begin with this company; all graduates, however, are assured of jobs in ballet.",
+          "spans": []
+        },
+        {
+          "en": "Stars such as Ulanova were produced in this fashion, with training started early and security, if not intellectual independence, guaranteed.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Ballet training in Russia begins when a child ________.",
+          "options": {
+            "A": "begins school",
+            "B": "is in the primary grades",
+            "C": "finishes his academic work",
+            "D": "can walk"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Long training has enabled Russian ballet dancers to ________.",
+          "options": {
+            "A": "give unusually long performances",
+            "B": "develop new ballet figures",
+            "C": "perform leaps and lifts seldom seen elsewhere",
+            "D": "overcome the limitations of ballet in the Soviet Union"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "According to the selection, Russian corps de ballet have ________.",
+          "options": {
+            "A": "unusually high standards of dancing",
+            "B": "greater discipline than the companies in any other country",
+            "C": "more applicants than corps de ballet elsewhere",
+            "D": "more professional dancers than most ballet companies"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "The students who graduate are assured of ________.",
+          "options": {
+            "A": "economic security",
+            "B": "intellectual independence",
+            "C": "6 000 rubles a month",
+            "D": "both A and B"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "现代生活的便利",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "For most people, life is easier and more comfortable than ever before. Convenience foods from the supermarket simplify shopping and cooking. Household appliances like the vacuum cleaner and the washing machine have taken the drudgery out of housework. Released from these household chores, many wives have found jobs outside the home. Women are achieving economic independence.",
+          "spans": []
+        },
+        {
+          "en": "Families, too, are simpler today. In America, it is not customary for parents to live with their married children. With our greater mobility, relatives have scattered—the parents retiring to Florida or Arizona and the young people, after they marry, going wherever their jobs or their parents or their interests take them.",
+          "spans": []
+        },
+        {
+          "en": "Young adult women have new freedom, too. While attending college, they often live away from home, sometimes far from their parents or their relatives. After college, they move to the city, find a job, and set up a “bachelor” apartment. This is the era of women’s liberation.",
+          "spans": []
+        },
+        {
+          "en": "But all this freedom and affluence have had an unforeseen and in some respects a devastating （破坏）effect on marriage.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "In the US, families are becoming ________.",
+          "options": {
+            "A": "bigger",
+            "B": "smaller",
+            "C": "easier",
+            "D": "freer"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "Why are women able to achieve economic independence?",
+          "options": {
+            "A": "Because they have their own salary.",
+            "B": "Because convenience foods are available.",
+            "C": "Because they are free away from drudgery.",
+            "D": "Because they are attending college."
+          }
+        },
+        {
+          "n": 57,
+          "stem": "Hard housework was taken away by ________.",
+          "options": {
+            "A": "liberated women",
+            "B": "retired parents",
+            "C": "supermarkets",
+            "D": "modern equipment"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "Which of the following statements is NOT true according to the text?",
+          "options": {
+            "A": "Women’s liberation had made it possible for them to study.",
+            "B": "Comfortable life adversely influences marriage in America.",
+            "C": "Adults can go wherever they want.",
+            "D": "Women prefer to be bachelors."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "马克·吐温",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "No author in American literature is better known or more loved than Samuel Langhorne Clemens. Born in Missouri in 1835, he grew up on the banks of the Mississippi River and used the pen name of 'Mark Twain'. The two novels brought him his greatest fame: Tom Sawyer and Huckleberry Finn. Another book, Life on the Mississippi, told of his adventures on the riverboats of that period.",
+          "spans": []
+        },
+        {
+          "en": "It was during the Civil War that Mark Twain's life as a writer started. At that time, he was working as a newspaperman in Nevada and California. His short story, \"The Celebrated Jumping Frog of Calaver’s County\", was an immediate success and his new life began.",
+          "spans": []
+        },
+        {
+          "en": "In 1870, Mark Twain married Olivia Langdon. He had fallen in love with her picture even before he met her. His wife had a great influence on Twain's later books.",
+          "spans": []
+        },
+        {
+          "en": "Mark Twain was also a very successful lecturer. His travels around the country giving talks on different kinds of subjects helped make him famous and increased the sale of his books.",
+          "spans": []
+        },
+        {
+          "en": "Tom Sawyer and Huckleberry Finn are considered Twain's best works. They are marked by humor and satire and provide his readers with an excellent picture of his time. His last book was completed in 1909, one year before his death. He was then 74 years old.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "Mark Twain is ________.",
+          "options": {
+            "A": "the best-known author in American literature",
+            "B": "the best author in America all the time",
+            "C": "the best-known author in the world",
+            "D": "the best author in the world"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "The book, Life on the Mississippi, told us ________.",
+          "options": {
+            "A": "his adventures on the Mississippi",
+            "B": "his successful way to a writer",
+            "C": "his life as a writer",
+            "D": "his successful lectures"
+          }
+        },
+        {
+          "n": 61,
+          "stem": "Which of the following novels made him famous?",
+          "options": {
+            "A": "Tom Sawyer",
+            "B": "Huckleberry Finn",
+            "C": "Life on the Mississippi",
+            "D": "Both A and B"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "Mark Twain's life as a writer started ________.",
+          "options": {
+            "A": "when he was a boy",
+            "B": "before he got married",
+            "C": "after he got married",
+            "D": "when he got married"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "The period devoted to dance class increases gradually from two or three hours a day to five or six."
+        },
+        {
+          "n": 72,
+          "stem": "In America, it is not customary for parents to live with their married children."
+        },
+        {
+          "n": 73,
+          "stem": "While attending college, they often live away from home, sometimes far from their parents or their relatives."
+        },
+        {
+          "n": 74,
+          "stem": "He had fallen in love with her picture even before he met her. His wife had a great influence on Twain's later books."
+        },
+        {
+          "n": 75,
+          "stem": "His travels around the country giving talks on different kinds of subjects helped make him famous and increased the sale of his books."
+        }
+      ],
+      "directions": "Directions: Put the following sentences into Chinese. All of them are taken from the passages you have just read."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "虽然他聪明机智，也觉得解决这个问题很难。"
+        },
+        {
+          "n": 77,
+          "stem": "要不是来自政府的及时投资，我们的公司不会像现在这样繁荣昌盛。"
+        },
+        {
+          "n": 78,
+          "stem": "你的文章写得很好，只是有几处拼写错误。"
+        },
+        {
+          "n": 79,
+          "stem": "我们预料我们的计划会遇到一些人的反对。"
+        },
+        {
+          "n": 80,
+          "stem": "她在抽屉里偶然发现一些旧照片。"
+        }
+      ],
+      "directions": "Directions: Put the following sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V   Writing    (15 points, 30 minutes)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write a short essay entitled Should One Expect a Reward When Doing a Good Deed? You should write at least 120 words following the outline given below.",
+        "1. 有人做好事期望得到回报；",
+        "2. 有人认为应该像雷锋那样做好事不图回报；",
+        "3. 我的观点。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力和阅读理解 B 节标为「略」。"
+}

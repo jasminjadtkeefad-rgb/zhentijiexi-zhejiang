@@ -1,0 +1,536 @@
+{
+  "year": 2021,
+  "title": "2021 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分，考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1. 答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2. 第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3. 第Ⅱ卷必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "Students at university can learn and make friends ___1___ will last a lifetime. However, the cost of studying is on the rise. This increase means that most students can get into money trouble ___2___ they do not know how to manage their money.",
+          "spans": [
+            [
+              50,
+              57,
+              1
+            ],
+            [
+              192,
+              199,
+              2
+            ]
+          ]
+        },
+        {
+          "en": "It is not just the course fees. Students must also ___3___ for room and board. In addition, they may spend money ___4___ clothes, travel, and other things.",
+          "spans": [
+            [
+              51,
+              58,
+              3
+            ],
+            [
+              113,
+              120,
+              4
+            ]
+          ]
+        },
+        {
+          "en": "Thus, students need to budget ___5___. At most universities teachers can give students advice on how to spend their money. The first thing they suggest is to write down your ___6___, for example, the money you will get from your family or a part-time job. Then list all of your expense. Put your expenses into two ___7___: those that change (food, books, travel) and those that will stay the same (tuition, room and board). Add together all of your expenses.",
+          "spans": [
+            [
+              30,
+              37,
+              5
+            ],
+            [
+              174,
+              181,
+              6
+            ],
+            [
+              314,
+              321,
+              7
+            ]
+          ]
+        },
+        {
+          "en": "When you do this, you find it is ___8___ to plan out your budget. This means you can save your money, rather than trying to ___9___ from others. As you can see, there is more to learn at university than just ___10___ is taught in the classroom.",
+          "spans": [
+            [
+              33,
+              40,
+              8
+            ],
+            [
+              124,
+              131,
+              9
+            ],
+            [
+              208,
+              216,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in the box. Read the passage through carefully before making our choices. Each choice in the box is identified by a letter. You may not use any of the words in the box more than once. Please mark the corresponding letter for each choice on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "easier",
+        "B": "groups",
+        "C": "if",
+        "D": "pay",
+        "E": "on",
+        "F": "carefully",
+        "G": "income",
+        "H": "that",
+        "I": "what",
+        "J": "borrow"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "石头剪刀布",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Wyatt Baldwin has been playing rock, paper, scissors (剪刀) since he was a kid. The game helped him settle disagreements with his three older sisters. \"I never got the chance to pick what we watched on TV until I learned the sport of rock, paper, scissors,\" he says.",
+          "spans": []
+        },
+        {
+          "en": "Baldwin is president of the World Rock Paper Scissors Association. He has played in and hosted competitions all around the globe. He once had a 43-game winning streak. What is the secret to his success? \"Look for patterns in either your opponent’s moves or behavior,\" he says. As all serious rock, paper, scissors players know, there’s more to the game than luck.",
+          "spans": []
+        },
+        {
+          "en": "People have been playing rock, paper, scissors for about 2,000 years. It is played everywhere. Some cultures use different hand symbols, but the idea is the same. You and an opponent each throw one of three hand symbols. You win, lose, or tie (不分胜负). Many people think the game is all luck. It seems that your chances of winning and losing are about the same, but the outcome of the game is not random. That’s because human behavior isn't random. There are patterns in how people make decisions.",
+          "spans": []
+        },
+        {
+          "en": "A study at Zhejiang University, in China, looked at how people play rock, paper, scissors. It followed 360 students in a competition. Researchers found two key patterns. Winners tended to repeat their wining hand symbols. Losers tended to go from rock to paper to scissors.",
+          "spans": []
+        },
+        {
+          "en": "Knowing the psychology of the game is not a sure ticket to winning, but it can help. Ken Watson is one of the world’s best rock, paper, scissors players. He says winning takes skill. \"You have to size up your opponent.\" Luck and chance play a part, but \"you have to be prepared and have a strategy,\" he says. \"Part of my strategy is being confident.\"",
+          "spans": []
+        },
+        {
+          "en": "According to Baldwin, \"practice, practice, practice\" is the key to success. \"You can try practicing against yourself in front of a mirror,\" he says. \"But for me, that always ended up in a tie.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "The sport of rock, paper, scissors enabled little Wyatt Baldwin to ________.",
+          "options": {
+            "A": "cut paper with scissors",
+            "B": "reach an agreement with his sisters",
+            "C": "learn the sport on TV",
+            "D": "produce TV shows with his sisters"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "What is the key to Baldwin's success in the game?",
+          "options": {
+            "A": "Praying for good luck.",
+            "B": "Imitating his rival's moves.",
+            "C": "Figuring out his rival's patterns.",
+            "D": "Making friends with his opponent."
+          }
+        },
+        {
+          "n": 13,
+          "stem": "What can we learn about the game from Paragraph 3?",
+          "options": {
+            "A": "The idea of the game varies from culture to culture.",
+            "B": "The chances of winning or losing the game are always equal.",
+            "C": "Different cultures use similar hand symbols to play the game.",
+            "D": "The decision-making patterns affect the outcome of the game."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "The study at Zhejiang University found that ________.",
+          "options": {
+            "A": "losers were likely to throw the hand symbol of paper",
+            "B": "losers were likely to throw the hand symbol of scissors",
+            "C": "winners were likely to ignore their opponents completely",
+            "D": "winners were likely to repeat their winning hand symbols"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "What is Ken Watson's view on the game?",
+          "options": {
+            "A": "Being relaxed is a sure ticket to winning.",
+            "B": "Being confident can increase the chance to win.",
+            "C": "Your chance of winning wholly depends on luck.",
+            "D": "Your chance of winning relates to the size of your opponent."
+          }
+        }
+      ],
+      "directions": "Questions 11 to 15 are based on the following passage."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "极简生活",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Imagine walking through someone's apartment. The rooms are almost empty, and the only pieces of furniture are a simple table and folded sofa. There are no decorative objects lying around－ just the essentials. You open the closet to find you can count the number of clothing items inside on one hand. The space seems more like a prison cell than a home and you may think the resident cannot afford to buy more things to fill the apartment with.",
+          "spans": []
+        },
+        {
+          "en": "It turns out that the apartment's owner is minimalist (简约主义者) who chooses to limit his number of belongings. Minimalism goes against consumer society by dramatically reducing possessions. Minimalists follow this philosophy to varying degrees, but they generally claim that cutting back on excess stuff leads to a more fulfilling life.",
+          "spans": []
+        },
+        {
+          "en": "With fewer possessions, they do not have to spend as much time cleaning, thinking about what they are missing, or trying to keep up with the latest trends. Minimalists say this frees up their time for things meaningful, such as exercising, traveling, and being with loved ones.",
+          "spans": []
+        },
+        {
+          "en": "Extreme minimalism is not for everyone, but a mild form of it has grown in popularity recently, thanks to Marie Kondo's best-selling book, The Life-Changing Magic of Tiding Up. Kondo has become distinguished for her tiding skills, which she developed naturally. One of her main belongings is that one should only own things that one truly loves.",
+          "spans": []
+        },
+        {
+          "en": "It can be unpleasant to part with belongings, but Kondo's methods have helped minimalists remove useless things. Her technique for making space is to go through things by category, starting with clothing, then books, papers, tiny objects, and finally, memorable items. She instructs her followers to touch each object they own and keep only those that spark joy, promising that this will lead to domestic happiness.",
+          "spans": []
+        },
+        {
+          "en": "Kondo stresses that it is not about throwing things away, but about finding the things you want to remain with you and striking a balance between personal joy and possessions. Even if you are not ready to become a minimalist, you may want to consider reducing the number of things you own for it seems that letting go of things can truly make room for happiness.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "Paragraph 1 describes a person who probably ________.",
+          "options": {
+            "A": "loves decorative objects",
+            "B": "cannot afford the essentials",
+            "C": "chooses to live a simple life",
+            "D": "has a passion for counting his clothes"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "What does minimalist go against?",
+          "options": {
+            "A": "Reducing possessions.",
+            "B": "Living a more fulfilling life.",
+            "C": "Limiting the number of belongings.",
+            "D": "Buying more things than necessary."
+          }
+        },
+        {
+          "n": 18,
+          "stem": "If people adopt the minimalist lifestyle, they will ________.",
+          "options": {
+            "A": "have a passion for cleaning",
+            "B": "keep up with the latest trends",
+            "C": "think about what they are missing",
+            "D": "have more time for meaningful things"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "The mild form of minimalism becomes popular because of Kondo's ________.",
+          "options": {
+            "A": "top-selling book",
+            "B": "writing style",
+            "C": "personal habits",
+            "D": "cleaning skills"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "According to the last paragraph, what is the real meaning of minimalism?",
+          "options": {
+            "A": "Finding the right balance between belongings and joy.",
+            "B": "Placing your possessions before your personal happiness.",
+            "C": "Throwing away as many personal belongings as possible.",
+            "D": "Buying a lot more things to follow the latest fashion trends."
+          }
+        }
+      ],
+      "directions": "Questions 16 to 20 are based on the following passage."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "祖辈与社交网络",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "Today's grandparents are joining their grandchildren on social media. In the UK the over-55s are joining social media sites in increasing numbers, meaning that they will soon be the second biggest user group of these sites, with 3.5 million users aged 55-64 and 2.9 million over-65s.",
+          "spans": []
+        },
+        {
+          "en": "Sheila, aged 59, says, \"I joined to see what my grandchildren are doing, as my daughter posts videos and photos of them. It's a much better way to see what they are doing than waiting for letters and photos in the past. That's how we did it when I was a child, but I think I'm lucky I get to see so much more of their lives than my grandparents did.\"",
+          "spans": [],
+          "targets": [
+            [
+              220,
+              259,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Unexpectedly, Sheila's grandchildren are less likely to use social media sites themselves. Children under 17 in the UK are leaving the sites--only 2.2 million users are under 17--but they're not going far from their smartphones. Chloe, aged 15, even sleeps with her phone. \"It's my alarm clock, so I have to,\" she says, \"I look at it before I go to sleep and as soon as I wake up.\" Unlike her grandmother's generation, Chloe's age group is spending so much time on their phones at home that they are missing out on spending time with their friends in real life. Sheila, on the other hand, has made contact with old friends from school that she has not heard from in forty years.",
+          "spans": []
+        },
+        {
+          "en": "\"We use social media sites to arrange to meet all over the country,\" she says. \"They have changed my social life completely.\"",
+          "spans": []
+        },
+        {
+          "en": "Teenagers might have their parents to thank for their smartphone addiction(上瘾) as their parents were the early users of smartphones. Peter, 38 and a father of two teenagers, reports that he used to be on his phone or laptop constantly. \"I was always connected and I felt like I was always working,\" he says. \"How could I tell my kids to get off their phones if I was always in front of a screen myself? \"Thus, in the evenings and at weekends, he takes his SIM card out of his smartphone and puts it into an old-style mobile phone that can only make calls and send text messages. \"I'm not completely cut off from the world in case of emergencies, but the important thing is that I'm setting a better example for my kids and spending more quality time with them.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "More and more over-55s in the UK are joining social media sites to ________.",
+          "options": {
+            "A": "develop their own websites",
+            "B": "post their videos and photos",
+            "C": "know about the lives of their grandchildren",
+            "D": "form online habits similar to their children’s"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "The underlined sentence in Paragraph 2 means ________.",
+          "options": {
+            "A": "it was boring to wait for letters and photos",
+            "B": "it was good for kids to post letters and photos",
+            "C": "they used to wait for letters and photos in the past",
+            "D": "they were fond of hearing from their grandparents"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "From Paragraph 3, we can see that children under 17 in the UK ________.",
+          "options": {
+            "A": "tend to use their smartphones less",
+            "B": "are less interested in social media sites",
+            "C": "like to interact with their parents online",
+            "D": "spend more time with their friends in real life"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Why does Peter use an old-style mobile phone in the evenings and at weekends?",
+          "options": {
+            "A": "He tries to be a model for his kids.",
+            "B": "He thinks it is convenient to do so.",
+            "C": "He needs to make an emergency call.",
+            "D": "He wants to be cut off from the world."
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What is the main idea of the passage?",
+          "options": {
+            "A": "How to develop better online habits.",
+            "B": "Different online habits of different age groups.",
+            "C": "Good habits of using smartphones and social media.",
+            "D": "How to keep kids away from smartphones and social media."
+          }
+        }
+      ],
+      "directions": "Questions 21 to 25 are based on the following passage."
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "We all experience some kind of anger in our life. Some of us get angry easily, while others do not let anger control them. Anger can harm us physically and emotionally.",
+          "spans": []
+        },
+        {
+          "en": "Anger has no specific reason. Things like an argument with your friend or job stress can make you angry. If things are going beyond your control, it is the right time that you learn some ways to control your anger. _____26_____.",
+          "spans": [
+            [
+              215,
+              227,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Be patient and calm. _____27_____ If something is not going the way you planned, do not get angry. Allow things to settle with time. Patience also gives you strength and courage to face any situation. Practice being patient in any situation, and the anger would automatically go away with time.",
+          "spans": [
+            [
+              21,
+              33,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "Breathe deeply. When you are in anger, before reacting, just sit quietly, close your eyes and start breathing deeply. _____28_____ Eventually, you will forget the reason for your anger.",
+          "spans": [
+            [
+              118,
+              130,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "Just smile. No matter how tough the situation is, smile! _____29_____ Rather than thinking negatively, you should stay positive.",
+          "spans": [
+            [
+              57,
+              69,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "_____30_____ You can watch your favorite movie or sports match. You can also take a walk or listen to music. The purpose is to take your focus away from the situation that made you angry.",
+          "spans": [
+            [
+              0,
+              12,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "If nothing is working, try the time-tested formula of counting numbers. It will shift your focus from the actual thing, and it has benefited many people.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. For Questions 26-30, choose the most suitable one from the list A-G to fit into each of the numbered blanks. There are two extra choices which do not fit into any of the blanks. Please mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Engage yourself in some activities.",
+        "B": "Depression can be caused by anger.",
+        "C": "Patience is the key to all anger problems.",
+        "D": "Others are very violent in their expression of anger.",
+        "E": "Read the following advice on how to deal with anger.",
+        "F": "A smile has proven to have a positive effect on the mind and soul.",
+        "G": "Concentrate on your breathing pattern and think about good things in life."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "Machines that can learn are already among us and are changing the world in which we live. They offer great potential in areas including health-care and other public services, and may soon result in very sophisticated robots, but we need to make conscious decisions about how we want smart machines to develop."
+        }
+      ],
+      "directions": "31. Directions: In this section, you should translate a passage from English into Chinese, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "中秋节为人们提供欢聚的机会，有利于培养家庭意识，而家庭意识与责任、义务有着密切的联系。家庭是社会的细胞，是社会稳定的基础，是社会凝聚力的来源。"
+        }
+      ],
+      "directions": "32. Directions: In this section, you should translate a passage from Chinese into English, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this section, you should write an essay on How to Bridge the Digital Gap for the Elderly based on the following information.",
+        "The digital gap (数字鸿沟) has reduced the social participation of the elderly in recent years. Many of them have difficulties in using smart devices.",
+        "Your essay should include:",
+        "(1) your understanding of this phenomenon.",
+        "(2) measures that should be taken to help the elderly.",
+        "You should write at least 100 words in English. Please write your essay on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

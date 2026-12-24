@@ -1,0 +1,1191 @@
+{
+  "year": 2020,
+  "title": "2020 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "The actress is not so beautiful ______ the local newspaper described.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "as",
+            "D": "so"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "His mother often says to him, \"It's high time that you ______.\"",
+          "options": {
+            "A": "got married and settle down",
+            "B": "getting married and settle down",
+            "C": "would get married and settle down",
+            "D": "got married and settled down"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "They always give the available seats to ______ comes first.",
+          "options": {
+            "A": "whoever",
+            "B": "whomever",
+            "C": "who",
+            "D": "whom"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "______ a driver's license, my father could drive to anywhere he wanted to.",
+          "options": {
+            "A": "Having been got",
+            "B": "Getting",
+            "C": "Having to get",
+            "D": "Having got"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "______, her suggestion is of greater value than yours.",
+          "options": {
+            "A": "All things considering",
+            "B": "All things considered",
+            "C": "All things were considered",
+            "D": "With all things were considered"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "Wounded ______ he was, he refused to come back from the front.",
+          "options": {
+            "A": "since",
+            "B": "for",
+            "C": "as",
+            "D": "although"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The workers are practicing ______ for the coming party of the New Year's Eve.",
+          "options": {
+            "A": "to sing",
+            "B": "to be singing",
+            "C": "singing",
+            "D": "being sung"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "______ the door when a gust of wind blew out the candle.",
+          "options": {
+            "A": "He had no sooner opened",
+            "B": "Hardly had he opened",
+            "C": "Hardly did he opened",
+            "D": "No sooner did he open"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "The house that ______ in the floods must be rebuilt before winter comes.",
+          "options": {
+            "A": "has been washed away",
+            "B": "has to be washed away",
+            "C": "has them washed away",
+            "D": "has washed them away"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "The young man ______ we thought should have won the game failed in the end.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "as",
+            "D": "which"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "______ he looks in his teens, he is in fact a nine-year-old boy.",
+          "options": {
+            "A": "Since",
+            "B": "For",
+            "C": "Although",
+            "D": "Owing to"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "You ______ a letter to James. However, you didn't.",
+          "options": {
+            "A": "ought to write",
+            "B": "ought to have written",
+            "C": "should write",
+            "D": "should be writing"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "______ my brother got married ______ he could afford to buy his own house.",
+          "options": {
+            "A": "It was not until; then",
+            "B": "It is not until; when",
+            "C": "It is until; that",
+            "D": "It was not until; that"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Neither my friends nor I ______ able to persuade him to change his mind.",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "am",
+            "D": "were"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "I apologize for ______ my promise that I would take you to the seaside.",
+          "options": {
+            "A": "not keep",
+            "B": "not having kept",
+            "C": "not have kept",
+            "D": "having not kept"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "I woke up in the night and found we ______ through the ceiling.",
+          "options": {
+            "A": "had water dripping",
+            "B": "had water drip",
+            "C": "had water dripped",
+            "D": "had water to drip"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "The team leader promised to attend the meeting ______ he arrived at the office.",
+          "options": {
+            "A": "for the time being",
+            "B": "the moment",
+            "C": "in order that",
+            "D": "the day"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Doctors have said that as many as 50 percent of patients don't take medicine ______.",
+          "options": {
+            "A": "like directed",
+            "B": "to be directed",
+            "C": "as directed",
+            "D": "thus directed"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "I ______ get a ticket myself ______ wait here for hours in despair.",
+          "options": {
+            "A": "prefer; to",
+            "B": "would; rather than to",
+            "C": "prefer; than",
+            "D": "would rather; than"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "______ Charles starts a job, he will do it ______ it is finished.",
+          "options": {
+            "A": "Since; where",
+            "B": "Each time; once",
+            "C": "Once; till",
+            "D": "The moment; as"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "Criticism and self-criticism is necessary ______ it helps us to correct our mistakes.",
+          "options": {
+            "A": "in that",
+            "B": "such that",
+            "C": "so that",
+            "D": "to that"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Our Prime Minister is trying his best to promote the new ______ policy.",
+          "options": {
+            "A": "economic",
+            "B": "economical",
+            "C": "economy",
+            "D": "economics"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "The strikers were ______ with dismissal if they did not return to work.",
+          "options": {
+            "A": "treated",
+            "B": "threatened",
+            "C": "warned",
+            "D": "told"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "No one will stand ______ if you really want to work in that company.",
+          "options": {
+            "A": "on your way",
+            "B": "in your way",
+            "C": "by the way",
+            "D": "out of the way"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "It is hard to distinguish the twins because they ______.",
+          "options": {
+            "A": "look like",
+            "B": "look likely",
+            "C": "look alike",
+            "D": "look same"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "Their youngest child is ______ because he is always given whatever he wants.",
+          "options": {
+            "A": "wasted",
+            "B": "spoiled",
+            "C": "destroyed",
+            "D": "uneducated"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "His answer was so confusing that I could hardly make any ______ of it at all.",
+          "options": {
+            "A": "explanation",
+            "B": "meaning",
+            "C": "interpretation",
+            "D": "sense"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "They climbed to the top of the hill ______ they could get a bird's eye of the city.",
+          "options": {
+            "A": "in case",
+            "B": "for fear that",
+            "C": "in order that",
+            "D": "as a result"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Once a ______ is formed, it is very difficult to shake it off.",
+          "options": {
+            "A": "usage",
+            "B": "custom",
+            "C": "practice",
+            "D": "habit"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "There is a ______ of vegetables at the moment because of the hot weather.",
+          "options": {
+            "A": "need",
+            "B": "want",
+            "C": "shortage",
+            "D": "desire"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "After we finished dinner, Jimmy asked the waiter to bring him the ______.",
+          "options": {
+            "A": "count",
+            "B": "account",
+            "C": "tip",
+            "D": "bill"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "Advertising can sometimes ______ us to buy things that are not necessary.",
+          "options": {
+            "A": "persuade",
+            "B": "improve",
+            "C": "announce",
+            "D": "make"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "The trip to Western Europe has been ______ due to the outbreak of COVID-19.",
+          "options": {
+            "A": "insisted",
+            "B": "canceled",
+            "C": "reduced",
+            "D": "inferred"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "His birthday was ______ in a restaurant and attended by about 20 people.",
+          "options": {
+            "A": "inspected",
+            "B": "installed",
+            "C": "celebrated",
+            "D": "interfered"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "Generally ______, that city is less crowded than the others in the province.",
+          "options": {
+            "A": "talking",
+            "B": "telling",
+            "C": "saying",
+            "D": "speaking"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Literature and art have a great influence ______ people's way of thinking.",
+          "options": {
+            "A": "to",
+            "B": "on",
+            "C": "for",
+            "D": "onto"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "It took us some minutes to understand his ______ to the suggestion.",
+          "options": {
+            "A": "insight",
+            "B": "opinion",
+            "C": "reaction",
+            "D": "comment"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "He doesn't have the slightest ______ of buying a new house in two years.",
+          "options": {
+            "A": "attitude",
+            "B": "intention",
+            "C": "statement",
+            "D": "temptation"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "In the big flood, only 20 percent of the people in that village ______.",
+          "options": {
+            "A": "remained",
+            "B": "stayed",
+            "C": "lived",
+            "D": "survived"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Yesterday she was knocked down by a motor car and lay ______ on the side of the road.",
+          "options": {
+            "A": "asleep",
+            "B": "thoughtless",
+            "C": "unconscious",
+            "D": "unaware"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Throughout history man has had to accept the fact that all living things must die. But people now live longer than they __41__. Yet, all living things still show the __42__ of aging, which will eventually result __43__ death. Aging is not a disease, but as a person passes maturity, the __44__ of the body and the organs they __45__ do not function as well as they did in childhood and adolescence. The body provides less strength __46__ disease and is more prone to __47__.",
+          "spans": [
+            [
+              120,
+              126,
+              41
+            ],
+            [
+              166,
+              172,
+              42
+            ],
+            [
+              212,
+              218,
+              43
+            ],
+            [
+              287,
+              293,
+              44
+            ],
+            [
+              326,
+              332,
+              45
+            ],
+            [
+              431,
+              437,
+              46
+            ],
+            [
+              467,
+              473,
+              47
+            ]
+          ]
+        },
+        {
+          "en": "A number of related causes may __48__ aging. Some cells of the body have a fairly long life, but they are not __49__ when they die. As a person ages, __50__ of brain cells and muscle cells decreases. Other body cells die and are replaced by new cells. In an aging person the __51__ cells may not be so capable __52__ growth as __53__ of a young person.",
+          "spans": [
+            [
+              31,
+              37,
+              48
+            ],
+            [
+              110,
+              116,
+              49
+            ],
+            [
+              150,
+              156,
+              50
+            ],
+            [
+              275,
+              281,
+              51
+            ],
+            [
+              310,
+              316,
+              52
+            ],
+            [
+              327,
+              333,
+              53
+            ]
+          ]
+        },
+        {
+          "en": "Another __54__ in aging may be changes within the cells themselves. Some of the protein chemicals in cells are __55__ to change with aging and become less elastic. This is __56__ the skin of old people wrinkles and hangs __57__. This is also the reason old people __58__ in height. There may be other more chemical changes in the cells. Some complex cell chemicals, such as DNA and RNA, store and pass __59__ information that the cells need. Aging may affect this __60__ and change the information.",
+          "spans": [
+            [
+              8,
+              14,
+              54
+            ],
+            [
+              111,
+              117,
+              55
+            ],
+            [
+              172,
+              178,
+              56
+            ],
+            [
+              221,
+              227,
+              57
+            ],
+            [
+              264,
+              270,
+              58
+            ],
+            [
+              402,
+              408,
+              59
+            ],
+            [
+              464,
+              470,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "used to",
+            "B": "used to be",
+            "C": "be used to",
+            "D": "had"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "function",
+            "B": "effect",
+            "C": "influence",
+            "D": "affect"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "from",
+            "B": "for",
+            "C": "by",
+            "D": "in"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "skin",
+            "B": "cells",
+            "C": "blood",
+            "D": "bones"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "shape",
+            "B": "carry",
+            "C": "have",
+            "D": "form"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "against",
+            "B": "for",
+            "C": "with",
+            "D": "by"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "action",
+            "B": "activity",
+            "C": "accident",
+            "D": "actuality"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "concern to",
+            "B": "contribute to",
+            "C": "happen to",
+            "D": "bring to"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "replaced",
+            "B": "reborn",
+            "C": "recovered",
+            "D": "produced"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "the number",
+            "B": "a number",
+            "C": "many",
+            "D": "most"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "old",
+            "B": "all",
+            "C": "new",
+            "D": "other"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "to",
+            "B": "for",
+            "C": "of",
+            "D": "with"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "this",
+            "B": "that",
+            "C": "these",
+            "D": "those"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "factor",
+            "B": "effect",
+            "C": "reason",
+            "D": "element"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "called",
+            "B": "named",
+            "C": "listed",
+            "D": "known"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "what",
+            "B": "why",
+            "C": "how",
+            "D": "whether"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "loose",
+            "B": "loosen",
+            "C": "loosed",
+            "D": "loosing"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "shorten",
+            "B": "shrink",
+            "C": "lengthen",
+            "D": "decrease"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "to",
+            "B": "on to",
+            "C": "from",
+            "D": "on"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "method",
+            "B": "measure",
+            "C": "process",
+            "D": "development"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C, and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Someone said to a man, \"Travel and see the world.\" He answered, \"Why should I? People are the same everywhere. They have the same feelings. They feel love and hate, happiness and sadness, security and fear. This is why I do not want to travel. I can learn everything here.\"",
+          "spans": []
+        },
+        {
+          "en": "The man was right. He was also wrong. People are the same, but people are also different. They all have the same pattern of life—birth, youth, old age, death. But these stages of life have different values in different cultures. Also, while all people have the same feelings, the causes of these feelings are different. A situation that may bring happiness in one place may not bring happiness in another place.",
+          "spans": []
+        },
+        {
+          "en": "For example, in many countries, old age is a happy time. In Korea, old people are honored and respected. When they become sixty-one years old, it is a very happy and important event. There is a big party with many guests. They receive many gifts. When people reach this time in life, the attitudes of their family and their community change toward them. Everyone looks forward to this time.",
+          "spans": []
+        },
+        {
+          "en": "In the United States, it is quite different for old people. Most old people do not live with their children or relatives. For many North Americans, old age is not a happy time. Most North Americans want to stay young. They try to act like young people as long as possible. They even try to speak the language of the young. They do not like to grow old because they will not get honor or respect or attention. Old age can be a sad and lonely time for them.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "The reason why the man did not have the intention of traveling was that ______.",
+          "options": {
+            "A": "he was too old to travel any more",
+            "B": "he preferred to stay home to enjoy his leisure time",
+            "C": "he thought he knew about people in other places",
+            "D": "he could not understand people in other countries since he was deaf"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "The word security in Paragraph 1 might mean ______.",
+          "options": {
+            "A": "safety",
+            "B": "care",
+            "C": "danger",
+            "D": "freedom"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Which of the following statements is NOT true?",
+          "options": {
+            "A": "People react differently to the same situation.",
+            "B": "People all over the world are the same, but they are also different.",
+            "C": "Different values are reflected in different stages of life in different cultures.",
+            "D": "The reasons for the same feelings are also the same in different cultures."
+          }
+        },
+        {
+          "n": 64,
+          "stem": "In Korea, people ______.",
+          "options": {
+            "A": "value their youth most",
+            "B": "are afraid of old age",
+            "C": "are longing for old age",
+            "D": "think being young is the same as being old"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "Compared with American old people, the old in Korea ______.",
+          "options": {
+            "A": "can act like the young",
+            "B": "can lead an honored and respected life",
+            "C": "enjoy living alone and supporting themselves",
+            "D": "are not respected and do not receive due attention"
+          }
+        }
+      ],
+      "topic": "旅行与看世界",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C, and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "You have been badly injured in a car accident. It is necessary to give you a blood transfusion because you lost a great deal of blood in the accident. However, special care must be taken in selecting new blood for you. If the blood is too different from your own, the transfusion could kill you.",
+          "spans": []
+        },
+        {
+          "en": "There are four basic types of blood: A, B, AB and O. A simple test can indicate a person's blood type. Everybody is born with one of these four types of blood. Blood type, like hair color and height, is inherited from parents.",
+          "spans": []
+        },
+        {
+          "en": "Because of substances contained in each type, the four groups must be transfused carefully. Basically, A and B cannot be mixed. A and B cannot receive AB, but AB may receive A or B. O can give to any other group; hence, it is often called the universal donor. However, because so many reactions can occur in transfusions, patients usually receive only salt or plasma (liquid) until their blood can be matched as exactly as possible in the blood bank of a hospital. In this way, it is possible to avoid any bad reactions to the transfusion.",
+          "spans": []
+        },
+        {
+          "en": "There is a relationship between your blood type and your nationality. Among Europeans and people of European origin, about 42 percent have type A while 45 percent have type O. The rarest is type AB. Other races have different percentages. For example, some American Indian groups have nearly 100 percent type O.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "A good title for this passage is ______.",
+          "options": {
+            "A": "Getting Blood and Liquid",
+            "B": "Special Blood Colors",
+            "C": "Human Blood Types",
+            "D": "The Blood Bank of Hospitals"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "People with type A blood can receive the blood of a donor with type ______.",
+          "options": {
+            "A": "AB",
+            "B": "B",
+            "C": "O",
+            "D": "None of the above"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "The word hence in Paragraph 3 probably means ______.",
+          "options": {
+            "A": "always",
+            "B": "nevertheless",
+            "C": "therefore",
+            "D": "seldom"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "If you need a transfusion, the best and safest blood for you is ______.",
+          "options": {
+            "A": "type AB",
+            "B": "exactly the same type as yours",
+            "C": "type A",
+            "D": "a mixture of salt, liquid, and type O"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "We can infer from the passage that the third most common blood type of Europeans and people of European origin is ______.",
+          "options": {
+            "A": "A",
+            "B": "B",
+            "C": "AB",
+            "D": "O"
+          }
+        }
+      ],
+      "topic": "输血与血型",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C, and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "A good deal of fascinating research has been done about the reading patterns of young people, and it is surprising to discover at what an early age children start expressing preferences for particular kinds of books. A recent report shows that even seven-year-old boys and girls have clear views about what they want to read. Girls, in general, read more, and far more girls than boys prefer reading stories. Boys are showing a taste for stories with more pictures, or books about their hobbies.",
+          "spans": []
+        },
+        {
+          "en": "These tastes continue unchanged until the children are teenagers. Clearly girls read more in general, but more fiction in particular. You could say that there are more opportunities for girls to read fiction: magazines encourage the fiction habit in girls in their early teens, and by their late teens they have probably moved on to the adult women's magazines. Teenage boys tend to buy magazines about their hobbies: motorcycles, heavy transport and so on.",
+          "spans": []
+        },
+        {
+          "en": "Adult reading tastes are also the subject of research. Again the number of women who read for pleasure is considerably higher than the number of men. It seems that the majority of women still want love stories. There has also been analysis of what men actually read. Apparently, only 38 percent of men read anything, but 50 percent of what they read is fiction in the form of action-packed stories of space or gunmen.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Recent research on children's reading has shown that they ______.",
+          "options": {
+            "A": "start to read at a very early age",
+            "B": "can read clearly in primary school",
+            "C": "examine in detail what they read at school",
+            "D": "had formed their reading tastes by the time they were seven"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "A close look at the reading habits of boys and girls has shown that ______.",
+          "options": {
+            "A": "schools give more encouragement to girls than boys",
+            "B": "magazines appeal more to boys than to girls",
+            "C": "picture stories appeal more to girls than to boys",
+            "D": "girls are more interested in fiction than boys"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "Research on adult reading habits has shown that ______.",
+          "options": {
+            "A": "the majority of men do not read much",
+            "B": "women do not read about their hobbies",
+            "C": "38 percent of men have difficulty in reading",
+            "D": "men prefer to read about love stories"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "The purpose of this passage is to ______.",
+          "options": {
+            "A": "persuade children to start reading at an early age",
+            "B": "show the different reading methods of people",
+            "C": "show the different reading patterns of people",
+            "D": "prove boys read differently from girls"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "This piece of writing is most likely to appear in ______.",
+          "options": {
+            "A": "a textbook for children",
+            "B": "a history book for adults",
+            "C": "a language learning book",
+            "D": "a psychology book about reading"
+          }
+        }
+      ],
+      "topic": "阅读习惯研究",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C, and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In old Hollywood movies, \"Indians\" were silent and serious-faced. They had feathers in their hair and weapons in their hands, ready to fight. But the true history and culture of America's native people may",
+          "spans": []
+        },
+        {
+          "en": "surprise you. American Indians come from hundreds of different tribes, each with its own culture and language. Not all were soldiers. Many lived peacefully.",
+          "spans": []
+        },
+        {
+          "en": "American society still includes many of these tribes and their cultures. Two million American Indians live in the U.S. today. And their influence can be found all over the country.",
+          "spans": []
+        },
+        {
+          "en": "No one knows the exact origin of the American Indians. Many believe they arrived in North America thousands of years ago. They may have come from northeast Asia, crossing the Bering Strait(白令海峡) into North America. By the time European explorers arrived, an estimated 2 to 10 million natives had lived in America.",
+          "spans": []
+        },
+        {
+          "en": "Thousands of Europeans came to America in the 17th and 18th centuries. The American Indians saved many white newcomers' lives. They taught them how to hunt, grow food, and live in harmony with nature.",
+          "spans": []
+        },
+        {
+          "en": "As white settlers spread across the continent, however, conflicts arose. American Indians thought of nature as something to use, enjoy and protect. Europeans saw nature as something to own and a source of things to buy and sell.",
+          "spans": []
+        },
+        {
+          "en": "As the white population grew, the settlers began taking land from the American Indians. They forced them to give up their homes, languages and customs. The American Indians fought back. Some revenged by killing white people or burning their homes. But soon white people outnumbered the American Indians.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "What was the Indians' image in old Hollywood movies?",
+          "options": {
+            "A": "They were talkative.",
+            "B": "They lived a peaceful life.",
+            "C": "They used feathers as their clothes.",
+            "D": "They had weapons and were aggressive."
+          }
+        },
+        {
+          "n": 77,
+          "stem": "Which of the following is NOT true about the origin of the American Indians?",
+          "options": {
+            "A": "Their ancestors were from India.",
+            "B": "We are still not sure about their origin.",
+            "C": "Their ancestors were probably from Asia.",
+            "D": "They immigrated to America thousands of years ago."
+          }
+        },
+        {
+          "n": 78,
+          "stem": "When the Europeans first arrived in the 17th and 18th centuries, the American Indians ______.",
+          "options": {
+            "A": "were quite hostile",
+            "B": "saved some of their lives",
+            "C": "helped Europeans to build homes",
+            "D": "asked the Europeans to hunt and grow food for them"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "What might have caused conflicts between the American Indians and the white people?",
+          "options": {
+            "A": "They lived in different places.",
+            "B": "They spoke different languages.",
+            "C": "American Indians were forced to leave their lands.",
+            "D": "The white people outnumbered the American Indians."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "According to the passage, which of the following is true?",
+          "options": {
+            "A": "The population of the American Indians has increased.",
+            "B": "The American Indians see nature as something to use and own.",
+            "C": "The American Indians' culture has influenced the American culture in some ways.",
+            "D": "The American Indians and the white settlers have always lived in peaceful harmony."
+          }
+        }
+      ],
+      "topic": "好莱坞电影中的原住民",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "无论你怎么说，我都不会放弃这个计划。"
+        },
+        {
+          "n": 82,
+          "stem": "我们现在住的房子离公司太远了。"
+        },
+        {
+          "n": 83,
+          "stem": "暑假期间，大量的学生选择做兼职工作。"
+        },
+        {
+          "n": 84,
+          "stem": "接二连三的失败会让人对工作失去兴趣。"
+        },
+        {
+          "n": 85,
+          "stem": "大学生需要具备独立学习的技能。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "Nowadays people wear masks against the novel coronavirus when outside in public places."
+        },
+        {
+          "n": 87,
+          "stem": "We soon grew weary of her constant complaints."
+        },
+        {
+          "n": 88,
+          "stem": "It is said that oil price may be on the rise this month, so we decide to go to work by subway."
+        },
+        {
+          "n": 89,
+          "stem": "It was the aid from a stranger that enabled him to complete his college studies."
+        },
+        {
+          "n": 90,
+          "stem": "The taxi driver often reminds passengers to take their belongings when they leave the car."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C, and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "A talk on Chinese history will give in the school hall next week."
+        },
+        {
+          "n": 92,
+          "stem": "That has been half a year since we came to study in this university."
+        },
+        {
+          "n": 93,
+          "stem": "My uncle said that he couldn't remember to read the article the day before yesterday."
+        },
+        {
+          "n": 94,
+          "stem": "The party, by which my grandfather was invited, was extremely enjoyable."
+        },
+        {
+          "n": 95,
+          "stem": "Not only she complained about the food, she also refused to pay for it."
+        },
+        {
+          "n": 96,
+          "stem": "Staying in a hotel costs twice much as renting a room in a dormitory for a week."
+        },
+        {
+          "n": 97,
+          "stem": "Your hair is too long. You'd better have it to cut tomorrow."
+        },
+        {
+          "n": 98,
+          "stem": "By the end of this month, we have worked in this school for a year."
+        },
+        {
+          "n": 99,
+          "stem": "The teacher, together with some students, are planning a sports meeting."
+        },
+        {
+          "n": 100,
+          "stem": "I am excessive grateful for the many kindnesses you have shown my son."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are supposed to write a composition on the topic: How to Relieve My Pressure. You should write at least 120 words, and base your composition on the outline given in Chinese below.",
+        "1. 目前大学生面临各种压力，如学习压力、经济压力、就业压力等等；",
+        "2. 请列举你生活中有哪些压力，并举例说明；",
+        "3. 你通常是如何缓解这些压力的。"
+      ]
+    }
+  ]
+}

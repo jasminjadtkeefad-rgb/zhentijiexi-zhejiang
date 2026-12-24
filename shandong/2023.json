@@ -1,0 +1,539 @@
+{
+  "year": 2023,
+  "title": "2023 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分，考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1. 答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2. 第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3. 第Ⅱ卷必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "Weiqi is an interesting board game which originated in China more than 4000 years ___1___. The game is played today by millions of people, ___2___ thousands in the United States. Its popularity in the United States continues to grow. It is said ___3___ the rules of Weiqi can be learned in minutes. In fact, it can ___4___ a lifetime to master the game. The rules could not be simpler. Two players alternate in ___5___ black and white stones on a large ruled board with the aim of surrounding territory. Stones never move and are only removed from the board ___6___ they are completely surrounded.",
+          "spans": [
+            [
+              82,
+              89,
+              1
+            ],
+            [
+              139,
+              146,
+              2
+            ],
+            [
+              245,
+              252,
+              3
+            ],
+            [
+              315,
+              322,
+              4
+            ],
+            [
+              411,
+              418,
+              5
+            ],
+            [
+              558,
+              565,
+              6
+            ]
+          ]
+        },
+        {
+          "en": "Weiqi can teach concentration, balance and discipline. It can also help develop the habit of thinking more ___7___. Each person’s style of play reflects his or her personality and can serve as a ___8___ for self-reflection. Weiqi combines beauty and challenge. The patterns ___9___ by the black and white stones are visually striking. Children can learn the game easily and can reach high ___10___ of mastery.",
+          "spans": [
+            [
+              107,
+              114,
+              7
+            ],
+            [
+              195,
+              202,
+              8
+            ],
+            [
+              274,
+              281,
+              9
+            ],
+            [
+              389,
+              397,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in the box. Read the passage through carefully before making our choices. Each choice in the box is identified by a letter. You may not use any of the words in the box more than once. Please mark the corresponding letter for each choice on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "if",
+        "B": "which",
+        "C": "take",
+        "D": "medium",
+        "E": "ago",
+        "F": "that",
+        "G": "formed",
+        "H": "placing",
+        "I": "including",
+        "J": "levels",
+        "K": "though",
+        "L": "strategically"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "园艺与季节",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Temperatures are warming and daylight lasts longer. People who like to garden may be ready to get their hands dirty and start clearing the ground for new plantings. But garden experts warn — not too fast.",
+          "spans": [],
+          "targets": [
+            [
+              94,
+              115,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Jessica Damiano is one such expert. She says that removing plant matter too early can disturb important insects not ready for the cool early spring temperatures. In early spring, those insects are still sleeping. Removing the plant matter before the insects begin their life cycles would mean removing them from your garden. Fewer insects mean less food for birds and fewer flowers and vegetables for the gardener.",
+          "spans": []
+        },
+        {
+          "en": "Damiano says experts do not all agree on the best time to start cleaning the ground and garden area in the spring. But they usually agree to wait until the temperatures are regularly above 10℃. That is when sleeping insects “wake up”. Some experts define “regularly” as at least five days in a row. Damiano says she usually waits seven nights. However, even then, she says we should keep the plant matter on the ground for another week or so before removing it from the garden. This gives any insects that are still “sleeping” enough time to wake up.",
+          "spans": []
+        },
+        {
+          "en": "Early cleaning of a garden is often followed by early covering the soil with mulch. Applying mulch makes the garden look neat and clean. But Damiano reminds us that soil and plants are not just for show. They are part of a living ecosystem.",
+          "spans": []
+        },
+        {
+          "en": "Mulch is an important part of a healthy garden. It keeps soil wet, limits the growth of grass, and helps keep soil temperatures even. But timing is important. Mulching before the soil has warmed enough will keep in the cold and slow the reawakening of the plants. This can also limit their growth. And if the soil is wet, early mulching can lead to some diseases. Before applying mulch, wait until it is safe to plant warm-season vegetables in your area.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "What does the underlined phrase “get their hands dirty” in Paragraph 1 mean?",
+          "options": {
+            "A": "To take a boring job",
+            "B": "To play dirty tricks",
+            "C": "To do their gardening",
+            "D": "To sell their vegetables"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "What will happen if the plant matter is removed too early?",
+          "options": {
+            "A": "More flowers will grow in the garden.",
+            "B": "Some important insects will be taken away.",
+            "C": "More sleeping insects will be eaten by birds",
+            "D": "The gardener will harvest more vegetables in fall."
+          }
+        },
+        {
+          "n": 13,
+          "stem": "According to Damiano, when can a gardener start clearing the ground for new plantings?",
+          "options": {
+            "A": "After the flowers come out.",
+            "B": "After the sleeping insects wake up.",
+            "C": "Before the temperatures are above 10℃",
+            "D": "Before the insects begin their life cycles."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Damiano thinks that early mulching may ________.",
+          "options": {
+            "A": "make the insects healthy",
+            "B": "keep soil temperatures uneven",
+            "C": "restrict the growth of the plants",
+            "D": "reawaken the plants quickly"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "This passage is probably selected from a ________.",
+          "options": {
+            "A": "fashion magazine",
+            "B": "weather report",
+            "C": "sports newspaper",
+            "D": "gardening book"
+          }
+        }
+      ],
+      "directions": "Questions 11 to 15 are based on the following passage"
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "移动电话的诞生",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "The man who made the first call from a wireless phone is now 94 years old. The year was 1973. Martin Cooper operated a large, heavy, new communication device on a street in New York. The device was not physically connected to phone lines. But Cooper was able to make use of it—he called a technology business competitor.",
+          "spans": []
+        },
+        {
+          "en": "Fifty years later, the inventor says he hopes wireless phones can make life better but he also expresses some worries. “My most negative opinion is that we don't have any privacy anymore because everything about us is now recorded someplace.” Cooper said. And he says he is concerned about how easily young people can link to harmful online materials on their mobile phones. Cooper spoke with the Associated Press from Barcelona, Spain, where he attended the Mobile World Congress (MWC), the biggest telecom industry trade show. Cooper received an award there for his lifetime of work.",
+          "spans": []
+        },
+        {
+          "en": "Cooper says he is an optimist. He believes the technology’s best days may still be ahead in areas such as education and health care. “Between the cellphone and medical technology and the internet, we are going to cure disease.” he said at the MWC.",
+          "spans": []
+        },
+        {
+          "en": "Cooper was working for Motorola when he used the Dyna-Tac phone to make a call in April 1973. Things have changed greatly since then. But he said we had no way of knowing this was the historic moment. Cooper said there are still ways for the mobile phone to change. The first one he used weighed over 1 kilogram. Today, they are small. But he thinks one day, they will be more like a part of our body than something we hold. He said perhaps the human body can even power the phones. “The human body is the charging station, right?” he asked. “The body makes energy from food,” he argues, “so it could possibly also power a phone. Instead of holding the phone in the hand, for example, the device could be placed under the skin.”",
+          "spans": [],
+          "targets": [
+            [
+              171,
+              175,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Cooper said he also hopes there can be more protection for internet users concerned about privacy and for children. Speaking about privacy concerns, he said “It's going to get resolved, but not easily.” He also said there should be a special internet for children so they do not run into material made for adults. Cooper said the idea for the mobile phone came from a communication device used by the comic book character Dick Tracy. The imaginary detective has a wristwatch from which he could make phone calls.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "According to Paragraph 1, Martin Cooper ________.",
+          "options": {
+            "A": "made the first wireless phone call in 1973.",
+            "B": "invented a device physically linked to phone lines.",
+            "C": "operated a new communication device 94 years ago.",
+            "D": "used a wireless phone invented by his business competitor."
+          }
+        },
+        {
+          "n": 17,
+          "stem": "According to Paragraph 2, Cooper thinks that mobile phones can easily ________.",
+          "options": {
+            "A": "increase business competition.",
+            "B": "protect the privacy of young people.",
+            "C": "expose children to harmful online materials.",
+            "D": "do something harmful to online technology."
+          }
+        },
+        {
+          "n": 18,
+          "stem": "What does the underlined word “this” in Paragraph 4 refer to?",
+          "options": {
+            "A": "The Mobile World Congress.",
+            "B": "Cooper's contribution to health care.",
+            "C": "Cooper's call via the Dyna-Tac phone.",
+            "D": "The award for Cooper's lifetime work."
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Cooper thinks that the mobile phone in the future may ________.",
+          "options": {
+            "A": "weigh over 1 kilogram.",
+            "B": "be made of special metals.",
+            "C": "use energy directly from food.",
+            "D": "be powered by the human body."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "According to the last paragraph, what does Cooper suggest about protection for children?",
+          "options": {
+            "A": "Providing a special internet for them.",
+            "B": "Offering course on privacy protection.",
+            "C": "Placing the mobile phone under the skin.",
+            "D": "Allowing them to browse materials for adults."
+          }
+        }
+      ],
+      "directions": "Questions 16 to 20 are based on the following passage."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "座头鲸的歌声",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "A new study suggests the singing noises made by humpback whales (座头鲸) might be a sign of loneliness. Scientists who recorded humpback whale behavior in Australia discovered that fewer whales made the singing noises as their population grew.",
+          "spans": []
+        },
+        {
+          "en": "“Humpback whale song is loud and travels far in the ocean.” said Rebecca Dunlop of the University of Queensland. She has long studied humpback whales and helped lead the new study. Her work has centered on humpbacks that reproduce near Australia’s Great Barrier Reef.",
+          "spans": []
+        },
+        {
+          "en": "Dunlop made an unexpected finding as whale numbers sharply rose following the end of commercial whaling (捕鲸). “It was getting more difficult to actually find singers.” she said. Dunlop added, “When there were fewer of them, there was a lot of singing-now that there are lots of them, no need to be singing so much.”",
+          "spans": []
+        },
+        {
+          "en": "Scientists first began to hear and study the complex songs of the humpback whales in the 1970s. They used underwater microphones to do so. Only male whales sing.",
+          "spans": []
+        },
+        {
+          "en": "Eastern Australia's humpback whales came close to disappearing in the 1960s, when their number dropped to around 200. But over time the population began to regrow, climbing to about 27,000 whales by 2015. That number is near estimated pre-whaling levels.",
+          "spans": []
+        },
+        {
+          "en": "As the density of whales increased, their singing behaviors changed. While 2 in 10 males made singing noises in 2004, 10 years later the number had dropped to 1 in 10, Dunlop said. The team's study appeared in a recent issue of Nature Communications Biology.",
+          "spans": []
+        },
+        {
+          "en": "Dunlop said she thinks singing played a big part in bringing in mates when populations were severely reduced. “It was hard just to find other whales in the area, because there weren't many,” she added. When humpbacks live in denser populations, males looking for mates also have to deal with competing whales. Dunlop explained the singing noises might bring in other possible mates.",
+          "spans": []
+        },
+        {
+          "en": "Boris Worm is an ocean biologist at Canada's Dalhousie University. He was not involved in the research. “As animal populations recover, they change their behavior—they have different constraints.” Worm said. The research suggests the seas are still noisy with humpback whale sounds. Many humpbacks seek to bring in mates with a combination of singing and physical movements, the study notes.",
+          "spans": []
+        },
+        {
+          "en": "The large increase in the humpback population during the study period provided valuable data about changes in the animals’ behavior, said Simon Ingram. He studies humpback whales at the University of Plymouth in Britain. Ingram said humpback whales must have been singers long before whaling reduced their numbers. But the new study demonstrates how necessary their complex and beautiful songs were to their survival and recovery, he added. “Clearly singing became incredibly valuable when their numbers were very low.” Ingram said.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "According to Paragraph 1，humpback whales make singing noises probably to ________",
+          "options": {
+            "A": "look for food",
+            "B": "attack rivals",
+            "C": "lead other whales",
+            "D": "express emotions"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "According to Paragraph 3, what can we learn about Dunlop's finding?",
+          "options": {
+            "A": "All the whales are good singers.",
+            "B": "Humpback whales are too lazy to sing.",
+            "C": "Commercial whaling helps protect the Great Barrier Reef.",
+            "D": "More humpback whales lead to reduction of singing noises."
+          }
+        },
+        {
+          "n": 23,
+          "stem": "Why do male humpback whales sing?",
+          "options": {
+            "A": "To help them find mates.",
+            "B": "To attract other male whales",
+            "C": "To resist commercial whaling",
+            "D": "To damage underwater microphones."
+          }
+        },
+        {
+          "n": 24,
+          "stem": "What's probably Dunlop’s research field?",
+          "options": {
+            "A": "Ocean biology",
+            "B": "Animal medicine",
+            "C": "Physical science",
+            "D": "Commercial whaling"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "According to Simon Ingram, humpback whales ________.",
+          "options": {
+            "A": "stop singing after the whaling ends in Plymouth",
+            "B": "rely on their songs for their survival and recovery",
+            "C": "change their singing behaviors constantly in Britain",
+            "D": "make more singing noises with the help of scientists"
+          }
+        }
+      ],
+      "directions": "Questions 21 to 25 are based on the following passage."
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "The benefits of having good leadership in the workplace have long been documented. A good leader can inspire employees to perform at their best, which can improve the efficiency of an organization. _____26_____",
+          "spans": [
+            [
+              198,
+              210,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Learn from the best. Think about leaders who you have worked under in the past. _____27_____ You should always ensure that you have all viewpoints before you make your decision. Being a good leader is about commitment to being a better you. Consider taking an education course, which will be of great help for you.",
+          "spans": [
+            [
+              80,
+              92,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "_____28_____ Good leaders must communicate effectively about their intentions, goals and expectations. You can organize meetings on a regular basis, receive feedback from your employees and never speak in anger to them.",
+          "spans": [
+            [
+              0,
+              12,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "_____29_____ A good leader must be able to inspire the employees to approach tasks in the best possible way. To do this, you must become a hard working person that the employees can follow.",
+          "spans": [
+            [
+              0,
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "Honor achievers. It is important that the employees who go above and beyond their basic job description should be rewarded for doing a good job. _____30_____ This is a recognition that it takes all the people below you to make the company succeed.",
+          "spans": [
+            [
+              145,
+              157,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "A good leader not only accepts that a business is doing well, but also pushes the employees to be better than they are in order to achieve even more.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. For Questions 26-30, choose the most suitable one from the list A-G to fit into each of the numbered blanks. There are two extra choices, which do not fit into any of the blanks. Please mark the corresponding letter on the on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Lead by example.",
+        "B": "Be a good communicator.",
+        "C": "Improve the efficiency of your business.",
+        "D": "Here are some ways to improve your leadership.",
+        "E": "You should try to acknowledge a person who works hard.",
+        "F": "There are as many creative processes as there are creative leaders.",
+        "G": "Their personal experience and knowledge can help you become a great leader."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "Your relationship with yourself will last your whole lifetime, so you should regard yourself as your best friend. Getting on well with yourself should be a top priority to you if you want to be a happy person. You can practice self-talk, build confidence, and focus on self-development. A healthy self-relationship can help you create a positive self-image, which is vital for you to become the best version of yourself."
+        }
+      ],
+      "directions": "31. Directions: In this section, you should translate a passage from English into Chinese, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "黄河是中华民族的母亲河，保护黄河生态环境日益重要。我们要行动起来，精心呵护黄河，加强生态环境保护，促进人与自然和谐发展，创造更加美好的生活。"
+        }
+      ],
+      "directions": "32. Directions: In this section, you should translate a passage from Chinese into English, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV   Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this section, write an essay on How to Improve Digital Literacy Skills for English Learning based on the following information：",
+        "Digital literacy (数字素养) skills are important for language learners to find, evaluate and communicate information by using technology. As a college student, how should you improve your digital literacy skills for English learning?",
+        "Your essay should include:",
+        "1) The use of digital technology for English learning;",
+        "2) The ways of improving digital literacy skills for English learning.",
+        "You should write at least 100 words in English. Please write your essay on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

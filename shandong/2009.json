@@ -1,0 +1,787 @@
+{
+  "year": 2009,
+  "title": "2009 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "第一部分：听力理解（Part I Listening Comprehension），共20题，考试时间为15分钟。略",
+  "units": [
+    {
+      "id": "usage",
+      "sheetId": "sd-usage",
+      "title": "词语用法",
+      "heading": "第二部分  词汇用法和语法结构\n共30题，考试时间为20分钟。从题中所给的A、B、C、D四个选项中选出最佳答案。",
+      "subheading": "A节（Section A）词语用法",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "There is miserable news that very few people ________ the earthquake.",
+          "options": {
+            "A": "recovered",
+            "B": "survived",
+            "C": "existed",
+            "D": "discovered"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I asked him to ________ me a few minutes so that I could have a word with him.",
+          "options": {
+            "A": "spend",
+            "B": "spare",
+            "C": "save",
+            "D": "share"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "________ your book, and do this work first. You may read it later.",
+          "options": {
+            "A": "Put out",
+            "B": "Put away",
+            "C": "Put up",
+            "D": "Put on"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Until then did I realize that their marriage had ________ because they had little in common.",
+          "options": {
+            "A": "put off",
+            "B": "given up",
+            "C": "broken down",
+            "D": "called off"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "—Would you like to come to see a film with me tonight? —I'd love to, ________ I didn't finish my homework yet.",
+          "options": {
+            "A": "and",
+            "B": "so",
+            "C": "as",
+            "D": "but"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "________ you've got an opportunity, you should take good advantage of it.",
+          "options": {
+            "A": "Now that",
+            "B": "After",
+            "C": "Although",
+            "D": "As soon as"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Many companies are seeking to exploit and develop the rich natural ________ in western regions.",
+          "options": {
+            "A": "sources",
+            "B": "resources",
+            "C": "materials",
+            "D": "power"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Some local companies are making great efforts to ________ with foreign companies for a share of the market.",
+          "options": {
+            "A": "connect",
+            "B": "combine",
+            "C": "compete",
+            "D": "compare"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Many students will watch TV only to ________ time during the summer vacation.",
+          "options": {
+            "A": "spend",
+            "B": "waste",
+            "C": "enjoy",
+            "D": "kill"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "We were all ________ when we heard the ________ news that the rescue team found another survivor.",
+          "options": {
+            "A": "excited; excited",
+            "B": "exciting; exciting",
+            "C": "excited; exciting",
+            "D": "exciting; excited"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "gram",
+      "sheetId": "sd-gram",
+      "title": "语法结构",
+      "heading": "第二部分  词汇用法和语法结构\n共30题，考试时间为20分钟。从题中所给的A、B、C、D四个选项中选出最佳答案。",
+      "subheading": "B节 (Section B) 语法结构",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "He has so many inventions that he is really ________ Edison of ________ Japan.",
+          "options": {
+            "A": "an; the",
+            "B": "an; /",
+            "C": "the; the",
+            "D": "the; /"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "All the things ________, his proposal is of greater value than yours.",
+          "options": {
+            "A": "considered",
+            "B": "considering",
+            "C": "to consider",
+            "D": "consider"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "Even though they ________ side by side for twenty years, the two neighbors are not on good terms.",
+          "options": {
+            "A": "have been lived",
+            "B": "had been lived",
+            "C": "had been living",
+            "D": "have been living"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "- Does Jane still pursue her dream of becoming a movie star? -I'm afraid not. She is said ________ the stage already as she got married.",
+          "options": {
+            "A": "to have left",
+            "B": "to leave",
+            "C": "to have been left",
+            "D": "to be left"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "________ who she was, she said she was Mr. Johnson's friend.",
+          "options": {
+            "A": "Asking",
+            "B": "Asked",
+            "C": "To ask",
+            "D": "When asking"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "The number of people invited ________ fifty, but a number of them ________ absent fordifferent reasons.",
+          "options": {
+            "A": "were, was",
+            "B": "was, was",
+            "C": "was, were",
+            "D": "were; were"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "You ________ the difficulties after I explain the whole thing to you.",
+          "options": {
+            "A": "will be seen",
+            "B": "will have seen",
+            "C": "will see",
+            "D": "see"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The new policy, ________ is about the tax reduction, is to be carried out next month.",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "it",
+            "D": "which"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Not only I but also Jane and Mary ________ worn out after having one examination after another.",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "am",
+            "D": "be"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "- By the way, when did you get your living room ________? - Last Sunday.",
+          "options": {
+            "A": "to paint",
+            "B": "painted",
+            "C": "painting",
+            "D": "to be painted"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "A survey of the opinions of students ________ that they also admit several hours of sitting in front of thecomputer ________ harmful for one' s health.",
+          "options": {
+            "A": "show; are",
+            "B": "shows; is",
+            "C": "show; is",
+            "D": "shows; are"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "Tired ________ she was, there was no hope of her being able to sleep.",
+          "options": {
+            "A": "if",
+            "B": "though",
+            "C": "even if",
+            "D": "unless"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "By the time your plane lands tonight, I ________ at the airport for 3 hours.",
+          "options": {
+            "A": "hadwaited",
+            "B": "have been waited",
+            "C": "had been waiting",
+            "D": "will have been waiting"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "The activity was delayed, ________ was exactly ________ we wanted.",
+          "options": {
+            "A": "which, what",
+            "B": "which, which",
+            "C": "that, what",
+            "D": "that, that"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The room is in a terrible mess; it ________ cleaned.",
+          "options": {
+            "A": "can't have been",
+            "B": "shouldn't have been",
+            "C": "mustn't have been",
+            "D": "wouldn't have been"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "________ a postgraduate, I would at least master two foreign languages.",
+          "options": {
+            "A": "Was I to become",
+            "B": "Were I to become",
+            "C": "Had I become",
+            "D": "I should become"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "It is the third time I ________ to the Palace Museum, and I still think it is marvelous.",
+          "options": {
+            "A": "have gone",
+            "B": "go",
+            "C": "have been",
+            "D": "will go"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "He made the proposal that we ________ a role play at the English evening.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "will have",
+            "D": "have had"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "All ________ you can do to comfort her is to listen to her story patiently.",
+          "options": {
+            "A": "what",
+            "B": "that",
+            "C": "which",
+            "D": "things"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The manager ________ a rise in salary for ages, but nothing has happened yet.",
+          "options": {
+            "A": "is promised",
+            "B": "is promising",
+            "C": "has been promising",
+            "D": "promised"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "唱片店的故事",
+      "heading": "第三部分：阅读理解（Part III Reading Comprehension），共20题，4节内容，考试时间为35分钟。",
+      "subheading": "第一节：短文理解，考生可根据文章内容从每题四个选项中选出最佳答案。",
+      "passages": [
+        {
+          "en": "There was once a young man who suffered from cancer. He was 18 years old and he could die anytime. He never went outside; but he was sick of staying home and wanted to go out for once. So he asked his mother and she gave him permission.",
+          "spans": [],
+          "targets": [
+            [
+              99,
+              184,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "He walked down his block and found a lot of stores. He passed a CD store and saw a beautiful girl about his age and he knew it was love at first sight. He opened the door and walked in.",
+          "spans": []
+        },
+        {
+          "en": "She looked up and asked, \"Can I help you?\"",
+          "spans": []
+        },
+        {
+          "en": "He said, \"Uh. . . Yeah.. . Umm. . . I would like to buy a CD. \"",
+          "spans": []
+        },
+        {
+          "en": "He picked one out and gave her money for it.",
+          "spans": []
+        },
+        {
+          "en": "\"Would you like me to wrap it for you?\" she asked, smiling her cute smile.",
+          "spans": []
+        },
+        {
+          "en": "He nodded and she went to the back. She came back with the wrapped CD and gave it to him. He took it and walked out of the store.",
+          "spans": []
+        },
+        {
+          "en": "He went home and from then on, he went to that store every day and bought a CD, and she wrapped it for him. He took the CD home and put it in his closet. He was still too shy to ask her out. His mother found out about this and told him to just ask her. So the next day, he took all his courage and went to the store as usual. He bought a CD like he did every day and once again she went to the back of the store and came back with it wrapped. He took it and when she wasn't looking, he left his phone number on the desk and ran out.",
+          "spans": []
+        },
+        {
+          "en": "One day the phone rang, and the mother picked it up and said, \"Hello?\"",
+          "spans": []
+        },
+        {
+          "en": "It was the girl!!! The mother started to cry and said, \"You don't know? He passed away yesterday...\"",
+          "spans": []
+        },
+        {
+          "en": "Later in the day, the mother went into the boy's room because she wanted to remember him. She thought she would start by looking at his clothes. So she opened the closet.",
+          "spans": []
+        },
+        {
+          "en": "She was face to face with piles and piles of unopened CDs. She was surprised to find all these CDs and she picked one up and sat down on the bed and she started to open one. Inside, there was a CD and as she took it out of the wrapper, out fell a piece of paper. The mother picked it up and started to read it. It said: Hi. . . I think U R really cute. Do U wanna go out with me? Love, Jocelyn.",
+          "spans": [],
+          "targets": [
+            [
+              59,
+              173,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "The mother was deeply moved and opened another CD. . .",
+          "spans": []
+        },
+        {
+          "en": "Again there was a piece of paper. It said: Hi... I think U R really cute. Do U wanna go out with me? Love, Jocelyn.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Why did the boy go to the CD store everyday and buy a CD?",
+          "options": {
+            "A": "He loved the girl.",
+            "B": "He loved music.",
+            "C": "He loved collecting CDs.",
+            "D": "He was sick of staying home and wanted to go out."
+          }
+        },
+        {
+          "n": 52,
+          "stem": "What did the girl in the CD store feel about the boy?",
+          "options": {
+            "A": "It was not mentioned.",
+            "B": "She was not interested in the boy.",
+            "C": "She felt sorry for the boy.",
+            "D": "She liked the boy."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "Who was Jocelyn?",
+          "options": {
+            "A": "The boy.",
+            "B": "The girl in the CD store.",
+            "C": "The boy' s mother.",
+            "D": "A total stranger."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "What did the passage try to tell us?",
+          "options": {
+            "A": "The boy was too shy to ask the girl out.",
+            "B": "The boy loved music so much.",
+            "C": "There was love at first sight.",
+            "D": "Both the boy and the girl missed their love."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "体育活动与学生",
+      "heading": "第三部分：阅读理解（Part III Reading Comprehension），共20题，4节内容，考试时间为35分钟。",
+      "subheading": "第二节：短文理解，考生可根据文章内容从每题四个选项中选出最佳答案。",
+      "passages": [
+        {
+          "en": "Common sense would tell us that physically active children may be more likely to become active and healthy adults. In the United States, elementary and middle schools are advised to give students two and a half hours of physical activity a week. That is what the Centers for Disease Control and Prevention and the American Heart Association recommend (推荐). They say high schools should provide about four hours of physical activity each week. Yet many schools across the country have reduced their physical education programs. Criticism of the cuts has led in some places to efforts to give students more time for exercise, not less.",
+          "spans": [],
+          "targets": [
+            [
+              115,
+              245,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "The future health of Americans may depend on it. Just this week, a study reported that life expectancy (预期寿命) has fallen or is no longer increasing in some parts of the United States. The situation is worst among poor people in the southern states, and especially women. Public health researchers say it is largely the result of increases in obesity (肥胖) , smoking and high blood pressure. They also blame differences in health services around the country.",
+          "spans": []
+        },
+        {
+          "en": "In 2006, a study found that only four percent of elementary schools provided daily physical education all year for all grades. This was true of eight percent of middle schools and two percent of high schools. The study also found that 22 percent of all schools did not require students to take any P. E. (体育课)",
+          "spans": [],
+          "targets": [
+            [
+              209,
+              309,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Charlene Burgeson is the executive director of the National Association for Sport and Physical Education. She says one problem for P. E. teachers is that schools are under pressure to put more time into academic subjects. Also, parents may agree that children need exercise in school. Yet many parents today still have bad memories of being chosen last for teams because teachers favored the good athletes in class.",
+          "spans": []
+        },
+        {
+          "en": "But experts say P. E. classes have changed. They say the goal has moved away from competition and toward personal performance, as a way to build a lifetime of activity. These days, teachers often lead activities like weight training and yoga. Some parents like the idea of avoiding competitive sports in P. E. class. Yet others surely dislike that idea. In the end, schools may find themselves in a no-win situation.",
+          "spans": [],
+          "targets": [
+            [
+              243,
+              353,
+              null
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "Why are schools recommended to give students certain time for sports?",
+          "options": {
+            "A": "Because different schools set up different physical education programs.",
+            "B": "Because the physical activity of children will influence their health in adulthood.",
+            "C": "Because nowadays children spend too much time on their studies.",
+            "D": "Because only four percent of elementary schools provided daily physical education."
+          }
+        },
+        {
+          "n": 56,
+          "stem": "All the following factors may have caused fallen life expectancy in some parts of the United States EXCEPT that ________.",
+          "options": {
+            "A": "more and more people are getting fat",
+            "B": "an increasing number of people smoke",
+            "C": "some places don't provide adequate health.services",
+            "D": "a lot of people don't take regular exercise"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "Today the goal of P. E. classes is to ________.",
+          "options": {
+            "A": "help all the students exercise",
+            "B": "create competition among students",
+            "C": "produce good athletes",
+            "D": "avoid competitive sports"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "We can infer from the passage that ________.",
+          "options": {
+            "A": "parents all agree with the idea of avoiding competitive sports",
+            "B": "parents enjoyed their P. E. classes when they were students",
+            "C": "a lot of attention is paid to students' academic subjects",
+            "D": "a lot of schools don't have enough P. E. teachers"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "match",
+      "sheetId": "sd-match",
+      "title": "英汉匹配",
+      "heading": "第三部分：阅读理解（Part III Reading Comprehension），共20题，4节内容，考试时间为35分钟。",
+      "subheading": "第三节：业务交际英语理解：把意义相同的英汉语句匹配到一起。",
+      "passages": [],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "Our purpose is to explore the overseas market for our product.",
+          "group": 0
+        },
+        {
+          "n": 60,
+          "stem": "Our company mainly trades in arts and crafts.",
+          "group": 0
+        },
+        {
+          "n": 61,
+          "stem": "Our purpose is to explore the possibilities of developing trade with you.",
+          "group": 0
+        },
+        {
+          "n": 62,
+          "stem": "We have done a lot of trade with your company for the past five years.",
+          "group": 0
+        },
+        {
+          "n": 63,
+          "stem": "We should develop our city' s economy into a pattern of its own feature with tourism as its stage and economy and trade as actors.",
+          "group": 1
+        },
+        {
+          "n": 64,
+          "stem": "We shall encourage the running of schools by nongovernmental sectors so as to bring the initiative of all quarters into play.",
+          "group": 1
+        },
+        {
+          "n": 65,
+          "stem": "We will Firmly improve social security and rectify the polluted and disorderly environment in an effort to build more civilized towns and cities.",
+          "group": 1
+        },
+        {
+          "n": 66,
+          "stem": "We cannot reach our strategic goal unless we carry out reforms and adhere to the open-up policy. This is a pass we must go through.",
+          "group": 1
+        }
+      ],
+      "directions": "",
+      "groups": [
+        {
+          "label": "Part 1",
+          "options": {
+            "A": "我们公司主要经营手工艺品。",
+            "B": "在过去的五年中，我们与贵公司进行了大量贸易。",
+            "C": "我们的目的是要为我们的产品开发海外市场。",
+            "D": "我们的目的是和你们探讨一下发展贸易的可能性。"
+          }
+        },
+        {
+          "label": "Part 2",
+          "options": {
+            "A": "我们要坚决改善社会治安，治理脏乱环境，创建更多的文明城镇。",
+            "B": "我们如不搞改革、不坚持开放政策，我们的战略目标就不能实现。这是一个我们必须通过的关。",
+            "C": "我们要形成我市独特的经济开发格局：旅游搭台，经贸唱戏。",
+            "D": "我们要积极鼓励社会力量办学，以调动各方面的办学积极性。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "维生素与健康",
+      "heading": "第三部分：阅读理解（Part III Reading Comprehension），共20题，4节内容，考试时间为35分钟。",
+      "subheading": "第四节：应用文理解",
+      "passages": [
+        {
+          "en": "Vitamins are important to our health. Different vitamins are found in different foods - grains, vegetables and fruits, fish and meat, eggs and milk products. So which foods should be eaten to get enough of the vitamins our bodies need? Let us look at some important, vitamins for the answer.",
+          "spans": []
+        },
+        {
+          "en": "Vitamin A helps prevent skin and other tissues from becoming dry. People who do not gel enough Vitamin A cannot see well in darkness. They may develop a condition that dries the eyes. This can result in infections and lead to blindness. Vitamin A is found in fish liver oil. It is also in the yellow part of eggs. Sweet potatoes, carrots and other darkly colored fruits and vegetables contain substances that the body can change into Vitamin A.",
+          "spans": []
+        },
+        {
+          "en": "Vitamin B1 is also called thiamine (硫胺). Thiamine changes starchy foods into energy. It also helps the heart and nervous system work smoothly. Without it, we would be weak and would not grow. We also might develop beriberi (脚气病). Thiamine is found not just in whole grains like brown rice, but also in other foods. These include beans and peas, nuts, and meat and fish.",
+          "spans": []
+        },
+        {
+          "en": "Vitamin C is needed for strong bones and teeth, and for healthy blood passages. It also helps wounds heal quickly. The body stores little Vitamin C. So we must get it every day in foods such as citrus fruits, tomatoes and uncooked cabbage.",
+          "spans": []
+        },
+        {
+          "en": "Vitamin D increases levels of the element, calcium (钙) in the blood. Calcium is needed for nerve and muscle cells to work normally. It is also needed to build strong bones. Vitamin D prevents the children's bone disease rickets (佝偻病). Ultraviolet light from the sun changes a substance in the skin into vitamin D. Fish liver oil also contains vitamin D. In some countries, milk producers add vitamin D to milk so children will gel enough.",
+          "spans": []
+        },
+        {
+          "en": "Vitamin K is needed for healthy blood. It thickens the blood around a cut to stop bleeding. Bacteria in the intestines (肠道) normally produce vitamin K. It can also be found in pork products, liver and in vegetables like cabbage, kale and spinach.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 67,
+          "stem": "Lack of Vitamin A will lead to ________.",
+          "options": {
+            "A": "night blindness",
+            "B": "heart disease",
+            "C": "beriberi",
+            "D": "rickets"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "________ is able to change rice and wheat into energy.",
+          "options": {
+            "A": "Vitamin C",
+            "B": "Vitamin K",
+            "C": "pork products",
+            "D": "Vitamin B1"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "Every day we must eat certain ________ to get Vitamin C.",
+          "options": {
+            "A": "meat and fish",
+            "B": "rice and milk",
+            "C": "fruits and vegetables",
+            "D": "eggs and bones"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "It can be inferred from the passage that ________.",
+          "options": {
+            "A": "vitamins are sometimes not necessary to our health",
+            "B": "it is important to eat a mixture of foods every day",
+            "C": "one food only contains one vitamin",
+            "D": "fruits contain more vitamins than vegetables"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "第四部分：翻译，共10题，计20分。",
+      "subheading": "A节：英译汉，5题，要求将阅读理解中5个划线句子译成汉语。每小题2分。",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "He never went outside; but he was sick of staying home and wanted to go out for once."
+        },
+        {
+          "n": 72,
+          "stem": "She was surprised to find all these CDs and she picked one up and sat down on the bed and she started to open one."
+        },
+        {
+          "n": 73,
+          "stem": "In the United States, elementary and middle schools are advised to give students two and a half hours of physical activity a week."
+        },
+        {
+          "n": 74,
+          "stem": "The study also found that 22 percent of all schools did not require students to take any P.E.(体育课)."
+        },
+        {
+          "n": 75,
+          "stem": "Some parents like the idea of avoiding competitive sports in P.E. class. Yet others surely dislike that idea."
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "第四部分：翻译，共10题，计20分。",
+      "subheading": "B节：汉译英，5题，要求将下列5个句子译成英语。每小题2分。",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "处理这些问题全凭经验。"
+        },
+        {
+          "n": 77,
+          "stem": "请你帮我在纽约预定一个四星级宾馆的房间好吗？"
+        },
+        {
+          "n": 78,
+          "stem": "我们两国之间已经有了10年的贸易关系。"
+        },
+        {
+          "n": 79,
+          "stem": "整套设备可以在几小时内安装完毕。"
+        },
+        {
+          "n": 80,
+          "stem": "我们的实验现在已经到了最后也是最重要的一个阶段。"
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "第五部分：写作，考试时间为30分钟，计15分。",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "随着互联网的迅速发展及其对人类生活产生的巨大影响，越来越多的人喜欢在网上购物。对此现象，人们持有不同态度。请以Shopping Online为题，根据表格内容并结合自己的观点写一篇短文。",
+        "注意：1.字数在120词左右; 2.可适当增加细节，使文章连贯完整.",
+        "参考词汇：convenient 方便; fake products 假货"
+      ],
+      "table": {
+        "headers": [
+          "态度",
+          "理由"
+        ],
+        "rows": [
+          [
+            "赞成",
+            "1.便捷 2.选择范围广 3.价格便宜"
+          ],
+          [
+            "反对",
+            "1.存在假货 2.存在支付风险"
+          ]
+        ]
+      }
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

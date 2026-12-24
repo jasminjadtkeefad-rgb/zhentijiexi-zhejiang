@@ -1,0 +1,41 @@
+{
+  "year": 2001,
+  "title": "2001 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "js-vocab",
+      "title": "词汇与语法",
+      "heading": "2001 年江苏省普通高校专转本英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 29,
+          "stem": "Smith had some trouble __________ the man’s accent.",
+          "options": {
+            "A": "to understand",
+            "B": "understanding",
+            "C": "for understanding",
+            "D": "with understanding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "sheetId": "js-form",
+      "title": "词形转换",
+      "heading": "2001 年江苏省普通高校专转本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 4,
+          "stem": "Don’t take the boat out in (storm) __________ weather."
+        }
+      ]
+    }
+  ]
+}

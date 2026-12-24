@@ -1,0 +1,682 @@
+{
+  "year": 2004,
+  "title": "2004 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "（考试时间：120分钟）\n注意事项\n一、将自己的姓名、准考证号码写在答题纸上，并将准考证号码涂在答题卡上的相应位置。考试结束后，把试题、答题纸和答题卡放在桌上。教师收卷后才可离开考场。试题答题纸和答题卡均不得带走。\n二、仔细读懂题目的说明。\n三、在120分钟内答完全部试题，不得拖延时间。\n四、选择题的答案一定要涂在答题卡上，其他题做在答题纸上。凡是写在试题上的答案一律无效。\n五、选择题只能选一个答案，多选作废。选定答案后，用2B铅笔在答题卡上相应字母的中部划一条横线。使用其他符号者不给分。画线要有一定的粗度，浓度要盖过底色。\n六、如果要改动答案，必须用橡皮擦干净原来选定的答案，然后再按上面的规定重新答题。\nPart I Listening Comprehension (15 points, 15 minutes)    略",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "sd-form",
+      "title": "词形转换",
+      "heading": "Part II Vocabulary and Structure    (20 points, 20 minutes)",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "I have come to the __________ (conclude) that it would be unwise to accept his proposal."
+        },
+        {
+          "n": 12,
+          "stem": "We should be __________ (consider) the comfort of other people; nobody likes to friends with selfish people."
+        },
+        {
+          "n": 13,
+          "stem": "I don't think his proposal is __________ (accept) to me, although it needs some improvement."
+        },
+        {
+          "n": 14,
+          "stem": "Money can't buy everything; wealthy people are not __________ (necessary) the happy ones."
+        },
+        {
+          "n": 15,
+          "stem": "If the current situation continues, smoking will __________ (possible) take as man million per year by 2050."
+        },
+        {
+          "n": 16,
+          "stem": "There is no easy __________ (solve) to the problems m that area."
+        },
+        {
+          "n": 17,
+          "stem": "A government should permit the free(express) __________ of political opinion."
+        },
+        {
+          "n": 18,
+          "stem": "He has just won a __________ (scholar) to the New York State University."
+        },
+        {
+          "n": 19,
+          "stem": "Since last December I've been busy __________ (prepare) for the Public English Test-5."
+        },
+        {
+          "n": 20,
+          "stem": "He carried out his plan with strong __________ (determine)"
+        }
+      ],
+      "directions": "Directions: There are 10 incomplete statements here. You should fill in each blank with the proper Form of the word given in corresponding space on the Blank. Write the word or words in the brackets."
+    },
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (20 points, 20 minutes)",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "As long as you ________ the money back promptly, I'll lend it to you with pleasure",
+          "options": {
+            "A": "Return",
+            "B": "will return",
+            "C": "have returned",
+            "D": "returned"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I am considering ________ to the Yellow Mountain. Do you consider it a good idea ________ here?",
+          "options": {
+            "A": "going; to go",
+            "B": "to go; to go",
+            "C": "going; going",
+            "D": "to go; going"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "I'd appreciate ________ these letters",
+          "options": {
+            "A": "you to mail",
+            "B": "you mail",
+            "C": "your mailing",
+            "D": "you would mail"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "________ to develop more accurate methods of economic forecasting is generally recognized.",
+          "options": {
+            "A": "There is need",
+            "B": "That a need",
+            "C": "The need being",
+            "D": "The need"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "If you ________ that late movie last night, you wouldn't be sleepy now.",
+          "options": {
+            "A": "hadn't watched",
+            "B": "didn't watch",
+            "C": "haven't watched",
+            "D": "wouldn't have watched"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "The type of stories my mother told me in my childhood ________ again.",
+          "options": {
+            "A": "have never been heard",
+            "B": "has never been heard",
+            "C": "have never heard",
+            "D": "has never heard"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "It is because English is useful ________",
+          "options": {
+            "A": "why we study it hard",
+            "B": "what we study hard",
+            "C": "that we study it hard",
+            "D": "which we study hard"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "You are getting too old for football. You'd better ________ tennis instead.",
+          "options": {
+            "A": "take in",
+            "B": "take up",
+            "C": "take for",
+            "D": "take over"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "What ________ to him is whether job allows him to pursue his studies.",
+          "options": {
+            "A": "applies",
+            "B": "happens",
+            "C": "refers",
+            "D": "matters"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "He said that very clearly so that nobody was in any ________ about what was meant.",
+          "options": {
+            "A": "Doubt",
+            "B": "Consideration",
+            "C": "question",
+            "D": "wonder"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "________ economically, one tin of oil will last at least three months.",
+          "options": {
+            "A": "To use",
+            "B": "To be used",
+            "C": "Using",
+            "D": "Used"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "Some members of the staff couldn't handle Murray's condition, ________ hard they tried.",
+          "options": {
+            "A": "As",
+            "B": "although",
+            "C": "When",
+            "D": "even if"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "The price of fruit has increased recently ________ the price of vegetables has gone down.",
+          "options": {
+            "A": "When",
+            "B": "Whether",
+            "C": "Whereas",
+            "D": "otherwise"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "This kind of glasses manufactured by experienced craftsmen ________ comfortably.",
+          "options": {
+            "A": "is worn",
+            "B": "Wears",
+            "C": "Wearing",
+            "D": "are worn"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "There were two small rooms in the beach house, ________ served as a kitchen.",
+          "options": {
+            "A": "the smaller of which",
+            "B": "the smaller of them",
+            "C": "the smaller of whose",
+            "D": "the smaller of that"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "She ought to stop work; she has a headache because she ________ too long.",
+          "options": {
+            "A": "has been reading",
+            "B": "had read",
+            "C": "is reading",
+            "D": "read"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Mike’s uncle insists ________ in this hotel.",
+          "options": {
+            "A": "staying not",
+            "B": "not to stay",
+            "C": "that he would not stay",
+            "D": "that he not stay"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The reason Beethoven went away to the country is ________ he was gradually going deaf.",
+          "options": {
+            "A": "That",
+            "B": "Because",
+            "C": "since",
+            "D": "as"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "So little ________ that the neighbors could not settle their differences.",
+          "options": {
+            "A": "They agreed",
+            "B": "agreed did they",
+            "C": "did they agree",
+            "D": "they did agree"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Anyone is entitled to such benefit, ________ of age or sex.",
+          "options": {
+            "A": "Instead",
+            "B": "In spite",
+            "C": "in case",
+            "D": "as"
+          }
+        }
+      ],
+      "directions": "Directions: In this section, there are 20 incomplete sentences. You are required to complete each one by deciding on the most appreciate word or words from the 4 choices marked A, B, C and D Then you, should mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "家庭节能计划",
+      "heading": "Part III Reading Comprehension    (1) (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You, should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 1",
+      "passages": [
+        {
+          "en": "Last night after dinner I told my family the bad news. I had this class assignment to monitor our use of energy at home for a week. Our family got an F.",
+          "spans": []
+        },
+        {
+          "en": "Tuesday night my brother watched the same two hour movie on his TV set that we were watching in the living room. Thursday Mum ran an entire dishwashing cycle for 3 cups, 2 plates, a knife and 3 little spoons. That's lot of electricity and hot water down the drain.",
+          "spans": []
+        },
+        {
+          "en": "Dad drives 28 miles back and forth to work alone. Two men he works with live right nearby, and they could carpool(合伙使用汽车) and save about a thousand gallons of gas a year. And me, I'm guilty too. I went out and left the radio blaring in my room all Saturday morning.",
+          "spans": []
+        },
+        {
+          "en": "So last night at the dinner table we all agreed to do energy. Faster showers. Lower thermostats(湿度调节器). Fuller care. 61 It's a fact that this Country's using up energy faster than we produce it. I read that we may run out oil-forever-in thirty years. So terrible. 62 Unless every person in every house on every block does his part, the future looks pretty dim.",
+          "spans": [],
+          "targets": [
+            [
+              120,
+              194,
+              null
+            ],
+            [
+              267,
+              360,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "I'm getting more and more concerned about the future. Because that's where I'm going to be.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "The people in this family ________.",
+          "options": {
+            "A": "wasted energy unconsciously",
+            "B": "had the radio on when they went out",
+            "C": "watched TV programs separately",
+            "D": "liked to use hot water while washing dishes"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "It is a fact that ________.",
+          "options": {
+            "A": "oil is getting less and less",
+            "B": "the future is terrible with such a serious problem",
+            "C": "the government tries to solve the problem within several years",
+            "D": "the country will soon use up energy if we keep wasting like this"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "If every person in every house ________.",
+          "options": {
+            "A": "rides a bike instead of a car, everything will be OK",
+            "B": "stops using hot water washing dishes, we'll waste less energy",
+            "C": "makes efforts to save energy, the future be bright",
+            "D": "has company while watching TV, nothing will go wrong"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "What's the main idea that author want to convey in this passage?",
+          "options": {
+            "A": "There is a waste at home",
+            "B": "To waste is a serious problem",
+            "C": "Families will run out of energy.",
+            "D": "We should conserve energy."
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The suitable title for this passage is ________.",
+          "options": {
+            "A": "What an Assignment",
+            "B": "What a Waste",
+            "C": "How to Save Energy",
+            "D": "The Future is Dim"
+          }
+        }
+      ],
+      "directions": "Directions: After reading the following passage, you will find 5 questions or unfinished statements, numbered 41 through 45. For each question or statement there are 4 choices marked A, B, C an, d D, You should make the correct choice and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "年轮与天气",
+      "heading": "Part III Reading Comprehension    (1) (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You, should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 2",
+      "passages": [
+        {
+          "en": "Do you want to know something about the history of weather? Don't look at the sky. Don't look for old weather reports. Looking at tree rings is more important. Correct weather reports date back only one century, but some trees can provide an exact record of the weather even further back. 63 It is natural that a tree would grow best in a climate with plenty of sunlight and rainfall. It is also expected that little sunlight or rainfall would limit the growth of a tree. The change from a favorable to an unfavorable climate can be determined by reading the pattern of rings in a tree trunk. 64 To find out the weather of ten years ago, count the ring far from the outside to the inside.",
+          "spans": [],
+          "targets": [
+            [
+              292,
+              384,
+              null
+            ],
+            [
+              596,
+              688,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "If the tenth ring is far from the other rings, then it is certain that plenty of sunny and rainy weather occurred. If the ring are close together, then the climate was bad for the tree. Studying tree rings is important not only for the history of weather, but also for the history of man. In a region of New Mexico you can find only sand, not ree and no people. However, many centuries ago a large population lived there. They left suddenly. Why? A scientist studied patterns of dead tree rings which had grown there. He decided that the people had to leave because they had cut down all the trees. Trees were necessary to make fires and buildings. So, after the people destroyed the trees, they had to move. In this instance studying tree rings uncovered an exciting fact about the history of man.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "It is understood that in a favorable climate ________.",
+          "options": {
+            "A": "tree rings grow close together",
+            "B": "tree rings grow far apart",
+            "C": "trees in New Mexico will grow big and tall",
+            "D": "people can cut down most of the trees in New Mexico"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Why did ancient people usually live where there were plenty of trees?",
+          "options": {
+            "A": "Trees provided them with shades",
+            "B": "Trees indicated plenty of sunlight and rainfall",
+            "C": "Trees were material for burning and building houses.",
+            "D": "Trees provided them with fruit and food."
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The scientists are interested in studying tree rings because they can tell ________.",
+          "options": {
+            "A": "whether in that area the climate was healthy or not",
+            "B": "whether a particular tree was healthy or not",
+            "C": "whether people took good care of the trees or not",
+            "D": "how old the trees were"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Studying dead tree rings shows ________.",
+          "options": {
+            "A": "where the people had to go",
+            "B": "what the people had to eat",
+            "C": "how the people left",
+            "D": "why people had to leave"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The people had to leave the region of New Mexico because ________",
+          "options": {
+            "A": "they had cut down all the trees",
+            "B": "there were many trees there",
+            "C": "they had no water",
+            "D": "bad weather stopped the growth of trees"
+          }
+        }
+      ],
+      "directions": "Directions: This task is the same as task 1. The 5 questions or unfinished statements are numbered 46 through 50."
+    },
+    {
+      "id": "terms",
+      "sheetId": "sd-terms",
+      "title": "术语匹配",
+      "heading": "Part III Reading Comprehension    (1) (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You, should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 3",
+      "passages": [],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "（　　）机床\t（　　）证券交易所",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 52,
+          "stem": "（　　）家用器具\t（　　）教学演示与教学设备",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 53,
+          "stem": "（　　）常规能源\t（　　）药用植物",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 54,
+          "stem": "（　　）历代马车\t（　　）自然地理",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 55,
+          "stem": "（　　）垃圾处理\t（　　）内燃机",
+          "pair": true,
+          "group": 0
+        }
+      ],
+      "directions": "Directions: The following is a list of classifications of the pictures in a dictionary. After reading it, you are required to find those items given in Chinese in the below. Then you should put the corresponding letters in the bracket, numbered 51 through 55.",
+      "groups": [
+        {
+          "label": "",
+          "options": {
+            "A": "Television Engineering",
+            "B": "Musical Instrument",
+            "C": "Household Appliances and Utensils",
+            "D": "Poisonous Plants",
+            "E": "Road Construction",
+            "F": "Teaching Equipment and Information Technology",
+            "G": "Conventional Sources of Energy",
+            "H": "Internal Combustion Engines",
+            "I": "Agricultural Machinery",
+            "J": "Machine Tools",
+            "K": "Power Plants",
+            "L": "Refuse Disposal",
+            "M": "Stock Exchange.",
+            "N": "Demonstration and Teaching Equipment",
+            "O": "Main Exchange",
+            "P": "Medicinal Plants",
+            "Q": "Historical Costumes",
+            "R": "Physical Geography",
+            "S": "Types Of Historical Carriages"
+          }
+        }
+      ],
+      "example": "Example：（E）道路修筑\t（A）电视技术"
+    },
+    {
+      "id": "short",
+      "sheetId": "sd-short",
+      "title": "简答题",
+      "heading": "Part III Reading Comprehension    (1) (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You, should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 4 (10 points) (本题大学一年级考生免做)",
+      "passages": [
+        {
+          "en": "Letter One",
+          "spans": []
+        },
+        {
+          "en": "Dear Sirs:",
+          "spans": []
+        },
+        {
+          "en": "We are sorry to have to complain about your usually very fine goods.",
+          "spans": []
+        },
+        {
+          "en": "The last shipment of 240 dozen shirts, ordered on February 27,is unsatisfactory and we cannot accept it. The collars are noticeably uneven on some of the shirts; and there are open seams on many of the sleeves.",
+          "spans": []
+        },
+        {
+          "en": "65 We are sure this was just due to carelessness in quality control, and that you will send another shipment of shirts promptly to replace this faulty one.",
+          "spans": [],
+          "targets": [
+            [
+              3,
+              155,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Faithfully yours",
+          "spans": []
+        },
+        {
+          "en": "XX",
+          "spans": []
+        },
+        {
+          "en": "Letter Two",
+          "spans": []
+        },
+        {
+          "en": "Dear Sirs:",
+          "spans": []
+        },
+        {
+          "en": "The machine we bought from you on May 2nd has broken down completely. We have been unable to have it repaired.",
+          "spans": []
+        },
+        {
+          "en": "Since you have no service center in this territory, we are returning the machine to you via fast freight. We request you send us a new one promptly, as stipulated (舰定) in your guarantee.",
+          "spans": []
+        },
+        {
+          "en": "Faithfully yours,",
+          "spans": []
+        },
+        {
+          "en": "XXX",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "What are the two letters about?"
+        },
+        {
+          "n": 57,
+          "stem": "What's the problem with the shirts?"
+        },
+        {
+          "n": 58,
+          "stem": "What do the buyers ask the sellers to do?"
+        },
+        {
+          "n": 59,
+          "stem": "What's the probable cause for the poor quality of the shirts?"
+        },
+        {
+          "n": 60,
+          "stem": "Why do the buyers return the machine they have bought?"
+        }
+      ],
+      "directions": "Directions: There are two BUSINESS LETTERS below here. After reading the letters you should give brief answers to the 5 questions No. 56 through No. 60 that follow. The answers should be written after the corresponding numbers on, the Blank."
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (20 points, 2 points for each)",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "It is a fact that this country's using up energy faster than we produce it."
+        },
+        {
+          "n": 62,
+          "stem": "Unless every person in every block does his part, the future looks pretty dim."
+        },
+        {
+          "n": 63,
+          "stem": "It is natural that a tree would grow best in a climate with plenty of sunlight and rainfall."
+        },
+        {
+          "n": 64,
+          "stem": "To find out the weather of ten years ago, count the ring far from the outside to the inside."
+        },
+        {
+          "n": 65,
+          "stem": "We are sure this was just due to carelessness in quality control, and that you will send another shipment of shirts promptly to replace this faulty one."
+        }
+      ],
+      "directions": "Translate the following English into Chinese. (10 points)"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (20 points, 2 points for each)",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "我们希望您能接受我们的邀请，并盼望在北京与你会面。"
+        },
+        {
+          "n": 67,
+          "stem": "就他的经验而言，他并不十分适合这个职位。"
+        },
+        {
+          "n": 68,
+          "stem": "长城是中华民族的象征，是世界七大奇迹之一。"
+        },
+        {
+          "n": 69,
+          "stem": "保护自然环境不受污染是人类的责任。"
+        },
+        {
+          "n": 70,
+          "stem": "如果天气许可，我们将明天清晨出发。"
+        }
+      ],
+      "directions": "Translation the following Chinese into English. (10 points)（本题大学一年级考生免做）"
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (10 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: This part to test you ability to do practical writing. You are required to write a letter of Inquiry（询价信）according to the following instructions given in Chinese. You should not translate the Chinese into English word for word. Remember to write the letter in no less than 80 words on the Composition Sheet.",
+        "内容：我公司对贵公司生产的空调感兴趣，能否请贵公司寄一份产品目录表和价格表。我公司是山东最大的经销商，并在七个地区设有分公司。如果贵厂的空调质量令人满意，价格合理，我们将大量定货。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

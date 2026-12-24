@@ -1,0 +1,40 @@
+{
+  "year": 2016,
+  "title": "2016 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2016 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "不管你说什么，我还是相信他是诚实的。"
+        },
+        {
+          "n": 2,
+          "local": true,
+          "stem": "他花了好几个星期才习惯了大学生活。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2016 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Starting Up Businesses after Graduation",
+        "请用英语介绍越来越多大学生选择在毕业后创业的现象。分析这一选择有哪些有利和不利之处，并谈谈你自己的看法。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "year": 2026,
+  "title": "2026 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分，考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1. 答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2. 第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3. 第Ⅱ卷必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "Refilling a bottle, rather than throwing it away, has become a popular way for people to reduce waste. Lots of refilling stores have ___1___ in recent years. At Lufka Refillable Zero Waste store in Tampa, customers bring in reusable containers to fill with soap, shampoo and cleaning supplies instead of ___2___ products in single-use packaging. The idea is to reduce packaging waste by reusing ___3___ people already own.",
+          "spans": [
+            [
+              133,
+              140,
+              1
+            ],
+            [
+              304,
+              311,
+              2
+            ],
+            [
+              395,
+              402,
+              3
+            ]
+          ]
+        },
+        {
+          "en": "Customers' containers are weighed first, then filled. They are ___4___ by the amount of product added. For the customer, Julie Hughes, the act of refilling is ___5___. Hughes discovered the store two years ___6___ while looking for skincare products. \"When you do something positive, you feel good,\" Hughes said. \"There are so many big problems in the world, and we cannot solve all of them, but we can make right ___7___.\"",
+          "spans": [
+            [
+              63,
+              70,
+              4
+            ],
+            [
+              159,
+              166,
+              5
+            ],
+            [
+              206,
+              213,
+              6
+            ],
+            [
+              414,
+              421,
+              7
+            ]
+          ]
+        },
+        {
+          "en": "Still, refilling does not mean lower environmental impact. Reusable containers require ___8___ energy and materials to produce. Experts emphasize that refilling programs are not a perfect method, but when they ___9___ single-use packaging, they can help reduce waste. \"Small things do add up. When you have millions of people ___10___ are all doing small things, that can make a difference,\" said Miller, a professor at the University of Michigan.",
+          "spans": [
+            [
+              87,
+              94,
+              8
+            ],
+            [
+              210,
+              217,
+              9
+            ],
+            [
+              326,
+              334,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter.",
+      "options": {
+        "A": "what",
+        "B": "opened",
+        "C": "ago",
+        "D": "replace",
+        "E": "who",
+        "F": "charged",
+        "G": "buying",
+        "H": "rewarding",
+        "I": "choices",
+        "J": "more"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "如何取消约定",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: There are three reading passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four suggested answers marked A, B, C and D. Choose the best answer to each question.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Almost everyone has faced this situation. A plan gets fixed for dinner, a movie, or a small get-together. Later, something unexpected comes up. Work runs late, energy drops, or a headache starts. The moment we think about canceling a plan, guilt follows. Because of this guilt, many people force themselves to go out even when staying at home makes more sense.",
+          "spans": []
+        },
+        {
+          "en": "People tend to think canceling plans hurts others much more than it actually does. The study shows that most people do not react as strongly as expected. In many cases, forgiveness comes naturally, making the worry unnecessary.",
+          "spans": []
+        },
+        {
+          "en": "After canceling plans, many people start worrying about how to make up for it. A common question appears: How much effort is enough to fix the situation? This worry often leads people to think that the other person expects something big in return. The study shows that cancelers believe expensive gifts or large favors are necessary. In reality, most people expect much less.",
+          "spans": []
+        },
+        {
+          "en": "Researchers also looked at what happens when someone offers something immediately after canceling plans, such as tickets or a future get-together. This gesture helped reduce worry, but it did not remove it completely. Even when the person who was canceled on found other plans and stayed busy, the canceler often continued to feel uncomfortable. This reaction shows that the stress does not come mainly from the situation or the outcome. Instead, it comes from internal thoughts and assumptions.",
+          "spans": []
+        },
+        {
+          "en": "Canceling plans does not mean a friendship will break. Most people understand that life gets unpredictable. Honest communication matters more than perfection. A short message, a clear reason, and a plan to meet later often feel like enough. Big gifts or heavy favors are rarely necessary. Knowing this can reduce social stress.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "According to Paragraph 1, people who consider canceling plans may feel ________.",
+          "options": {
+            "A": "excited",
+            "B": "guilty",
+            "C": "angry",
+            "D": "nervous"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "According to Paragraph 2, the study reveals that most people ________.",
+          "options": {
+            "A": "are fond of staying at home",
+            "B": "are used to canceling plans",
+            "C": "react as strongly as expected",
+            "D": "naturally show forgiveness"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "After canceling plans, cancelers tend to ________.",
+          "options": {
+            "A": "ask their friends for help",
+            "B": "expect a big gift in return",
+            "C": "consider how to make up for it",
+            "D": "remove their worries completely"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "According to Paragraph 4, the cancelers' stress is mainly from ________.",
+          "options": {
+            "A": "inside the mind",
+            "B": "within the family",
+            "C": "others' expectations",
+            "D": "friends' assumptions"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "What do we learn from the passage about canceling plans?",
+          "options": {
+            "A": "It is a big social failure.",
+            "B": "It will reduce financial burdens.",
+            "C": "It is more acceptable than we think.",
+            "D": "It will do damage to the friendship."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "要给孩子装座机吗",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: There are three reading passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four suggested answers marked A, B, C and D. Choose the best answer to each question.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Last summer, Ava's preschool camp did a lesson on safety, teaching her to call 911 in an emergency. Since then, Alison Lundberg, a communications executive, told her 4-year-old daughter Ava repeatedly that she should call 911 if someone is sick, there is a fire or another kind of emergency at home. Lundberg, whose family members only had mobile phones, got a landline (固定电话) for her daughter recently.",
+          "spans": []
+        },
+        {
+          "en": "These days, Ava mostly talks on the phone to her grandparents. Doing so allows her to manage her relationship with them, so her parents do not have to schedule calls. Lundberg will still listen in from the stairs sometimes, \"because it's pretty funny.\" Establishing these kinds of connections means \"there's some joy\" in having a landline, Lundberg said.",
+          "spans": []
+        },
+        {
+          "en": "It does not work as well when your kids get older if their peers (同龄人) do not have landlines, which is why Lundberg has convinced some mom friends to join what she calls her \"revolution\". Doing so will help her daughter when she is older. \"She'll already be talking on the phone, and she'll already be having conversations with her friends, and if we can get more friends talking on the phone, then hopefully we can delay the introduction of social media,\" she said.",
+          "spans": [],
+          "targets": [
+            [
+              175,
+              185,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Kids are also learning how to have proper phone conversations. Bianco, Lundberg's friend, taught her kids to say \"Hello,\" or \"This is the Bianco residence,\" when they answer the phone. When they place calls, they have to say who they are and whom they would like to speak with when someone picks up. \"By doing all these things, they are learning manners and how to speak formally,\" she said.",
+          "spans": []
+        },
+        {
+          "en": "\"Should you consider a landline for your kids? It depends,\" said Dr. Shayl Griffith, a clinical psychologist at Florida International University.",
+          "spans": []
+        },
+        {
+          "en": "You can start by coming up with a media plan based upon your family's priorities and circumstances. \"Just jumping to the landline is missing the whole point,\" Griffith said. Instead, you should think about things such as what your children want to get out of their media use and social situation.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "According to Paragraph 1, why did Alison Lundberg get a landline?",
+          "options": {
+            "A": "To keep in touch with her colleagues.",
+            "B": "To avoid using cell phones too much.",
+            "C": "To take part in a summer camp for children.",
+            "D": "To help her daughter deal with emergencies."
+          }
+        },
+        {
+          "n": 17,
+          "stem": "According to Paragraph 2, Ava mainly uses the landline to ________.",
+          "options": {
+            "A": "discuss questions with her friends",
+            "B": "communicate with her close relatives",
+            "C": "stay well connected with her teachers",
+            "D": "chat with kids from foreign countries"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "What does Lundberg's \"revolution\" mean in Paragraph 3?",
+          "options": {
+            "A": "Fighting against social media firms.",
+            "B": "Letting landlines ring in homes again.",
+            "C": "Convincing her peers of using mobile phones.",
+            "D": "Stopping children from playing online games."
+          }
+        },
+        {
+          "n": 19,
+          "stem": "According to Bianco, using landlines can help kids ________.",
+          "options": {
+            "A": "acquire new technical skills",
+            "B": "get social media knowledge",
+            "C": "learn proper phone manners",
+            "D": "find their friends' residences"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "What is Dr. Shayl Griffith's attitude towards getting landlines for kids?",
+          "options": {
+            "A": "Objective.",
+            "B": "Doubtful.",
+            "C": "Negative.",
+            "D": "Unconcerned."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "海边为何有沙漠",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: There are three reading passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four suggested answers marked A, B, C and D. Choose the best answer to each question.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "When you picture a desert, you probably imagine a vast, empty landscape far from any water. But surprisingly, some of the driest places on Earth lie right beside the ocean. How did these extreme deserts form in places bordered by so much water?",
+          "spans": []
+        },
+        {
+          "en": "There are three main factors that allow deserts to form next to oceans: how air goes straight up or down, how air moves horizontally (水平地), and how mountain ranges interact with air moisture (水汽).",
+          "spans": []
+        },
+        {
+          "en": "If you look at a world map, you will notice that most deserts sit above or below the equator. That is because the equator receives the most direct sunlight and causes the air to warm and rise. As the warm air rises, it creates a low-pressure system—a region where atmospheric pressure is lower than its surrounding area. Any moisture in the air cools and changes into clouds and rain. That rising air spreads outward and sinks between 20 and 40 degrees north and south of the equator, and stops cloud formation—which explains why there are so many deserts along the subtropical belt (亚热带), such as the Sahara Desert.",
+          "spans": []
+        },
+        {
+          "en": "Then, there is the horizontal movement of air across the planet. Strong winds blow all the time towards the equator and then to the west. These winds tend to drop moisture on the eastern sides of continents, leaving their western sides drier. In the case of the Namib Desert, for example, when it does rain, that rain does not fall in the desert itself but rather in the mountains to the east.",
+          "spans": []
+        },
+        {
+          "en": "The presence of mountains impacts the dryness of these deserts as well. When air moisture is forced over a mountain range, it cools and drops rain on the windward side. By the time the air goes down the mountain range on the opposite side, much of its moisture is gone, creating a rain shadow, or an area by the mountains that gets reduced rain.",
+          "spans": []
+        },
+        {
+          "en": "These factors give coastal deserts unique features that are not found in other deserts. They tend to have cooler and more stable climates than inland deserts do, and they are home to plants and animals that are able to capture moisture.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "According to Paragraph 1, the extreme deserts refer to those ________.",
+          "options": {
+            "A": "around cities",
+            "B": "far from lakes",
+            "C": "close to oceans",
+            "D": "near thick forests"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Why are there many deserts along the subtropical belt?",
+          "options": {
+            "A": "Because clouds are not easily formed.",
+            "B": "Because the weather is not hot enough.",
+            "C": "Because this area is too far from mountains.",
+            "D": "Because this area receives the most direct sunlight."
+          }
+        },
+        {
+          "n": 23,
+          "stem": "What is the main factor that helps to form the Namib Desert?",
+          "options": {
+            "A": "How air moves horizontally.",
+            "B": "How air goes straight up or down.",
+            "C": "How mountain ranges interact with wind.",
+            "D": "How mountain ranges interact with air moisture."
+          }
+        },
+        {
+          "n": 24,
+          "stem": "According to Paragraph 5, when the air goes down the mountain range, ________.",
+          "options": {
+            "A": "a rainbow will appear",
+            "B": "there will be a heavy rain",
+            "C": "moisture will be increased",
+            "D": "there will be a rain shadow"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "The functions of coastal deserts.",
+            "B": "The formation of coastal deserts.",
+            "C": "The features of subtropical deserts.",
+            "D": "The expansion of subtropical deserts."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: There are three reading passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four suggested answers marked A, B, C and D. Choose the best answer to each question.",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "Social support from colleagues is a strong source of connection. Its importance is widely recognized. _____26_____",
+          "spans": [
+            [
+              102,
+              114,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "People are social beings and the mere presence of others can be stimulating. _____27_____ Colleagues need to seek out each other's company and work together. Teamwork is very necessary because colleagues can communicate with each other in an open way.",
+          "spans": [
+            [
+              77,
+              89,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "_____28_____ For example, employees who work from home use instant messaging or texting to stay in touch with others. The presence of others does not always have to be physical.",
+          "spans": [
+            [
+              0,
+              12,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "_____29_____ Colleagues can help you with advice, practical support and information, or even by taking over your tasks for a while. Baidu knows everything, but colleagues often give much better advice. Instrumental help from colleagues is not only fun, but also helps you to get the job done better or faster.",
+          "spans": [
+            [
+              0,
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "_____30_____ The saying \"Shared sorrow is half a sorrow, shared joy is double joy\" points out the importance of emotional help. For example, a Monday morning chat about your weekend may offer added value if you can really build up a personal bond with your colleagues.",
+          "spans": [
+            [
+              0,
+              12,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "In short, social support from colleagues — in all its forms — is important. It may be one of the most important factors to be enthusiastic about your work.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. Choose the most suitable one from the list to fit into each of the numbered blanks. Please mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Colleagues offer instrumental help.",
+        "B": "Colleagues also offer emotional help.",
+        "C": "But receiving support is not always without risk.",
+        "D": "Colleagues can use their knowledge in everyday life.",
+        "E": "Here are some ways that colleagues can provide support.",
+        "F": "The virtual presence of colleagues can also be important.",
+        "G": "Being able to work with others in a space is motivating in itself."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "In recent years, an increasing number of Chinese games are catching attention globally. For young people overseas, Chinese games are becoming a new form of digital cultural experience. The story of Chinese games going global tells how \"Created in China\" is crossing boundaries of language and culture. It also shows a new image of Chinese brands in the world."
+        }
+      ],
+      "directions": "31. Directions: Read the following passage carefully and then translate it into Chinese. Your translation should be written clearly on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "在信息时代，我们习惯用手机给朋友发送祝福。然而，也有人喜欢自制贺卡表达心意。手工贺卡需要亲自书写、设计，朋友收到时会倍感温暖。因此，在享受时代带来便捷的同时，也要尊重传统表达祝福的方式。"
+        }
+      ],
+      "directions": "32. Directions: Read the following passage carefully and then translate it into English. Your translation should be written clearly on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this part, you should write a letter of no less than 100 words in English based on the following information.",
+        "Learning Chinese is becoming popular among foreigners. Suppose you are Li Hua. Write a letter to David, a foreign friend of yours, to stimulate his interest in learning Chinese by taking one Chinese character (汉字) as an example. Your letter should include:",
+        "1) a brief description of this Chinese character;",
+        "2) the reason why you choose this Chinese character.",
+        "You should write neatly on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

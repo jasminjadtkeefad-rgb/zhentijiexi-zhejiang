@@ -1,0 +1,543 @@
+{
+  "year": 2020,
+  "title": "2020 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分。考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1.答题前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2.第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3.第Ⅱ卷答题必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "Researchers have found that people who go to concerts, shows and museums can live longer than ___1___ who do not. Experts from University College London have been examining the lifestyle of over 6700 British People ___2___ 15 years. They ___3___ how often the people went out and what kinds of events they attended. They found that people over 50 years old ___4___ regularly went to concerts were about 30 percent ___5___ likely to die over the next 14 years. The researchers said the over-50 could extend their life ___6___ engaging with the arts. In addition to living longer, concert-goers could also have more fun.",
+          "spans": [
+            [
+              94,
+              101,
+              1
+            ],
+            [
+              215,
+              222,
+              2
+            ],
+            [
+              238,
+              245,
+              3
+            ],
+            [
+              357,
+              364,
+              4
+            ],
+            [
+              414,
+              421,
+              5
+            ],
+            [
+              517,
+              524,
+              6
+            ]
+          ]
+        },
+        {
+          "en": "The UK Health Secretary Matt Hancock believes there could be a lot of ___7___ in the research. He said arts and culture could ___8___ things like mental health, aging and loneliness. He ___9___ announced plans for the UK’s National Health Service to use the arts to help people live a healthier life. One researcher said, our results highlight the importance of ___10___ to explore new social factors that affect our health.",
+          "spans": [
+            [
+              70,
+              77,
+              7
+            ],
+            [
+              126,
+              133,
+              8
+            ],
+            [
+              186,
+              193,
+              9
+            ],
+            [
+              362,
+              370,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in the box. Read the passage through carefully before making our choices. Each choice in the box is identified by a letter. You may not use any of the words in the box more than once. Please mark the corresponding letter for each choice on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "studied",
+        "B": "continuing",
+        "C": "by",
+        "D": "who",
+        "E": "whose",
+        "F": "improve",
+        "G": "truth",
+        "H": "ignored",
+        "I": "recently",
+        "J": "those",
+        "K": "for",
+        "L": "less"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "求职与招聘",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "The hiring process may be different from one company to another. Nevertheless, the goal is the same--get the candidate who is the best fit for the position. Even so, how to choose that person? Here are some best practices used by industry leaders to attract the best talent for the job. In particular, these are the new trends in the hiring process to be prepared for when you have a job interview.",
+          "spans": []
+        },
+        {
+          "en": "Typically, an interview is held in a conference room or office. However, this makes it easy for the employers and the candidate to act predictably. The problem with this approach is that at the end of a typical interview, the employers often don’t have a much better feel for the candidate than they do after reading the candidate’s resume. Alternatively, some employers walk around the office for part of the interview. This allows the employer to get a sense of how the candidate interacts with other people and whether the candidate is truly curious and interested in how the company runs.",
+          "spans": []
+        },
+        {
+          "en": "Another change is that some employers create teams to hire new employees in comparison to having just one administrator conduct the interview. Employers then get opinions from the team members. More importantly, this helps employers hire someone with whom current employees could get along.",
+          "spans": []
+        },
+        {
+          "en": "Also, employers want to make sure that candidates provide new viewpoints for the company. Before they hire someone, they think about the diversity of viewpoints that the candidate can bring to the company. Be prepared to share how you can add value to the company through your own unique perspective and how you will help the company solve problems creatively.",
+          "spans": [],
+          "targets": [
+            [
+              137,
+              146,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Furthermore, many companies try to get a sense of the kind of work the candidates will do for the company before hiring them as full time employees. For example, they may offer you a temporary contract first as a consultant. Likewise, they may assign you a small task as part of the interviews process.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "What is the goal of a job interview for a company?",
+          "options": {
+            "A": "To change the hiring process.",
+            "B": "To discuss some best practices.",
+            "C": "To find the right person for a job.",
+            "D": "To attract more industry leaders."
+          }
+        },
+        {
+          "n": 12,
+          "stem": "What is the problem with a typical interview?",
+          "options": {
+            "A": "A typical interview is held in the company.",
+            "B": "Employers may fail to know candidates well.",
+            "C": "Employers may ask candidates to read resumes.",
+            "D": "A typical interview is held in a conference room."
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Why do some employers create teams to hire new employees?",
+          "options": {
+            "A": "Because they have no time to participate in job interviews.",
+            "B": "Because they have to compare candidates with current employees.",
+            "C": "Because they want the current employees to form a few research teams.",
+            "D": "Because they want to ensure candidates can get on with other employees."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "What is the meaning of the underlined word “diversity” in Paragraph 4?",
+          "options": {
+            "A": "variety",
+            "B": "value",
+            "C": "division",
+            "D": "necessity"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "In this passage, the author mainly discusses ________.",
+          "options": {
+            "A": "new viewpoints on a company",
+            "B": "new trends in the hiring process",
+            "C": "the importance of a job interview",
+            "D": "methods to get along with employers"
+          }
+        }
+      ],
+      "directions": "Questions 11 to 15 are based on the following passage."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "社交媒体的影响力",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "It is estimated that about 40 percent of the world’s population use social media, and a large number of social media users look up to influences to decide what to buy. These influencers are now playing an important role in achieving the goal of eliminating poverty in China.",
+          "spans": []
+        },
+        {
+          "en": "What is an influencer and how does a person become one? An influencer is a person who can influence the decisions of followers because of the relationship with the audience and his or her knowledge in a particular area.",
+          "spans": []
+        },
+        {
+          "en": "Influences often have large following of people who pay close attention to their views. They have the power to persuade people to buy things and influencers are now seen by many companies as a direct way to customers' hearts. Some agricultural companies also ask powerful influencers to market their products.",
+          "spans": []
+        },
+        {
+          "en": "According to report from China Daily, in an event targeted at helping poverty reduction, influencers attracted more than 930,000 viewers. More than 45,000 kilograms of agricultural products at a total value of 400,000 yuan, were ordered within a few hours. Such events have encouraged more and more people to become influencers. Here are five tips on how to do it.",
+          "spans": []
+        },
+        {
+          "en": "Choose your ideal area, what is the area that you know most about? What do you feel most excited to talk about? Find the specific area that you are most interested in and develop it.",
+          "spans": []
+        },
+        {
+          "en": "Choose your medium and write an interesting bio（简历）. Most influencers these days are bloggers and micro-bloggers. The best way to connect with your followers is to decide which medium you should use, such as your own online blog, WeChat or TikTok. When you have done that, write an attention-grabbing bio that describe you and the areas that you know a lot in an interesting and unique way. Make sure that people who read your bio will follow you.",
+          "spans": []
+        },
+        {
+          "en": "Post regularly and continually. Many influencers post daily on their social media accounts. The more you post, the more likely people will follow you. Also ensure that you keep posting and following a specific topic.",
+          "spans": []
+        },
+        {
+          "en": "Tell an interesting story. Whether it is a photo or a comment that you are posting, use it to tell a story that will catch the attention of your followers and help them connect you.",
+          "spans": []
+        },
+        {
+          "en": "Make sure people can easily find your contents. Post them on a variety of social media, use “#” and catchy titles and make sure that they can be easily found. Moreover, if you want to become a social media influencer, you need to have patience.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "A social media influencer is someone who ________.",
+          "options": {
+            "A": "pays followers for new products",
+            "B": "takes social relationship courses",
+            "C": "specializes in social media studies",
+            "D": "affects shopping decisions of studies"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Many companies want to use influencers to ________.",
+          "options": {
+            "A": "sell their products",
+            "B": "develop new products",
+            "C": "design their own websites",
+            "D": "examine customers’ hearts"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "According to paragraph 4, why are many people eager to be influencers?",
+          "options": {
+            "A": "Because they may run their own companies.",
+            "B": "Because they want to buy agricultural products.",
+            "C": "Because they want to make contributions to poverty reduction.",
+            "D": "Because they want to have more chances to gain access to blogs."
+          }
+        },
+        {
+          "n": 19,
+          "stem": "What is the best way for influencers to connect with their followers?",
+          "options": {
+            "A": "Focusing on their comments.",
+            "B": "Chatting with their best friends.",
+            "C": "Choosing the right online platform.",
+            "D": "Describing their favorite bloggers."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "What is the main idea of this passage?",
+          "options": {
+            "A": "Five methods to influence buyers.",
+            "B": "Five tips on earning money as an influencer.",
+            "C": "Five methods to use influencers in marketing.",
+            "D": "Five tips on becoming a social media influencer."
+          }
+        }
+      ],
+      "directions": "Questions 16 to 20 are based on the following passage."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "儿童理财应用",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "Children may not be stashing coins in piggy banks （储钱罐）for much longer. With the move towards a cashless society, pocket money is moving digital. To reflect this trend, all of a sudden, a flurry of mobile budgeting apps for children has sprung up worldwide: GoHenry, Osper and Gimi to name a few.",
+          "spans": []
+        },
+        {
+          "en": "These apps offer a simple money management service for children, often for a monthly subscription fee paid by the parents. Parents can add money to children's accounts, set limits and monitor transactions, while children can choose to save their money or spend it using a prepaid card that works like a debit card. The apps suggest minimum ages ranging from six to nine for the prepaid card.",
+          "spans": []
+        },
+        {
+          "en": "The companies behind the apps argue that in an increasingly cashless society, they can be a valuable way of teaching young children about money. Two thirds of adults globally are financially illiterate, according to Standard & Poor’s Global Financial Literacy Survey, and one in four teenagers are unable to make even simple decisions on everyday spending.",
+          "spans": []
+        },
+        {
+          "en": "These apps aim to overcome this, claiming to teach children financial concepts, such as budgeting, interest rates and income. For instance, the Swedish app Gimi - with 1.2 million users globally-has virtual savings jars where children can deposit money; parents can pay children interest as they save and there is a chores feature, where parents can pay children for completing household tasks.",
+          "spans": []
+        },
+        {
+          "en": "The account is attached to a prepaid card that is currently available in Sweden only, but expected to launch elsewhere in Europe in 2020.",
+          "spans": []
+        },
+        {
+          "en": "\"Cash was the best way to teach people about financial knowledge because it's so easy to grasp.\" Philip Haglund, CEO of Gimi, mentions. Now money is being transferred through some kind of cyberspace, which is really abstract and hard for anyone to understand.\" Haglund believes the app can teach responsible spending habits, whereas schools tend to focus more on economic theories. \"You don't become better at money management just because you have a degree in economics. It's more about the attitude and the relationship you have with parents' money when you're six to 12 years old,\" he says.",
+          "spans": []
+        },
+        {
+          "en": "But Catherine Winter, managing director of financial capability at The London Institute of Banking and Finance, warns that while digital tools can help, there needs to be a more structured approach to financial education. The area should \"have regular classroom time and ideally should be taught as a separate subject.\" she says, \"Children would then have the right context and foundation to get the most out of both the apps and their money.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "What is the major role of mobile budgeting apps?",
+          "options": {
+            "A": "Buying favorite goods.",
+            "B": "Paying fees for parents.",
+            "C": "Managing pocket money.",
+            "D": "Keeping an eye on children."
+          }
+        },
+        {
+          "n": 22,
+          "stem": "According to the passage, the Swedish app Gimi can ________.",
+          "options": {
+            "A": "guide parents to manage companies",
+            "B": "give children basic ideas of finance",
+            "C": "guide children to do their homework",
+            "D": "teach parents how to invest their money"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "What can we infer from Philip Haglund’s words?",
+          "options": {
+            "A": "A degree in economics guarantees the capability of managing money.",
+            "B": "Cyberspace is the best medium for children to get financial knowledge.",
+            "C": "The app Gimi helps children develop positive attitudes towards money.",
+            "D": "Cash transactions are abstract and difficult for most people to understand."
+          }
+        },
+        {
+          "n": 24,
+          "stem": "What does Catherine Winter suggest regarding financial education?",
+          "options": {
+            "A": "It should be well organized.",
+            "B": "It should be done in cyberspace.",
+            "C": "It should be provided by parents.",
+            "D": "It should be a self-taught subject."
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "A new way of saving money at a local bank.",
+            "B": "A new way of teaching children about money.",
+            "C": "A new course on gaining financial knowledge.",
+            "D": "A new method of maintaining online transactions."
+          }
+        }
+      ],
+      "directions": "Questions 21 to 25 are based on the following passage."
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "Every time you are online, you may find pictures, articles, links and videos trying to tell their stories. _____26_____. Some news spread quickly, and the result is fake（虚假的）news.",
+          "spans": [
+            [
+              107,
+              119,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Experts in media studies and online psychology have been examining the fake news phenomenon. _____27_____.",
+          "spans": [
+            [
+              93,
+              105,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "Check the source. Look at the website where the story comes from. A fake news website may use an address that sounds like a real newspaper, but does not have many real stories about her topics.",
+          "spans": []
+        },
+        {
+          "en": "_____28_____. Many fake news stories use images from unrelated sites. Sometimes, if you just look closely at an image, you can see it has been changed. Or use a search tool to see if the same image has been used in other contexts.",
+          "spans": [
+            [
+              0,
+              12,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "Check the story in other places. Try to see if the story you are reading is on the news sites that you know and trust. _____29_____.",
+          "spans": [
+            [
+              119,
+              131,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "Look for other signs. There are other techniques that fake news uses. For example, lots of ads pop up when you click on a link. _____30_____. If the news story makes you angry, it is probably designed to make you angry.",
+          "spans": [
+            [
+              128,
+              140,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "If you know these things about online news and can apply them in your everyday life, then you will have control over what to read, what to believe and what to share.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. For Questions 26-30, choose the most suitable one from the list A-G to fit into each of the numbered blanks. There are two extra choices which do not fit into any of the blanks. Please mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Watch out for fake photos.",
+        "B": "Unfortunately, not all of these stories are true.",
+        "C": "Young people like to share information online.",
+        "D": "Read the following advice and don’t get fooled.",
+        "E": "You can also think about how the story makes you feel.",
+        "F": "If you do find it on many other sites, then it probably isn’t fake.",
+        "G": "But they want to click on the same image used in other contexts."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "Regular exercise can reduce the change that long-term stress may have on our body. Scientists have discovered that exercise can decrease depression, lower anxiety and help us sleep. When we exercise, all of the body’s systems, like muscular and nervous systems, have to communicate with each other more closely than usual. So, exercise makes the body more efficient and enhances the body’s ability to respond stress."
+        }
+      ],
+      "directions": "31. Directions: In this section, you should translate a passage from English into Chinese, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "竹子(bamboo)深受中国人民的喜爱。竹文化长久以来根植于中国人的思想中。对中国人来说，竹子是美德的象征。中国古代的学者对竹子非常敬重。这也是为什么历史上有那么多以竹子为题的书画作品。"
+        }
+      ],
+      "directions": "32. Directions: In this section, you should translate a passage from Chinese into English, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this part, you should write a letter of no less than 100 words in English based on the following information.",
+        "It is time for students to go back to school. Suppose you are Li Hua. Write a letter to your classmate Wang Hong to give your suggestions about the prevention and control of the COVID-19 （新冠状病毒）. Your letter should include:",
+        "1) What measures should be taken after students return to school?",
+        "2) Why are those measures necessary?",
+        "You should write neatly on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "year": 2019,
+  "title": "2019 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2019 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 42,
+          "stem": "A car ran into a bus, thus (cause) __________ the traffic jam."
+        },
+        {
+          "n": 48,
+          "stem": "The boss asked the secretary to (short) __________ the weekly report."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2019 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "冬季作息调整备忘录",
+        "你是某外企总经理办公室秘书高洁。请用英文拟一份发给各部门的电子邮件备忘录，通知大家因冬季日照缩短，公司从 11 月 1 日起调整作息。",
+        "上班时间为 9:00—12:00 和 13:00—16:30，班车于 16:45 发车。请各部门提前安排。如有问题，可致电总经理办公室 010-12345678。"
+      ]
+    }
+  ]
+}

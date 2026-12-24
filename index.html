@@ -4,47 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F5F5F7">
-  <meta name="description" content="专升本英语真题精读：完整答案、逐句语法、中文翻译，以及以有道词典为来源的点词释义。">
-  <title>2026 选词填空 · 浙江省专升本英语历年真题解析</title>
-  <link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
+  <meta name="description" content="浙江、河南、山东、四川、辽宁专升本和江苏专转本英语历年真题及选编，在线刷题、手写标记、查词和复习。浙江卷另含答案、逐句语法分析与中文翻译。">
+  <title>浙江省专升本英语历年真题</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="zhejiang.css">
+  <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="font-faces.css">
+  <link rel="stylesheet" href="typography.css">
   <script src="icons.js" defer></script>
-  <script src="wordcard.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="legacy-wordbook.js" defer></script>
+  <script src="learning.js" defer></script>
+  <script src="app.js" type="module"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题解析首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题解析</span></a></div>
+    <div class="topbar-brand-group"><button class="icon-button sidebar-toggle" id="sidebar-toggle" aria-controls="study-sidebar" aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><span data-icon="sidebarClose"></span></button><a href="#" class="brand" aria-label="浙江省专升本英语历年真题首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 7c5-1 8 0 10 3 2-3 5-4 10-3v18c-5-1-8 0-10 2-2-2-5-3-10-2Z"/><path d="M16 10v17M10 12l3 1M10 17l3 1M20 13l3-1M20 18l3-1"/></svg></span><span class="brand-name">浙江省专升本英语历年真题</span></a></div>
+    <div class="topbar-actions">
+      <button type="button" class="account-button" id="account-open" aria-haspopup="dialog" aria-controls="account-dialog">登录 / 注册</button>
+    </div>
   </div>
 </header>
 <button class="sidebar-backdrop" id="sidebar-backdrop" aria-label="收起侧栏" tabindex="-1" hidden></button>
 <aside class="study-sidebar" id="study-sidebar" aria-label="题库导航">
-  <div class="sidebar-year"><label for="year">年份</label><div class="select-wrap"><select id="year" aria-label="选择真题年份"></select><span class="year-chevron" aria-hidden="true">⌄</span></div></div>
-  <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
-  <span class="sidebar-section-label">题型</span>
-  <nav id="type-nav" class="type-nav" aria-label="选择题型"></nav>
-  <div class="wordbook-nav">
-    <span class="sidebar-section-label">我的</span>
-    <button type="button" class="type-link type-wordbook" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
+  <nav class="mode-nav" aria-label="学习模块">
+    <button class="type-link" type="button" data-mode="practice" title="刷题" aria-label="刷题">
+      <span class="type-icon" data-icon="practice"></span><span class="type-card-name">刷题</span>
+    </button>
+    <button class="type-link" type="button" data-mode="analysis" title="历年真题解析" aria-label="历年真题解析">
+      <span class="type-icon" data-icon="reading"></span><span class="type-card-name">历年真题解析</span>
+    </button>
+    <button type="button" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
       <span class="type-icon" data-icon="book"></span><span class="type-card-name">我的单词本</span>
     </button>
-  </div>
+    <button type="button" class="type-link" id="profile-toggle" aria-label="我的" title="我的" aria-expanded="false" aria-controls="profile-settings">
+      <span class="type-icon" data-icon="profile"></span><span class="type-card-name">我的</span>
+      <span class="profile-chevron" data-icon="chevron"></span>
+    </button>
+    <div id="profile-settings" role="group" aria-labelledby="profile-toggle" hidden>
+      <label class="profile-row province-switch">
+        <span>地区更改</span>
+        <select id="province" aria-label="地区更改"><!-- OPTIONS --></select>
+        <span data-icon="chevron" aria-hidden="true"></span>
+      </label>
+      <button type="button" class="profile-row local-records" id="local-records" aria-haspopup="dialog" aria-controls="local-dialog">
+        本地记录保存<span data-icon="chevron"></span>
+      </button>
+    </div>
+  </nav>
+  <div class="sidebar-year"><label for="year">年份</label><div class="select-wrap"><select id="year" aria-label="选择真题年份"></select><span class="year-chevron" aria-hidden="true">⌄</span></div></div>
+  <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
+  <span class="sidebar-section-label" id="section-label">题型</span>
+  <nav id="type-nav" class="type-nav" aria-label="选择题型"></nav>
+  <p role="status" id="settings-status"></p>
 </aside>
 <div class="app-shell" id="main-shell"><main id="main" tabindex="-1" aria-busy="true">
-<div class="lesson-hero"><h1 id="lesson-title">选词填空</h1></div>
+<nav id="practice-bar" aria-label="本次刷题" hidden>
+  <button type="button" id="practice-reselect"><span data-icon="back"></span>重新选题</button>
+  <select id="practice-jump" aria-label="切换所选试题"></select>
+  <button type="button" id="practice-size">全屏</button>
+</nav>
+<div class="lesson-hero">
+  <div><p id="lesson-kicker" hidden></p><h1 id="lesson-title">历年真题</h1></div>
+  <div id="practice-actions" hidden></div>
+</div>
 <div id="lesson-content"><p role="status">正在载入试卷…</p></div>
 <footer class="page-footer"><a href="#main">回到顶部</a></footer>
 </main></div>
+<div id="ink-tools" hidden></div>
+<dialog class="answer-dialog" id="check-dialog" aria-labelledby="check-title"></dialog>
 <dialog class="answer-dialog question-dialog" id="answer-dialog" aria-labelledby="answer-title">
 <div class="answer-modal-heading"><h2 id="answer-title">详细解析</h2><span class="answer-modal-result" id="answer-result"></span><button class="icon-button" data-close="answer-dialog" aria-label="关闭解析"><span data-icon="close"></span></button></div>
 <div class="answer-modal-content" id="answer-body"></div>
 <div class="answer-modal-footer"><button class="answer-nav-button" id="prev-q">上一题</button><button class="answer-nav-button" id="next-q">下一题</button><button class="answer-modal-sentence" id="locate">查看原句</button></div>
 </dialog>
 <dialog class="dictionary-dialog" id="dictionary-dialog" aria-labelledby="dict-word">
-  <div class="dictionary-top"><button type="button" class="icon-button" id="dict-close" aria-label="关闭单词卡"><span data-icon="close"></span></button></div>
+  <div class="dictionary-top">
+    <div id="word-marks" role="group" aria-label="单词标记">
+      <span class="mark-label"><span>单词</span>标记</span>
+      <button type="button" data-mark="yellow" aria-label="标为黄色" title="黄色"></button>
+      <button type="button" data-mark="green" aria-label="标为绿色" title="绿色"></button>
+      <button type="button" data-mark="blue" aria-label="标为蓝色" title="蓝色"></button>
+      <button type="button" data-mark="purple" aria-label="标为紫色" title="紫色"></button>
+      <button type="button" data-mark="pink" aria-label="标为粉色" title="粉色"></button>
+      <button type="button" id="mark-clear" aria-label="清除单词标记">清除</button>
+    </div>
+    <button type="button" class="icon-button" id="dict-close" aria-label="关闭单词卡" autofocus><span data-icon="close"></span></button>
+  </div>
+  <div id="mark-status" role="status" hidden><span></span> <button type="button" class="text-button" id="mark-retry">重试</button></div>
   <div id="dict-content"></div>
   <p id="wordbook-status" role="status"></p>
   <div class="dictionary-actions">
@@ -54,10 +103,57 @@
 </dialog>
 <dialog class="dictionary-dialog" id="wordbook-dialog" aria-labelledby="wordbook-title">
   <div class="dictionary-top wordbook-heading">
-    <h2 id="wordbook-title">我的单词本</h2>
+    <h2 id="wordbook-title"><span data-icon="book"></span>我的单词本</h2>
+    <div class="book-views" role="group" aria-label="单词本视图">
+      <button type="button" data-book-view="learn" aria-pressed="true"><span data-icon="layers"></span>学习</button>
+      <button type="button" data-book-view="plan" aria-pressed="false"><span data-icon="calendar"></span>计划</button>
+    </div>
     <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
   </div>
   <div id="wordbook-content"></div>
+  <p id="wordbook-study-error" role="alert"></p>
+  <div id="wordbook-sync-status" role="status"></div>
+  <div id="wordbook-import" hidden>
+    <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
+    <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
+  </div>
+  <div class="dictionary-actions" id="wordbook-file-actions" hidden>
+    <button id="wordbook-file-button" type="button">导入备份文件</button>
+    <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
+  </div>
+  <p id="wordbook-import-status" role="status"></p>
+</dialog>
+<dialog class="dictionary-dialog" id="local-dialog" aria-labelledby="local-title">
+  <div class="dictionary-top wordbook-heading">
+    <h2 id="local-title">本地记录保存</h2>
+    <button type="button" class="icon-button" data-close="local-dialog" aria-label="关闭保存说明"><span data-icon="close"></span></button>
+  </div>
+  <div class="local-info">
+    <p>未登录时，单词本、学习偏好、作答和笔迹保存在当前浏览器。</p>
+    <p>备份包含本地单词本和学习偏好，不包含作答、笔迹、五色标记或云端记录。</p>
+    <p id="legacy-wordbook-status" role="status"></p>
+  </div>
+  <div class="dictionary-actions"><button class="text-button" type="button" id="legacy-wordbook-export">下载单词本备份</button></div>
+</dialog>
+<dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">
+  <div class="dictionary-top wordbook-heading">
+    <h2 id="account-title">登录</h2>
+    <button type="button" class="icon-button" id="account-close" aria-label="关闭账号窗口"><span data-icon="close"></span></button>
+  </div>
+  <form id="account-form">
+    <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    <label id="account-confirm-row" hidden>确认密码<input name="confirmation" type="password" autocomplete="new-password"></label>
+    <div class="dictionary-actions">
+      <button type="submit" id="account-submit">登录</button>
+      <button type="button" id="account-mode">注册新账号</button>
+    </div>
+  </form>
+  <div id="account-profile" hidden>
+    <p>已登录为 <strong id="account-username"></strong></p>
+    <div class="dictionary-actions"><button type="button" id="account-sync">立即同步</button><button type="button" id="account-logout">退出登录</button></div>
+  </div>
+  <p id="account-status" role="status"></p>
 </dialog>
 <noscript><p>请启用 JavaScript 以查看试卷。</p></noscript>
 <!-- Cloudflare Web Analytics -->

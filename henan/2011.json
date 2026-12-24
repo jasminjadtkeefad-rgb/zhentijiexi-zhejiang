@@ -1,0 +1,1260 @@
+{
+  "year": 2011,
+  "title": "2011 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x 40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "The shop assistant was dismissed as she was ______ of cheating customers.",
+          "options": {
+            "A": "accused",
+            "B": "charged",
+            "C": "scolded",
+            "D": "cursed"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "The murderer was brought in, with his hands ______ behind his back.",
+          "options": {
+            "A": "being tied",
+            "B": "having tied",
+            "C": "to be tied",
+            "D": "tied"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Needless to say, he ______ his good looks and sense of humor from his mother.",
+          "options": {
+            "A": "inherited",
+            "B": "carried",
+            "C": "inhibited",
+            "D": "resembled"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "They have ______ most carefully the time and the materials needed to complete the project.",
+          "options": {
+            "A": "picked out",
+            "B": "left out",
+            "C": "taken out",
+            "D": "figured out"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "The room is quite neat, it ______.",
+          "options": {
+            "A": "doesn’t need to cleaning",
+            "B": "needn’t to cleaning",
+            "C": "doesn’t need cleaning",
+            "D": "needn’t cleaning"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "______ right now, she would get there on Sunday.",
+          "options": {
+            "A": "Would she leave",
+            "B": "If she leave",
+            "C": "Were she to leave",
+            "D": "If she had left"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "He must have stayed up late last night, ______ he?",
+          "options": {
+            "A": "mustn’t",
+            "B": "needn’t",
+            "C": "hasn’t",
+            "D": "didn’t"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "______ he does not come, shall we go without him?",
+          "options": {
+            "A": "Supposing",
+            "B": "To suppose",
+            "C": "Supposed",
+            "D": "To be supposed"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "He will pass two milestones ______, that is, he will receive his master’s degree and find a challenging job.",
+          "options": {
+            "A": "long ago",
+            "B": "not long ago",
+            "C": "before long",
+            "D": "long before"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "Some diseases are ______ by certain water animals.",
+          "options": {
+            "A": "transported",
+            "B": "transmitted",
+            "C": "transformed",
+            "D": "transplanted"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "Our hopes ______ at the first sight of the doctor.",
+          "options": {
+            "A": "arose",
+            "B": "raised",
+            "C": "rose",
+            "D": "aroused"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Eating too much fat can ______ heart disease and cause high blood pressure.",
+          "options": {
+            "A": "attribute to",
+            "B": "contribute to",
+            "C": "attend to",
+            "D": "devote to"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "That ______ lady is their English teacher.",
+          "options": {
+            "A": "young beautiful foreign",
+            "B": "beautiful young foreign",
+            "C": "young foreign beautiful",
+            "D": "foreign young beautiful"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "I don’t think it advisable that Tom ______ to the job since he has no experience.",
+          "options": {
+            "A": "is assigned",
+            "B": "will be assigned",
+            "C": "be assigned",
+            "D": "has been assigned"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "He is ______ of those boys who is willing to take on another assignment",
+          "options": {
+            "A": "the only one",
+            "B": "only one",
+            "C": "one",
+            "D": "a"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "I don’t think it will rain, but I’ll take an umbrella ______ it does.",
+          "options": {
+            "A": "as if",
+            "B": "in case",
+            "C": "as though",
+            "D": "even if"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "All the tasks ______ ahead of time, they decided to go on holiday for a week.",
+          "options": {
+            "A": "had been fulfilled",
+            "B": "were fulfilled",
+            "C": "having been fulfilled",
+            "D": "been fulfilled"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "He didn’t allow ______ in his room, actually he didn’t allow his family ______ at all.",
+          "options": {
+            "A": "to smoke...to smoke",
+            "B": "smoking... to smoke",
+            "C": "to smoke... smoking",
+            "D": "smoking... smoking"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Susan is ______ to lift the heavy box.",
+          "options": {
+            "A": "strong",
+            "B": "enough strong",
+            "C": "strong enough",
+            "D": "strong too"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "By the end of this term, we ______ the textbook.",
+          "options": {
+            "A": "finish",
+            "B": "have finished",
+            "C": "will finish",
+            "D": "will have finished"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "This hall can ______ 1000 people. You can ______ where you like.",
+          "options": {
+            "A": "hold...seat",
+            "B": "be seated...seated",
+            "C": "seat...be seated",
+            "D": "hold...seating"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I like English and I spent every minute I can ______ English.",
+          "options": {
+            "A": "to study",
+            "B": "studying",
+            "C": "studied",
+            "D": "study"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "______ of his name, we had a lot of trouble in finding the patient.",
+          "options": {
+            "A": "Not informed",
+            "B": "Not having informed",
+            "C": "Not having been informed",
+            "D": "Having not informed"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "No matter how hard I searched my bag, my new pen was ______.",
+          "options": {
+            "A": "nowhere to find it",
+            "B": "nowhere to be found",
+            "C": "to be found nowhere",
+            "D": "to be found any where"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "Rather than ______ the bus, he ran all the way home.",
+          "options": {
+            "A": "take",
+            "B": "to take",
+            "C": "taken",
+            "D": "took"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "______ with the book I bought yesterday, the one ______ from the library doesn’t seem interesting.",
+          "options": {
+            "A": "When compared...borrowed",
+            "B": "While comparing...borrowed",
+            "C": "Compare...borrowing",
+            "D": "Comparing...borrowing"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "If you can’t see the words written on the blackboard very well, maybe you need ______.",
+          "options": {
+            "A": "examining",
+            "B": "to have your eyes examined",
+            "C": "to have examined your eyes",
+            "D": "to be examined your eyes"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "She must be looking forward as much to ______ from him as he himself is to ______ from her.",
+          "options": {
+            "A": "hear...hearing",
+            "B": "hearing...hear",
+            "C": "have heard...hearing",
+            "D": "hearing...hearing"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I sent invitations to 20 people, ______ came.",
+          "options": {
+            "A": "of whom only 10 of these",
+            "B": "only 10 of these who",
+            "C": "of whom only 10",
+            "D": "only 10 who"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "______ of the land in that district ______ covered with trees and grass.",
+          "options": {
+            "A": "Two fifth...is",
+            "B": "Two fifths...are",
+            "C": "Two fifth...are",
+            "D": "Two fifths...is"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Free tickets will be given to ______ phones us first.",
+          "options": {
+            "A": "that",
+            "B": "whoever",
+            "C": "whomever",
+            "D": "who"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "______ his words, there were no grounds to justify his complaints..",
+          "options": {
+            "A": "Such being",
+            "B": "Such were",
+            "C": "Were such",
+            "D": "Being such"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "It was ten o’clock ______ he came back.",
+          "options": {
+            "A": "that",
+            "B": "when",
+            "C": "so",
+            "D": "which"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "______ difficulties we may come across, we will help one another to get over them.",
+          "options": {
+            "A": "Whatever",
+            "B": "Whichever",
+            "C": "However",
+            "D": "What"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "______ raw materials into useful products is called manufacturing.",
+          "options": {
+            "A": "Transform",
+            "B": "Transforming",
+            "C": "Being transformed",
+            "D": "When transforming"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Smoking should be ______ in all public places like theatres, cinemas and restaurants.",
+          "options": {
+            "A": "banned",
+            "B": "specified",
+            "C": "passed",
+            "D": "preserved"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "______ for your help, we wouldn’t have succeeded.",
+          "options": {
+            "A": "Hadn’t it been",
+            "B": "Had it not been",
+            "C": "If it had been",
+            "D": "If it were"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "All the students were ______ by the ______ speech given by the headmaster.",
+          "options": {
+            "A": "inspired; inspired",
+            "B": "inspiring; inspiring",
+            "C": "inspired; inspiring",
+            "D": "inspiring; inspired"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "He knows little of maths, and ______ of chemistry.",
+          "options": {
+            "A": "much less",
+            "B": "much more",
+            "C": "even more",
+            "D": "still more"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "John is ______ the age of Mary.",
+          "options": {
+            "A": "old",
+            "B": "twice",
+            "C": "double",
+            "D": "as old as"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x 20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Paris is the capital of the European nation of France. It is also one of the most beautiful and __41__ cities in the world.",
+          "spans": [
+            [
+              96,
+              102,
+              41
+            ]
+          ]
+        },
+        {
+          "en": "Paris is called the City of Light. It is __42__ an international fashion center. What stylish women are __43__ in Paris will be worn by women __44__ the world. Paris is also a famous world centre of education. For instance, It is the head quarters of UNESCO, the United Nations __45__, Scientific, and Cultural Organization.",
+          "spans": [
+            [
+              41,
+              47,
+              42
+            ],
+            [
+              104,
+              110,
+              43
+            ],
+            [
+              142,
+              148,
+              44
+            ],
+            [
+              278,
+              284,
+              45
+            ]
+          ]
+        },
+        {
+          "en": "The Seine River __46__ the city into two parts. Thirty-two bridges __47__ this scenic river. The oldest and __48__ most well-known is the Pont Neuf, __49__ was built in the sixteenth century. The Sorbonne, a famous university, __50__ on the Left Bank (south side) __51__ the river. The beautiful white church Sacre Coeur lies __52__ hill called Montmartre on the Right Bank (north side) of the Seine.",
+          "spans": [
+            [
+              16,
+              22,
+              46
+            ],
+            [
+              67,
+              73,
+              47
+            ],
+            [
+              108,
+              114,
+              48
+            ],
+            [
+              149,
+              155,
+              49
+            ],
+            [
+              227,
+              233,
+              50
+            ],
+            [
+              264,
+              270,
+              51
+            ],
+            [
+              326,
+              332,
+              52
+            ]
+          ]
+        },
+        {
+          "en": "There are many other famous places in Paris, __53__ the famous museum the Louvre __54__ the cathedral of Notre Dame. However, the most famous land-mark in this city __55__ the Eiffel Tower.",
+          "spans": [
+            [
+              45,
+              51,
+              53
+            ],
+            [
+              81,
+              87,
+              54
+            ],
+            [
+              165,
+              171,
+              55
+            ]
+          ]
+        },
+        {
+          "en": "Paris is named __56__ a group of people __57__ the Parisii. They __58__ a small village on an island __59__ the Seine River about two thousand years ago. This island, called the Ile de la Cite, is __60__ Notre Dame is located. Today around eight million people live in the Paris area.",
+          "spans": [
+            [
+              15,
+              21,
+              56
+            ],
+            [
+              40,
+              46,
+              57
+            ],
+            [
+              65,
+              71,
+              58
+            ],
+            [
+              101,
+              107,
+              59
+            ],
+            [
+              197,
+              203,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "famousest",
+            "B": "most famous",
+            "C": "famouser",
+            "D": "more famous"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "as well",
+            "B": "too",
+            "C": "also",
+            "D": "as well as"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "clothing",
+            "B": "dressing",
+            "C": "putting on",
+            "D": "wearing"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "all over",
+            "B": "over all",
+            "C": "whole over",
+            "D": "over whole"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "Educating",
+            "B": "Education",
+            "C": "Educationally",
+            "D": "Educational"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "divides",
+            "B": "breaks",
+            "C": "arranges",
+            "D": "classifies"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "pass",
+            "B": "cover",
+            "C": "cross",
+            "D": "lie"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "perhaps",
+            "B": "possibly",
+            "C": "likely",
+            "D": "similarly"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "it",
+            "B": "that",
+            "C": "where",
+            "D": "which"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "is locating",
+            "B": "locates",
+            "C": "is located",
+            "D": "located"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "on",
+            "B": "of",
+            "C": "over",
+            "D": "above"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "on top of",
+            "B": "on top",
+            "C": "at top of",
+            "D": "top of"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "as such",
+            "B": "such as",
+            "C": "such like",
+            "D": "like such"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "and as well",
+            "B": "well as",
+            "C": "as well",
+            "D": "as well as"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "must be",
+            "B": "has to be",
+            "C": "can be",
+            "D": "need be"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "behind",
+            "B": "about",
+            "C": "after",
+            "D": "concerning"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "called",
+            "B": "calling",
+            "C": "to be called",
+            "D": "being called"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "have built",
+            "B": "built",
+            "C": "had built",
+            "D": "build"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "among",
+            "B": "between",
+            "C": "in the middle of",
+            "D": "over"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "in which",
+            "B": "which",
+            "C": "where",
+            "D": "that"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Researchers have found that REM (rapid eye movement) sleep is important to human beings. This type of sleep generally occurs four or five times during one night of sleep, lasting five minutes to forty minutes for each occurrence. The deeper a person’s sleep becomes, the longer the periods of rapid eye movement.",
+          "spans": []
+        },
+        {
+          "en": "There are physical changes in the body to show that a person has changed from NREM (non-rapid eye movement) to REM sleep. Breathing becomes faster, the heart rate increases, and, as the name implies, the eyes begin to move quickly.",
+          "spans": []
+        },
+        {
+          "en": "Accompanying these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that a person dreams.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "According to the passage, how often does REM sleep occur in one night?",
+          "options": {
+            "A": "Once",
+            "B": "Twice",
+            "C": "Four or five times",
+            "D": "Forty times"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "The word “deeper” in paragraph 1 is closest in meaning to which of the following?",
+          "options": {
+            "A": "heavier",
+            "B": "louder",
+            "C": "stronger",
+            "D": "happier"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Which of the following shows that a person is NOT dreaming in his sleep?",
+          "options": {
+            "A": "His eyes begin to move.",
+            "B": "His breathing becomes faster.",
+            "C": "His heart rate increases.",
+            "D": "His eyes stop moving."
+          }
+        },
+        {
+          "n": 64,
+          "stem": "The subject of this passage is______.",
+          "options": {
+            "A": "why people sleep",
+            "B": "the human need for REM sleep",
+            "C": "the characteristics of REM sleep",
+            "D": "physical changes in the human body"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "Which of the following is the best title of the article?",
+          "options": {
+            "A": "REM Sleep",
+            "B": "Two Types of Sleep",
+            "C": "Sleepers",
+            "D": "What Happens to Sleepers"
+          }
+        }
+      ],
+      "topic": "快速眼动睡眠",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Foxes and farmers have never got on well. These small dog-like animals have long been accused of killing farm animals. They are officially classified as harmful and farmers try to keep their numbers down by shooting or poisoning them.",
+          "spans": []
+        },
+        {
+          "en": "Farmers can also call on the services of their local hunt to control the fox population. Hunting consists of pursuing a fox across the countryside, with a group of specially trained dogs, followed by men and women riding horses. When the dogs eventually catch the fox, they kill it or a hunter shoots it.",
+          "spans": []
+        },
+        {
+          "en": "People who take part in hunting think of it as a sport; they wear a special uniform of red coats and white trousers, and follow strict codes of behavior. But owning a horse and hunting regularly is expensive, so most hunters are wealthy.",
+          "spans": []
+        },
+        {
+          "en": "It is estimated that up to 100,000 people watch or take part in fox hunting. But over the last couple of decades the number of people opposed to fox hunting, because they think it is brutal (残酷的), has risen sharply. Nowadays it is rare for a hunt to pass off without some kind of confrontation (冲突) between hunters and hunt saboteurs (阻拦者). Sometimes these incidents lead to violence, but mostly saboteurs interfere with the hunt by misleading riders and disturbing the trail of the fox’s smell, which the dogs follow.",
+          "spans": []
+        },
+        {
+          "en": "Noisy confrontations between hunters and saboteurs have become so common that they are almost as much a part of hunting as the pursuit of foxes itself. But this year supporters of fox hunting face a much bigger threat to their sport. A Labour Party Member of the Parliament, Mike Foster, is trying to get Parliament to approve a new law which will make the hunting of wild animals with dogs illegal. If the law is passed, wild animals like foxes will be protected under the ban in Britain.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "Rich people in Britain have been hunting foxes______.",
+          "options": {
+            "A": "for recreation",
+            "B": "in the interests of the farmers",
+            "C": "to limit the fox population",
+            "D": "to show off their wealth"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "What is special about fox hunting in Britain?",
+          "options": {
+            "A": "It involves the use of a deadly poison.",
+            "B": "It is a costly event which rarely occurs.",
+            "C": "The hunters have set rules to follow.",
+            "D": "The hunters have to go through strict training."
+          }
+        },
+        {
+          "n": 68,
+          "stem": "Fox hunting opponents often interfere in the game______.",
+          "options": {
+            "A": "by resorting to violence",
+            "B": "by confusing the fox hunters",
+            "C": "by taking legal action",
+            "D": "by demonstrating on the scene"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "A new law may be passed by the British Parliament to ______.",
+          "options": {
+            "A": "prohibit farmers from hunting foxes",
+            "B": "forbid hunting foxes with dogs",
+            "C": "stop hunting wild animals in the countryside",
+            "D": "prevent large-scale fox hunting"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "It can be inferred from the passage that ______.",
+          "options": {
+            "A": "killing foxes with poison is illegal",
+            "B": "limiting the fox population is unnecessary",
+            "C": "hunting foxes with dogs is considered cruel and violent",
+            "D": "fox-hunting often leads to confrontation between the poor and the rich"
+          }
+        }
+      ],
+      "topic": "狐狸和农场主",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "If you listen to American music, watch American television or magazines, you will probably agree that the most popular subject of these forms of entertainment is love. Romantic love always finds an audience in the United States. Falling in love, solving the problems of love, and achieving the happy ending --- the big wedding are subjects of interest to the adult as well as the teenage public. Millions of Americans celebrate Valentine’s Day with special cards and gifts that announce their love to their mates, their friends, their coworkers, and their families. Popular songs tell us that “all the world loves a lover”. A popular saying is “Love conquers all”. Numerous columns in magazines and newspapers offer advice to the lovelorn, those with difficulties of the heart. To most Americans, romantic love is central to a happy life.",
+          "spans": []
+        },
+        {
+          "en": "Not only do Americans believe in romantic love but they also believe that it is the best basis for making a happy marriage. Despite the high divorce rate in the United States, young men and women continue to marry on the basis of romantic love.",
+          "spans": []
+        },
+        {
+          "en": "Americans consider marriage a private arrangement between the two people involved. Young Americans feel free to choose their own marriage partners from any social, economic, or religious background. The man or woman may have strong ties with parents, brothers, or sisters, but when he or she falls in love, the strongest feelings are supposed to be for the loved one. When an American couple marries, they generally plan to live apart from both sets of parents and build their own independent family structure.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "What is the most popular subject of all forms of entertainment?",
+          "options": {
+            "A": "Marriage.",
+            "B": "Love.",
+            "C": "Family.",
+            "D": "Friendship."
+          }
+        },
+        {
+          "n": 72,
+          "stem": "Who is interested in the subject of love?",
+          "options": {
+            "A": "Adults who are single.",
+            "B": "Teenagers whose parents are divorced.",
+            "C": "Old people who have no children.",
+            "D": "Both adults and teenagers."
+          }
+        },
+        {
+          "n": 73,
+          "stem": "What do most Americans think of romantic love?",
+          "options": {
+            "A": "It is central to a happy life.",
+            "B": "It is not the basis for marriage.",
+            "C": "It is not necessarily important in people’ s life.",
+            "D": "Many people long for it, but it is unbelievable."
+          }
+        },
+        {
+          "n": 74,
+          "stem": "What factors do young Americans consider when choosing their own marriage partners?",
+          "options": {
+            "A": "They will think about their social background.",
+            "B": "They think economic background is essential.",
+            "C": "They won’t choose a marriage partner from different religious background.",
+            "D": "they don’t think social economic or religious background is important."
+          }
+        },
+        {
+          "n": 75,
+          "stem": "What does an American couple plan to do when they marry?",
+          "options": {
+            "A": "They continue to live with their parents after their marriage.",
+            "B": "They plan to live by themselves.",
+            "C": "They plan to earn more money to buy a house.",
+            "D": "They plan to travel all over the world."
+          }
+        }
+      ],
+      "topic": "美国文化中的爱情",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In 1939 two brothers, Mac and Dick McDonald, started a drive-in restaurant in San Bernardino, California. They carefully chose a busy corner for their location. They had run their own businesses for years, first a theater, then a barbecue (烤肉) restaurant., then another drive-in. But in their new operation, they offered a new, shortened menu: French fries, hamburgers, and sodas. To this small selection they added one new concept: quick service, no waiters or waitresses, and no tips.",
+          "spans": []
+        },
+        {
+          "en": "Their hamburgers sold for fifteen cents. Cheese was another four cents. Their French fries and hamburgers had a remarkable uniformity(一致性), for the brothers had developed a strict routine for the preparation of their food, and they insisted on their cooks’ sticking to their routine. Their new drive-in became incredibly popular, particularly for lunch. People drove up by the hundreds during the busy noontime. The self-service restaurant was so popular that the brothers had allowed ten copies of their restaurant to be opened. They were content with this modest success until they met Ray Kroc.",
+          "spans": []
+        },
+        {
+          "en": "Kroc was a salesman who met the McDonald brothers in 1954, when he was selling milkshake-mixing machines. He quickly saw the unique appeal of the brothers’ fast-food restaurants and bought the right to franchise (特许经营) other copies of their restaurants. The agreement struck included the right to duplicate the menu. The equipment, even their red and white buildings with the golden arches (拱门).",
+          "spans": []
+        },
+        {
+          "en": "Today McDonald’s is really a household name. Its names for its sandwiches have come to mean hamburger in the decades since the day Ray Kroc watched people rush up to order fifteen-cent hamburgers. In 1976, McDonald’s had over $ 1 billion in total sales. Its first twenty-two years is one of the most incredible success stories in modern American business history.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "This passage mainly talks about______.",
+          "options": {
+            "A": "the development of fast food services",
+            "B": "how McDonald’ s became a billion-dollar business",
+            "C": "the business careers of Mac and Dick McDonald",
+            "D": "Ray Kroc’ s business talent"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "Mac and Dick managed all of the following businesses except______.",
+          "options": {
+            "A": "a drive-in",
+            "B": "a cinema",
+            "C": "a theater",
+            "D": "a barbecue restaurant"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "We may infer from this passage that______.",
+          "options": {
+            "A": "Mac and Dick McDonald never became wealthy for they sold their idea to Kroc",
+            "B": "The location the McDonalds chose was the only source of the great popularity of their drive-in",
+            "C": "Forty years ago there were numerous fast-food restaurants",
+            "D": "Ray Kroc was a good businessman"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "The passage suggests that ______.",
+          "options": {
+            "A": "creativity is an important element of business success",
+            "B": "Ray Kroc was the close partner of the McDonald brothers",
+            "C": "Mac and Dick McDonald became broken after they sold their ideas to Ray Kroc",
+            "D": "California is the best place to go into business"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "As used in the second sentence of the third paragraph, the word “unique” means ______.",
+          "options": {
+            "A": "Special",
+            "B": "financial",
+            "C": "attractive",
+            "D": "peculiar"
+          }
+        }
+      ],
+      "topic": "麦当劳的起源",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "我记得曾在哪里见过她。"
+        },
+        {
+          "n": 82,
+          "stem": "杰克想买一辆和玛丽的一样的轿车。"
+        },
+        {
+          "n": 83,
+          "stem": "尽管困难重重，他们还是想办法提前完成了任务。"
+        },
+        {
+          "n": 84,
+          "stem": "昨天我急急忙忙赶到火车站，发现火车已经开走了。"
+        },
+        {
+          "n": 85,
+          "stem": "那位老人宁愿独居乡下，也不愿和儿子一起住在城里。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "The house was more luxuriously decorated than what was expected of it."
+        },
+        {
+          "n": 87,
+          "stem": "They didn’t realize the consequence of their action, or they wouldn’t have done such a thing."
+        },
+        {
+          "n": 88,
+          "stem": "“After you, please!” the gentlemen said politely to the lady when they came to the entrance."
+        },
+        {
+          "n": 89,
+          "stem": "Don’t forget to remind me of returning the books to the library."
+        },
+        {
+          "n": 90,
+          "stem": "I won’t be free tomorrow morning because I’ll be seeing a friend off."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "Man is superior than the animals and he uses language to convey his thoughts.",
+          "options": {
+            "A": "superior",
+            "B": "than",
+            "C": "language",
+            "D": "convey"
+          },
+          "correction": true
+        },
+        {
+          "n": 92,
+          "stem": "It was the bad weather which ruined their plan.",
+          "options": {
+            "A": "It",
+            "B": "bad",
+            "C": "which",
+            "D": "ruined"
+          },
+          "correction": true
+        },
+        {
+          "n": 93,
+          "stem": "He bought a lot of books, none of them he has ever read.",
+          "options": {
+            "A": "bought",
+            "B": "none",
+            "C": "them",
+            "D": "has ever read"
+          },
+          "correction": true
+        },
+        {
+          "n": 94,
+          "stem": "There was no meeting last Wednesday, he went home to see his parents.",
+          "options": {
+            "A": "There",
+            "B": "was",
+            "C": "went",
+            "D": "to see"
+          },
+          "correction": true
+        },
+        {
+          "n": 95,
+          "stem": "If carefully doing, the experiments will be successful.",
+          "options": {
+            "A": "If",
+            "B": "doing",
+            "C": "will be",
+            "D": "successful"
+          },
+          "correction": true
+        },
+        {
+          "n": 96,
+          "stem": "It was such interesting a book that both my son and my daughter couldn’t put it down.",
+          "options": {
+            "A": "such",
+            "B": "book",
+            "C": "couldn’t",
+            "D": "down"
+          },
+          "correction": true
+        },
+        {
+          "n": 97,
+          "stem": "Not until she got to the classroom she found that she had forgotten to bring her books.",
+          "options": {
+            "A": "until",
+            "B": "got to",
+            "C": "she found",
+            "D": "had forgotten"
+          },
+          "correction": true
+        },
+        {
+          "n": 98,
+          "stem": "Tom found that incredible to adapt to the climate so soon where he would settle down.",
+          "options": {
+            "A": "that",
+            "B": "adapt",
+            "C": "so soon",
+            "D": "settle down"
+          },
+          "correction": true
+        },
+        {
+          "n": 99,
+          "stem": "In western countries, teenagers exposed to more drug education, but drug use is still on the rise.",
+          "options": {
+            "A": "western",
+            "B": "exposed",
+            "C": "more",
+            "D": "on the rise"
+          },
+          "correction": true
+        },
+        {
+          "n": 100,
+          "stem": "He has nothing to say but do what is told to.",
+          "options": {
+            "A": "nothing",
+            "B": "to say",
+            "C": "do",
+            "D": "what is told to"
+          },
+          "correction": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 x 1)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you’re required to write Movement of Population. You should write at least 120 words, and your composition should be based on the outline given in Chinese below and write your composition on the Answer Sheet.",
+        "Movement of Population",
+        "1.城乡人口互流现象；",
+        "2.城乡人口互流的利与弊；",
+        "3.自己的观点。"
+      ]
+    }
+  ]
+}

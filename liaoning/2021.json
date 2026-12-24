@@ -1,0 +1,60 @@
+{
+  "year": 2021,
+  "title": "2021 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "ln-vocab",
+      "title": "词汇与语法",
+      "heading": "2021 年辽宁省普通专升本英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Last month four engineers __________ to help solve the technical problems.",
+          "options": {
+            "A": "have sent",
+            "B": "sent",
+            "C": "were sent",
+            "D": "had sent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2021 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 40,
+          "stem": "Could you please (low) __________ your voice?"
+        },
+        {
+          "n": 45,
+          "stem": "There was a worried (express) __________ on her face."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2021 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "致医护人员的感谢信",
+        "你是大学生李明。请用英文写信给抗击新冠肺炎疫情的一线医护人员。不得写出考生本人的真实信息。",
+        "全文分三段。第一段介绍自己并说明来意，第二段叙述医护人员的事迹和贡献，第三段向他们道谢并表明自己的决心。"
+      ]
+    }
+  ]
+}

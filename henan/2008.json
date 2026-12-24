@@ -1,0 +1,1180 @@
+{
+  "year": 2008,
+  "title": "2008 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "John and I ______ friends for eight years. We first got to know each other at a Christmas party. But we ______ each other a couple of times before that.",
+          "options": {
+            "A": "had been; have seen",
+            "B": "have been; have seen",
+            "C": "had been; had seen",
+            "D": "have been; had seen"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "When ______ the education systems of China and Britain, the professor gave no comment.",
+          "options": {
+            "A": "being asked to compare",
+            "B": "asked him to compare",
+            "C": "asking him to compare",
+            "D": "asked to compare"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "______ leaves the room at last ought to turn off the lights.",
+          "options": {
+            "A": "Anyone",
+            "B": "The person",
+            "C": "Whoever",
+            "D": "Who"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "______ his dream of going to college will come true is uncertain.",
+          "options": {
+            "A": "That",
+            "B": "Whether",
+            "C": "If",
+            "D": "Even if"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "\"What did the teacher say to you just now?\" \"She asked me ______.\"",
+          "options": {
+            "A": "whether I had finished my work or not",
+            "B": "whether or not had I finished my work",
+            "C": "if my work had finished or not",
+            "D": "if or not I have finished my work"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "The large passenger jets have made the traffic problems at airports ______.",
+          "options": {
+            "A": "the worse than before",
+            "B": "worse than ever before",
+            "C": "more bad as before",
+            "D": "more bad than it was"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "You never told us his phone number, ______?",
+          "options": {
+            "A": "hadn't you",
+            "B": "didn't you",
+            "C": "had you",
+            "D": "did you"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "It's high time ______ about the traffic problem.",
+          "options": {
+            "A": "something was done",
+            "B": "something is done",
+            "C": "anything will be done",
+            "D": "nothing to be done"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Great ______ the difficulties are, we must do our best to succeed.",
+          "options": {
+            "A": "while",
+            "B": "as",
+            "C": "although",
+            "D": "however"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "A man who wants to start a business must have some ______.",
+          "options": {
+            "A": "currency",
+            "B": "income",
+            "C": "wealth",
+            "D": "capital"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "He has a ______ habit of biting his lips when he is puzzled.",
+          "options": {
+            "A": "particular",
+            "B": "specific",
+            "C": "peculiar",
+            "D": "general"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "The manager claimed that his company had the ______ right of publication.",
+          "options": {
+            "A": "single",
+            "B": "unique",
+            "C": "lonely",
+            "D": "sole"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "At the conference he expressed some personal views which brought him into ______ with the Party leadership.",
+          "options": {
+            "A": "action",
+            "B": "crisis",
+            "C": "conflict",
+            "D": "power"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "The actual cost of the building was much higher than our original ______.",
+          "options": {
+            "A": "consideration",
+            "B": "judgment",
+            "C": "estimate",
+            "D": "plan"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "There was more than ______ rain and snow last year, so some parts of the country have been flooded this spring.",
+          "options": {
+            "A": "extra",
+            "B": "efficient",
+            "C": "effective",
+            "D": "adequate"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "Illness ______ him till his death but he never gave up his lofty goal in his life.",
+          "options": {
+            "A": "persisted",
+            "B": "pursued",
+            "C": "tracked",
+            "D": "tolerate"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "The students are encouraged to provide ______ service to the poor students.",
+          "options": {
+            "A": "valuable",
+            "B": "volcano",
+            "C": "voluntary",
+            "D": "voyage"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "It was almost dark in the street ______ a few very powerful spotlights.",
+          "options": {
+            "A": "excluding",
+            "B": "except for",
+            "C": "except",
+            "D": "but for"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Although the United States has long been known as a nation of immigrants, ______ discrimination still exists.",
+          "options": {
+            "A": "radical",
+            "B": "racial",
+            "C": "crucial",
+            "D": "diplomatic"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "When they had finished playing, the children were made to ______ all the toys they had taken out.",
+          "options": {
+            "A": "put off",
+            "B": "put up",
+            "C": "put out",
+            "D": "put away"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "I'm not surprised you failed the exam. You ______ have worked harder.",
+          "options": {
+            "A": "should",
+            "B": "must",
+            "C": "would",
+            "D": "ought"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I hope my teacher will take my recent illness into ______ when judging my examination.",
+          "options": {
+            "A": "regard",
+            "B": "counting",
+            "C": "account",
+            "D": "observation"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "If you don't feel well, please ______ the doctor.",
+          "options": {
+            "A": "answer",
+            "B": "promise",
+            "C": "teach",
+            "D": "consult"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Mary and Jane are twin sisters. They look exactly ______.",
+          "options": {
+            "A": "like",
+            "B": "same",
+            "C": "alike",
+            "D": "same ones"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "There ______ some mistakes in your composition.",
+          "options": {
+            "A": "have",
+            "B": "has",
+            "C": "seems to be",
+            "D": "seem to be"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "You can stay here ______ you keep quiet.",
+          "options": {
+            "A": "as long as",
+            "B": "unless",
+            "C": "in case",
+            "D": "in order"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "It was not until she had arrived home ______ she remembered her appointment with the doctor.",
+          "options": {
+            "A": "when",
+            "B": "that",
+            "C": "and",
+            "D": "where"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Without the air to hold some of the sun's heat, the earth would be ______ on at night.",
+          "options": {
+            "A": "very cold for us to live",
+            "B": "so cold to us living",
+            "C": "too cold for us to live",
+            "D": "rather cold of us live"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "No one can avoid ______ by advertisements.",
+          "options": {
+            "A": "influenced",
+            "B": "influencing",
+            "C": "to influence",
+            "D": "being influenced"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "In other words, all mammals, ______ their sizes are, breathe once for every four heartbeats.",
+          "options": {
+            "A": "however",
+            "B": "regardless",
+            "C": "whatever",
+            "D": "according"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "The new model costs twice ______ last year's.",
+          "options": {
+            "A": "more than",
+            "B": "as much as",
+            "C": "as many as",
+            "D": "than"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "We have still tremendous ______ to overcome before we achieve our goal.",
+          "options": {
+            "A": "obligations",
+            "B": "objections",
+            "C": "obstacles",
+            "D": "objects"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "People are ______ to smoke at a gas station.",
+          "options": {
+            "A": "prevented",
+            "B": "forbidden",
+            "C": "stopped",
+            "D": "objected"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "I hope to meet you again ______ next year.",
+          "options": {
+            "A": "sometimes",
+            "B": "times",
+            "C": "sometime",
+            "D": "some time"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "It wasn't an accident. He did it on ______.",
+          "options": {
+            "A": "reason",
+            "B": "intention",
+            "C": "purpose",
+            "D": "determination"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Henry's remarks left me ______ about his real purpose.",
+          "options": {
+            "A": "wonder",
+            "B": "wondered",
+            "C": "to wonder",
+            "D": "wondering"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "All ______ is a continuous supply of fuel.",
+          "options": {
+            "A": "what is needed",
+            "B": "the thing needed",
+            "C": "that is needed",
+            "D": "for their needs"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Applying for a ______ in the office of the local newspaper, he was told to see the manager.",
+          "options": {
+            "A": "position",
+            "B": "career",
+            "C": "profession",
+            "D": "location"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "People living in cities ______ to suffer from stress more than people in the countryside.",
+          "options": {
+            "A": "intend",
+            "B": "lean",
+            "C": "tend",
+            "D": "incline"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "It took him several months to ______ the wild horse.",
+          "options": {
+            "A": "cultivate",
+            "B": "breed",
+            "C": "tend",
+            "D": "tame"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it in the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Procrastination(犹豫不决) is a disease of the mind. A scientific study in recent years has shown that it is a close relative of sadness and attention disorder; that procrastinators tend to be the result of low self- confidence and are likely to experience anxiety.",
+          "spans": []
+        },
+        {
+          "en": "The research has shown, what is more, that the illness has become quite common. Susan Robert, a behavioral psychologist who has written a book called Living With Procrastination, says that about a quarter of the adult population of the United States and Canada report having serious problems with procrastination. \"when we say serious we mean people for whom procrastination causes great discomfort and suffering. We've found that such people are more troubled by daily life than others, that possibility of anxiety is much higher among them than in the rest of the population.\"",
+          "spans": []
+        },
+        {
+          "en": "In a society driven by achievement, it is little wonder that not being able to work at full steam will bring people sadness. Surely, in the land of opportunity, this anxiety has produced an industry of experts offering solutions. Many books and specialist solutions have appeared. In exchange for $19.95, Dr. Jerome Murray will send out an audio-cassette called \"Protect your future from the thief of procrastination.\" Dr. Murray promises that if you follow his step-by-step rules you will be empowered to \"turn self-defeat into self-realization\". \"Since the start of the 1990s, procrastination has been taken more and more seriously,\" said Dr. Roberts, who has been treating patients troubled by the condition for more than 20 years. \"It is now recognized as a true mental health problem and is being seen more as a psychological problem and less as a moral issue.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "What is the main topic of this passage?",
+          "options": {
+            "A": "Don't hesitate to give up smoking.",
+            "B": "Don't regard depression as not important.",
+            "C": "Delay can be a sign of illness.",
+            "D": "Don't work too hard to stay healthy."
+          }
+        },
+        {
+          "n": 42,
+          "stem": "Which statement is NOT true according to the passage?",
+          "options": {
+            "A": "Procrastination is a disease of the mind.",
+            "B": "Procrastination is likely to cause a great discomfort and suffering.",
+            "C": "Procrastination is not considered as a psychological problem but a moral issue.",
+            "D": "Dr. Jerome Murray provides some ways to get rid of procrastination."
+          }
+        },
+        {
+          "n": 43,
+          "stem": "How does the author look at procrastination?",
+          "options": {
+            "A": "It is something like running.",
+            "B": "It is a disease of mind.",
+            "C": "It is not a permitted act.",
+            "D": "It is not full of stress."
+          }
+        },
+        {
+          "n": 44,
+          "stem": "These are the signs of procrastination except ______.",
+          "options": {
+            "A": "discomfort",
+            "B": "suffering",
+            "C": "pleasure",
+            "D": "sadness"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "What's the main idea of Dr. Murray's cassette “Protect your future from the thief of procrastination”?",
+          "options": {
+            "A": "Turn defeat to self-realization.",
+            "B": "Turn depression into enthusiasm.",
+            "C": "Procrastination has been taken more and more seriously.",
+            "D": "Turn self-defeat into self-realization."
+          }
+        }
+      ],
+      "topic": "拖延的心理",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it in the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Parrots are becoming one of the most popular pets in America and for good reason. The parrot is an extraordinary bird that can be taught to talk, can be easily cared for, and can create a lively atmosphere anywhere. With the help of an energetic parrot owner, a parrot can develop an enormous vocabulary. In addition, a parrot can be trained to say \"Pretty boy\" or \"Polly wants a cracker,\" and it also can learn to whistle or sing.",
+          "spans": []
+        },
+        {
+          "en": "No matter what an owner decides to teach a bird, training a parrot takes much patience, but the reward is a stream of chatter. Another reason for the parrot's popularity is that this pet does not require much care. For example, even a spoiled parrot does not need a house-sitter for the purpose of daily walks and daily feeding. In fact, a parrot owner may leave his or her pet with enough food for five days and have no fear that the parrot will overeat. Still another advantage of owning a parrot is its inexpensive food, including seeds, nuts, corn, and grain-along with an apple, banana, or carrot. Perhaps the most likely reason the parrot is becoming such a well-liked pet is that it is a combination of tameness and wildness. Because the parrot can live in almost any environment, it makes a fine, tame companion for many people. In addition, because it can be easily trained, it is a delightful performer. At the same time, its colorful feathers give it an air of the mystery of the parrot's native home, the jungle. Thus, the parrot, once a highly valued gift presented to kings and noble families, is now appreciated by a growing number of people.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "A parrot can be trained to do all the following but ______.",
+          "options": {
+            "A": "talk",
+            "B": "help its owner",
+            "C": "sing",
+            "D": "create a lively atmosphere"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Which of the following is not a reason for the easy raising of the parrot?",
+          "options": {
+            "A": "It eats very little.",
+            "B": "Its food is inexpensive.",
+            "C": "It does not need a house-sitter.",
+            "D": "It does not require daily walks as dogs do."
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The word “tameness” in the passage means ______.",
+          "options": {
+            "A": "the quality of being brave or unafraid",
+            "B": "the quality of being kind or warm-hearted",
+            "C": "the quality of being uncontrolled or fierce",
+            "D": "the quality of being gentle or trained"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "The word “jungle” probably means ______.",
+          "options": {
+            "A": "boundless desert with very little plant life",
+            "B": "large apartment building with pleasing surroundings",
+            "C": "wild land overgrown with thick bushes and trees",
+            "D": "snow-covered mountain top in very cold areas"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The writer ______.",
+          "options": {
+            "A": "likes the parrot",
+            "B": "dislikes the parrot",
+            "C": "does not like nor dislike the parrot",
+            "D": "values the parrot highly"
+          }
+        }
+      ],
+      "topic": "宠物鹦鹉",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it in the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In my long life I have seen many changes in our habits and customs and conditions in general. I think that you might be interested if I told you some of them.",
+          "spans": []
+        },
+        {
+          "en": "The world I entered at the age of eighteen when I became a medical student was a world that knew nothing of such advanced things as planes, films, radios or telephones. It was a very cheap world. Prices were stable. When I entered St. Thomas hospital I rent a set of rooms in Vincent square for which I paid 18 shillings a week. My landlady provided me with a very good breakfast before I went to the hospital and a dinner when I came back at half past six. I only had to pay for the breakfasts and dinners twelve shillings a week. For four-pence I lunched at St. Thomas on bread and butter and a glass of milk. I was able to live very well, pay my fees, buy my necessary instruments, clothe myself, and have a lot of fun on fourteen pounds a month. And I could always pawn my microscope for three pounds.",
+          "spans": []
+        },
+        {
+          "en": "I spent five years at St. Thomas hospital. I was a bad student, for my heart, as you might have guessed, was not in it. I wanted, I had always wanted to be a writer, and in the evenings, after my dinner, I wrote and read. Before long, I wrote a novel called \"Liza of Lambeth\", which I sent to a publisher and was accepted. It came out during my last year at the hospital and it was successful. It was of course an accident, but I didn't know that. I felt I could afford to give up medicine and make writing my profession; so, three days after I graduated from the school of medicine, I left for Spain to write another book, I did not realize, at that time, that I was taking a great risk.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "The text is a talk given by the writer when ______.",
+          "options": {
+            "A": "he was 18",
+            "B": "his first novel was published",
+            "C": "he graduated from the school of medicine",
+            "D": "he was at an advanced age"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "The writer graduated from the school of medicine when he was ______.",
+          "options": {
+            "A": "18",
+            "B": "28",
+            "C": "23",
+            "D": "30"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "“And I could always pawn my microscope for three pounds” means the writer could always ______.",
+          "options": {
+            "A": "exchange his microscope for three pounds",
+            "B": "borrow his microscope and pays three pounds",
+            "C": "have his microscope repaired with three pounds",
+            "D": "lend his microscope for three pounds"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "In the sentence “I was able to live very well, pay my fees, buy my necessary instruments, clothe myself...”, the word “clothe” means ______.",
+          "options": {
+            "A": "wear clothes",
+            "B": "make clothes for",
+            "C": "wash clothes for",
+            "D": "buy clothes for"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "The writer wanted to be a writer because ______.",
+          "options": {
+            "A": "he liked to take risks",
+            "B": "he found it easier to make a living by writing",
+            "C": "he was interesting in writing",
+            "D": "he could not study medicine well"
+          }
+        }
+      ],
+      "topic": "生活习惯的变迁",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and write it in the Answer Sheet.",
+      "passages": [
+        {
+          "en": "How often one hears children wishing they were grown up, and old people wishing they were young again. Each age has its pleasures and its pains, and the happiest person is the one who enjoys what each age gives him without wasting his time in useless regrets.",
+          "spans": []
+        },
+        {
+          "en": "Youth is a time when there are few tasks to make life difficult. If a child has good parents, he is fed, looked after and loved whatever he may do. It is impossible that he will ever again in his life be given so much without having to do anything in return. In addition, life is always presenting new things to the child- --things that have lost their interest for older people because they are too well-known. But a child has his pains: he is not so free to do what he wishes to do; he is continually being told not to do things, or being punished for what he has done wrong.",
+          "spans": []
+        },
+        {
+          "en": "When the young man starts to earn his own living, he can no longer expect others to pay for his food, his clothes, and his room, but has to work if he wants to live comfortably. If he spends most of his time playing about in the way that he used to as a child, he will go hungry. And if he breaks the laws of society as he used to break the laws of his parents, he may go hungry. If, however, he works hard, keeps out of trouble and has good health, he can have the great happiness of building up for himself his own position in society.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "People can experience happiness if they ______.",
+          "options": {
+            "A": "always thinks of the past and regret it",
+            "B": "value the present",
+            "C": "are no longer young",
+            "D": "become old and have much experience"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "When people were young, they used to ______.",
+          "options": {
+            "A": "be in charge of many businesses",
+            "B": "have few things to think about and take on",
+            "C": "look after their younger sisters and brothers",
+            "D": "face a lot of difficulties"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "The pains of children lie in the fact that ______.",
+          "options": {
+            "A": "no one helps them make right decision",
+            "B": "they are often beaten by their parents",
+            "C": "they can not be accepted and praised by others",
+            "D": "they are not allowed to do what they like to do"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "Children are usually happy because ______.",
+          "options": {
+            "A": "old people lose interest in them",
+            "B": "they are free to do wrong",
+            "C": "they are familiar with everything going on around them",
+            "D": "things are new to them"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Which of the following is NOT needed for a young man to be happy?",
+          "options": {
+            "A": "Hard work",
+            "B": "Being free from trouble",
+            "C": "Wealth",
+            "D": "Health"
+          }
+        }
+      ],
+      "topic": "成长与年龄",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part III Cloze (1×20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "It was an early morning in summer. In the streets, sleepy-eyed people were moving quickly, heading towards their __61__. This was the beginning of another __62__ day in New York City. __63__ this day was to be different.",
+          "spans": [
+            [
+              113,
+              119,
+              61
+            ],
+            [
+              155,
+              161,
+              62
+            ],
+            [
+              184,
+              190,
+              63
+            ]
+          ]
+        },
+        {
+          "en": "Waiting __64__ the crowded streets, on top of a __65__ 110 stories high, was Philippe Petit. This daring Frenchman was about to __66__ a tightrope(绷索) between the two towers of the World Trade Center.",
+          "spans": [
+            [
+              8,
+              14,
+              64
+            ],
+            [
+              48,
+              54,
+              65
+            ],
+            [
+              128,
+              134,
+              66
+            ]
+          ]
+        },
+        {
+          "en": "Philippe took his first __67__ with great care. The wire held. Now he was __68__ he could do it. __69__ only a balancing pole, Philippe walked his way across, a __70__ of 131 feet.",
+          "spans": [
+            [
+              24,
+              30,
+              67
+            ],
+            [
+              74,
+              80,
+              68
+            ],
+            [
+              97,
+              103,
+              69
+            ],
+            [
+              161,
+              167,
+              70
+            ]
+          ]
+        },
+        {
+          "en": "Soon the rush-hour __71__ began to notice. What a __72__! There, 1350 feet above the street, a __73__ figure was walking on air.",
+          "spans": [
+            [
+              19,
+              25,
+              71
+            ],
+            [
+              50,
+              56,
+              72
+            ],
+            [
+              95,
+              101,
+              73
+            ]
+          ]
+        },
+        {
+          "en": "Philippe made seven __74__, back and forth(回来). He wasn't satisfied with just __75__. At times, he would turn, sit down, and __76__ go on his knees. Once, he had the astonishing __77__ to lie down on the thin thread. And thousands of __78__ watchers stared with their hearts beating fast.",
+          "spans": [
+            [
+              20,
+              26,
+              74
+            ],
+            [
+              78,
+              84,
+              75
+            ],
+            [
+              125,
+              131,
+              76
+            ],
+            [
+              178,
+              184,
+              77
+            ],
+            [
+              234,
+              240,
+              78
+            ]
+          ]
+        },
+        {
+          "en": "After the forty-five-minute __79__, Philippe was taken to the police station. He was asked __80__ he did it. Philippe shrugged(耸肩)and said, \"When I see two tall buildings, I walk.\"",
+          "spans": [
+            [
+              28,
+              34,
+              79
+            ],
+            [
+              91,
+              97,
+              80
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "",
+          "options": {
+            "A": "jobs",
+            "B": "homes",
+            "C": "buses",
+            "D": "offices"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "",
+          "options": {
+            "A": "working",
+            "B": "hot",
+            "C": "same",
+            "D": "ordinary"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "",
+          "options": {
+            "A": "And",
+            "B": "So",
+            "C": "But",
+            "D": "Thus"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "in",
+            "C": "by",
+            "D": "above"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "",
+          "options": {
+            "A": "roof",
+            "B": "position",
+            "C": "wall",
+            "D": "building"
+          }
+        },
+        {
+          "n": 66,
+          "stem": "",
+          "options": {
+            "A": "throw",
+            "B": "walk",
+            "C": "climb",
+            "D": "fix"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "",
+          "options": {
+            "A": "act",
+            "B": "landing",
+            "C": "step",
+            "D": "trip"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "",
+          "options": {
+            "A": "sure",
+            "B": "uncertain",
+            "C": "glad",
+            "D": "nervous"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "",
+          "options": {
+            "A": "Through",
+            "B": "Against",
+            "C": "With",
+            "D": "On"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "",
+          "options": {
+            "A": "distance",
+            "B": "height",
+            "C": "space",
+            "D": "rope"
+          }
+        },
+        {
+          "n": 71,
+          "stem": "",
+          "options": {
+            "A": "streets",
+            "B": "crowds",
+            "C": "passengers",
+            "D": "city"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "",
+          "options": {
+            "A": "height",
+            "B": "pleasure",
+            "C": "wonder",
+            "D": "danger"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "",
+          "options": {
+            "A": "great",
+            "B": "strange",
+            "C": "public",
+            "D": "tiny"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "",
+          "options": {
+            "A": "experiments",
+            "B": "circles",
+            "C": "trips",
+            "D": "movements"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "",
+          "options": {
+            "A": "walking",
+            "B": "staying",
+            "C": "acting",
+            "D": "showing"
+          }
+        },
+        {
+          "n": 76,
+          "stem": "",
+          "options": {
+            "A": "almost",
+            "B": "even",
+            "C": "often",
+            "D": "rather"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "",
+          "options": {
+            "A": "spirit",
+            "B": "result",
+            "C": "strength",
+            "D": "courage"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "",
+          "options": {
+            "A": "patient",
+            "B": "terrified",
+            "C": "pleased",
+            "D": "enjoyable"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "",
+          "options": {
+            "A": "show",
+            "B": "trick",
+            "C": "try",
+            "D": "program"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "",
+          "options": {
+            "A": "how",
+            "B": "why",
+            "C": "whether",
+            "D": "when"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "sheetId": "hn-form",
+      "title": "词形转换",
+      "heading": "Part IV Word Formation (10 points)",
+      "directions": "Directions: There are 10 incomplete statements in this part. You should fill in each blank with the proper form of the given word.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "If your neighbors are too noisy then you have cause for ______. (complain)"
+        },
+        {
+          "n": 82,
+          "stem": "The government has taken drastic measures to ______ the public transport. (modern)"
+        },
+        {
+          "n": 83,
+          "stem": "Writers and artists are always ______ of life for their creation. (observe)"
+        },
+        {
+          "n": 84,
+          "stem": "The manager received twenty ______ for the post. (apply)"
+        },
+        {
+          "n": 85,
+          "stem": "To everybody's ______, the actor fell off the stage during the evening performance. (amuse)"
+        },
+        {
+          "n": 86,
+          "stem": "Noisy traffic ______ our way of life in this village. (threat)"
+        },
+        {
+          "n": 87,
+          "stem": "She smiled back at the ______ faces of her students. (cheer)"
+        },
+        {
+          "n": 88,
+          "stem": "It snowed ______ last year but not enough for us to use our snowboards. (occasion)"
+        },
+        {
+          "n": 89,
+          "stem": "It is not ______ for him to come home at two or three in the morning working as a doctor. (usual)"
+        },
+        {
+          "n": 90,
+          "stem": "Would you please provide us with a ______ large enough to hold all the water? (contain)"
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part V Translation (2x10 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from Chinese into English.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "随着经济的发展，在中国旅游正越来越受到人们的欢迎。"
+        },
+        {
+          "n": 92,
+          "stem": "他的演讲激励我们比以往任何时候都更加努力工作。"
+        },
+        {
+          "n": 93,
+          "stem": "不管他们说什么，做你认为是正确的事。"
+        },
+        {
+          "n": 94,
+          "stem": "一个人要想健康，每天锻炼身体是非常必要的。"
+        },
+        {
+          "n": 95,
+          "stem": "他试了好几次，但实验还是以失败而告终。"
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part V Translation (2x10 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from English into Chinese.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 96,
+          "stem": "It's a great pleasure to have a friend coming from afar."
+        },
+        {
+          "n": 97,
+          "stem": "The good traditions of the Chinese people are certain to be passed on from generation to generation."
+        },
+        {
+          "n": 98,
+          "stem": "Love is like warm sunlight, which will not only bring joy to those who are loved but also add more pleasure to those who love."
+        },
+        {
+          "n": 99,
+          "stem": "People from all works of life expressed their great respect to our soldiers because they are the loveliest people in the world."
+        },
+        {
+          "n": 100,
+          "stem": "Congratulations on your success in the National College Entrance Examination."
+        }
+      ],
+      "subheading": "Section B"
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part you are allowed 30 minutes to write a composition on the topic The best Means of Transportation. You should write no less than 120 words and base your composition on the outline (given in Chinese) below.",
+        "1.私家轿车越来越多，污染问题、交通问题随之产生；",
+        "2.人们出行时其实有多种交通方式可以选择；",
+        "3.从健康和环保节能出发，我认为最好的交通方式是……。"
+      ]
+    }
+  ]
+}

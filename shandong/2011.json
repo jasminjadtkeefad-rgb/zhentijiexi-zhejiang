@@ -1,0 +1,667 @@
+{
+  "year": 2011,
+  "title": "2011 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "注意事项\n一、本试卷分为试卷一、试卷二两部分。\n二、将自己的姓名、准考证号码写在试卷和答题卡的相应位置上。考试结束后，把试卷和答题卡放在桌上。教师收卷后才可以离开考场。试卷和答题卡均不得带走。\n三、仔细读懂题目的说明。\n四、在120分钟内答完全部试题，不得拖延时间。\n五、试卷的答案必须填涂在答题卡上，凡写在试卷上的答案一律无效；试卷上所有题目必须在试卷上作答。\n第一部分：听力理解（本大题共20小题，每小题1分，共20分）    略\t试卷一",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II   Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "The coat has a ________ inside to show the size and where it was made.",
+          "options": {
+            "A": "label",
+            "B": "mark",
+            "C": "sign",
+            "D": "tag"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I’m very sorry to have ________ you with so many questions on such an occasion.",
+          "options": {
+            "A": "interfered",
+            "B": "bothered",
+            "C": "impressed",
+            "D": "offended"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "When she retired she did a lot of ________ work for the Red Cross.",
+          "options": {
+            "A": "valid",
+            "B": "portable",
+            "C": "prosperous",
+            "D": "voluntary"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "The French pianist who had been praised very highly ________ to be a great disappointment.",
+          "options": {
+            "A": "turned in",
+            "B": "turned out",
+            "C": "turned up",
+            "D": "turned down"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "Martin Luther King Jr. was ________ the Nobel Peace Prize for advocating the nonviolence policy in the movement for citizen rights.",
+          "options": {
+            "A": "gained",
+            "B": "got",
+            "C": "awarded",
+            "D": "owned"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "This is the first draft of the book. Please feel perfectly free to ________ on it.",
+          "options": {
+            "A": "conform",
+            "B": "complain",
+            "C": "confirm",
+            "D": "comment"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "A positive answer makes you feel good, but a(n) ________ one teaches you a lot.",
+          "options": {
+            "A": "affirmative",
+            "B": "negative",
+            "C": "offensive",
+            "D": "subjective"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "The noise ________ until she couldn’t stand it any longer..",
+          "options": {
+            "A": "set up",
+            "B": "rang up",
+            "C": "built up",
+            "D": "called up"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The dog waiting behind the gate looked so ________ that I did not dare to go in.",
+          "options": {
+            "A": "bold",
+            "B": "fierce",
+            "C": "wild",
+            "D": "harmful"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "Jane is scolded by her boss because she left the office with the computer ________ yesterday.",
+          "options": {
+            "A": "on",
+            "B": "out",
+            "C": "unlocked",
+            "D": "unclosed"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Don’t joke with Linda, she takes everything far too ________.",
+          "options": {
+            "A": "carefully",
+            "B": "gravely",
+            "C": "critically",
+            "D": "seriously"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "Mr. Morgan can be really sad ________, though in public he is extremely cheerful.",
+          "options": {
+            "A": "by himself",
+            "B": "in person",
+            "C": "in private",
+            "D": "as himself"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "She keeps a supply of candles in the house in case of power ________.",
+          "options": {
+            "A": "failure",
+            "B": "lack",
+            "C": "absence",
+            "D": "drop"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "Some people are ________ to politics and what is going on in other places.",
+          "options": {
+            "A": "keen",
+            "B": "curious",
+            "C": "enthusiastic",
+            "D": "indifferent"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "We are quite sure that we can ________ our present difficulties and finish the task on schedule.",
+          "options": {
+            "A": "get across",
+            "B": "get over",
+            "C": "get away",
+            "D": "get off"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "The reason ________ he rejected our plan is that he had no faith in us.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "why",
+            "D": "because"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "If you stick ________ the piano every day, you will become quite a good musician.",
+          "options": {
+            "A": "to practice",
+            "B": "practicing",
+            "C": "to have practiced",
+            "D": "to practicing"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "No one ________ this building without the permission of the police.",
+          "options": {
+            "A": "is leaving",
+            "B": "will be leaving",
+            "C": "has left",
+            "D": "is to leave"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "________ you realize your trouble with English learning, you can take some effective steps.",
+          "options": {
+            "A": "Now that",
+            "B": "From now on",
+            "C": "Ever since",
+            "D": "By now"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "It was not until he arrived in class ________ realized he had forgotten his book.",
+          "options": {
+            "A": "when he",
+            "B": "that he",
+            "C": "and he",
+            "D": "he"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "Prof. Lee’s book will show you ________ can be used in other contexts.",
+          "options": {
+            "A": "that you have observed",
+            "B": "how that you have observed",
+            "C": "that how you have observed",
+            "D": "how what you have observed"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "But for the favorable weather, we ________ in such a good harvest.",
+          "options": {
+            "A": "can not get",
+            "B": "could not get",
+            "C": "couldn’t have got",
+            "D": "could have got"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "So little ________ with each other that the neighbors could not settle their difference.",
+          "options": {
+            "A": "agreed did they",
+            "B": "did they agree",
+            "C": "they agree",
+            "D": "they did agree."
+          }
+        },
+        {
+          "n": 44,
+          "stem": "The alarm clock didn’t ring this morning. You ________ it last night.",
+          "options": {
+            "A": "need to have forgotten to wind",
+            "B": "may have forgotten winding",
+            "C": "ought to have forgotten to wind",
+            "D": "must have forgotten to wind"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "A series of measures ________, people in that area managed to survive the severe famine.",
+          "options": {
+            "A": "having taken",
+            "B": "were taken",
+            "C": "having been taken",
+            "D": "have been taken"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "It wasn’t such a good dinner ________ she had promised us.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "as",
+            "D": "what"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Evidence came up ________ specific speech sounds are recognized by babies as young as six month old.",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "which",
+            "D": "whose"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "________ that the pilot couldn’t fly through it.",
+          "options": {
+            "A": "The storm so severe was",
+            "B": "So the storm was severe",
+            "C": "So severe was the storm",
+            "D": "Such was the storm severe"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "His knowledge of language and international relations ________ him in his work.",
+          "options": {
+            "A": "help",
+            "B": "helps",
+            "C": "was helped",
+            "D": "have helped"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "I don’t think lunch is a good time to get together, ________.",
+          "options": {
+            "A": "dinner is neither",
+            "B": "so is not dinner",
+            "C": "not dinner, too",
+            "D": "nor is dinner"
+          }
+        }
+      ],
+      "directions": "Directions: There are 30 incomplete sentences in this part. For each sentence there are four choices marked A., B., C. and D. Choose the one answer that best completes the sentence. Then mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "学习的责任",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Many teachers believe that the responsibility for learning lies with the student. If a long reading assignment is given, teachers expect students to be familiar with the information in the reading even if they do not discuss it in class or give an examination. The ideal student is considered to be one who is motivated to learn for the sake of learning, not the one interested only in getting high grades. When research is assigned, the professor expects the student to take the initiative and to complete the assignment with minimal guidance. Professors will help students who need it, but prefer that their students not be overly dependent on them. In the United States, professors have other duties besides teaching. Often they are responsible for administrative work within their departments. In addition, they may be obliged to publish articles and books. Therefore the time that a professor can spend with a student outside of class is limited. If a student has problems with classroom work, the student should either approach a professor during office hours or make appointment.",
+          "spans": []
+        },
+        {
+          "en": "Participation in the classroom is not only accepted but also expected of the student in many courses. Some professors base part of the final grade on the student’s oral participation. Although there are formal lectures during which the student has a passive role(i.e. listening and taking notes),many courses are organized around classroom discussions, student questions, and informal lectures.",
+          "spans": []
+        },
+        {
+          "en": "In the teaching of science and mathematics, the dominant mode of instruction is generally traditional with teachers presenting formal lectures and students taking notes. However, new educational trends have emerged in the humanities and social sciences in the past two decades. Students in education, sociology, and psychology classes, for example, are often required to solve problems in groups, design projects, make presentations, and examine case studies. Since some college or university courses are “applied” rather than “theoretical” they stress “doing” and involvement.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "When research is assigned the professor ________.",
+          "options": {
+            "A": "will give the student some necessary guidance",
+            "B": "will not give the student any guidance",
+            "C": "prefer that the student not be dependent on him at all",
+            "D": "expect the student to complete it under his guidance"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Which of the following is not the duty of an American professor?",
+          "options": {
+            "A": "Solving the students’ problem during office hours.",
+            "B": "Being responsible for some administrative work.",
+            "C": "Publishing articles and books.",
+            "D": "Spending a lot of time with the students outside of class."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "In the teaching of science and mathematics, the dominant mode of instruction is ________.",
+          "options": {
+            "A": "classroom discussion",
+            "B": "student presentations",
+            "C": "formal lectures",
+            "D": "informal lectures"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "New educational trend have emerged in the humanities and social science that stress ________.",
+          "options": {
+            "A": "the role of reading",
+            "B": "good academic record",
+            "C": "the professor’s illustration",
+            "D": "the student’s participation"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "中国的白领群体",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "The last few years have seen new wealth in the group of white-collar workers in China. Primarily this group consists of lawyers, artists, company presidents and employees of joint-venture companies. This group did not exist ten yeas ago. Business ventures such as real estate development, computer companies, and travel agencies have nurtured this new class of ambitious Chinese who have tasted “the good life” and want even more of it.",
+          "spans": []
+        },
+        {
+          "en": "What are the marks of this group of people? First of all, it is defined by what its members have: cell phones, washing machines, microwave ovens, computers, cars, homes and vacations. But this group is not only marked by material things. A psychological independence and carefree optimism is also present. Middle-aged successful company presidents, young professionals and even college students are optimistic, expecting the best in their future.",
+          "spans": []
+        },
+        {
+          "en": "Chinese entrepreneurs began accumulating money in the late 1980's. But it was not until the middle 90’s that the material possession of the newly-rich—cell phones, computers, cars, houses— were easily available. These high-tech entrepreneurs quit state enterprises to start private companies nearly a decade ago, when China started to transform from a planned to a market economy. These early entrepreneurs are now wealthy by any country’s standards. However, like many newly-rich Chinese, they seem a little uncomfortable when asked about wealth. One reason for their discomfort is that they realize that the prosperity—wealth—that has created the group of newly-rich has not benefited all Chinese equally. Some entrepreneurs have moved up in social status, but many workers have been laid off, losing their jobs temporarily for economic reasons, from state-run factories.",
+          "spans": []
+        },
+        {
+          "en": "For most Chinese, the move into this Style of Life is still a step-by-step process. It may be slow, but many business people are hopeful. As a real estate entrepreneur from Beijing said, “This is not just about money; it’s about a better quality of life.”",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "The word “nurture”(Line 4,Para.1) probably means“________”.",
+          "options": {
+            "A": "naturalize",
+            "B": "nourish",
+            "C": "care for and educate",
+            "D": "help the development of"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "According to the passage, which of the following are not marks of the newly-rich Chinese?",
+          "options": {
+            "A": "Great ambition and the wish for a new lifestyle.",
+            "B": "Houses and vacations.",
+            "C": "Mobile phones and computers.",
+            "D": "Mental independence and optimism."
+          }
+        },
+        {
+          "n": 57,
+          "stem": "Why do many newly-rich Chinese feel embarrassed when asked about wealth?",
+          "options": {
+            "A": "Because they have higher social status.",
+            "B": "Because they have quit state-run factories.",
+            "C": "Because they have fired many employees.",
+            "D": "Because they know many others are not so wealthy."
+          }
+        },
+        {
+          "n": 58,
+          "stem": "According to the real estate entrepreneur, many business people are looking forward to this Style of Life for the sake of ________.",
+          "options": {
+            "A": "more wealth",
+            "B": "higher social status",
+            "C": "better quality of life",
+            "D": "greater fame"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "航空安全",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "In recent years a new and serious problem has arisen for international airlines and their passengers. This is the relatively new crime of hijacking(劫机). Once an unheard-of event, it has now become a common occurrence.",
+          "spans": []
+        },
+        {
+          "en": "There is not very much anyone can do once a hijacker is on board an airplane. He may be carrying a gun or hand grenades, which, if used, would cause a disaster. The only thing to do is try to ensure that these people never get on the plane in the first instance. So airlines all over the world have security procedures. Before any passenger can get on an airplane at the airport, he must go through a series of security checks to make sure he isn't carrying anything that is potentially dangerous or could be used as a weapon on board. The security measures vary from airport to airport. At some airports there is very little security. At other airports the security checks are very strict and it can take up to half-an-hour to get through them all.",
+          "spans": []
+        },
+        {
+          "en": "Kai Tak Airport in Hong Kong, China, has a good security system. No aircraft starting its journey from Hong Kong has ever been hijacked. At Kai Tak, when a passenger first checks in, his or her name is matched with the computer list of passengers booked on that particular flight. If the name is not recognized, the passenger will be taken aside and questioned by security guards and may not be allowed on the plane. Next, every suitcase is X-ray checked before it goes into the plane. Any suitcase that seems to have something dangerous in it is not put on the plane. Then the hand baggage which the passengers will carry onto the plane is checked. Each passenger has to open his or her bag and the security clerk examines the contents. If there is anything that could be used as a weapon, a penknife for example, the security staff take it away and keep it in a safe place on the plane until the flight is over. The passenger can then collect it. Finally there is a body check of all passengers. They must pass through a door where X-rays will show if they are carrying anything made of metal, like a gun. If anything suspicious is found, they will be asked to explain. It is only after all these checks that a passenger is allowed to board the plane.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "According to the first paragraph which of the following will the author disagree?",
+          "options": {
+            "A": "Hijacking is a relatively new crime",
+            "B": "Hijacking is practically unheard-of",
+            "C": "The number of hijacks is increasing",
+            "D": "Hijacking is a serious problem facing international airlines"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "The only thing we can do to prevent the disaster caused by hijacking is ________.",
+          "options": {
+            "A": "set up a series of security procedures",
+            "B": "exert control over guns",
+            "C": "fight bravely against the hijackers",
+            "D": "meet the hijacker’s demands"
+          }
+        },
+        {
+          "n": 61,
+          "stem": "If there is anything that could be used as a weapon, the passenger ________.",
+          "options": {
+            "A": "can keep it in a safe place on the plane",
+            "B": "can take it back from the security staff when the flight it over",
+            "C": "may not be allowed on the plane",
+            "D": "will be taken aside and questioned by security guards"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "At Kai Tak a passenger has to get through all the following checks before boarding the plane except ________.",
+          "options": {
+            "A": "having his name matched with the computer list",
+            "B": "having every suitcase X-ray checked",
+            "C": "having the hand baggage X-ray checked",
+            "D": "passing through a door for a body check"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "match",
+      "sheetId": "sd-match",
+      "title": "英汉匹配",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 63,
+          "stem": "如果研究结果能够应用于新技术的开发，我们的努力就没有白费。",
+          "group": 0
+        },
+        {
+          "n": 64,
+          "stem": "我的电脑现在无法启动。一定是操作系统出了毛病。",
+          "group": 0
+        },
+        {
+          "n": 65,
+          "stem": "通过这一项目，许多人接受了培训，决定自己创业。",
+          "group": 0
+        },
+        {
+          "n": 66,
+          "stem": "转校后不久，约翰发现自己很难跟上班里其他的同学.",
+          "group": 0
+        },
+        {
+          "n": 67,
+          "stem": "多亏了一系列的新发明，医生们才能够成功的治疗这种疾病。",
+          "group": 1
+        },
+        {
+          "n": 68,
+          "stem": "这个女孩决定不顾父母的强烈反对独自出国。",
+          "group": 1
+        },
+        {
+          "n": 69,
+          "stem": "研究表明身体状态不佳与缺乏锻炼密切相关。",
+          "group": 1
+        },
+        {
+          "n": 70,
+          "stem": "据说那些压力大或常常加班的人更有可能增加体重。",
+          "group": 1
+        }
+      ],
+      "directions": "Directions: Match the Chinese sentences in the left column with the English in the right column. Mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "groups": [
+        {
+          "label": "Part 1",
+          "options": {
+            "A": "Soon after he transferred to the new school, John found that he had great difficulty keeping up with the rest of this class.",
+            "B": "Though the project, many people have received training and decided to launch their own enterprise.",
+            "C": "Our efforts will pay off if the results of the research can be applied to the development of new technologies.",
+            "D": "I can’t boot my computer now. Something must have gone wrong with its operating system."
+          }
+        },
+        {
+          "label": "Part 2",
+          "options": {
+            "A": "The girl decided to travel abroad on her own despite the strong opposition of her parents.",
+            "B": "It is said that those who are stressed or working overtime are more likely to put on weight.",
+            "C": "The study shows that the poor functioning of the human body is closely related to the lack of exercises.",
+            "D": "Thanks to a series of new inventions, doctors can treat this disease successfully."
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Professors will help students who need it，but prefer that their students not be overly dependent on them."
+        },
+        {
+          "n": 72,
+          "stem": "Since some college or university courses are “applied” rather than theoretical, they stress “doing” and involvement."
+        },
+        {
+          "n": 73,
+          "stem": "However，like many newly-rich Chinese，they seem a little uncomfortable when asked about wealth."
+        },
+        {
+          "n": 74,
+          "stem": "In recent years a new and serious problem has arisen for international airlines and their passengers."
+        },
+        {
+          "n": 75,
+          "stem": "It is only after all these cheeks that a passenger is allowed to board the plane."
+        }
+      ],
+      "directions": "Directions: Put the following sentences into Chinese."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "你最好带件毛衣，以防天气变冷。"
+        },
+        {
+          "n": 77,
+          "stem": "如果你方便的话，请于明天上午十点到办公室找我。"
+        },
+        {
+          "n": 78,
+          "stem": "你越解释，我越糊涂。"
+        },
+        {
+          "n": 79,
+          "stem": "大多数父母所关心的是尽可能为孩子提供最好的教育。"
+        },
+        {
+          "n": 80,
+          "stem": "尽管遭遇了许多困难，马克从未放弃对知识的追求。"
+        }
+      ],
+      "directions": "Directions: Put the following sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write A Letter of Complaint. You should write at least 120 words following the outline given in Chinese below:",
+        "假设你是魏芳，住在一幢公寓楼里，你的邻居赵先生太吵了，你实在难以忍受，写一封投诉信，给公寓的管理员，内容包括：",
+        "1、解释写信的目的。",
+        "2、详细说明邻居的行为对你的生活造成的影响。",
+        "3、你希望管理员做些什么。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

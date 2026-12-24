@@ -1,0 +1,58 @@
+{
+  "year": 2020,
+  "title": "2020 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "js-vocab",
+      "title": "词汇与语法",
+      "heading": "2020 年江苏省普通高校专转本英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 22,
+          "stem": "I was told to take two pills __________ eight hours.",
+          "options": {
+            "A": "other",
+            "B": "every",
+            "C": "others",
+            "D": "the other"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2020 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 87,
+          "stem": "你听到的并不都是真实的。"
+        },
+        {
+          "n": 90,
+          "stem": "你可以免费借阅这些图书。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2020 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "My View on Travelling with Parents",
+        "对于和父母一起旅游，有人愿意参加，也有人不愿意。请用英语分别说明两类人的理由，再写出你自己的看法。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Publish a checked GitHub revision of the Zhejiang exam site
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=DEPLOY_USER
+Environment="PATH=NODE_BIN_DIRECTORY:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/usr/local/libexec/zhejiang-exam/auto-update.sh
+TimeoutStartSec=20min
+PrivateTmp=true
+UMask=0022

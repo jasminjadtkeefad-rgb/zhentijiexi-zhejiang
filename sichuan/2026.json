@@ -1,0 +1,47 @@
+{
+  "year": 2026,
+  "title": "2026 年四川省普通专升本大学英语",
+  "selection": "考后回忆版",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sc-vocab",
+      "title": "词汇与语法",
+      "heading": "2026 年四川省普通专升本大学英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "It has been raining all day. You'd better __________ an umbrella with you.",
+          "options": {
+            "A": "take",
+            "B": "to take",
+            "C": "taking",
+            "D": "took"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "I hope you will be able to come in __________ of the bad weather.",
+          "options": {
+            "A": "spite",
+            "B": "order",
+            "C": "front",
+            "D": "mind"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Alan is a careful driver. He __________ drives too fast.",
+          "options": {
+            "A": "often",
+            "B": "seldom",
+            "C": "usually",
+            "D": "always"
+          }
+        }
+      ]
+    }
+  ]
+}

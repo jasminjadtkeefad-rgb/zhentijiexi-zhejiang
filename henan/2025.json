@@ -1,0 +1,958 @@
+{
+  "year": 2025,
+  "title": "2025 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on Answer Sheet.",
+      "passages": [
+        {
+          "en": "With China's rapid development in artificial intelligence (AI) technologies, more companies have noted the huge business potential in AI companionship sectors, as simulated AI pets with adorable appearances gaining increasing popularity among Chinese consumers.",
+          "spans": []
+        },
+        {
+          "en": "Zhang Yi, CEO of the Media Research Institute, said that consumers' demand for emotional support and the capability of current AI technologies offer this type of products greater business potential.",
+          "spans": []
+        },
+        {
+          "en": "A 20-year-old student named Wang Li, who is also an AI technology fan, said that she bought \"Boo Boo\", a simulated AI robotic pet developed by Hangzhou-based Genmoor Technology.",
+          "spans": []
+        },
+        {
+          "en": "\"I first learned about the product during a major assignment investigation and remembered it.\" said Wang Li. \"I decided to buy it out of curiosity, but especially because of its adorable fluffy appearance and the color of its fur, which is just like my dog's\", Wang Li added.",
+          "spans": []
+        },
+        {
+          "en": "Boo Boo is currently available on Chinese e-commerce platform Taobao priced at 1399 yuan, over 300 sets have been sold, with a 100 percent positive feedback rate in the last three months, the product's page showed. One employee said that it had been sold out weeks ago and has now been restocked.",
+          "spans": []
+        },
+        {
+          "en": "Wang Li stated that the advantage of having an AI pet is that it doesn't require extra spending on food or time for walks every day, while noting that it still lacks interaction flexibility and real companionship when compared with real dogs or cats.",
+          "spans": []
+        },
+        {
+          "en": "Zhang Yi predicted more possibilities in applying AI technologies in emotional support and companionship robots, with target users covering all age groups, and whose functions include the ability to detect users' potential physical and mental health issues.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "The huge business potential has been noticed by more companies in ______.",
+          "options": {
+            "A": "positive feedback",
+            "B": "real pets like dogs or cats",
+            "C": "AI companionship sectors",
+            "D": "popularity among consumers"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "When did Wang Li learn about the simulated AI pets?",
+          "options": {
+            "A": "During her survey related to her major.",
+            "B": "During her visit to Genmoor Technology.",
+            "C": "During her work in Media Research Institute.",
+            "D": "During her surfing e-commerce platform Taobao."
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Wang Li decided to buy Boo Boo for the following reasons EXCEPT ______.",
+          "options": {
+            "A": "her curiosity",
+            "B": "the color of its fur",
+            "C": "its lovely appearance",
+            "D": "its emotional support"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "The disadvantage of having an AI pet is that ______.",
+          "options": {
+            "A": "It needs careful maintenance and power charge.",
+            "B": "It lacks interaction flexibility and real companionship.",
+            "C": "It can detect users' potential physical and mental health issues.",
+            "D": "It requires no extra spending on food or time for walk ever day."
+          }
+        },
+        {
+          "n": 5,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "Simulated AI pets have huge business potential.",
+            "B": "AI pets are applied in every aspect of life.",
+            "C": "Simulated pets will sell well and be restocked frequently.",
+            "D": "Boo Boo, a simulated AI robotic pet, is perfect without any disadvantages."
+          }
+        }
+      ],
+      "topic": "人工智能技术的发展",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on Answer Sheet.",
+      "passages": [
+        {
+          "en": "Guochao, literally meaning \"national tide\", refers to modern products packed with traditional Chinese cultural elements. In recent years, it has experienced a rise because of a growing interest among younger generations in their cultural heritage and a desire to integrate it into their daily lives. Many platforms now show traditional crafts, fashion and art, making them more accessible and appealing.",
+          "spans": []
+        },
+        {
+          "en": "For example, with the arrival of the year of the snake, the image of the snake is integrated into various products such as hongbao, the red envelope that older generations fill with money and give to young people as a symbol of good fortune.These hongbao are printed with beautiful designs featuring the snake, making them not just practical gifts but also precious souvenirs. The rise of the Guochao craze reflects the attraction of traditional Chinese culture to concepts. Guochao products combine traditional cultural elements with modern design.",
+          "spans": []
+        },
+        {
+          "en": "Shanxi's cultural tourism has rapidly gained popularity because of the global hit online game Black Myth: Wukong. As many scenes in the game are created based on cultural and historical sites in Shanxi, the province is witnessing a remarkable surge in tourists, who are either the fans of the game or fans interested in the ancient architecture and sculptures and the stories behind them. The Guochao craze provides Shanxi with vast opportunities for innovation. The local government integrates Guochao elements into scenic area development and tourism souvenir creation. A line of refrigerator magnets shaped like the architecture in the game have been developed to increase the cultural value of tourism.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "Guochao has experienced a rise because ______.",
+          "options": {
+            "A": "Younger generations are fond of buying tourism souvenir.",
+            "B": "Younger generations are crazy about hongbao during the Spring Festival.",
+            "C": "Younger generations are addicted to the online game Black Myth Wukong.",
+            "D": "Younger generations are interested in cultural heritage and eager to integrate it into their daily lives."
+          }
+        },
+        {
+          "n": 7,
+          "stem": "What does the underlined word \"appealing\" mean in paragraph 1?",
+          "options": {
+            "A": "supportive",
+            "B": "protective",
+            "C": "attractive",
+            "D": "detective"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "According to the passage, which is proper description of hongbao in China?",
+          "options": {
+            "A": "It is red envelope filled with notes and given to the young as a symbol of good wish.",
+            "B": "It is a red envelope filled with gifts and given to the young as a symbol of good luck.",
+            "C": "It is a red envelope filled with money and given to the young as a symbol of good fortune.",
+            "D": "It is a red envelope filled with objects and given to the young as a symbol of good souvenir."
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Which is not true about \"Guochao\" products?",
+          "options": {
+            "A": "They all have the theme of the snake.",
+            "B": "They have modern design concept.",
+            "C": "They involve traditional cultural elements.",
+            "D": "They can satisfy consumer' pursuit of fashion."
+          }
+        },
+        {
+          "n": 10,
+          "stem": "It can be inferred to from the last paragraph that ______.",
+          "options": {
+            "A": "the popularity of Shanxi's cultural tourism lies in its commercials on media.",
+            "B": "the popularity of Shanxi's cultural tourism is due to online game Black Myth:Wukong.",
+            "C": "the popularity of Shanxi's cultural tourism is mainly owes to hospitality of local people.",
+            "D": "the popularity of Shanxi's cultural tourism relies on its ancient architecture and sculptures."
+          }
+        }
+      ],
+      "topic": "国潮与现代产品",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on Answer Sheet.",
+      "passages": [
+        {
+          "en": "As China's visa-free travel policy continues to expand and facilitate easier exchanges between people, the attraction of \"China Travel\" becomes stronger.",
+          "spans": []
+        },
+        {
+          "en": "Francisco Lopez, a tourist from Spain, shared his experiences with the Global Times on Sunday, highlighting the ease of his trip to China made possible by the country's visa-free policy and other supporting measures. During this trip, he visited Beijing, Xi'an, Guilin, and Shanghai. Among these destinations, Guilin stood out as his favorite due to its amazing natural beauty. We rented bikes and explored the countryside which was enjoyable. \"This trip helped me understand Chinese culture and history better.\" he said. During the trip, Lopez also experienced the convenience of China's e-payment system. \"We didn't have cash and didn't exchange any money. We used Alipay everywhere, and it worked perfectly,\" he added.",
+          "spans": []
+        },
+        {
+          "en": "To meet the needs of foreign tourists, various regions and tourist destinations in China are enhancing the tourism experience. A worker from the Wulingyuan scenic area in Zhangjiajie of central China's Hunan Province told the media that the visa-free policy has significantly boosted the tourism market, with a notable increase in the number of foreign visitors. \"There is a shift in tourists, with more coming from southeast Asia and Europe thanks to the implementations of visa-free policies\", another employee said.",
+          "spans": []
+        },
+        {
+          "en": "In the first three quarters of this year, Zhangjiajie City received over 1.29 million inbound tourists, a year-on-year increase of 255.41 percent. The city achieved inbound tourism revenue of $358.54 million, marking a year-on-year growth of 307.61 percent, according to official data.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "Francisco Lopez visited the following cities except ______.",
+          "options": {
+            "A": "Beijing",
+            "B": "Xian",
+            "C": "Zhangjiajie",
+            "D": "Guilin"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Why didn't Francisco Lopez exchange any money during his trip to China?",
+          "options": {
+            "A": "Because he did not have cash.",
+            "B": "Because he got everything for free",
+            "C": "Because China's e-pay system is available everywhere.",
+            "D": "Because China's visa-free policy facilitates easier exchanges between people"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "What does the underlined word \"notable\" mean in paragraph 3?",
+          "options": {
+            "A": "reliable",
+            "B": "remarkable",
+            "C": "variable",
+            "D": "terrible"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "What can be inferred from this passage?",
+          "options": {
+            "A": "The visa-free policies will cause traffic jams in big cities.",
+            "B": "The visa-free policies influenced Chinese people's life.",
+            "C": "The visa-free policies made the domestic tourist happy.",
+            "D": "The visa-free policies brought about the growth of inbound tourists."
+          }
+        },
+        {
+          "n": 15,
+          "stem": "What is the main idea of this passage?",
+          "options": {
+            "A": "Tourist destination in China enhance tourism experience.",
+            "B": "More inbound tourists come from southeast Asia and Europe.",
+            "C": "A Spanish tourist shared his experience of China's e-pay system.",
+            "D": "The visa-free policy has significantly boosted the tourism market."
+          }
+        }
+      ],
+      "topic": "免签政策与旅行",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on Answer Sheet.",
+      "passages": [
+        {
+          "en": "In the face of an increasing climate change threat, the Belt and Road Initiative (BRI) actively pursues the spirit of green and low-carbon development. As the recent BRI white paper released by China's State Council points out, the BRI embraces the global trend of green and low-carbon development, emphasizes respect for and protection of nature, and respects the right of all parties to pursue sustainable and eco- friendly growth. By making use of Chinese technology, products and experience, China actively promotes BRI cooperation in green development.",
+          "spans": []
+        },
+        {
+          "en": "It has become evident that Chinese enterprises put environmental conservation measures in the first place when conducting operations abroad. Meanwhile, there is an increasing use of Chinese energy products in Belt and Road countries transported by rail and air, effectively using renewable resources like wind and solar energy. Taking the cooperation between China and Fiji as an example, in 2014, China and Fiji established the South-South cooperation to address climate change.Chinese Ambassador Zhou jian said that China and Fiji were both victims of climate change as well as partners in addressing climate change. It was painted out that cooperation between China and Fiji was a shining example of the green BRI. The Belt and Road Initiative Action Plan not only explains the important vision and significance of environment protection and sustainability within BRI projects.",
+          "spans": []
+        },
+        {
+          "en": "Currently, China has entered into environmental cooperation agreements with over 30 countries and international organizations. Furthermore, in cooperation with various nations, China launched the Initiative for Belt and Road Partnership on green development.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "Which is not mentioned in the recently released BRI white paper?",
+          "options": {
+            "A": "The BRI emphasizes respect for and protection of nature.",
+            "B": "The BRI gives priority to the win-win cooperation between nations.",
+            "C": "The BRI accepts the global trend of green and low-carbon development.",
+            "D": "The BRI respects the right of all parties to seek a sustainable and eco-friendly."
+          }
+        },
+        {
+          "n": 17,
+          "stem": "What do Chinese enterprises emphasize when conducting operations abroad?",
+          "options": {
+            "A": "Marketing strategies.",
+            "B": "The increase in profits.",
+            "C": "The image of enterprise.",
+            "D": "Environmental conservation measures."
+          }
+        },
+        {
+          "n": 18,
+          "stem": "According to this passage, renewable resources include ______.",
+          "options": {
+            "A": "gas",
+            "B": "nuclear energy",
+            "C": "fossil fuel",
+            "D": "wind and solar energy"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "China cooperates with Fiji to ______.",
+          "options": {
+            "A": "address climate change",
+            "B": "establish BRI",
+            "C": "ecological harmony",
+            "D": "sign environment-friendly agreement"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "What is the main idea of this passage?",
+          "options": {
+            "A": "China actively promotes the green and low-carbon development.",
+            "B": "China and Fiji have achieved great success in using renewable resources.",
+            "C": "More and more countries in southern part of the world will respond to BRI",
+            "D": "Fiji will strength its cooperation with China in the terms of economic development."
+          }
+        }
+      ],
+      "topic": "气候变化与“一带一路”",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1×20)",
+      "directions": "Directions: There are 20 blanks in the following passages. For each blank there are four choices marked A, B, C and D. You should choose the one that best fits into the passage and mark the corresponding letter on Answer Sheet.",
+      "passages": [
+        {
+          "en": "Forty years ago, China secured its first Olympic gold medal in Los Angeles, the United States. In 2024, Team China, __21__ of 405 athletes, competed in 30 sports __22__ the Paris 2024 Olympic Summer Games. It is participating in 236 out of the 329 medal events at the Games, __23__ opened in the French capital on July 26.",
+          "spans": [
+            [
+              116,
+              122,
+              21
+            ],
+            [
+              162,
+              168,
+              22
+            ],
+            [
+              275,
+              281,
+              23
+            ]
+          ]
+        },
+        {
+          "en": "China has come a long way in its Olympic __24__. But __25__ matters is not just numbers, the country's approach to sports has also evolved.",
+          "spans": [
+            [
+              41,
+              47,
+              24
+            ],
+            [
+              53,
+              59,
+              25
+            ]
+          ]
+        },
+        {
+          "en": "While China's great skills in sports like table tennis and diving are expected to __26__, young athletes seek to __27__ global attention in emerging Olympic sports from breaking（霹雳舞） __28__ bicycle motocross (BMX), __29__ of which see Chinese participation for the first time.",
+          "spans": [
+            [
+              82,
+              88,
+              26
+            ],
+            [
+              113,
+              119,
+              27
+            ],
+            [
+              183,
+              189,
+              28
+            ],
+            [
+              215,
+              221,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "On July 31, 18-year-old Deng Yawen won gold in the women's cycling BMX freestyle, marking China's first Olympic __30__ in this sport. BMX freestyle, __31__ for its fast and exciting bike races, made its Olympic debut at the delayed Tokyo 2020 Olympic Summer Games.",
+          "spans": [
+            [
+              112,
+              118,
+              30
+            ],
+            [
+              149,
+              155,
+              31
+            ]
+          ]
+        },
+        {
+          "en": "China's progress is largely __32__ the emphasis on __33__ sports with education. Schools across the country are encouraged to offer courses in different sports. A diverse __34__ education program not only __35__ students' physical and mental wellbeing but also helps fully develop their potential. In recent years, China has increased its __36__ youth sports.",
+          "spans": [
+            [
+              28,
+              34,
+              32
+            ],
+            [
+              51,
+              57,
+              33
+            ],
+            [
+              171,
+              177,
+              34
+            ],
+            [
+              205,
+              211,
+              35
+            ],
+            [
+              339,
+              345,
+              36
+            ]
+          ]
+        },
+        {
+          "en": "The Olympic values of solidarity, __37__ and human dignity are more vital today __38__ever concerning the challenges the world faces. From an outsider to a major player, China has shown its __39__ to the Olympics spirit in sports and beyond. Only by living up to these values __40__ the pressing challenges of our time.",
+          "spans": [
+            [
+              34,
+              40,
+              37
+            ],
+            [
+              80,
+              86,
+              38
+            ],
+            [
+              190,
+              196,
+              39
+            ],
+            [
+              276,
+              282,
+              40
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "",
+          "options": {
+            "A": "consist",
+            "B": "consisting",
+            "C": "consists",
+            "D": "consisted"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "",
+          "options": {
+            "A": "during",
+            "B": "before",
+            "C": "after",
+            "D": "since"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "that",
+            "D": "whose"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "",
+          "options": {
+            "A": "jungle",
+            "B": "justice",
+            "C": "journal",
+            "D": "journey"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "",
+          "options": {
+            "A": "when",
+            "B": "that",
+            "C": "what",
+            "D": "which"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "",
+          "options": {
+            "A": "maintains",
+            "B": "maintained",
+            "C": "maintaining",
+            "D": "be maintained"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "",
+          "options": {
+            "A": "capable",
+            "B": "capital",
+            "C": "captain",
+            "D": "capture"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "to",
+            "D": "at"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "",
+          "options": {
+            "A": "either",
+            "B": "both",
+            "C": "neither",
+            "D": "none"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "",
+          "options": {
+            "A": "model",
+            "B": "metal",
+            "C": "medal",
+            "D": "modal"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "",
+          "options": {
+            "A": "knowing",
+            "B": "known",
+            "C": "to know",
+            "D": "know"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "",
+          "options": {
+            "A": "due to",
+            "B": "similar to",
+            "C": "blind to",
+            "D": "kind to"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "",
+          "options": {
+            "A": "integration",
+            "B": "integrating",
+            "C": "integrate",
+            "D": "integrated"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "",
+          "options": {
+            "A": "physical",
+            "B": "moral",
+            "C": "loyal",
+            "D": "psychological"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "",
+          "options": {
+            "A": "practices",
+            "B": "prevents",
+            "C": "pretends",
+            "D": "promotes"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "",
+          "options": {
+            "A": "dependence on",
+            "B": "operation on",
+            "C": "focus on",
+            "D": "check on"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "",
+          "options": {
+            "A": "equal",
+            "B": "equality",
+            "C": "equalize",
+            "D": "equally"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "",
+          "options": {
+            "A": "than",
+            "B": "then",
+            "C": "that",
+            "D": "this"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "",
+          "options": {
+            "A": "requirement",
+            "B": "complement",
+            "C": "implement",
+            "D": "commitment"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "",
+          "options": {
+            "A": "meet humanity can",
+            "B": "can meet humanity",
+            "C": "can humanity meet",
+            "D": "humanity can meet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "sheetId": "hn-judge",
+      "title": "判断正误",
+      "heading": "Part III True or False (2×5)",
+      "directions": "Directions: For this part, you are going to read a passage with 5 statements attached to it. You are required to decide whether the statements are True or False. Mark A (for TRUE) if the statement agrees with the information given in the passage; mark B (for FALSE) if the statement contradicts the information given in the passage. You should make your judgement and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "The Green Rural Revitalization Program in Zhejiang Province aimed to renovate 10000 villages and transform 1000 of them into models of \"moderate prosperity\", which refers to a status where \"people are neither rich nor poor but free from want and hardship\". In September 2018, the project won the United Nations Championship of the Earth Award, the UN's highest environmental honor.",
+          "spans": []
+        },
+        {
+          "en": "The program has a lot of experience to offer. Most importantly, the villages have identified their unique assets to promote local economic growth. Tangdi village in Shaoxing city has developed successfully from the orchid industry. Gejia in the city of Ningbo has become famous for its skills in batik.",
+          "spans": []
+        },
+        {
+          "en": "But the project's successes were not achieved overnight. From 2003 - 2010, The rural living environments was cleaned up gradually contributing to a better overall ecological environment. In the second phase, from 2011 to 2020, the efforts to build \"beautiful village\" brought about a transformation of local industries and culture centers, further narrowing the urban - rural development gap. In 2021, the project entered its third phase, toward the guiding principle that china's growth should be people - centric and that in the pursuit of economic development, no one should be left behind, step by step the blueprint of the Green Rural Revitalization Program has materialized.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "Moderate prosperity refers to a status where people are neither rich nor poor but free from want and hardship.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The Green Rural Revitalization Program in Zhejiang province won the United Nations Championship of the Earth Award in September 2018.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Tangdi village in Shaoxing city has developed successfully for it's skills in batik.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "In the second phase, the rural living environment was cleaned up, gradually contributing to a better overall ecological environment.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "Gradually, the blueprint of the green rural revitalization program in Zhejiang province has come true.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: Each of the following sentences is followed by four choices marked A, B, C and D. Choose the best translation and mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "It reminded me of how, in school, he kept trying despite all odds.",
+          "options": {
+            "A": "这让我想起了在学校时尽管困难重重他仍然坚持奋斗的情形。",
+            "B": "这让我想起了在学校时尽管机会多多，他却停止奋斗的情形。",
+            "C": "这让我想起了在学校时，他因为困难重重而停止奋斗的情形。",
+            "D": "这让我想起了在学校时，他会因为机会多而停止奋斗的情形。"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Experts from all walks of life gathered together to share their experiences.",
+          "options": {
+            "A": "社会各界专家聚在一起分享他们的经验。",
+            "B": "专家们散步后聚在一起分享他们的经历。",
+            "C": "社会各界专家聚在一起分享他们的经历。",
+            "D": "专家们散步后聚在一起分享他们的经验。"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The newly built stadium is four times the size of the previous one.",
+          "options": {
+            "A": "这个新建的健身房比以前大四倍。",
+            "B": "这个新建的体育馆是以前的四倍大。",
+            "C": "这个新建的健身房是以前的四倍大。",
+            "D": "这个新建的体育馆比之前的大四倍。"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "The apartment was not in great condition prompting the couple to undertake comprehensive changes.",
+          "options": {
+            "A": "公寓的设施不太好，夫妻俩对它进行整体升级。",
+            "B": "公寓里的摆设不太好，夫妻俩对它进行重新布置。",
+            "C": "公寓里的状况不太好，夫妻俩对它进行全面改造。",
+            "D": "公寓里的空调不太好，夫妻俩对它进行彻底更换。"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "My literary journey began smoothly, but soon life became full of twists and turns.",
+          "options": {
+            "A": "我顺利地开启了求学之旅，但是不久我的人生就充满了转机。",
+            "B": "我的文学之旅开始时很顺利，但是不久我的人生就充满了转机。",
+            "C": "我顺利地开启了求学之旅，但是不久我的生活就发生波折。",
+            "D": "我的文学之旅开始时很顺利，但是不久我的生活就充满了波折。"
+          }
+        }
+      ],
+      "subheading": "Section A English-Chinese Translation (2×5)"
+    },
+    {
+      "id": "bank",
+      "sheetId": "hn-bank",
+      "title": "选词填空",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: For this part, there is a passage with 5 blanks. You are required to select the best choice for each blank from a list of choices given in the box. Read the passage through carefully before making your choices. Each choice in the box is identified by a letter. Please mark the corresponding letter for each choice on the Answer Sheet. You may not use any of the choices in the box more than once.",
+      "passages": [
+        {
+          "en": "苗绣用凤凰和中国龙等动物图案来传达幸福的含义。这些图案展现了苗族对自然的敬畏以及他 们对和谐的向往。以“阴阳鱼”为例。在中国文化中，鱼是繁荣和吉祥如意的象征。然而，在苗族刺 绣中，两条鱼分别象征着男性和女性，表示对婚姻幸福的祝愿。因此这种图案经常出现在苗族的婚 纱上，通常是由新娘刺绣的。",
+          "spans": []
+        },
+        {
+          "en": "Miao embroidery uses animal patterns such as phoenix and Chinese dragon to convey the meaning of happiness. These patterns __51__ Miao people's reverence for nature as well as their __52__ harmony. Taking the \"Yin and Yang fish\" as an example, the fish is a symbol of __53__ and good fortune in Chinese culture. However, the two fish symbolizing Male and female in Miao embroidery denote wishes for a happy marriage. __54__, this pattern often appears on Miao wedding dress, and is usually embroidered by the __55__.",
+          "spans": [
+            [
+              123,
+              129,
+              51
+            ],
+            [
+              182,
+              188,
+              52
+            ],
+            [
+              268,
+              274,
+              53
+            ],
+            [
+              417,
+              423,
+              54
+            ],
+            [
+              509,
+              515,
+              55
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51
+        },
+        {
+          "n": 52
+        },
+        {
+          "n": 53
+        },
+        {
+          "n": 54
+        },
+        {
+          "n": 55
+        }
+      ],
+      "subheading": "Section B Blanked Cloze (3×5)",
+      "options": {
+        "A": "review",
+        "B": "longing for",
+        "C": "prosperity",
+        "D": "standing for",
+        "E": "bride",
+        "F": "Moreover",
+        "G": "reveal",
+        "H": "bridegroom",
+        "I": "Therefore",
+        "J": "property"
+      }
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: There are 5 sentences in this part. Please translate sentences 56-60 from Chinese into English. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "你们都将有机会参加这次活动。"
+        },
+        {
+          "n": 57,
+          "stem": "你饮食越均衡，身体就越健康。"
+        },
+        {
+          "n": 58,
+          "stem": "如果我是汤姆，我就会接受这份工作。"
+        },
+        {
+          "n": 59,
+          "stem": "这本书被认为对研究当地社会和家庭传统很重要。"
+        },
+        {
+          "n": 60,
+          "stem": "她非常喜欢旅行，因为每次旅行都能使她开阔眼界。"
+        }
+      ],
+      "subheading": "Section C Chinese-English Translation (3×5)"
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (2×10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C, and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Don't stay up late, and you will be tired the next day."
+        },
+        {
+          "n": 62,
+          "stem": "It is one of the few countries which people drive on the left."
+        },
+        {
+          "n": 63,
+          "stem": "Whatever difficult the task is, we will devote ourselves to finishing it."
+        },
+        {
+          "n": 64,
+          "stem": "By the end of next year, she will be in present career for the ten years."
+        },
+        {
+          "n": 65,
+          "stem": "The new drug is of great significant in helping the doctor to cure the disease."
+        },
+        {
+          "n": 66,
+          "stem": "The installation of equipments needs so many experts that we can't make it."
+        },
+        {
+          "n": 67,
+          "stem": "Change this situation, he has been working to build a standardized industrial base."
+        },
+        {
+          "n": 68,
+          "stem": "He insists on starting to implement policy from June 1st if we support him or not."
+        },
+        {
+          "n": 69,
+          "stem": "The committee had better adopt the very proposal that dam built within two months."
+        },
+        {
+          "n": 70,
+          "stem": "Three years are just a short time in one's whole life, but an important period for students in senior middle school."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are required to write a composition with the title How to Improve Our Cultural Literacy based on the material given below. You should write at least 120 words. Write your answer on the Answer Sheet.",
+        "With a growing number of libraries, museums, culture centers, art galleries and other public cultural facilities being built, young people now enjoy numerous public services for the improvement of cultural literacy （素养）, for example, by the end of 2020, the number of registered museums had reached 5788 across the country, with one new museum being opened every two days on average during the period of 2016-2020."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1290 @@
+{
+  "year": 2013,
+  "title": "2013 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x 40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Some companies might not let you rent a car ______ you have a credit card.",
+          "options": {
+            "A": "where",
+            "B": "since",
+            "C": "because",
+            "D": "unless"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "In his opinion, success in life mainly ______ on how we get along with other people.",
+          "options": {
+            "A": "keeps",
+            "B": "depends",
+            "C": "insists",
+            "D": "spends"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "We ______ building the bridge by the end of next month.",
+          "options": {
+            "A": "are finishing",
+            "B": "would finish",
+            "C": "have finished",
+            "D": "will have finished"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Our company's service is ______ in nearly 80 countries around the word.",
+          "options": {
+            "A": "available",
+            "B": "relative",
+            "C": "natural",
+            "D": "careful"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "It was in Johnson's hotel ______ the business meeting was held last year.",
+          "options": {
+            "A": "this",
+            "B": "that",
+            "C": "what",
+            "D": "which"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "It is true that ______ drinking is bad for the health .",
+          "options": {
+            "A": "sufficient",
+            "B": "little",
+            "C": "enough",
+            "D": "excessive"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "Rising prices may ______ the rise in demand for these goods.",
+          "options": {
+            "A": "reflect",
+            "B": "remind",
+            "C": "convey",
+            "D": "explain"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "The airplane arrived one hour behind ______.",
+          "options": {
+            "A": "plan",
+            "B": "date",
+            "C": "time",
+            "D": "schedule"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Fresh air, enough exercise and nutritious food ______ to good health.",
+          "options": {
+            "A": "contribute",
+            "B": "add",
+            "C": "attribute",
+            "D": "distribute"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "Our English professor is a man of French ______.",
+          "options": {
+            "A": "birth",
+            "B": "origin",
+            "C": "source",
+            "D": "breed"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "My advice is that she ______ to apologize to him.",
+          "options": {
+            "A": "go",
+            "B": "where",
+            "C": "which",
+            "D": "when"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "After the earthquake, a new school building was put ______ there had once been a theatre.",
+          "options": {
+            "A": "that",
+            "B": "where",
+            "C": "which",
+            "D": "when"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Any man who wants to start a business must have some ______.",
+          "options": {
+            "A": "currency",
+            "B": "income",
+            "C": "wealth",
+            "D": "capital"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "______ you decide to do, you should try to make it a success.",
+          "options": {
+            "A": "If only",
+            "B": "Unless",
+            "C": "Wherever",
+            "D": "whatever"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "If it ______ too much trouble I'd love a cup of tea.",
+          "options": {
+            "A": "isn't",
+            "B": "weren't",
+            "C": "wasn't",
+            "D": "hadn't been"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "If you don't go. Neither ______.",
+          "options": {
+            "A": "shall I",
+            "B": "do I",
+            "C": "I do",
+            "D": "I shall"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Don't talk about such things of ______ you are not sure.",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "as",
+            "D": "those"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "I don't like ______ you speak to her.",
+          "options": {
+            "A": "the way",
+            "B": "the way in that",
+            "C": "the way which",
+            "D": "the way of which"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "After ______ seemed ages, the newsman disclosed the facts.",
+          "options": {
+            "A": "there",
+            "B": "which",
+            "C": "what",
+            "D": "what"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "______ has finished the work ahead of time will be rewarded though we don't know who it will be.",
+          "options": {
+            "A": "Those who",
+            "B": "Anyone",
+            "C": "Whoever",
+            "D": "No matter who"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "Jim was caught ______ drugs into the country.",
+          "options": {
+            "A": "steal",
+            "B": "smuggling",
+            "C": "smug",
+            "D": "giggling"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "The firm will ______ the workers ______ their loss of job.",
+          "options": {
+            "A": "compact; with",
+            "B": "conflict; with",
+            "C": "compensate; for",
+            "D": "fight; for"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "David sent his girlfriend a ring ______ by his grandmother for all her life.",
+          "options": {
+            "A": "have kept",
+            "B": "kept",
+            "C": "has kept",
+            "D": "has been kept"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "______ from the top of the mountain, the building looks like a bird nest.",
+          "options": {
+            "A": "Viewed",
+            "B": "Viewing",
+            "C": "Been viewed",
+            "D": "Being viewed"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "In the swamp the army ______ by mosquitoes.",
+          "options": {
+            "A": "was fallen",
+            "B": "was beset",
+            "C": "was worried",
+            "D": "was set"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "You didn't take his advice. ______ his advice, you ______ such a mistake.",
+          "options": {
+            "A": "Had you taken, wouldn't have made",
+            "B": "If you had taken, would make",
+            "C": "Were you to take, shouldn't have made",
+            "D": "Have you taken, won't have made"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Half of his goods ______ stolen the other day.",
+          "options": {
+            "A": "are",
+            "B": "were",
+            "C": "is",
+            "D": "was"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "He asks that he ______ an opportunity to explain why he's refused to go there.",
+          "options": {
+            "A": "is given",
+            "B": "must give",
+            "C": "should give",
+            "D": "be given"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I am sorry that he ______ in such poor health.",
+          "options": {
+            "A": "are",
+            "B": "shall be",
+            "C": "were",
+            "D": "should be"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "The piano in the other shop will be ______, but ______.",
+          "options": {
+            "A": "cheaper; not as better",
+            "B": "more cheap; not as better",
+            "C": "cheaper; not as good",
+            "D": "more cheap; not as good"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "______ difficult the task may be, we will try our best to complete it in time.",
+          "options": {
+            "A": "No matter",
+            "B": "No wonder",
+            "C": "Though",
+            "D": "However"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The reason ______ he is unable to operate the machine.",
+          "options": {
+            "A": "because",
+            "B": "why",
+            "C": "that",
+            "D": "whether"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "We're talking about the piano and the pianist were in the concert we attended last night.",
+          "options": {
+            "A": "which",
+            "B": "whom",
+            "C": "who",
+            "D": "that"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "The girl ______ an English song in the next room is Tom's sister.",
+          "options": {
+            "A": "who is singing",
+            "B": "is singing",
+            "C": "being written",
+            "D": "was singing"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "The first textbook ______ for teaching English as a foreign language came out in the 16th century.",
+          "options": {
+            "A": "having written",
+            "B": "to be written",
+            "C": "being written",
+            "D": "written"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "We'd like to do ______ we can ______ the poor.",
+          "options": {
+            "A": "how; help",
+            "B": "all; to help",
+            "C": "whatever; help",
+            "D": "however; to help"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "The defense computers calculate ways to ______ the enemy missiles.",
+          "options": {
+            "A": "spoil",
+            "B": "harm",
+            "C": "destroy",
+            "D": "damage"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Today, household chores have been made much easier by electrical ______.",
+          "options": {
+            "A": "facilities",
+            "B": "equipment",
+            "C": "appliances",
+            "D": "utilities"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "I really appreciate ______ to help me, but I am sure that I will be able to manage it by myself.",
+          "options": {
+            "A": "you to offer",
+            "B": "that you offer",
+            "C": "your offering",
+            "D": "you to have offered"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "______ to sunlight for too much time will do harm to one's skin.",
+          "options": {
+            "A": "Exposed",
+            "B": "Having exposed",
+            "C": "Being exposed",
+            "D": "After being attention"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x 20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "The old idea that anyone with a little money can start a business and operate it successfully is no longer invalid(无效果的). An equally important factor is business relations with __41__.",
+          "spans": [
+            [
+              177,
+              183,
+              41
+            ]
+          ]
+        },
+        {
+          "en": "It is necessary to know what people want and to make it __42__ to them in a pleasant and convenient way. With __43__ effort you will understand your buyer's needs, and know how to __44__ him and make him appreciate the good points of your __45__. Knowing how to __46__ to customers is the secret of successful selling. They appreciate it when you show a genuine, friendly interest in helping them to get the best goods __47__ their purpose.",
+          "spans": [
+            [
+              56,
+              62,
+              42
+            ],
+            [
+              110,
+              116,
+              43
+            ],
+            [
+              180,
+              186,
+              44
+            ],
+            [
+              239,
+              245,
+              45
+            ],
+            [
+              262,
+              268,
+              46
+            ],
+            [
+              419,
+              425,
+              47
+            ]
+          ]
+        },
+        {
+          "en": "All customers have the desire to get value in __48__. Smart people are price-and-value __49__. They will not insist __50__ lower-priced goods if they can be shown that higher-priced goods will give them better value __51__ use. Your function, as a __52__, is to help the buyer get the best __53__ his money. This means that you must know your goods, be able to discuss their construction and performance in an intelligent way and be confident when you __54__ the special qualities of your product or __55__. If you cannot tell the facts about these qualities, you should say , “I don't know ,”and find them out.",
+          "spans": [
+            [
+              46,
+              52,
+              48
+            ],
+            [
+              87,
+              93,
+              49
+            ],
+            [
+              116,
+              122,
+              50
+            ],
+            [
+              216,
+              222,
+              51
+            ],
+            [
+              248,
+              254,
+              52
+            ],
+            [
+              290,
+              296,
+              53
+            ],
+            [
+              452,
+              458,
+              54
+            ],
+            [
+              500,
+              506,
+              55
+            ]
+          ]
+        },
+        {
+          "en": "Before approaching prospects with the idea of turning them into customers, you need to gain their confidence, as many articles are bought because of our faith in people as because of our faith in the __56__.",
+          "spans": [
+            [
+              200,
+              206,
+              56
+            ]
+          ]
+        },
+        {
+          "en": "Now we are ready to invite visitors. Who shall they be? Personal __57__ is the best way to learn the present and probable market for what you have to offer.",
+          "spans": [
+            [
+              65,
+              71,
+              57
+            ]
+          ]
+        },
+        {
+          "en": "Recommendation by friends is also an excellent way to get in touch __58__ prospects. That is why it is important to maintain customers . Tell them of your appreciation every time they see prospect. Drop __59__ at their offices or phone them at their homes. Tell them about things may interest or __60__ them.",
+          "spans": [
+            [
+              67,
+              73,
+              58
+            ],
+            [
+              203,
+              209,
+              59
+            ],
+            [
+              296,
+              302,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "customers",
+            "B": "sellers",
+            "C": "merchant",
+            "D": "businessmen"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "nice",
+            "B": "go",
+            "C": "available",
+            "D": "attractive"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "personal",
+            "B": "personnel",
+            "C": "manual",
+            "D": "artificial"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "get",
+            "B": "attract",
+            "C": "cheat",
+            "D": "approach"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "offer",
+            "B": "dress",
+            "C": "store",
+            "D": "good"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "please",
+            "B": "supply",
+            "C": "appeal",
+            "D": "adapt"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "for",
+            "C": "with",
+            "D": "of"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "clothes",
+            "B": "selling",
+            "C": "food",
+            "D": "exchange"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "knowing",
+            "B": "ignorant",
+            "C": "conscious",
+            "D": "dependent"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "upon",
+            "C": "concerning",
+            "D": "with"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "while",
+            "C": "when",
+            "D": "before"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "customer",
+            "B": "buyer",
+            "C": "merchandise",
+            "D": "salesman"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "beyond",
+            "C": "above",
+            "D": "against"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "stresses",
+            "B": "display",
+            "C": "emphasize",
+            "D": "mentioned"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "help",
+            "B": "service",
+            "C": "personality",
+            "D": "repair"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "merchant",
+            "B": "salesman",
+            "C": "future",
+            "D": "merchandise"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "attraction",
+            "B": "contact",
+            "C": "ability",
+            "D": "traveling"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "with",
+            "B": "through",
+            "C": "by",
+            "D": "on"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "out",
+            "B": "in",
+            "C": "across",
+            "D": "letters"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "disinterest",
+            "B": "cheat",
+            "C": "fool",
+            "D": "benefit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "\"If you want to see a thing well, reach out (伸出手) and touch it!\"",
+          "spans": []
+        },
+        {
+          "en": "That may seem a strange thing to say. But touching things can help you to see them better. Your eyes can tell you that a glass ball is round. But by holding it in your hands, you can feel how smooth (光滑) and cool the ball is. You can feel how heavy the glass is. When you feel all these about the ball, you really see it. With your skin, you can feel better. For example, your fingers can tell the difference between two coins in your pocket. You can feel a little drop of water on the back of your hand, too.",
+          "spans": []
+        },
+        {
+          "en": "All children soon learn what \"Don't touch!\" means. They hear it often. Yet most of us keep on touching things as we grow up. In shops, we touch things as we might buy: food, clothes. To see something well, we have to touch it.",
+          "spans": []
+        },
+        {
+          "en": "There are ways of learning to see well by feeling. One way is to close your eyes and try to feel everything that is touching your skin. Feel the shoes on your feet, the clothes on your body, the air on your skin. At first, it is not easy to feel these things. You are too used to (习惯于) them!",
+          "spans": []
+        },
+        {
+          "en": "Most museums are just for looking. But today some museums have some things to touch. Their signs say, \"Do touch!\" There you can feel everything on show. If we want to see better, reach out and touch it. Then you will really see!",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "By touching things, ______.",
+          "options": {
+            "A": "you will have a strange feeling",
+            "B": "you will learn how to reach out your hand",
+            "C": "you can know them better",
+            "D": "you can tell what colors they are"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "When people buy things in shops, they often ______.",
+          "options": {
+            "A": "try them on first",
+            "B": "keep their right hands on them",
+            "C": "ask about them",
+            "D": "feel and touch them"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Why does it say \"At first, it is not easy to feel these things?\" Because ______.",
+          "options": {
+            "A": "the things are used by people, too",
+            "B": "people feel the things too often",
+            "C": "people know how to use the things",
+            "D": "the things are easy to feel"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "Which of the following is true?",
+          "options": {
+            "A": "Touching is more important than seeing.",
+            "B": "Our feet, fingers, hands and skin can help us buy food.",
+            "C": "People have to learn to see by feeling as they grow up.",
+            "D": "Visitors can feel the things on show in some museums."
+          }
+        },
+        {
+          "n": 65,
+          "stem": "Which of the following can be the best title of the story?",
+          "options": {
+            "A": "Touching by Feeling",
+            "B": "To See or to Feel",
+            "C": "To See Better-Touch",
+            "D": "Ways of Feeling"
+          }
+        }
+      ],
+      "topic": "触觉和认知",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "The old Volkswagen (VW) Beetle --\"The Bug\" --is making a comeback. People who own them are planning to keep them forever. People who don't own them are paying high prices when they can find one for sale. It's more remarkable when you realize that VW Company has already stopped producing them.",
+          "spans": []
+        },
+        {
+          "en": "A spokesman for Volkswagen of America says there were about five million \"Bugs\" on American roads in 1977. That was the last year they were shipped to America. VW calculates that about four million of them are still running, and running, and running.",
+          "spans": []
+        },
+        {
+          "en": "Used car businessmen say they can't keep \"Bugs\" on their lots these days. They feel it's because these cars have a history of reliable, inexpensive transportation. The cars average about 30 miles per gallon of gas.",
+          "spans": []
+        },
+        {
+          "en": "But all hasn't been smoothly going for the \"Bugs\". The heating system is poor. And since it travels very close to the ground, large cars tend to splash it with winter's snow and mud. Some in the safety field consider the Beetle as defenseless against heavier cars. But the National Highway Traffic Safety Administration has nothing that shows any problem with them at all.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "American people like to have a \"Bug\" ______.",
+          "options": {
+            "A": "because it is no more in production",
+            "B": "because it is reliable and energy-saving",
+            "C": "because it is remarkable and easy to drive",
+            "D": "because it is safe"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "According to the passage, which of the following statements is TRUE?",
+          "options": {
+            "A": "\"Bugs\" are more popular than other cars in America.",
+            "B": "\"Bugs\" are now produced in a small quantity.",
+            "C": "American feel proud if they can own a \"Bug\".",
+            "D": "No \"Bugs\" have been shipped to America since 1977."
+          }
+        },
+        {
+          "n": 68,
+          "stem": "In the last sentence of the second paragraph, the world \"them\" refers to ______.",
+          "options": {
+            "A": "a car by the name of Volkswagen Beetle",
+            "B": "heavier cars imported from other countries.",
+            "C": "people in the safety field",
+            "D": "people from National Highway Traffic Administration"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "What is the problem with a \"Bug\"?",
+          "options": {
+            "A": "It does not go smoothly.",
+            "B": "It is not comfortable in winter.",
+            "C": "It splashes mud and water.",
+            "D": "It travels too slowly."
+          }
+        },
+        {
+          "n": 70,
+          "stem": "What can be concluded according to the National Highway Traffic Safety Administration?",
+          "options": {
+            "A": "They are going to investigate into \"Bugs\" problem.",
+            "B": "Some of the \"Bugs\" are not usable any more.",
+            "C": "It is defenseless when it is hit by a heavy car.",
+            "D": "The \"Bugs\" is good for use."
+          }
+        }
+      ],
+      "topic": "甲壳虫汽车的回归",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "There are many ways to learn about people of other lands. One way is to study the clothing other people wear. For thousands of years, people in different parts of the world have worn very different types of clothing. There are four big reasons for this.",
+          "spans": []
+        },
+        {
+          "en": "One reason might be religion. In many Moslem countries, women must wear veils to hide their faces. The veils must be worn in public. Veils are part of the Moslem religion.",
+          "spans": []
+        },
+        {
+          "en": "The second reason is that different materials are used in different countries. For instance, in France the materials used in clothing may be cotton, silk, wool, or many other man-made materials. Most people in China wear cotton.",
+          "spans": []
+        },
+        {
+          "en": "The ways clothes are made are also very different. This is another reason why people dress differently. Western countries rely on machines to make most of their clothing. Someone living in India can use only hand power to make the clothing he needs.",
+          "spans": []
+        },
+        {
+          "en": "Worldwide differences in customs also lead to differences in clothing. A Mexican farmer wears a straw hat with a brim up. In China, a farmer wears a straw hat with a brim down. Both hats are used to protect the farmers from the sun. Some of these customs have come down through thousands of years.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "If you want to learn about the differences about people in the world, you ______.",
+          "options": {
+            "A": "should know the ways to study other lands",
+            "B": "should know the four big reasons given in the passage",
+            "C": "may study the different types of clothing people wear",
+            "D": "may be surprised by the ways people wear hats"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "In many Moslem countries, women have to ______ in public.",
+          "options": {
+            "A": "wear more clothes than men",
+            "B": "wear veils to hide their faces",
+            "C": "protect their faces from being hurt",
+            "D": "wear beautiful clothing"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "Which of the following is the reason for the differences in clothing?",
+          "options": {
+            "A": "Materials used for clothes differ from country to country.",
+            "B": "Cotton is the common material for clothing.",
+            "C": "Man-made materials are invented to make clothes.",
+            "D": "Most people like silk clothes."
+          }
+        },
+        {
+          "n": 74,
+          "stem": "The third reason for different in clothing is ______.",
+          "options": {
+            "A": "different materials",
+            "B": "different ways of making clothes",
+            "C": "different styles of dressing",
+            "D": "different religions"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "The two examples of wearing hats are given in the last paragraph to show ______.",
+          "options": {
+            "A": "the effect of customs on dressing style",
+            "B": "the function of wearing straw hat",
+            "C": "the correct way of wearing straw hat",
+            "D": "the long history of some customs"
+          }
+        }
+      ],
+      "topic": "服饰与地域文化",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Pressure Cooker(高压锅) Safety",
+          "spans": []
+        },
+        {
+          "en": "When you are cooking with a pressure cooker, you should learn a few common sense (常识) rules:",
+          "spans": []
+        },
+        {
+          "en": "1. Never leave the cooker unwatched when it is in use.",
+          "spans": []
+        },
+        {
+          "en": "2. Add sufficient liquid but never past the recommended fill point. Overfilling the cooker may block the vent pipe (排气孔) and cause the cooker to explode.",
+          "spans": []
+        },
+        {
+          "en": "3. Set the cooking time. Too much time may overcook the food or too much pressure may build up in the cooker. Too little time will lead to undercooked food.",
+          "spans": []
+        },
+        {
+          "en": "4. If you are new to pressure cooking, follow the cooking instructions carefully. Heat and time can either result in a great meal or a ruined one.",
+          "spans": []
+        },
+        {
+          "en": "5. Never try to force a pressure cooker cover open. Allow the cooker to cool or run it under cool water before trying to open the cover.",
+          "spans": []
+        },
+        {
+          "en": "6. Clean the cooker thoroughly after each use. Mild detergent (洗涤剂) and hot water work the best. Do not use stove ash or sand for they may damage the cooker. The gasket (密封圈) is best cleaned in warm soapy water and then dried. Store the gasket in the bottom of the pot.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "According to the first rule, the user should ______.",
+          "options": {
+            "A": "keep the cooker under close watch",
+            "B": "always keep the cooker half full",
+            "C": "never leave the cooker empty",
+            "D": "never turn off the stove"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "According to the second rule, too much liquid in the cooker may result in ______.",
+          "options": {
+            "A": "a ruined meal",
+            "B": "undercooked food",
+            "C": "too little pressure",
+            "D": "a blocked vent pipe"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "According to the fifth rule, a pressure cooker cover should be opened ______.",
+          "options": {
+            "A": "as soon as the cooking is finished",
+            "B": "while it is still on the stove",
+            "C": "with force when it is hot",
+            "D": "after it is cooled down"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "According to the instructions, which of the following is TRUE?",
+          "options": {
+            "A": "The gasket should be cleaned thoroughly with cold water.",
+            "B": "Mild detergent and hot water can best clean the cooker.",
+            "C": "Soapy water will often damage the cooker.",
+            "D": "Sand can be used to clean the cooker."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "Which of the following operations may be dangerous?",
+          "options": {
+            "A": "Overfilling the cooker with food and water.",
+            "B": "Cleaning the cooker with detergent.",
+            "C": "Cooling the cooker with cold water.",
+            "D": "Setting too little cooking time."
+          }
+        }
+      ],
+      "topic": "高压锅使用安全",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "无论问题看起来怎么复杂，他总能找到解决办法。"
+        },
+        {
+          "n": 82,
+          "stem": "吃过早饭后，作家就坐在书房里处理早上来的信件。"
+        },
+        {
+          "n": 83,
+          "stem": "她总是很愉快地向我打招呼。"
+        },
+        {
+          "n": 84,
+          "stem": "你旅游时走陆路还是水路？"
+        },
+        {
+          "n": 85,
+          "stem": "孩子的性格受家庭环境影响很大。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "Prices vary with the seasons."
+        },
+        {
+          "n": 87,
+          "stem": "A pen is to a writer what a gun is to a fighter."
+        },
+        {
+          "n": 88,
+          "stem": "Many girl students specialize in English."
+        },
+        {
+          "n": 89,
+          "stem": "Thanks to a kind-hearted taxi driver, Amy arrived at the meeting room in time."
+        },
+        {
+          "n": 90,
+          "stem": "The motives for suicide can be categorized into areas such as failure, the need for attention, stress, and so on."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "She is so a good teacher that all the students like her.",
+          "options": {
+            "A": "She",
+            "B": "so",
+            "C": "that",
+            "D": "like"
+          },
+          "correction": true
+        },
+        {
+          "n": 92,
+          "stem": "Supposed he does not come, shall we go without him?",
+          "options": {
+            "A": "Supposed",
+            "B": "not come",
+            "C": "shall",
+            "D": "without"
+          },
+          "correction": true
+        },
+        {
+          "n": 93,
+          "stem": "Neither of them were in good health, but both worked very hard.",
+          "options": {
+            "A": "Neither",
+            "B": "were",
+            "C": "but",
+            "D": "worked"
+          },
+          "correction": true
+        },
+        {
+          "n": 94,
+          "stem": "I'm look forward to hearing good news from you.",
+          "options": {
+            "A": "look",
+            "B": "to hearing",
+            "C": "news",
+            "D": "you"
+          },
+          "correction": true
+        },
+        {
+          "n": 95,
+          "stem": "More and more, she wanted to communicate for others.",
+          "options": {
+            "A": "More",
+            "B": "communicate",
+            "C": "for",
+            "D": "others"
+          },
+          "correction": true
+        },
+        {
+          "n": 96,
+          "stem": "Her wallet has been stolen from her unlocked car, only because of her carelessness.",
+          "options": {
+            "A": "has been stolen",
+            "B": "unlocked",
+            "C": "only",
+            "D": "her"
+          },
+          "correction": true
+        },
+        {
+          "n": 97,
+          "stem": "Weather permit, the Johnsons will hold an open-air garden party.",
+          "options": {
+            "A": "permit",
+            "B": "Johnsons",
+            "C": "open-air",
+            "D": "party"
+          },
+          "correction": true
+        },
+        {
+          "n": 98,
+          "stem": "No sooner had they reached there when they were ordered to return to London.",
+          "options": {
+            "A": "No sooner",
+            "B": "reached",
+            "C": "when",
+            "D": "ordered"
+          },
+          "correction": true
+        },
+        {
+          "n": 99,
+          "stem": "He must have stayed up late last night, mustn't he?",
+          "options": {
+            "A": "have stayed",
+            "B": "late",
+            "C": "mustn't",
+            "D": "he"
+          },
+          "correction": true
+        },
+        {
+          "n": 100,
+          "stem": "That tests can actually give measurement of the language skills of the students are questioned by many teachers.",
+          "options": {
+            "A": "That",
+            "B": "measurement of the language skills",
+            "C": "are questioned",
+            "D": "by many"
+          },
+          "correction": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write a composition with at least 120 words based on the following picture. Please entitle an write it on the Answer Sheet.",
+        "\"People who wear the shoes are the only one who knows if they are suitable\""
+      ]
+    }
+  ]
+}

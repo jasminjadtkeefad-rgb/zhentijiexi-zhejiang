@@ -1,0 +1,666 @@
+{
+  "year": 2012,
+  "title": "2012 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "注意事项\n一、本试卷分为试卷一、试卷二两部分。\n二、将自己的姓名、准考证号码写在试卷和答题卡的相应位置上。考试结束后，把试卷和答题卡放在桌上。教师收卷后才可以离开考场。试卷和答题卡均不得带走。\n三、仔细读懂题目的说明。\n四、在120分钟内答完全部试题，不得拖延时间。\n五、试卷的答案必须填涂在答题卡上，凡写在试卷上的答案一律无效；试卷上所有题目必须在试卷上作答。\n第一部分：听力理解（本大题共20小题，每小题1分，共20分）    略\t试卷一",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II   Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "Marry has come; I will put ________ plate on the dining table.",
+          "options": {
+            "A": "a further",
+            "B": "a spare",
+            "C": "an extra",
+            "D": "more"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "After interviewing several workers, she came to a (an) ________ that their working conditions were very poor.",
+          "options": {
+            "A": "observation",
+            "B": "illustration",
+            "C": "conclusion",
+            "D": "qualification"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "He is a student of great intelligence and diligence. ________, he is a top student in the class.",
+          "options": {
+            "A": "Undoubtedly",
+            "B": "Fortunately",
+            "C": "Nevertheless",
+            "D": "In spite"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Silk and nylon look alike but they ________ in origin and cost.",
+          "options": {
+            "A": "refer",
+            "B": "infer",
+            "C": "differ",
+            "D": "prefer"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What we would like you to know is that we greatly ________ your timely help.",
+          "options": {
+            "A": "compliment",
+            "B": "appreciate",
+            "C": "thank",
+            "D": "attach"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "Mr. Brown had an unusual ________: he was first an office clerk, then a sailor, and ended up as a school teacher.",
+          "options": {
+            "A": "position",
+            "B": "occupation",
+            "C": "profession",
+            "D": "career"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "It was ________ of you to get up to catch the first bus so that you could avoid traffic jam.",
+          "options": {
+            "A": "reasonable",
+            "B": "sensible",
+            "C": "sentimental",
+            "D": "sensitive"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Her beauty can not ________ her stupidity.",
+          "options": {
+            "A": "make out of",
+            "B": "make for",
+            "C": "make at",
+            "D": "make up for"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Community service can ________ anything from gardening to helping in old people’s homes",
+          "options": {
+            "A": "involve",
+            "B": "ask",
+            "C": "insist",
+            "D": "remain"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "There seems to be an electrical problem. I’ll get someone to ________ it.",
+          "options": {
+            "A": "look at",
+            "B": "look into",
+            "C": "look upon",
+            "D": "look out"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "After the war, Germany became one of Europe’s most ________ countries.",
+          "options": {
+            "A": "prosperous",
+            "B": "improved",
+            "C": "swift",
+            "D": "interested"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "New computers are soon out of date since newer models are ________ constantly.",
+          "options": {
+            "A": "turned up",
+            "B": "turned over",
+            "C": "turned down",
+            "D": "turned out"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "The scene in the movie ________ him of his childhood.",
+          "options": {
+            "A": "recalled",
+            "B": "remembered",
+            "C": "recollected",
+            "D": "reminded"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "The football match was televised ________ from the Worker’s Stadium.",
+          "options": {
+            "A": "live",
+            "B": "living",
+            "C": "alive",
+            "D": "lively"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "Color-blind people often find it difficult to ________ blue and green.",
+          "options": {
+            "A": "compare",
+            "B": "contrast",
+            "C": "distinguish",
+            "D": "separate"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Mike’s uncle insists ________ in this hotel.",
+          "options": {
+            "A": "that he not stay",
+            "B": "staying not",
+            "C": "not to stay",
+            "D": "that he would not stay"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "The office was in darkness ________ the light over his desk.",
+          "options": {
+            "A": "besides",
+            "B": "except",
+            "C": "except for",
+            "D": "rather than"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The old lady sat in an armchair, her cat ________ beside her.",
+          "options": {
+            "A": "lay",
+            "B": "lying",
+            "C": "lied",
+            "D": "laying"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "I appreciate ________ to your home.",
+          "options": {
+            "A": "to have invited",
+            "B": "to be invited",
+            "C": "having invited",
+            "D": "being invited"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "We are living in an age ________ many things are done on the computer.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "whose",
+            "D": "when"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "We could do nothing but ________ till he came back.",
+          "options": {
+            "A": "waiting",
+            "B": "wait",
+            "C": "to wait",
+            "D": "waited"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "________ is known to the world, Mark Twain is a great American writer.",
+          "options": {
+            "A": "As",
+            "B": "Which",
+            "C": "It",
+            "D": "That"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "The driver admitted that not only ________, but he didn’t have a driving license either.",
+          "options": {
+            "A": "he was not insured",
+            "B": "he was insured not",
+            "C": "was he not insured",
+            "D": "was not he insured"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "She hardly ever leaves the house after ten at night, ________?",
+          "options": {
+            "A": "nor does she",
+            "B": "does she",
+            "C": "so does she",
+            "D": "doesn’t she"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The reason Beethoven went away to the country is ________ he was gradually going deaf.",
+          "options": {
+            "A": "since",
+            "B": "that",
+            "C": "because",
+            "D": "as"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "She wanted to know what ________ at the meeting.",
+          "options": {
+            "A": "has happened",
+            "B": "was happened",
+            "C": "had happened",
+            "D": "had been happened"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Nobody but Smith and John ________ in the lab yesterday.",
+          "options": {
+            "A": "were",
+            "B": "had been",
+            "C": "was be",
+            "D": "was"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "Mary has just bought herself ________ dress.",
+          "options": {
+            "A": "a cotton expensive blue",
+            "B": "an expensive blue cotton",
+            "C": "a blue expensive cotton",
+            "D": "a cotton blue expensive"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Such an idea would never occur ________ me.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "from",
+            "D": "on"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "Alice, ________ where to find the book, asked her mother where the book was.",
+          "options": {
+            "A": "with no knowledge",
+            "B": "never know",
+            "C": "not knowing",
+            "D": "not to know"
+          }
+        }
+      ],
+      "directions": "Directions: There are 30 incomplete sentences in this part. For each sentence there are four choices marked A., B., C. and D. Choose the answer that best completes. Then mark the corresponding letter on the Answer Sheet with a single line thought the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "旅行与时差",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Strange things happen to time when you travel, because the earth is divided into twenty four time zones, one hour apart. You can have days with more than twenty-four hours, and weeks with more or fewer than seven days.",
+          "spans": []
+        },
+        {
+          "en": "If you make a five-day trip across the Atlantic ocean, your ship enters a different time zone every day. As you enter each zone, the time changes one hour. Traveling west, you set your clock back; traveling east, you set it ahead. Each day of your trip has either twenty-five of twenty-three hours.",
+          "spans": []
+        },
+        {
+          "en": "If you travel by ship across the Pacific, you cross the international date line. By agreement, this is the point where a new day begins. When you cross the line, you change your calendar one full day, backward or forward. Traveling east, today becomes yesterday, traveling west, it is tomorrow!",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "The difference in time between zones is ________.",
+          "options": {
+            "A": "more than seven days",
+            "B": "twenty-four hours",
+            "C": "one hour",
+            "D": "seven days"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "From this selection, it seems true that the Atlantic Ocean ________.",
+          "options": {
+            "A": "is in one time zone",
+            "B": "cannot be crossed in five days",
+            "C": "is divided into five time zones",
+            "D": "is divided into twenty-four zones"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "If you cross the Atlantic Ocean going east，you set your clock ________.",
+          "options": {
+            "A": "ahead one hour in each new time zone",
+            "B": "head by twenty-three hours",
+            "C": "back one full day for each time zone",
+            "D": "ahead one hour for the whole trip"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "The International Date Line is the name for ________.",
+          "options": {
+            "A": "any time zone in the Pacific Ocean",
+            "B": "any point where time changes by one hour",
+            "C": "the point where a new day begins",
+            "D": "the beginning of any new time zone"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "狗与人类",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Most people have had a dog or wanted one as their companion at some time in their lives. If you are thinking of buying a dog, however, you should first decide what sort of companion you need and whether the dog is likely to be happy in the surroundings you can provide. Specialist advice is available to help you choose the most suitable breed of dog. But in part, the decision depends on common sense. Different dogs were originally developed to perform specific tasks. So, if you want a dog to protect you or your house, for example, you should choose a breed that has the right size and characteristics",
+          "spans": []
+        },
+        {
+          "en": "You must also be ready to devote a good deal of time to train the dog when it is young and give it the exercise it needs throughout its life, unless live in the country and can let it run freely. Dogs are demanding pets. Cats love the house and so are satisfactory with their place which is secure, but a dog is loyal to its master and consequently wants him to show proof of his affection.",
+          "spans": []
+        },
+        {
+          "en": "The best time to buy a baby dog is when it is between 6 and 8 weeks old so that it can transfer its affection from its mother to its master. If baby dogs have not established a relationship with the human being until they are over three months old, their strong relationship will always be with dogs. They are likely to be too shy when they are brought out into the world to become good pets.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "Which of the following is Not true according to the passage?",
+          "options": {
+            "A": "Size and characteristics of the dogs should be considered too.",
+            "B": "It is common sense that is the most important when choosing a dog.",
+            "C": "You should decide what kind of dog you want.",
+            "D": "You can always get help from the specialists."
+          }
+        },
+        {
+          "n": 56,
+          "stem": "What is mentioned as a consideration in buying a dog?",
+          "options": {
+            "A": "The price of the dog.",
+            "B": "The color of the dog.",
+            "C": "Whether the dog will fit the environment.",
+            "D": "Whether the dog will get along with the other pets in the house."
+          }
+        },
+        {
+          "n": 57,
+          "stem": "Why does the writer say a dog is a more demanding pet than a cat?",
+          "options": {
+            "A": "It must be looked after carefully.",
+            "B": "It demands more food and space.",
+            "C": "It needs more love and care.",
+            "D": "It must be trained so that it won’t bite."
+          }
+        },
+        {
+          "n": 58,
+          "stem": "Why is it advised to buy a baby dog under three months old?",
+          "options": {
+            "A": "It’s easier to buy a baby dog under three months old.",
+            "B": "They are less likely to run away.",
+            "C": "They are less likely to be shy with human beings.",
+            "D": "It’s easier for them to form a relationship with their masters."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "美国大学入学",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "Students who want to attend an American college or university must explain how they will pay for their education. They have to show that they will be able to pay for each year of study. Students have to consider not only the tuition, the cost of classes, but also meals and a place to live, known as room-and-board. They also need money for books, supplies,social activities and other things.",
+          "spans": []
+        },
+        {
+          "en": "Educational advisers say foreign students should keep enough money in a local bank to pay for at least two months of spending. So how much will it cost every year to study at an American school? Generally speaking, the answer is: a lot. The University of Washington says foreign students are paying more than thirty-six thousand dollars this year. Its website says the University of Washington does not offer financial assistance to international students. This is generally true of American schools, especially at the undergraduate level. It means foreign students are faced with a heavy financial burden.",
+          "spans": []
+        },
+        {
+          "en": "The international application for the university includes a Statement of Financial Responsibility that must be signed. Students must also provide a bank letter or statement from within the past six months. And they have to name anyone who will help with payments. These people must send proof from a bank to show that they have the money.",
+          "spans": []
+        },
+        {
+          "en": "The government or employer may be able to help you pay all or some college costs. A good idea is to ask at least eighteen months before you want to start classes in the United States. Enough time should be ensured to go through procedures.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "Which statement is true according to the first paragraph?",
+          "options": {
+            "A": "Foreign students in America can hardly support themselves.",
+            "B": "They should show that they are able to pay the first year of their study.",
+            "C": "Room-and-board refers to the expense on meals and accommodation.",
+            "D": "Students intending to attend an American college or university should explain who will pay for their education."
+          }
+        },
+        {
+          "n": 60,
+          "stem": "According to educational advisers, how many months of expense should be ensured by foreign students?",
+          "options": {
+            "A": "At least two months.",
+            "B": "At least six months.",
+            "C": "At least twelve months.",
+            "D": "At least eighteen months."
+          }
+        },
+        {
+          "n": 61,
+          "stem": "What is Not included in the international application for the university?",
+          "options": {
+            "A": "signed Statement of Financial Responsibility.",
+            "B": "name list of anyone who will offer help for payments.",
+            "C": "bank statement issued in the past six months.",
+            "D": "Proofs from banks showing that the students have got the money."
+          }
+        },
+        {
+          "n": 62,
+          "stem": "American universities ________ to international students at the undergraduate level",
+          "options": {
+            "A": "sometimes offer partial financial assistance.",
+            "B": "occasionally offer financial assistance.",
+            "C": "generally do not offer financial assistance.",
+            "D": "always offer financial assistance."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "match",
+      "sheetId": "sd-match",
+      "title": "英汉匹配",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. For each of them there are four choice marked A., B., C. and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 63,
+          "stem": "由于质量很好，价格也相对便宜，因此这种小汽车在这些地区深受欢迎。",
+          "group": 0
+        },
+        {
+          "n": 64,
+          "stem": "此竞赛旨在发现哪一所大学在最广泛的领域内取得了改革创新和不断进取的最大成就。",
+          "group": 0
+        },
+        {
+          "n": 65,
+          "stem": "我们能否在创造力与基本技能这两极之间获得某种较好的平衡？",
+          "group": 0
+        },
+        {
+          "n": 66,
+          "stem": "提到过去，人们往往会联想起那些快乐的时光，而似乎忘记了他们曾受过的苦难",
+          "group": 0
+        },
+        {
+          "n": 67,
+          "stem": "然而，我生性就根本做不到将事事做得有条不紊。无论怎么仔细安排时间，我的计划总是要出问题。",
+          "group": 1
+        },
+        {
+          "n": 68,
+          "stem": "在今天早晨的报纸上看到那部电影获得了最佳影片奖，真是太令人吃惊了。",
+          "group": 1
+        },
+        {
+          "n": 69,
+          "stem": "学习外语使我们认识了不同文化，让我们以一种全新的思维去看待事物。",
+          "group": 1
+        },
+        {
+          "n": 70,
+          "stem": "好的开端是成功的一半，因此，求职者事先做好充分的准备是非常重要的",
+          "group": 1
+        }
+      ],
+      "directions": "Directions: Match the Chinese sentences in the left column with the English in the right column. Mark the corresponding letter on the Answer Sheet with a single line through the centre.",
+      "groups": [
+        {
+          "label": "Part 1",
+          "options": {
+            "A": "The competition aims to discover which university has demonstrated the greatest achievements in innovation and enterprise across the broadest range of activity",
+            "B": "Can we strike a better balance between the two poles of creativity and basic skills?",
+            "C": "People often associate the old days with good times, and seem to forget the hardship they suffered",
+            "D": "Very high quality, coupled with the relatively low prices, has made the car very popular in these regions"
+          }
+        },
+        {
+          "label": "Part 2",
+          "options": {
+            "A": "Learning a foreign language gave us insight into another culture, and our mind was opened to new ways of seeing things.",
+            "B": "Well begun is half done. Therefore, it is extremely important for a job applicant to do his homework while seeking employment.",
+            "C": "However, I am by nature completely unable to get my act together. No matter how carefully I plan my time, the plan always goes wrong",
+            "D": "It was a great surprise to read of this film being awarded the best film prize in this morning’s newspaper"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Traveling west, you set your clock back; traveling east, you set it ahead."
+        },
+        {
+          "n": 72,
+          "stem": "Different dogs were originally developed to perform specific tasks."
+        },
+        {
+          "n": 73,
+          "stem": "A dog is loyal to its master and consequently wants him to show proof of his affection"
+        },
+        {
+          "n": 74,
+          "stem": "This is generally true of American schools, especially at the undergraduate level."
+        },
+        {
+          "n": 75,
+          "stem": "The government or employer may be able to help you pay all or some college costs."
+        }
+      ],
+      "directions": "Directions: Put the following sentences into Chinese. All of them are taken from the passages you have just read."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "我喜欢农村生活胜过城市生活。"
+        },
+        {
+          "n": 77,
+          "stem": "我们可以通过电话与世界上大多数地方的人交流。"
+        },
+        {
+          "n": 78,
+          "stem": "是我们的所为和所不为决定着我们的未来。"
+        },
+        {
+          "n": 79,
+          "stem": "当朋友陷入困境时，我们应当毫不犹豫的帮助他们。"
+        },
+        {
+          "n": 80,
+          "stem": "他把他的成功归功于他的老师和他的家人。"
+        }
+      ],
+      "directions": "Directions: Put the following sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write a composition on the topic. You should write at least 120 words and base your composition on outline (given in Chinese) below.",
+        "你计划4月6日晚上6点在家举办一场派对。写一封邀请信给你的朋友，内容应包括：",
+        "1. 说明你举办派对的原因。",
+        "2. 告知你所安排的派对活动。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

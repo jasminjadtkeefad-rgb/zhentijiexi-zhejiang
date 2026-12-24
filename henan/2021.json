@@ -1,0 +1,964 @@
+{
+  "year": 2021,
+  "title": "2021 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet. (2×20)",
+      "passages": [
+        {
+          "en": "My name is Ben and I want to tell you why I play football. Sports play a very important role at my school. The entire town come out to watch our football matches on Friday evenings.",
+          "spans": []
+        },
+        {
+          "en": "All of my friends do sports. Although at the beginning I was just doing what everybody else was doing, I found that the positive side of taking part in a sport was the friendship it created. The people in my football team are now some of my best friends and our friendship has become even stronger for the fact that we won and lost together.",
+          "spans": []
+        },
+        {
+          "en": "Of course, going into the semi-finals in our state tournament is exciting but for me it is the friendship that keeps me playing. I think parents should realize that not every child who plays sports out there is to win every time. Maybe they play just to make a few friends.",
+          "spans": []
+        },
+        {
+          "en": "If you ask young players in my town why they do a particular sport, they would say that not only does the chance of winning play a role, but also there is a more important and more social aspect than winning. And in sports the trainer plays a very significant role. Some young players have stopped doing a sport just because they think the trainer is not a pleasant person.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "______ watch the school football matches on Friday evenings.",
+          "options": {
+            "A": "All the people",
+            "B": "The boys from school",
+            "C": "All the people who live in the town",
+            "D": "The boys who are interested in football"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Why did Ben start to play football?",
+          "options": {
+            "A": "He wanted to be together with his friends.",
+            "B": "He liked football.",
+            "C": "He wanted to get fit.",
+            "D": "He wanted to win."
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Have Ben's team ever won a football game?",
+          "options": {
+            "A": "Yes. They have won the semi-finals of the state tournament.",
+            "B": "Yes. They have won all their games.",
+            "C": "They have only won one this season.",
+            "D": "Yes. They have won some."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "According to the passage, what should parents realize?",
+          "options": {
+            "A": "Their children want the chance to win.",
+            "B": "Maybe their children want to make friends.",
+            "C": "Their children might be a loser.",
+            "D": "Their children are winners."
+          }
+        },
+        {
+          "n": 5,
+          "stem": "From the last paragraph, we can learn that some young people have stopped doing sports because ______.",
+          "options": {
+            "A": "the sport is boring",
+            "B": "it is not pleasant losing a game",
+            "C": "they are not pleasant",
+            "D": "the trainer is not a pleasant person"
+          }
+        }
+      ],
+      "topic": "我为什么踢足球",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet. (2×20)",
+      "passages": [
+        {
+          "en": "A few months ago I was having breakfast in downtown Washington. I couldn't help but overhear a casual job interview happening at the table next to me. The interviewer owned a government contracting business. He was looking to hire a person to help write proposals to federal agencies. Near the end of the conversation, the interviewer complained about how difficult it is to find good writers these days. The two men talked about their college experiences and how they learned to write. \"I was a math major,\" the interviewer said, \"but the biggest differentiator in business now is good writing.\"",
+          "spans": []
+        },
+        {
+          "en": "He's not alone in his opinion. According to national surveys, employers want to hire college graduates who can write coherently, think creatively, and analyze quantitative data. But the surveys show that writing skill is one of the biggest gaps in workplace readiness.",
+          "spans": []
+        },
+        {
+          "en": "That's why so many employers now explicitly ask for writing and communication skills in their job advertisements. An analysis found that writing and communication are the most essential job requirements across nearly every industry. They are even required in fields such as information technology and engineering.",
+          "spans": []
+        },
+        {
+          "en": "Joseph R. Teller, an English professor, wrote, \"My students can't write a clear sentence to save their lives, and I've had it. In 10 years of teaching writing, I have experimented with different assignments, activities, readings, approaches to commenting on student work—you name it—all to help students write coherent articles that someone would actually want to read. And as anyone who keeps up with trends in higher education knows, such efforts largely fail.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "What can we learn about the relationship between the author and the interviewer from the first paragraph?",
+          "options": {
+            "A": "The author is the interviewee.",
+            "B": "The author does not know the interviewer.",
+            "C": "The author is the interviewer's friend.",
+            "D": "None of the above."
+          }
+        },
+        {
+          "n": 7,
+          "stem": "Why did the interviewer want to hire someone who's good at writing?",
+          "options": {
+            "A": "He was a math major and he was good at writing.",
+            "B": "He needed someone to help write proposals to federal agencies.",
+            "C": "Many college graduates did not have good writing skills.",
+            "D": "He liked writing."
+          }
+        },
+        {
+          "n": 8,
+          "stem": "According to the passage, what kind of job applicants are popular among employers?",
+          "options": {
+            "A": "Those who have good writing skills.",
+            "B": "Those who know how to handle data.",
+            "C": "Those who can do creative thinking.",
+            "D": "All of the above."
+          }
+        },
+        {
+          "n": 9,
+          "stem": "What industries are likely to request good communication skills?",
+          "options": {
+            "A": "Government contracting business.",
+            "B": "Information technology and engineering.",
+            "C": "Nearly every industry.",
+            "D": "Education."
+          }
+        },
+        {
+          "n": 10,
+          "stem": "In the last paragraph, what did the English professor mean when he said \"...I've had it.\"?",
+          "options": {
+            "A": "He's disappointed at it.",
+            "B": "He is indifferent to it.",
+            "C": "He's happy with it.",
+            "D": "He's fine with it."
+          }
+        }
+      ],
+      "topic": "早餐时听到的面试",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet. (2×20)",
+      "passages": [
+        {
+          "en": "The way people hold to the belief that a fun-filled, pain-free life equals happiness actually reduces their chances of ever attaining real happiness. If fun and pleasure are equal to happiness, then pain must be equal to unhappiness. But, in fact, the opposite is true: more often than not, things that lead to happiness involve some pain.",
+          "spans": []
+        },
+        {
+          "en": "As a result, many people avoid the very attempts that are the sources of true happiness. They fear the pain inevitably brought by such things as marriage, raising children, professional achievements, commitment, and self-improvement.",
+          "spans": []
+        },
+        {
+          "en": "Ask a bachelor why he resists marriage. If he is honest, he will tell you that he is afraid of making a commitment to marriage. For commitment is in fact quite painful. The single life is filled with fun, adventure, and excitement. Marriage has such moments, but they are not its most distinguishing features.",
+          "spans": []
+        },
+        {
+          "en": "Couples with infants are lucky to get a whole night's sleep or a three-day vacation. I don't know any parent who would choose my word \"fun\" to describe raising children. But couples who decide not to have children would never know the joys of watching a child growing up or playing with a child.",
+          "spans": []
+        },
+        {
+          "en": "Understanding and accepting that true happiness has nothing to do with fun is one of my most liberating realization. It liberates time: now we can devote more hours to activities that can genuinely increase our happiness. It liberates money: buying that new car or those fancy clothes that will do nothing to increase our happiness now seems pointless. And it liberates us from envy: we now understand that all those who are always having so much fun actually may not be happy at all.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "According to the author, a bachelor resists marriage chiefly because ______.",
+          "options": {
+            "A": "he is afraid of making a commitment which he believes is painful",
+            "B": "he finds more fun in dating than in marriage",
+            "C": "he believes that life will be less cheerful if he remains single",
+            "D": "he fears it will put an end to his fun, adventure and excitement"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Raising children, in the author's opinion, is ______.",
+          "options": {
+            "A": "a moral responsibility",
+            "B": "a source of inevitable and endless pain",
+            "C": "a rewarding task",
+            "D": "a compulsory and thankless job for couples"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "To understand what true happiness is, one must ______.",
+          "options": {
+            "A": "have as much fun as possible during his or her youth",
+            "B": "be able to distinguish happiness from fun",
+            "C": "put up with pain under all circumstances",
+            "D": "make every effort to avoid pain"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "From the last paragraph, we can learn that envy sometimes stems from ______.",
+          "options": {
+            "A": "ignorance",
+            "B": "misunderstanding",
+            "C": "understanding",
+            "D": "illusion"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "What is the author trying to tell us?",
+          "options": {
+            "A": "Happiness often goes hand in hand with pain.",
+            "B": "One must know how to attain happiness.",
+            "C": "It is inevitable to put up with pain sometimes.",
+            "D": "It is important to make commitments."
+          }
+        }
+      ],
+      "topic": "快乐与幸福",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet. (2×20)",
+      "passages": [
+        {
+          "en": "The idea of conspicuous consumption implies some amount of showing off. You buy stuff to demonstrate, in conspicuous fashion, just how well you're doing. But a set of new studies show that buying high-status goods isn't only about showing off. You might also be willing to purchase expensive goods for entirely internal reasons—specifically, to help repair harmed self-worth.",
+          "spans": []
+        },
+        {
+          "en": "\"Individuals conspicuously consume to signal their wealth.\" That's the opening line in a paper published in Journal of Experimental Social Psychology written by Niro Sivanathan, an assistant professor at the London Business School, and Nathan C. Pettit, of Cornell University. But that's just too simple and too straightforward an explanation for why people buy luxury, or \"high-status\" goods. For one thing, Sivanathan and Pettit hoped to explain why it is that poor people tend to spend a much larger amount of their income on status purchases compared to those who are well off. Through a series of studies, the researchers came to the conclusion that we consume not only to impress others, but also to relieve psychological pain—in other words, to make you feel better when you're feeling depressed.",
+          "spans": []
+        },
+        {
+          "en": "\"The economic explanation—that people purchase conspicuous goods because they want to signal positive things about themselves to others—felt incomplete,\" says Sivanathan. \"We wanted to study what causes people to act out their urge to purchase conspicuous goods, and more importantly what causes that urge in the first place. Our research shows that part of what is behind these consumption decisions is the desire to change the way they feel about and value themselves.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "The underlined word \"conspicuous\" (Para. 1) means ______.",
+          "options": {
+            "A": "noticeable",
+            "B": "wealthy",
+            "C": "attractive",
+            "D": "impressive"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "About conspicuous consumption the new studies have found that ______.",
+          "options": {
+            "A": "higher prices mean better products and services",
+            "B": "people with harmed self-worth want expensive goods",
+            "C": "people consume conspicuously to show off their wealth",
+            "D": "high-status goods are mainly fashion products"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "The new studies help us understand people ______ better.",
+          "options": {
+            "A": "who are confident about themselves",
+            "B": "who have high status and wealth",
+            "C": "who are depressed for some reason",
+            "D": "who dislike luxury goods"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "According to the passage, which of the following statements is NOT true?",
+          "options": {
+            "A": "People might buy expensive products for internal reasons.",
+            "B": "People might buy expensive products to signal positive things about themselves.",
+            "C": "People buy expensive products only to attract others' attention.",
+            "D": "People buy expensive products to relieve psychological pain sometimes."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "The researchers say the economic explanation was incomplete because ______.",
+          "options": {
+            "A": "people also want good opinions from others",
+            "B": "people also compete for better social status",
+            "C": "people can also be influenced by their friends",
+            "D": "people also need to feel good about themselves"
+          }
+        }
+      ],
+      "topic": "炫耀性消费",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (20 points)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of them there are 4 choices marked A, B, C and D. You should choose the one that best fits into the passage and mark the corresponding letter on the Answer Sheet. (1×20)",
+      "passages": [
+        {
+          "en": "You've just been given a major task and want to do it well, but it seems that __21__ you get started, you're interrupted. First, a friend stops __22__. Then, it's the phone. Later, your boss __23__ you to drop everything—she's got a rush job!",
+          "spans": [
+            [
+              78,
+              84,
+              21
+            ],
+            [
+              144,
+              150,
+              22
+            ],
+            [
+              191,
+              197,
+              23
+            ]
+          ]
+        },
+        {
+          "en": "All these things are important. __24__ you could rearrange them without breaking your __25__. And you can! We've heard __26__ quality time at home—why not find quality time on the job?",
+          "spans": [
+            [
+              32,
+              38,
+              24
+            ],
+            [
+              86,
+              92,
+              25
+            ],
+            [
+              119,
+              125,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Begin by __27__ those parts of the day during __28__ you're most creative. You may work best in the morning or in the afternoon. No matter __29__—just find your time and build a wall __30__ it.",
+          "spans": [
+            [
+              9,
+              15,
+              27
+            ],
+            [
+              46,
+              52,
+              28
+            ],
+            [
+              139,
+              145,
+              29
+            ],
+            [
+              183,
+              189,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "Say that for you, quality time begins at ten. __31__ on your major task then, and don't let anything interrupt you. If you have a secretary, tell her or him to __32__ all calls and visitors; if you don't, try to ask a colleague to help you. The __33__ is that both outsiders and colleagues will know that you will not be __34__ for a part of each day. Why? Because you are working.",
+          "spans": [
+            [
+              46,
+              52,
+              31
+            ],
+            [
+              160,
+              166,
+              32
+            ],
+            [
+              245,
+              251,
+              33
+            ],
+            [
+              321,
+              327,
+              34
+            ]
+          ]
+        },
+        {
+          "en": "Prepare for this special block of time as carefully __35__ you would for an important meeting. Don't waste precious minutes searching for memos or notes. Be ready to begin precisely at ten, and get the most __36__ every second. You might like to use your block simply for thinking about a project, a problem __37__ a new idea.",
+          "spans": [
+            [
+              52,
+              58,
+              35
+            ],
+            [
+              207,
+              213,
+              36
+            ],
+            [
+              308,
+              314,
+              37
+            ]
+          ]
+        },
+        {
+          "en": "Start small—maybe thirty or forty minutes, three times a week, building up __38__ at least an hour. Sure, you'll have to chip away at your __39__ a little sometimes, but guard that hour as you would do to any other __40__ possession.",
+          "spans": [
+            [
+              75,
+              81,
+              38
+            ],
+            [
+              139,
+              145,
+              39
+            ],
+            [
+              215,
+              221,
+              40
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "",
+          "options": {
+            "A": "the hour",
+            "B": "the day",
+            "C": "the minute",
+            "D": "the quarter"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "",
+          "options": {
+            "A": "beside",
+            "B": "by",
+            "C": "of",
+            "D": "near"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "",
+          "options": {
+            "A": "told",
+            "B": "tells",
+            "C": "tell",
+            "D": "telling"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "",
+          "options": {
+            "A": "If",
+            "B": "Only",
+            "C": "Only if",
+            "D": "If only"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "",
+          "options": {
+            "A": "concentration",
+            "B": "concentrate",
+            "C": "concentrated",
+            "D": "being concentrated"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "",
+          "options": {
+            "A": "from",
+            "B": "about",
+            "C": "by",
+            "D": "with"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "",
+          "options": {
+            "A": "looking out",
+            "B": "taking out",
+            "C": "finding out",
+            "D": "bringing out"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "",
+          "options": {
+            "A": "while",
+            "B": "when",
+            "C": "that",
+            "D": "which"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "",
+          "options": {
+            "A": "which",
+            "B": "where",
+            "C": "when",
+            "D": "what"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "",
+          "options": {
+            "A": "or",
+            "B": "about",
+            "C": "a",
+            "D": "around"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "",
+          "options": {
+            "A": "Focusing",
+            "B": "Focused",
+            "C": "To focus",
+            "D": "Focus"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "",
+          "options": {
+            "A": "hold",
+            "B": "receive",
+            "C": "accept",
+            "D": "make"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "",
+          "options": {
+            "A": "dot",
+            "B": "way",
+            "C": "point",
+            "D": "method"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "",
+          "options": {
+            "A": "busy",
+            "B": "available",
+            "C": "avail",
+            "D": "unavailable"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "",
+          "options": {
+            "A": "because",
+            "B": "for",
+            "C": "since",
+            "D": "as"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "",
+          "options": {
+            "A": "out off",
+            "B": "out of",
+            "C": "out",
+            "D": "of"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "",
+          "options": {
+            "A": "or",
+            "B": "and",
+            "C": "but",
+            "D": "for"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "by",
+            "C": "to",
+            "D": "on"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "",
+          "options": {
+            "A": "friend",
+            "B": "block",
+            "C": "task",
+            "D": "colleague"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "",
+          "options": {
+            "A": "value",
+            "B": "valueless",
+            "C": "value-free",
+            "D": "valued"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "sheetId": "hn-judge",
+      "title": "判断正误",
+      "heading": "Part III True or False (10 points)",
+      "directions": "Directions: Read the passage and then decide whether the following statements are True or False. You should mark A or B on the Answer Sheet, A for True and B for False. (2×5)",
+      "passages": [
+        {
+          "en": "New research showed even light physical activity among adolescents was linked to better mental health as they got older. \"Moderate activity of any kind, getting out and doing something, is associated with improvements, lower levels of depressive symptoms, lower levels of anxiety, and better well-being,\" Dr. Elaine McMahon said.",
+          "spans": []
+        },
+        {
+          "en": "Dr. Elaine McMahon is a research fellow at the National Suicide Research Foundation and the School of Public Health, University College Cork in Ireland. She is the lead author of a 2017 study coming out of a large research project on European adolescents.",
+          "spans": []
+        },
+        {
+          "en": "They studied more than 11,000 13- to 15-year-olds in 10 countries. They found that only 13.6 percent of the participants met the recommended guidelines. The guidelines included 60 minutes of moderate to vigorous exercise a day.",
+          "spans": []
+        },
+        {
+          "en": "There was a clear association between physical activity and levels of depression and anxiety. However, the most significant difference was between the least active group (active for 60 minutes or more on zero to three of the past 14 days) and the somewhat active group (four to seven of the past 14 days). The most active group (eight to fourteen of the past 14 days) had the highest levels of well-being and the lowest levels of depression and anxiety. However, within that group, daily activity conferred no special benefit. In addition, the study found that being in a sports team was associated with an extra improvement in mental health, and the association was particularly strong for girls.",
+          "spans": []
+        },
+        {
+          "en": "There were striking differences among the 10 countries. In Slovenia, 66.9 percent of the boys and 49.7 percent of the girls were in the most active group; in Italy, it was only 27.8 percent of the boys and 9.6 percent of the girls.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "In the research light physical activity is found to be positively associated with better mental health.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "According to the research, moderate activity will make people depressed.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Most of the research participants had at least 60 minutes' exercise a day.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "From the research we can know that being in a sports team is particularly helpful for boys' mental health.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "Within the most active group in the research, daily activity brought about no special benefit.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: There are 5 sentences in this part. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet. (2×5)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "When you see them working hard to get good academic scores, how can you stand in the same place?",
+          "options": {
+            "A": "当看到他们都在努力工作,你怎么能站在原地呢?",
+            "B": "当看到他们都在努力工作争取优良的学术成果,你怎么能原地踏步呢?",
+            "C": "当看到他们都在努力学习,你怎么能站在原地呢?",
+            "D": "当看到他们都在努力学习争取好成绩,你怎么能原地踏步呢?"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "The newly broadened swimming pool is two times the size of the previous one.",
+          "options": {
+            "A": "新扩建的游泳池是先前的两倍大。",
+            "B": "新扩建的游泳池比先前的大两倍。",
+            "C": "游泳池扩建两次后面积未变。",
+            "D": "游泳池扩建后面积增加了两倍。"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "Hardly had the football match begun when it started raining.",
+          "options": {
+            "A": "足球比赛还未开始就下雨了。",
+            "B": "足球比赛无法开始了,因为下雨了。",
+            "C": "足球比赛已经开始了,天也下雨了。",
+            "D": "足球比赛刚一开始天就开始下雨了。"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "There were so many customers in the shop during the Spring Festival that the shop assistant couldn't offer timely service to all of them.",
+          "options": {
+            "A": "春节期间店里要遵守的习俗太多,导致店员无法提供所有服务项目。",
+            "B": "春节期间店里顾客如此之多,导致店员无法向所有顾客提供服务。",
+            "C": "春节期间店里顾客太多,导致店员无法向所有顾客都提供及时的服务。",
+            "D": "春节期间店里要遵守的习俗太多,导致店员无法向顾客提供所有服务。"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "As long as he works hard, I don't mind when he finishes his new project.",
+          "options": {
+            "A": "他长时间努力工作,我不知道他什么时候能完成新项目。",
+            "B": "只要他努力工作,我不介意他何时能完成新项目。",
+            "C": "他长时间努力工作,所以我不在意他何时能完成新项目。",
+            "D": "只要他努力工作,我不介意他能否完成新项目。"
+          }
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "bank",
+      "sheetId": "hn-bank",
+      "title": "选词填空",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: Choose the appropriate translation to fill in each blank to make the following paragraph meaningful and write the corresponding letter on the Answer Sheet. (3×5)",
+      "passages": [
+        {
+          "en": "剪纸是中国最为流行的传统民间艺术形式之一。中国剪纸有一千五百多年的历史。人们常用剪 纸装点居家环境。特别是在春节和婚庆期间,剪纸被用来装饰门窗和房间,以增加喜庆的气氛。剪纸 最常用的颜色是红色,象征健康和兴旺。",
+          "spans": []
+        },
+        {
+          "en": "Paper cutting is one of China's most popular traditional __51__. Chinese paper cutting has a history of more than 1,500 years. People often __52__ their homes with paper cutting. During the Spring Festival and __53__, in particular, paper cutting is used to ornament doors, windows and rooms in order to enhance the __54__. The color most frequently used in paper cutting is red, which __55__ health and prosperity.",
+          "spans": [
+            [
+              57,
+              63,
+              51
+            ],
+            [
+              140,
+              146,
+              52
+            ],
+            [
+              210,
+              216,
+              53
+            ],
+            [
+              316,
+              322,
+              54
+            ],
+            [
+              386,
+              392,
+              55
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51
+        },
+        {
+          "n": 52
+        },
+        {
+          "n": 53
+        },
+        {
+          "n": 54
+        },
+        {
+          "n": 55
+        }
+      ],
+      "subheading": "Section B",
+      "options": {
+        "A": "happy hours",
+        "B": "joyous atmosphere",
+        "C": "marriage",
+        "D": "create",
+        "E": "symbolizes",
+        "F": "wedding celebrations",
+        "G": "illustrates",
+        "H": "folk arts",
+        "I": "decorate",
+        "J": "engagement"
+      }
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: Translate the following sentences into English and write your answers on the Answer Sheet. (3×5)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "工作越努力,你的进步就越大。"
+        },
+        {
+          "n": 57,
+          "stem": "不管你是谁,都要遵守法律。"
+        },
+        {
+          "n": 58,
+          "stem": "这是她见过的最漂亮的校园。"
+        },
+        {
+          "n": 59,
+          "stem": "我们期待学校在未来会有振奋人心的发展。"
+        },
+        {
+          "n": 60,
+          "stem": "政府使公众相信这个问题很快会得到解决。"
+        }
+      ],
+      "subheading": "Section C"
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (20 points)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet. (2×10)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "It is hard for me to get ready for the trip all by me."
+        },
+        {
+          "n": 62,
+          "stem": "If I had wings, I will fly back to my hometown as soon as possible."
+        },
+        {
+          "n": 63,
+          "stem": "We can't go outside now because the rain is too big."
+        },
+        {
+          "n": 64,
+          "stem": "Those who haven't handed in the compositions are required to hand it in today."
+        },
+        {
+          "n": 65,
+          "stem": "Because it costs too much, the tool limit in practical use."
+        },
+        {
+          "n": 66,
+          "stem": "His friends appreciate to work with him because he has a good sense of humor."
+        },
+        {
+          "n": 67,
+          "stem": "Neither Jim nor his friends was interested in this novel when it was published."
+        },
+        {
+          "n": 68,
+          "stem": "Weather permits, she will go out for a walk after supper with her parents."
+        },
+        {
+          "n": 69,
+          "stem": "He came to the conclusion that the greatest speed in the universe was that of light."
+        },
+        {
+          "n": 70,
+          "stem": "It was in 2000 when the country successfully launched the first manned spaceship."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are required to write a composition on the topic Different Attitudes Towards Shopping. You should write at least 120 words, and base your composition on the outline given in Chinese below.",
+        "(1) 人们的购物态度不同；",
+        "(2) 有人把购物看成一种乐趣,有人把购物看成一种任务；",
+        "(3) 你的看法。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "year": 2012,
+  "title": "2012 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "edition": "沉迷电子书",
+      "heading": "2012 年江苏省普通高校专转本英语 · 沉迷电子书 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "因为下大雪，足球比赛推迟到下周日举行。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "edition": "沉迷电子书",
+      "heading": "2012 年江苏省普通高校专转本英语 · 沉迷电子书 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "On Addiction to E-books",
+        "请用英语描述很多大学生沉迷电子书的现象，说明过度阅读电子书可能带来的危害，并给出建议。"
+      ]
+    },
+    {
+      "id": "c2e-b",
+      "sheetId": "js-c2eb",
+      "title": "汉译英",
+      "edition": "网络聊天",
+      "kind": "c2e",
+      "heading": "2012 年江苏省普通高校专转本英语 · 网络聊天 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 89,
+          "stem": "这篇作文写得很好，只是有些拼写错误。"
+        }
+      ]
+    },
+    {
+      "id": "writing-b",
+      "sheetId": "js-writb",
+      "title": "写作",
+      "edition": "网络聊天",
+      "kind": "writing",
+      "heading": "2012 年江苏省普通高校专转本英语 · 网络聊天 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "My Views on Net Chatting",
+        "请用英语谈谈网络聊天在大学生中日益普遍的现象，分析它对大学生的影响，并阐明你对此的看法。"
+      ]
+    }
+  ]
+}

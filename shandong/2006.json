@@ -1,0 +1,579 @@
+{
+  "year": 2006,
+  "title": "2006 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "（考试时间：120分钟）\n注意事项\n一、将自己的姓名、准考证号码写在答题纸上，并将准考证号码涂在答题卡上的相应位置。考试结束后，把试题、答题纸和答题卡放在桌上。教师收卷后才可离开考场。试题答题纸和答题卡均不得带走。\n二、仔细读懂题目的说明。\n三、在120分钟内答完全部试题，不得拖延时间。\n四、选择题的答案一定要涂在答题卡上，其他题做在答题纸上。凡是写在试题上的答案一律无效。\n五、选择题只能选一个答案，多选作废。选定答案后，用2B铅笔在答题卡上相应字母的中部划一条横线。使用其他符号者不给分。画线要有一定的粗度，浓度要盖过底色。\n六、如果要改动答案，必须用橡皮擦干净原来选定的答案，然后再按上面的规定重新答题。\nPart I Listening Comprehension (15%, 1 point each)    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (20%, 1 point each)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "A smart appearance makes a ________ impression at an interview.",
+          "options": {
+            "A": "favorable",
+            "B": "favorite",
+            "C": "favored",
+            "D": "favoring"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "It is recommended that passengers ________ smoke during the flight.",
+          "options": {
+            "A": "would not",
+            "B": "could not",
+            "C": "need not",
+            "D": "not"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "The price of beer ________ from 50 cents to $ 4 per liter during the summer season.",
+          "options": {
+            "A": "ranged",
+            "B": "differed",
+            "C": "separated",
+            "D": "altered"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "As we all know, fresh air, nutritious food and exercise ________ to better health.",
+          "options": {
+            "A": "attribute",
+            "B": "add",
+            "C": "contribute",
+            "D": "distribute"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "He failed in this exam, ________ proves that he wasn’t working hard enough.",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "it",
+            "D": "that"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "________ with the size of the whole earth, the highest mountain does not seem high at all.",
+          "options": {
+            "A": "Compare",
+            "B": "Compared",
+            "C": "Comparing",
+            "D": "While comparing"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "After the flood, the villagers are trying their best to get thing back to ________.",
+          "options": {
+            "A": "usual",
+            "B": "common",
+            "C": "normal",
+            "D": "ordinary"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "The murderer was brought in, with his hands ________ behind his back.",
+          "options": {
+            "A": "to be tied",
+            "B": "tied",
+            "C": "being tied",
+            "D": "having tied"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "To be frank, I really prefer the former program to the ________.",
+          "options": {
+            "A": "latter",
+            "B": "later",
+            "C": "lately",
+            "D": "late"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "We received 400 applications ________ the job.",
+          "options": {
+            "A": "on",
+            "B": "for",
+            "C": "in",
+            "D": "of"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "This hotel ________$ 60 for a single room with bath.",
+          "options": {
+            "A": "costs",
+            "B": "pays",
+            "C": "charges",
+            "D": "prices"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "________ the content is concerned, the book is worth reading.",
+          "options": {
+            "A": "As long as",
+            "B": "As good as",
+            "C": "As well as",
+            "D": "As far as"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "He hoped the firm would ________ him to the Paris branch.",
+          "options": {
+            "A": "transfer",
+            "B": "remove",
+            "C": "exchange",
+            "D": "transmit"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Not only you and I but Peter, the top student in our grade, ________ not able to solve the problem.",
+          "options": {
+            "A": "am",
+            "B": "is",
+            "C": "are",
+            "D": "were"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "You should have to ________ your way of thinking to the new life style.",
+          "options": {
+            "A": "adjust",
+            "B": "adapt",
+            "C": "adopt",
+            "D": "adept"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Only when he had done it ________ that he had made a mistake.",
+          "options": {
+            "A": "did he realize",
+            "B": "he realized",
+            "C": "he then realized",
+            "D": "before he realize"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The European Union countries were once worried that they would not have ________ supplies of petroleum.",
+          "options": {
+            "A": "potential",
+            "B": "proficient",
+            "C": "efficient",
+            "D": "sufficient"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "This is ________ the first time you have been late.",
+          "options": {
+            "A": "by no means",
+            "B": "by all means",
+            "C": "in any case",
+            "D": "in some cases"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "Not having a good command of English can be a serious ________ preventing you from achieving your goals.",
+          "options": {
+            "A": "distress",
+            "B": "fault",
+            "C": "offense",
+            "D": "obstacle"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "He thinks he is superior ________ his classmates because his father is an important person.",
+          "options": {
+            "A": "than",
+            "B": "of",
+            "C": "to",
+            "D": "with"
+          }
+        }
+      ],
+      "directions": "Directions: There are 20 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE answer that best completes the sentence. Then mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "对权威的思考",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 1",
+      "passages": [
+        {
+          "en": "Most of us grow up taking certain things for granted. We tend to assume that experts and religious leaders tell us “the truth”. We tend to believe that things advertised on television or in newspapers can’t be bad for us.",
+          "spans": []
+        },
+        {
+          "en": "However, encouragement of critical thinking in students is one of the goals of most colleges and universities. Few professors require students to share the professors’ own beliefs. In general, professors are more concerned that students learn to question and critically examine the arguments of others, including some of their own beliefs or values. This does not mean that professors insist that you change your beliefs, either. It does mean, however, professors will usually ask you to support the views you express in class or in your writing.",
+          "spans": []
+        },
+        {
+          "en": "If your premises (前提) are shaky, or if your arguments are not logical, professors personally point out the false reasoning in your arguments. Most professors want you to learn to recognize the premises of your arguments, to examine whether you really accept these premises, and to understand whether or not you draw logical conclusions. Put, it this way: Professors don’t tell you what to think; they try to teach you how to think.",
+          "spans": []
+        },
+        {
+          "en": "On the other hand, if you intend to disagree with your professors in class, you should be prepared to offer a strong argument in support of your ideas. Argument just for the sake of arguing usually does not promote a critical examination of ideas. Many professors interpret it as rudeness.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 36,
+          "stem": "In the first paragraph, the writer tries to tell us that people ________.",
+          "options": {
+            "A": "grow up through learning certain things in life",
+            "B": "easily accept certain things without a second thought",
+            "C": "have strong beliefs in authorities while getting old",
+            "D": "are forming their views during their growth"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Nowadays, most colleges and universities encourage students to ________.",
+          "options": {
+            "A": "give their own ideas",
+            "B": "share professors beliefs",
+            "C": "criticize others",
+            "D": "change their own beliefs"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The word “shaky” (line 1, para. 3) most probably means “________”.",
+          "options": {
+            "A": "creative",
+            "B": "firm",
+            "C": "weak",
+            "D": "false"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "To help students develop their critical thinking, professors mainly teach them ________.",
+          "options": {
+            "A": "choice of their premises",
+            "B": "different kinds of argument",
+            "C": "skills of drawing conclusions",
+            "D": "the way to think independently"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "According to the writer, the right way to argue is to ________.",
+          "options": {
+            "A": "support your idea with sound reasoning",
+            "B": "prove it with a good conclusion",
+            "C": "argue mainly for the sake of arguing",
+            "D": "examine others’ ideas critically"
+          }
+        }
+      ],
+      "directions": "Directions: After reading the following passage, you will find 5 unfinished statements, numbered 36 through 40. For each statement there are four choices marked A, B, C and D. You should make the best choice and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "公共产品",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 2",
+      "passages": [
+        {
+          "en": "It would be difficult to have a society like ours without public goods such as defense, transportation, and other services.",
+          "spans": []
+        },
+        {
+          "en": "A public good is one that a person can use without reducing the use of it for another person. One of the best examples of a public good is national defense. One person can benefit form our national defense without reducing another person’s benefits. In fact, it is difficult to keep any person in our society from enjoying the benefits of national defense.",
+          "spans": []
+        },
+        {
+          "en": "The market system does not work well in producing public goods. This is because a person who refuses to pay for a public good cannot be kept from using it. Suppose that the neighbors in a high crime area decide to hire a police force. Each neighbor, except Mrs. Smith, agrees to pay $ 100 a year for it. Mrs. Smith refuses to pay because she knows that if all the others pay the $ 100, the police will guard the area anyway. So Mrs. Smith can enjoy the services of the police force without paying $ 100.",
+          "spans": []
+        },
+        {
+          "en": "The market system has no way to deal with this type of problem. For this reason, we cannot ask each person to make a direct payment in the form of product price. Therefore, we collect money for public goods by using taxes.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "According to the passage, public goods are ________.",
+          "options": {
+            "A": "taxes paid by the people involved",
+            "B": "products that we make for national defense",
+            "C": "what we can buy and sell in public",
+            "D": "services enjoyed by all people"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The writer gives the example of national defense in paragraph 2 in order to show that ________.",
+          "options": {
+            "A": "there will be no safety if there is no national defense",
+            "B": "all the people should be responsible for national defense",
+            "C": "some public goods are more important than others",
+            "D": "a public good is a shared benefit for the whole society"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "The person who does not pay for a public good ________.",
+          "options": {
+            "A": "enjoys its benefit all the same",
+            "B": "cannot enjoy its benefit at any time",
+            "C": "fails to keep its benefit from being used",
+            "D": "keeps himself from using its benefit"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "In the third paragraph the author explains ________.",
+          "options": {
+            "A": "what we can do not make use of the market system",
+            "B": "why some people refuse to pay for public goods",
+            "C": "how weak the market system is in producing public goods",
+            "D": "what role the market system plays in producing public goods"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "From the passage we learn that the purpose of collecting taxes is to ________.",
+          "options": {
+            "A": "get extra money to support public goods",
+            "B": "reduce the difference between the rich and the poor",
+            "C": "ensure the continuous supply of public goods",
+            "D": "remind people of their duty"
+          }
+        }
+      ],
+      "directions": "Directions: After reading the following passage, you will find 5 unfinished statements, numbered 41 through 45. For each statement there are four choices marked A, B, C and D. You should make the best choice and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "环境保护",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 3",
+      "passages": [
+        {
+          "en": "Our environment is getting worse and worse with the increase of the world population, which affects the environment in two ways. Firstly, the limited energy resources will be used up much faster. Secondly, the increasing population creates more pollution, another severe problem that needs to be solved. Both problems are long-term ones because actions taken now show their results slowly over many years. They are also urgent because delays in action can lead to great suffering and social problems. The question seems to be difficult to handle for most people. However, a person can be a protector of environment in everyday life if he takes actions to save the environment right now. With the development of technology, cars make transportation easier and quicker than before, but we can’t ignore the disadvantages brought to us by more and more cars in use. For example, we are consuming gasoline (汽油), which is a non-renewable (无法更新的) resource, and will soon be gone. Moreover, the exhausted gas from cars pollutes our air, and our health is therefore threatened by air pollution, which has a big potential effect on our daily life. So we can consider walking, taking buses, carpooling (合用汽车), instead of driving cars alone. This seems to be a very slow process that can’t be so effective if it’s taken by a single person. But when more and more people become aware of the importance and positively take it as their personal responsibilities, the condition of the air will be improved to a great extent.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "According to the writer, the main problem to our environment today is ________.",
+          "options": {
+            "A": "the limited energy resources",
+            "B": "the increase of population",
+            "C": "the development of technology",
+            "D": "the more serious air pollution"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "From the passage, we can know that ________.",
+          "options": {
+            "A": "effective measures can be taken mainly by the government",
+            "B": "every single person’s action has some effect on environment protection",
+            "C": "immediate measures can cause great suffering and social problems",
+            "D": "taking measures now can soon improve the environment"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The author’s main purpose in writing this passage is most probably to ________.",
+          "options": {
+            "A": "advise people to take actions to protect the environment",
+            "B": "complain about people’s slow actions to protect the environment",
+            "C": "show himself to be an active environment protector",
+            "D": "point out the bad effects of technologies on protecting environment"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "The author believes that carpooling ________.",
+          "options": {
+            "A": "can save energy resources and reduce air pollution",
+            "B": "can save people money and time",
+            "C": "can give help to those without cars",
+            "D": "can promote friendship among drivers"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The passage is mainly about ________.",
+          "options": {
+            "A": "population control",
+            "B": "air pollution",
+            "C": "energy resources saving",
+            "D": "environment protection"
+          }
+        }
+      ],
+      "directions": "Directions: After reading the following passage, you will find 5 unfinished statements, numbered 46 through 50. For each statement there are four choices marked A, B, C and D. You should make the best choice and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "short",
+      "sheetId": "sd-short",
+      "title": "简答题",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 4",
+      "passages": [
+        {
+          "en": "Dear Manager,",
+          "spans": []
+        },
+        {
+          "en": "After a serious consideration, I have made a definite decision to resign from the department, effective on December 31. I think you will readily understand my decision in view of my personal financial problems. I feel that greater opportunities would be available to me to cope with these problems in some other companies.",
+          "spans": []
+        },
+        {
+          "en": "My three years working with you and my colleagues have been very pleasant and have provided a great challenge. I enjoyed working with you, and I regret very much the necessity of leaving the department only because of my extreme economic pressures.",
+          "spans": []
+        },
+        {
+          "en": "Before my leaving, I will certainly help in training the person you select to fill my position. If at any future time a problem should arise, I shall be happy to assist in any way I can.",
+          "spans": []
+        },
+        {
+          "en": "Respectfully yours,",
+          "spans": []
+        },
+        {
+          "en": "Stephen Li",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Why does the man resign from the department?"
+        },
+        {
+          "n": 52,
+          "stem": "When will the man stop working in the department?"
+        },
+        {
+          "n": 53,
+          "stem": "How long has the man worked in the department?"
+        },
+        {
+          "n": 54,
+          "stem": "What will the man do for the person that the manager selects to fill his position?"
+        },
+        {
+          "n": 55,
+          "stem": "What kind of impression does the department make on Mr. Li?"
+        }
+      ],
+      "directions": "Directions: In this task, there is a letter with 5 questions (51 through 55). Read the letter carefully. Then answer the questions in the fewest possible words. The answers should be written after the corresponding numbers on the Answer Sheet."
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (20 points, 2 points for each)\nDirections: The translation should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section A Translate the following English into Chinese. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "His ignorance of the company’s financial situation resulted in his failure to take effective measures."
+        },
+        {
+          "n": 57,
+          "stem": "Although some areas suffered from serious natural disasters, the total grain output was higher than that of last year."
+        },
+        {
+          "n": 58,
+          "stem": "Pessimistic forecasts say that there is only enough coal for 450 years, enough natural gas for 50 years and that oil might run out in 30 years."
+        },
+        {
+          "n": 59,
+          "stem": "For one reason or another, all countries impose trade barriers on certain goods crossing their borders."
+        },
+        {
+          "n": 60,
+          "stem": "Every employer wants and needs employees who can suggest improvements in an honest and constructive manner."
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (20 points, 2 points for each)\nDirections: The translation should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section B Translation the following Chinese into English. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "我代表公司对你所作的一切向你表示感谢。"
+        },
+        {
+          "n": 62,
+          "stem": "高昂的学费使一些贫穷的学生不能进入大学。"
+        },
+        {
+          "n": 63,
+          "stem": "我们最关心的是那个城市的饮用水的质量。"
+        },
+        {
+          "n": 64,
+          "stem": "鉴于政府在解决失业问题上效果不佳，他们在选举中获胜的机会似乎不大。"
+        },
+        {
+          "n": 65,
+          "stem": "在我们做出决定前，必须确定我们已经将所有有关因素考虑进去了。"
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (10 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: This part is to test your ability to do writing. You are required to write a business letter according to the following information given in Chinese. You should write no less than 80 words on the Composition Sheet.",
+        "说明：以Daniel Trade 公司市场部经理李华的身份于6月15日给John Holland 先生写一封催款信，信中应当包括以下内容：",
+        "1、问及Holland 先生近况；",
+        "2、要求Holland 先生尽快支付10000元货款，该笔款项已经过期（overdue）10天；",
+        "3、随信寄上公司最新的夏季产品目录，希望Holland 先生尽早寄来新的订单可享受公司的优惠价格（special offers）。",
+        "注意：务必按业务信函的格式书写。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

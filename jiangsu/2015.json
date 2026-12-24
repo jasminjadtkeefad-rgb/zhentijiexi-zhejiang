@@ -1,0 +1,40 @@
+{
+  "year": 2015,
+  "title": "2015 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2015 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "骑自行车不仅环保，而且有益健康。"
+        },
+        {
+          "n": 2,
+          "local": true,
+          "stem": "玛丽努力说服她的父亲戒烟。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2015 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "My View on Indoorsy Lifestyle",
+        "请写一篇英文短文，从常见的“宅”生活现象谈起，分析这种生活方式的好处和弊端，并表达你的看法。"
+      ]
+    }
+  ]
+}

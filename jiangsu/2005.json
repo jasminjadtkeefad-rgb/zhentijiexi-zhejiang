@@ -1,0 +1,50 @@
+{
+  "year": 2005,
+  "title": "2005 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "e2c",
+      "sheetId": "js-e2c",
+      "title": "英译汉",
+      "heading": "2005 年江苏省普通高校专转本英语 · 英译汉",
+      "directions": "请将下列英文译成中文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "These discoveries have grown into a whole discipline of color psychology."
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2005 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "只要我们不灰心，我们就能找到克服困难的方法。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2005 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   25 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "英文倡议书",
+        "请写一封面向大学生的倡议书，呼吁大家帮助有需要的人。明确提出帮助对象，说明采取行动的理由和意义，再给出可执行的措施或活动安排。"
+      ]
+    }
+  ]
+}

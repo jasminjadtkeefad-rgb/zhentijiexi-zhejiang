@@ -1,0 +1,679 @@
+{
+  "year": 2016,
+  "title": "2016 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分。考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1.答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、身份证号填写到试卷规定的位置上。\n2.第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答案不能答在试卷上。\n3.第Ⅱ卷答题必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。\nPart I Listening Comprehension (1 point each, 20 points)    略\t第Ⅰ卷\nSection B    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "We must ________ that the experiment is controlled as rigidly as possible.",
+          "options": {
+            "A": "assure",
+            "B": "secure",
+            "C": "ensure",
+            "D": "issue"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "________ the English examination I would have gone to the concert last night.",
+          "options": {
+            "A": "In spite of",
+            "B": "But for",
+            "C": "Because of",
+            "D": "As for"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "I need to move to a larger apartment. Do you know of any ________ ones in this neighborhood?",
+          "options": {
+            "A": "vacant",
+            "B": "bare",
+            "C": "blank",
+            "D": "empty"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "You ________ John in the street this morning. He's been dead for ages.",
+          "options": {
+            "A": "mustn't see",
+            "B": "mustn't have seen",
+            "C": "couldn't see",
+            "D": "couldn't have seen"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "You can do it if you want to, but in my opinion it's not worth the ________ it involves.",
+          "options": {
+            "A": "effort",
+            "B": "attempt",
+            "C": "force",
+            "D": "strength"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "If they hadn't spent all the money on the stocks, their life ________ so miserable at the moment.",
+          "options": {
+            "A": "would not have been",
+            "B": "will not have been",
+            "C": "are not",
+            "D": "would not be"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "People in that district ________ use oil lamps, for there is no gas or electricity.",
+          "options": {
+            "A": "can",
+            "B": "may",
+            "C": "must",
+            "D": "have to"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "My brother likes eating very much but he isn't very ________ about the food he eats.",
+          "options": {
+            "A": "special",
+            "B": "peculiar",
+            "C": "particular",
+            "D": "unusual"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "His anger was ________ that he stood there speechless.",
+          "options": {
+            "A": "so",
+            "B": "very",
+            "C": "as",
+            "D": "such"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "That ________ me of the days I spent in the countryside.",
+          "options": {
+            "A": "reminded",
+            "B": "remembered",
+            "C": "memorized",
+            "D": "recalled"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Students with financial problems are troubled by high tuition ________",
+          "options": {
+            "A": "money",
+            "B": "costs",
+            "C": "fees",
+            "D": "prices"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The dish ________ terrible! I don't like it at all",
+          "options": {
+            "A": "tastes",
+            "B": "tasted",
+            "C": "will taste",
+            "D": "is tasted"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "________ of the three sisters you choose to marry, you will have a good wife.",
+          "options": {
+            "A": "Whichever",
+            "B": "Which",
+            "C": "Whatever",
+            "D": "Any"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "At this time next week, we ________ the matter with our friends.",
+          "options": {
+            "A": "are going to discuss",
+            "B": "will be discussing",
+            "C": "are discussing",
+            "D": "are to discuss"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "Don't touch that wire, it's ________",
+          "options": {
+            "A": "living",
+            "B": "alive",
+            "C": "live",
+            "D": "lively"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "He was ________ by the police with having murdered his wife.",
+          "options": {
+            "A": "arrested",
+            "B": "accused",
+            "C": "sentenced",
+            "D": "charged"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "She said that she would be here at seven o'clock. But she didn't ________ until eight.",
+          "options": {
+            "A": "turn on",
+            "B": "turn up",
+            "C": "turn out",
+            "D": "turn down"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Let's go on a picnic this weekend, ________?",
+          "options": {
+            "A": "will we,",
+            "B": "shall we",
+            "C": "would we",
+            "D": "should we"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "I ________ until he told me to.",
+          "options": {
+            "A": "left",
+            "B": "didn't leave",
+            "C": "hadn't left",
+            "D": "would leave"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "He likes novels, ________ I like poetry.",
+          "options": {
+            "A": "while",
+            "B": "because",
+            "C": "although",
+            "D": "so"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "Only years later ________ the truth about the matter.",
+          "options": {
+            "A": "I learned",
+            "B": "did I learn",
+            "C": "I did learn",
+            "D": "had I learned"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "At the time of economic crisis, he could only earn a ________ of $ 2,000 per month.",
+          "options": {
+            "A": "wage",
+            "B": "pay",
+            "C": "salary",
+            "D": "fee"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "John's never been to New York. ________.",
+          "options": {
+            "A": "And hasn't Tom",
+            "B": "Nor he didn't",
+            "C": "Neither has Tom",
+            "D": "Tom hasn't neither"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Please ________ your overcoat from the seat so that I can sit down.",
+          "options": {
+            "A": "move",
+            "B": "shift",
+            "C": "transfer",
+            "D": "remove"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "I think you'd better hold your position and don't ________ to their demands.",
+          "options": {
+            "A": "give off",
+            "B": "give up",
+            "C": "give away",
+            "D": "give in"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "This box is ________ that one.",
+          "options": {
+            "A": "twice as heavy as",
+            "B": "as twice heavy as",
+            "C": "twice heavy than",
+            "D": "as heavy as twice"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "I think it was high time they ________ to take you more seriously",
+          "options": {
+            "A": "began",
+            "B": "should begin",
+            "C": "begin",
+            "D": "begun"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "He is totally ________ to other people's attitudes",
+          "options": {
+            "A": "unconcerned",
+            "B": "careless",
+            "C": "indifferent",
+            "D": "bold"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "He was caught ________ in the examination.",
+          "options": {
+            "A": "deceiving",
+            "B": "cheating",
+            "C": "tricking",
+            "D": "joking"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "Mark plays ________ violin, while his brother prefers to play ________ baseball.",
+          "options": {
+            "A": "the, the",
+            "B": "the, /",
+            "C": "／, the",
+            "D": "／, ／"
+          }
+        }
+      ],
+      "directions": "Directions: For each of the following items, there are four choices marked A), B), C), D). Decide which is the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "幸福生活的要素",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "The factors that add up to a happy life for most people are not what we typically hear about. Things like earning a master's degree don't make people happy over an extended period of time. Rather, the key to happiness, and the difference between happy and unhappy Americans, is a life that reflects values and practices like, hard work, marriage, charity and freedom.",
+          "spans": []
+        },
+        {
+          "en": "Work",
+          "spans": []
+        },
+        {
+          "en": "When more than l,000 people across the country were asked in 2002, \"If you were to get enough money to live comfortably for the rest of your life, would you stop working?\" fewer than a third of the Americans answered yes.",
+          "spans": []
+        },
+        {
+          "en": "Contrary to widely held opinion, most Americans like or even love their work. In 2002 an amazing 89 percent of workers said they were very satisfied or somewhat satisfied with their jobs. This isn't true just for those with high-paying, highly skilled jobs but for all workers across the country and the percentage is almost exactly the same among those with and without college degrees and among those working for private companies, nonprofit organizations, and the government.",
+          "spans": []
+        },
+        {
+          "en": "For most Americans, job satisfaction is nearly equivalent to life satisfaction. Among those people who say they are very happy in their lives, 95 percent are also satisfied with their jobs. Furthermore, job satisfaction would seem to be causing overall happiness, not the other way around.",
+          "spans": []
+        },
+        {
+          "en": "Marriage & Family",
+          "spans": []
+        },
+        {
+          "en": "In 2004, 42 percent of married Americans said they were very happy. Just 23 percent of never-married people said this. Overall, married people were six times more likely to say that they were very happy than to report that they were not too happy. And generally speaking, married women say they're happy more often than married men.",
+          "spans": []
+        },
+        {
+          "en": "Marriage isn't just associated with happiness——it brings happiness, at least for a lot of us. One study that followed 24,000 people for more than a decade documented a significant increase in happiness after people married. For some, the happiness increase wore off in a few years, and they ended up back at their premarriage happiness levels. But for others, it lasted as long as a lifetime.",
+          "spans": []
+        },
+        {
+          "en": "What about having kids? While children, on their own, don't appear to raise the happiness levels (they actually tend to slightly lower the happiness of a marriage), studies suggest that children are almost always part of an overall lifestyle of happiness, which is likely to include such things as marriage and religion.",
+          "spans": []
+        },
+        {
+          "en": "Charity",
+          "spans": []
+        },
+        {
+          "en": "We've all heard that money doesn't buy happiness, and that's certainly true. But there is one way to get it: Give money away.",
+          "spans": []
+        },
+        {
+          "en": "The evidence is clear that gifts to charitable organizations and other worthy causes bring substantial life satisfaction to the givers. If you want $50 in authentic happiness today, just donate it to a favorite charity.",
+          "spans": []
+        },
+        {
+          "en": "People who give money to charity are 43 percent more likely than no givers to say they're very happy. Volunteers are 42 percent more likely to be very happy than no volunteers. It doesn't matter whether the gifts of money go to churches or concerts, religious giving and unreligious giving leave people equally happy, and far happier than people who don't give. Even donating blood, an especially personal kind of giving, improves our attitude. Fundamentally, the more people give, the happier they get.",
+          "spans": []
+        },
+        {
+          "en": "Freedom",
+          "spans": []
+        },
+        {
+          "en": "In fact, freedom and happiness are intimately related: People who consider themselves free are a lot happier than those who don't. In 2000 the General Social Survey revealed that people who personally feel \"completely free\" or \"very free\" were twice as likely as those who don't to say they're very happy about their lives.",
+          "spans": []
+        },
+        {
+          "en": "Not all types of freedom are the same in terms of happiness, however. Researchers have shown that economic freedom brings happiness, as does political and religious freedom. On the other hand, moral freedom——a lack of constraints on behavior——does not. People who feel they have unlimited moral choices in their lives when it comes to matters of sex or drugs, for example, tend to be unhappier than those who do not feel they have so many choices in life.",
+          "spans": []
+        },
+        {
+          "en": "Lessons for America",
+          "spans": []
+        },
+        {
+          "en": "The data tell us that what matters most for happiness is not having a lot of things but having healthy values. Without these values, our jobs and our economy will bring us joyless riches. The facts can help remind us of what we should be paying attention to, as individuals and as families, if we want to be happy, our happiness is simply too important to us——and to America——to do anything less.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "What will probably bring about overall happiness?",
+          "options": {
+            "A": "To be satisfied with one's job.",
+            "B": "To earn a lot of money.",
+            "C": "To work for big companies.",
+            "D": "To gain a college degree."
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Generally, men ________ in marriage than women in marriage.",
+          "options": {
+            "A": "are probably under greater pressure",
+            "B": "are more inclined to feel they are happy",
+            "C": "are less likely to state they are happy",
+            "D": "are contributing more to the family"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "According to the author, in what way can money bring happiness?",
+          "options": {
+            "A": "Buy anything you want.",
+            "B": "Give your money away.",
+            "C": "Pay to listen to a concert.",
+            "D": "Own a large amount of it."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "What rarely brings in happiness?",
+          "options": {
+            "A": "Religious freedom.",
+            "B": "Economic freedom.",
+            "C": "Political freedom.",
+            "D": "Moral freedom."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "阅读与对话",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Reading is thought to be a kind of conversation between the reader and the text. The reader puts questions, as it were, to the text and gets answers. In the light of these he puts further questions, and so on.",
+          "spans": []
+        },
+        {
+          "en": "For most of the time this \"conversation\" goes on below the level of consciousness: At times, however, we become aware of it. This is usually when we are running into difficulties, when mismatch is occurring between expectations and meaning. When successful matching is being experienced, our questioning of the text continues at the unconscious level.",
+          "spans": []
+        },
+        {
+          "en": "Different people converse with the text differently. Some stay very close to the words on the page; others take off imaginatively from the words, interpreting, criticizing, analyzing and examining. The former represents a kind of comprehension which is written in the text. The latter represents higher levels of comprehension. The balance between these is important, especially for advanced readers.",
+          "spans": []
+        },
+        {
+          "en": "There is another conversation which from our point of view is equally important, and that is to do not with what is read but with how it is read. We call this a “process” conversation as opposed to a “content” conversation. It is concerned not with meaning but with the strategies we employ in reading. If we are an advanced reader our ability to hold a process conversation with a text is usually pretty well developed. Not so our ability to hold a content conversation. It is precisely this kind of conversation that is of importance when we are seeking to develop our reading to meet the new demands being placed upon us by studying at a higher level.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "According to the author, when will our reading become conscious?",
+          "options": {
+            "A": "When the reader's expectations match with what is said in the text.",
+            "B": "When the reader has trouble understanding what the author says.",
+            "C": "When the reader asks tough questions and gets proper answers.",
+            "D": "When the reader understands a text with no difficulties."
+          }
+        },
+        {
+          "n": 56,
+          "stem": "At a lower level of comprehension, readers tend to ________",
+          "options": {
+            "A": "read a text slowly and carefully",
+            "B": "read without thinking hard",
+            "C": "interpret a text in their own way",
+            "D": "focus on the meaning of words only"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "A “process” conversation has to do with ________",
+          "options": {
+            "A": "the application of reading strategies",
+            "B": "matching our expectations with the meaning of a text",
+            "C": "the development of our ability to check the details",
+            "D": "determining the main idea of a text"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "According to the passage, it is of great importance for readers at a higher level to maintain a balance between ________.",
+          "options": {
+            "A": "conscious and unconscious levels of comprehension",
+            "B": "the reader's expectations and the meaning of a text",
+            "C": "lower and higher levels of comprehension",
+            "D": "interpreting and criticizing a text"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "贫困线",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "The poverty line is the lowest income that people need for an acceptable standard of living. People with income below the poverty line are considered poor. Economists study the causes of poverty in order to find solutions to the problem.",
+          "spans": []
+        },
+        {
+          "en": "About ten percent of the people in the United States are below the poverty line. However, if these people had stable jobs, they could have an acceptable standard of living, Economists suggest several reasons why poor people do not have jobs.",
+          "spans": []
+        },
+        {
+          "en": "For one thing, more than half of the people in the United States are not qualified to work. Over 40 percent of the poor people are children. By law, children less than 16 years old cannot work in many industries. And a large number of poor people are old. Many companies do not hire people over 65 years old.",
+          "spans": []
+        },
+        {
+          "en": "Some poor adults do not look for jobs for a variety of personal reasons: they are sick, they have family problems, or they do not believe that they can find a job. Other poor people look for a job but cannot find one. Many poor adults never went to high school. Therefore, when they look for jobs, they have few skills that they can offer.",
+          "spans": []
+        },
+        {
+          "en": "At the present time, the government thinks it can reduce poverty in the country in the following ways.",
+          "spans": []
+        },
+        {
+          "en": "First, if the national economy grows, companies hire more workers. Some of the poor may find a job, and they will no longer be below the poverty line.",
+          "spans": []
+        },
+        {
+          "en": "Second, if the government spends money on social programs, education and training for the poor people, the poor will have the skill to offer. Then it is more likely that they can find jobs.",
+          "spans": []
+        },
+        {
+          "en": "Finally, if the government distributes society's income differently, it raises some poor people above the poverty line. The government collects taxes from the non-poor and gives money to the poor. These payments to the poor are called welfare.",
+          "spans": []
+        },
+        {
+          "en": "Some economists are looking for better solutions to the poverty problem. However, at the present time, many people still depend on welfare to live a poor life.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "The author's main purpose to write this article is ________.",
+          "options": {
+            "A": "to inform us of what the poverty line is",
+            "B": "to explain why some people are poor",
+            "C": "to find solutions to the problem of poverty",
+            "D": "to show sympathy for those poor people"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "How many people are considered poor in the United States?",
+          "options": {
+            "A": "More than 50 percent.",
+            "B": "About 10 percent.",
+            "C": "Over 16 percent.",
+            "D": "Over 40 percent."
+          }
+        },
+        {
+          "n": 61,
+          "stem": "Most of the American poor people are not qualified for employment because ________.",
+          "options": {
+            "A": "they do not have motivation to work",
+            "B": "they are ill educated and have few skills",
+            "C": "they are too young or too old to work",
+            "D": "they have physical and family problems"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "What can we infer from the passage?",
+          "options": {
+            "A": "Better solutions to the poverty problems are not yet found.",
+            "B": "Welfare system will enable people to become rich.",
+            "C": "Poor people are bound to be rich if rich people help them.",
+            "D": "Employment is the best solution to the poverty problem."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section A English-Chinese Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Things like earning a master's degree don't make people happy over an extended period of time."
+        },
+        {
+          "n": 72,
+          "stem": "The data tell us that what matters most for happiness is not having a lot of things but having healthy values."
+        },
+        {
+          "n": 73,
+          "stem": "There is another conversation which from our point of view is equally important, and that is to do not with what is read but with how it is read."
+        },
+        {
+          "n": 74,
+          "stem": "The poverty line is the lowest income that people need for an acceptable standard of living. People with income below the poverty line are considered poor."
+        },
+        {
+          "n": 75,
+          "stem": "The government collects taxes from the non-poor and gives money to the poor. These payments to the poor are called welfare."
+        }
+      ],
+      "directions": "Directions: Translate the following sentences from the reading passages in Part III into Chinese."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section B Chinese-English Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "她还太小不能回答这个问题。"
+        },
+        {
+          "n": 77,
+          "stem": "据报导明年那里要修建一条新铁路。"
+        },
+        {
+          "n": 78,
+          "stem": "他们告诉我，到年底他们在一起工作就要满三十年了。"
+        },
+        {
+          "n": 79,
+          "stem": "今天早晨来找小杨的那个人你认识吗？"
+        },
+        {
+          "n": 80,
+          "stem": "你最好把毛衣穿上，外边相当冷。"
+        }
+      ],
+      "directions": "Directions: Translate the following Chinese sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write a short essay entitled How to Solve the Energy Problem. You should write at least 120 words following the outline given below:",
+        "1. 有人认为解决能源危机的方法是节约。",
+        "2. 有人则认为开发新的能源是最好的方法。",
+        "3. 我的看法。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力和阅读理解 B 节标为「略」。"
+}

@@ -1,0 +1,1263 @@
+{
+  "year": 2012,
+  "title": "2012 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x 40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "The police are ______ for the thief in the region now.",
+          "options": {
+            "A": "running",
+            "B": "reaching",
+            "C": "searching",
+            "D": "charging"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What is the reason for ______ on time?",
+          "options": {
+            "A": "not your coming",
+            "B": "you not come",
+            "C": "your not coming",
+            "D": "you not to come"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "The college is planning to offer more English courses to ______ the needs of beginners of English.",
+          "options": {
+            "A": "meet with",
+            "B": "meet",
+            "C": "supply",
+            "D": "satisfy with"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "He kept silent, so I couldn’t know ______ he agreed ______ not.",
+          "options": {
+            "A": "if; or",
+            "B": "whether; or",
+            "C": "either; or",
+            "D": "neither; nor"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "He had never given a speech to so many people, so he felt ____.",
+          "options": {
+            "A": "exciting",
+            "B": "stupid",
+            "C": "disappointed",
+            "D": "nervous"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "Once you arrive in a new place, you’d better ______ the local custom.",
+          "options": {
+            "A": "keep",
+            "B": "make",
+            "C": "follow",
+            "D": "return"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The manner ______ which he talked reminded us ______ his grandfather.",
+          "options": {
+            "A": "on; towards",
+            "B": "at; in",
+            "C": "for; by",
+            "D": "in; of"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "All of us still remember the terrible earthquake that ______ Wenchuan four years ago.",
+          "options": {
+            "A": "interrupted",
+            "B": "stuck",
+            "C": "knocked",
+            "D": "exploded"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "--“Our holiday cost a lot of money.” --“Did it? Well, that doesn’t matter ______ you enjoyed yourselves.”",
+          "options": {
+            "A": "unless",
+            "B": "as far as",
+            "C": "as long as",
+            "D": "until"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "I didn’t hear ______ because there was too much noise where I was sitting.",
+          "options": {
+            "A": "what did he say",
+            "B": "what he said",
+            "C": "what was he saying",
+            "D": "what for him to say"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "I found her sitting in the corner, reading ______ newspaper, with ______ in her eyes.",
+          "options": {
+            "A": "a; tear",
+            "B": "a piece; tears",
+            "C": "a; tears",
+            "D": "a piece of; tear"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "____ you decide to do, you should try to make it a success.",
+          "options": {
+            "A": "If only",
+            "B": "Unless",
+            "C": "Wherever",
+            "D": "Whatever"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "So loudly ______ that all the people in the room got a fright.",
+          "options": {
+            "A": "he shouted",
+            "B": "shout he",
+            "C": "did he shout",
+            "D": "he did shout"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Let’s put the matter to the vote and not waste our time arguing about it, ____?",
+          "options": {
+            "A": "shall we",
+            "B": "can we",
+            "C": "may I",
+            "D": "will you"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "You children must stop ______ me by asking for candy all day long. I am ______ every day by the slow bus service in this town.",
+          "options": {
+            "A": "annoyed, annoying",
+            "B": "to annoy, annoying",
+            "C": "annoying; annoying",
+            "D": "annoying; annoyed"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "He ______ by his sister at that moment.",
+          "options": {
+            "A": "happened to see",
+            "B": "was happened to see",
+            "C": "was happened to be seen",
+            "D": "happened to be seen"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "We consider ______ the machine should be adjusted each time it is used.",
+          "options": {
+            "A": "that it necessary",
+            "B": "necessary it that",
+            "C": "it that necessary",
+            "D": "it necessary that"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "--“I don’t drink coffee at all” --“______.”",
+          "options": {
+            "A": "So don’t I",
+            "B": "I do either",
+            "C": "Nor I do",
+            "D": "Neither do I"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "He made another wonderful discovery, ______ of great importance to science.",
+          "options": {
+            "A": "which I think is",
+            "B": "which I think it is",
+            "C": "which I think it",
+            "D": "I think is"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "His fellow workers saw him fall down and blood came out from the open ____.",
+          "options": {
+            "A": "wound",
+            "B": "injury",
+            "C": "hurt",
+            "D": "damage"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "She heard a continual strange noise coming from the next room, her heart ______ fast.",
+          "options": {
+            "A": "beat",
+            "B": "beats",
+            "C": "beating",
+            "D": "beaten"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "--You should have thanked her before you left. --I meant ______, but when I was leaving I couldn’t find her anywhere.",
+          "options": {
+            "A": "to do",
+            "B": "to",
+            "C": "doing",
+            "D": "doing so"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "He is the sort of businessman who would do anything in his ______ of profit.",
+          "options": {
+            "A": "pursuit",
+            "B": "catch",
+            "C": "grasp",
+            "D": "master"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Either of ______ is quit capable of the work.",
+          "options": {
+            "A": "girl",
+            "B": "the girls",
+            "C": "girls",
+            "D": "the girl"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "This treatment works for people of all ages, for the baby ______ for the old man.",
+          "options": {
+            "A": "as far as",
+            "B": "as much as",
+            "C": "as long as",
+            "D": "as well as"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "I like watching TV ______ to the cinema.",
+          "options": {
+            "A": "more than to go",
+            "B": "than going",
+            "C": "more than going",
+            "D": "rather than to go"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Until then, his family ______ from him for six months.",
+          "options": {
+            "A": "didn’t hear",
+            "B": "hasn’t been hearing",
+            "C": "hasn’t heard",
+            "D": "hadn’t heard"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "--“Have you finished reading the novel?” --“Not yet. I’m afraid I need ______ couple of days to finish it.”",
+          "options": {
+            "A": "several",
+            "B": "another",
+            "C": "some other",
+            "D": "other"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I’d like to see him in my office ______ he arrives.",
+          "options": {
+            "A": "for the moment",
+            "B": "the moment",
+            "C": "in a moment",
+            "D": "at any moment"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "A new technique ______, the output as a whole increased by 20 percent.",
+          "options": {
+            "A": "working out",
+            "B": "having worked out",
+            "C": "to have been worked out",
+            "D": "having been worked out"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Tom’s bedroom was in a ______, for books and papers were here and there.",
+          "options": {
+            "A": "litter",
+            "B": "disorder",
+            "C": "rubbish",
+            "D": "mess"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "A car ______ Jane’s cat and sped away.",
+          "options": {
+            "A": "ran over",
+            "B": "ran into",
+            "C": "ran through",
+            "D": "ran down"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "______ idea of ______ sounds much better than Clare’s.",
+          "options": {
+            "A": "The; hers",
+            "B": "That; her",
+            "C": "That; her’s",
+            "D": "One; her"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "I made this myself but it was ______ who taught me.",
+          "options": {
+            "A": "he",
+            "B": "him",
+            "C": "himself",
+            "D": "by him"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "It was in the factory ______ you worked five years ago ______ you learned the technique.",
+          "options": {
+            "A": "that; where",
+            "B": "where: when",
+            "C": "where; where",
+            "D": "where; that"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "We must get there before 7 o’clock. That’s ______ we have to start so early.",
+          "options": {
+            "A": "the reason that",
+            "B": "the reason for why",
+            "C": "why that",
+            "D": "why"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "You can only fly to London this evening ______ you don’t mind changing planes in Paris.",
+          "options": {
+            "A": "except",
+            "B": "provided",
+            "C": "although",
+            "D": "where"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "______ looked up in alarm.",
+          "options": {
+            "A": "All the present women",
+            "B": "All the women present",
+            "C": "The all women present",
+            "D": "The all present women"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "The cost of living in Glasgow is among the lowest in Britain, ______ the quality of life is probably one of the highest.",
+          "options": {
+            "A": "since",
+            "B": "when",
+            "C": "as",
+            "D": "while"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "--Do you like the material? --Yes, it ______ very soft.",
+          "options": {
+            "A": "felling",
+            "B": "felt",
+            "C": "feels",
+            "D": "is felt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x 20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "He has been called the \"missing link.\" Half-man, half-beast. He is supposed to live in the highest mountain in the world---Mount Everest.",
+          "spans": []
+        },
+        {
+          "en": "He is known as the Abominable Snowman. The __41__ of the Snowman has been around for __42__. Climbers in the 1920s reported finding marks like those of human feet high up on the side of Mount Everest. The native people said they __43__ this creature and called it the \"Yeti,\" and they said that they had __44__ caught Yetis on two occasions __45__ none has ever been produced as evidence (证据).",
+          "spans": [
+            [
+              43,
+              49,
+              41
+            ],
+            [
+              85,
+              91,
+              42
+            ],
+            [
+              229,
+              235,
+              43
+            ],
+            [
+              304,
+              310,
+              44
+            ],
+            [
+              341,
+              347,
+              45
+            ]
+          ]
+        },
+        {
+          "en": "Over the years, the story of the Yetis has __46__. In 1951, Eric Shipton took photographs of a set of tracks in the snow of Everest. Shipton believed that they were not __47__ the tracks of a monkey or bear and __48__ that the Abominable Snowman might really __49__.",
+          "spans": [
+            [
+              43,
+              49,
+              46
+            ],
+            [
+              169,
+              175,
+              47
+            ],
+            [
+              211,
+              217,
+              48
+            ],
+            [
+              259,
+              265,
+              49
+            ]
+          ]
+        },
+        {
+          "en": "Further efforts have been made to find out about Yetis. But the only things people have ever found were __50__ footprints. Most believe the footprints are nothing more than __51__ animal tracks, which had been made __52__ as they melted (融化) and refroze in the snow. __53__, in 1964, a Russian scientist said that the Abominable Snowman was __54__ and was a remaining link with the prehistoric humans. But, __55__, no evidence has ever __56__ been produced.",
+          "spans": [
+            [
+              104,
+              110,
+              50
+            ],
+            [
+              173,
+              179,
+              51
+            ],
+            [
+              215,
+              221,
+              52
+            ],
+            [
+              267,
+              273,
+              53
+            ],
+            [
+              341,
+              347,
+              54
+            ],
+            [
+              407,
+              413,
+              55
+            ],
+            [
+              436,
+              442,
+              56
+            ]
+          ]
+        },
+        {
+          "en": "These days, only a few people continue to take the story of the Abominable Snowman __57__. But if they ever __58__ catching one, they may face a real __59__: Would they put it in a __60__ or give it a room in a hotel?",
+          "spans": [
+            [
+              83,
+              89,
+              57
+            ],
+            [
+              108,
+              114,
+              58
+            ],
+            [
+              150,
+              156,
+              59
+            ],
+            [
+              181,
+              187,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "event",
+            "B": "story",
+            "C": "adventure",
+            "D": "description"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "centuries",
+            "B": "too long",
+            "C": "some time",
+            "D": "many years"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "heard from",
+            "B": "cared for",
+            "C": "knew of",
+            "D": "read about"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "even",
+            "B": "hardly",
+            "C": "certainly",
+            "D": "probably"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "as",
+            "B": "though",
+            "C": "when",
+            "D": "until"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "developed",
+            "B": "changed",
+            "C": "occurred",
+            "D": "continued"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "entirely",
+            "B": "naturally",
+            "C": "clearly",
+            "D": "simply"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "found",
+            "B": "declared",
+            "C": "felt",
+            "D": "doubted"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "exist",
+            "B": "escape",
+            "C": "disappear",
+            "D": "return"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "clearer",
+            "B": "more",
+            "C": "possible",
+            "D": "rare"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "huge",
+            "B": "recent",
+            "C": "ordinary",
+            "D": "frightening"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "strange",
+            "B": "large",
+            "C": "deep",
+            "D": "rough"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "In the end",
+            "B": "Therefore",
+            "C": "After all",
+            "D": "However"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "imagined",
+            "B": "real",
+            "C": "special",
+            "D": "familiar"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "so",
+            "B": "besides",
+            "C": "again",
+            "D": "instead"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "right",
+            "B": "actually",
+            "C": "normally",
+            "D": "particularly"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "lightly",
+            "B": "jokingly",
+            "C": "seriously",
+            "D": "properly"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "succeed in",
+            "B": "insist on",
+            "C": "depend on",
+            "D": "join in"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "decision",
+            "B": "situation",
+            "C": "subject",
+            "D": "problem"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "zoo",
+            "B": "mountain",
+            "C": "museum",
+            "D": "laboratory"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "I’m a Chinese student studying in Canada. I have been a boarder with the Carsons for more than a year and a half.",
+          "spans": []
+        },
+        {
+          "en": "The Carsons live in their own house, which has four bedrooms including the one in the basement(底层) which I live in. Judy does all the work in the house and Andrew is responsible for the work in the garden. When they go out in the evening, they often ask me to look after their children.",
+          "spans": []
+        },
+        {
+          "en": "Judy’s parents, Mr. and Mrs. Morris, lived in another city. Judy was their only child and naturally they doted on(溺爱) Judy’s children. They often sent the children presents.",
+          "spans": []
+        },
+        {
+          "en": "Last April Mr. Morris died. Now that Mrs. Morris was quite alone, I expected that Judy would want her to come and live with them. One day, Margaret told me grandma was coming to live with them and her daddy and mummy would want my room back. The news didn’t surprise me and the next day I went to Judy and asked her about it. I said I couldn’t think of living in their basement room any longer if it was needed for Mrs. Morris. Judy seemed surprised at first. Then she told me there was no deed for me to move, for they hadn’t yet come to any decision about her mother coming to live with them. “Naturally I’m worried about my mother. She has been in poor health.” She smiled sadly and added. “To be honest, Andrew and my mother have never got on well. We’ll wait a bit and see what happens. Perhaps Mother will be all right living herself, or perhaps they will both change their minds.”",
+          "spans": []
+        },
+        {
+          "en": "That was six months ago. During this time I’ve heard that Mrs. Morris has had two illnesses and that her health has got worse. A nursing home was mentioned once but Mrs. Morris refused to go there. So up to now she’s still living alone and I’m still living in the basement room.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "What is the relationship between the speaker and the Carsons?",
+          "options": {
+            "A": "He is a brother of Andrew Carson.",
+            "B": "He is a close friend of the Carsons.",
+            "C": "He is a student of Judy Carson.",
+            "D": "He is a student who pays to live and have meals at the Carsons’ house."
+          }
+        },
+        {
+          "n": 62,
+          "stem": "Why did the speaker expect Mrs. Morris to come to live with her daughter?",
+          "options": {
+            "A": "Because Mr. Morris was dead.",
+            "B": "Because Mrs. Morris suffered from illness.",
+            "C": "Because Mrs. Morris lived all by herself.",
+            "D": "Because of all the reasons mentioned in A, B and C."
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Which of the following statements is NOT true according to the passage?",
+          "options": {
+            "A": "Mrs. Morris loved her grandchildren very much.",
+            "B": "Judy had no brothers or sisters to look after her mother.",
+            "C": "Mrs. Morris was coming to live with the Carsons, so they asked the speaker to move.",
+            "D": "The Carsons once suggested that Mrs. Morris go to live in a nursing home."
+          }
+        },
+        {
+          "n": 64,
+          "stem": "Why didn’t Mrs. Morris come to live with her daughter’s family?",
+          "options": {
+            "A": "Because the speaker lived in the basement room and there was no other room for her to live in.",
+            "B": "Because she did not have a good relationship with her son-in-law.",
+            "C": "Because she was in rather poor health and could not come.",
+            "D": "Because she did not want to leave her own house."
+          }
+        },
+        {
+          "n": 65,
+          "stem": "Which of the following would be the best title for the passage?",
+          "options": {
+            "A": "My Landlady.",
+            "B": "The Boarder.",
+            "C": "Family Relationships is Canada.",
+            "D": "Nursing Homes and the Aged."
+          }
+        }
+      ],
+      "topic": "加拿大的寄宿生活",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Overhead bridges are found in many parts of Beijing, especially in places where traffic is very heavy and crossing the road is dangerous.",
+          "spans": []
+        },
+        {
+          "en": "The purpose of these bridges is to enable pedestrians to cross roads safely. Overhead bridges are used in very much the same way as zebra crossings. They are more efficient although less convenient because people have to climb up a long flight of steps. This is inconvenient especially to older people. When pedestrians use an overhead bridge, they do not hold up traffic. However, when they cross a busy road using a zebra crossing, traffic is held up. This is why the government has built many overhead bridges to help pedestrians and to keep traffic moving at the same time.",
+          "spans": []
+        },
+        {
+          "en": "The government of Beijing has spent a large amount of money on building these bridges. For their own safety, pedestrians should be encouraged to use them instead of risking their lives by dashing across the road. Old people, however, may find it a little difficult climbing up and down the steps, but it is still much safer than walking across the road with all the danger of moving traffic.",
+          "spans": []
+        },
+        {
+          "en": "Overhead bridges serve a very useful purpose. Pedestrians, both old and young, should make it a habit to use them. This will prevent unnecessary accidents and loss of life.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "What is the advantage of overhead bridges mentioned in this passage?",
+          "options": {
+            "A": "Taller trucks can pass under them.",
+            "B": "Pedestrians can climb up and have a view of the city.",
+            "C": "They are safer for pedestrians and can keep traffic moving at the same time.",
+            "D": "They are easier and more convenient for the pedestrians."
+          }
+        },
+        {
+          "n": 67,
+          "stem": "Why were overhead bridges built in Beijing?",
+          "options": {
+            "A": "Because they prevent traffic from being held up.",
+            "B": "Because they provide an easy way for the drivers to cross the road.",
+            "C": "Because they save money for the government.",
+            "D": "Because they save time for the pedestrians."
+          }
+        },
+        {
+          "n": 68,
+          "stem": "Which of the following statements is true according to the passage?",
+          "options": {
+            "A": "Overhead bridges are found in every part of Beijing.",
+            "B": "Overhead bridges are only found in the centre of Beijing.",
+            "C": "Overhead bridges are found in many parts of big cities in China.",
+            "D": "Overhead bridges are found in places where traffic is heavy."
+          }
+        },
+        {
+          "n": 69,
+          "stem": "The underlined words “a zebra crossing” probably mean ______.",
+          "options": {
+            "A": "a safe place across a road for pedestrians to walk across the road",
+            "B": "a wild animal from Africa that looks like a horse with broad dark brown and white stripes on its body",
+            "C": "a safe place across a road for zebras to walk across the road",
+            "D": "a safe place across a road for children to play a game"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "What is the writer’s attitude towards overhead bridges?",
+          "options": {
+            "A": "It is inconvenient to older people to walk across the road.",
+            "B": "It is much safer for pedestrians though climbing up and down the steps may be a little difficult,",
+            "C": "An overhead bridge is more beautiful than a zebra crossing.",
+            "D": "To build overhead bridges is the business of the government."
+          }
+        }
+      ],
+      "topic": "北京的人行天桥",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "There was a time when, if a lady got onto a crowded bus or train, a gentleman would immediately stand up and offer his seat. But now, things are different. Today a gentleman will probably look out of the window or if he feels a bit shy, hide behind his newspaper. Either way, the lady will have to stand until someone else gets off.",
+          "spans": []
+        },
+        {
+          "en": "You can’t entirely blame men for this change in manners, though. Gone are the days when women could be referred to as weaker without causing trouble. A whole generation of women has grown up demanding equality with men, not just equality in jobs or education, but in social life. Hold a door open for some women and you are likely to get an angry lecture on treating women as inferiors(能力低下的人) unable to open doors for themselves. Take a girl out for meal and she’ll probably insist on paying her share of the bill. On second thoughts, that is perhaps not a bad idea.",
+          "spans": []
+        },
+        {
+          "en": "It’s no wonder then, that men have given up some ways of politeness and consideration which they used to show towards women. On the other hand, the man’s active politeness is perhaps slowly being replaced by true consideration for the needs and feelings of women, so that men can see women as equal human beings, rather than as weakers or something that can be used to please men.",
+          "spans": []
+        },
+        {
+          "en": "Maybe it is worth women’s while to stand in the bus or train.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Today, when a lady gets on a crowed bus or train, a gentleman would probably ____.",
+          "options": {
+            "A": "stand up and offer her his seat",
+            "B": "read his newspaper",
+            "C": "look out of the window",
+            "D": "not stand up and offer her his seat"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "What men do towards women on a crowded bus or train today is______.",
+          "options": {
+            "A": "really bad",
+            "B": "strange enough",
+            "C": "not entirely wrong",
+            "D": "entirely wrong"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "The new generation of women wants to be ____.",
+          "options": {
+            "A": "treated not as the weaker sex",
+            "B": "treated as the weaker sex",
+            "C": "cared for on buses and trains",
+            "D": "better treated than before"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "According to the passage, which of the following is not correct?",
+          "options": {
+            "A": "Some women may get angry if you open the door for them.",
+            "B": "Girls don’t want you to pay for meal at all",
+            "C": "Some women may criticize you if you show too much politeness to them",
+            "D": "A girl may be unhappy if you insist on paying her share of the bill."
+          }
+        },
+        {
+          "n": 75,
+          "stem": "From the passage, we know that ____.",
+          "options": {
+            "A": "women need true consideration of their needs and feelings",
+            "B": "men have given up some politeness they used to show to women",
+            "C": "women often get angry if you’re polite to them",
+            "D": "women should stand in the bus or train"
+          }
+        }
+      ],
+      "topic": "公共交通上的礼让",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "“Family” is of course an elastic word. But when British people say that their society is based on family life, they are thinking of “family” in its narrow, peculiarly European sense of mother, father and children living together alone in their own house as an economic and social unit. Thus, every British marriage indicates the beginning of a new and independent family---hence the tremendous importance of marriage in British life.",
+          "spans": []
+        },
+        {
+          "en": "For both the man and the woman, marriage means leaving one’s parents and starting one’s own life. The man’s first duty will then be to his wife, and the wife’s to her husband. He will be entirely responsible for her financial support, and she for the running of the new home. Their children will be their common responsibility and theirs alone. Neither the wife’s parents nor the husband’s, nor their brothers or sisters, aunts or uncles, have any right to interfere with them---they are their own masters.",
+          "spans": []
+        },
+        {
+          "en": "Readers of novels like Jane Austen’s Pride and Prejudice will know that in former times marriage among wealthy families were arranged by the girl’s parents, that is, it was the parents’ duty to find a suitable husband for their daughter, preferably a rich one, and by skillful encouragement to lead him eventually to ask their permission to marry her. Until that time, the girl was protected and maintained in the parents’ home, and the financial relief of getting rid of her could be seen in their giving the newly married pair a sum of money called a dowry. It is very different today. Most girls of today get a job when they leave school and become financially independent before their marriage. This has had two results. A girl chooses her own husband, and she gets no dowry.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "What does the author mean by “Family is of course an elastic word”?",
+          "options": {
+            "A": "Different families have different ways of life.",
+            "B": "Different definitions could be given to the word.",
+            "C": "Different nations have different families.",
+            "D": "Different times produce different families."
+          }
+        },
+        {
+          "n": 77,
+          "stem": "For an English family, the husband’s duty is ____.",
+          "options": {
+            "A": "supporting the family while the wife is financial",
+            "B": "defending the family while the wife is running the home",
+            "C": "financial while the wife is running the home",
+            "D": "independent while the wife is dependent"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "Everything is decided in a family ____.",
+          "options": {
+            "A": "by the couple",
+            "B": "with the help of their parents",
+            "C": "by brothers and sisters",
+            "D": "with the help of aunts and uncles"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "What is TEUE concerning the book Pride and Prejudice?",
+          "options": {
+            "A": "It is the best book on marriage.",
+            "B": "It is a handbook of marriage.",
+            "C": "It gives quite some idea of English social life in the past.",
+            "D": "It provides a lot of information of former time wealthy families."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "With regard to marriage in Britain, present-day girls differ from former time girls in ____.",
+          "options": {
+            "A": "the right to marry",
+            "B": "more parental support",
+            "C": "choosing husbands",
+            "D": "social position"
+          }
+        }
+      ],
+      "topic": "英国人的家庭观念",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "你跟你的同学相处的好吗？"
+        },
+        {
+          "n": 82,
+          "stem": "使我们失望的是，他没有恪守诺言。"
+        },
+        {
+          "n": 83,
+          "stem": "我前天收到了一封用法语写的信。"
+        },
+        {
+          "n": 84,
+          "stem": "他年纪轻轻就已经成为了世界上最杰出的艺术家之一。"
+        },
+        {
+          "n": 85,
+          "stem": "就是在那个电影院我们第一次相遇。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "He talks about you nine times out of ten when we have a chat."
+        },
+        {
+          "n": 87,
+          "stem": "This is the last thing I would ever want to do."
+        },
+        {
+          "n": 88,
+          "stem": "Not all the new drugs have been sufficiently tested for safety."
+        },
+        {
+          "n": 89,
+          "stem": "We will not make greater progress unless we face up any difficulties bravely."
+        },
+        {
+          "n": 90,
+          "stem": "We are used to thinking that women enjoy shopping more than men."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1.5 x 10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "It was kind of him to meet me at the station and drove me to his home.",
+          "options": {
+            "A": "was",
+            "B": "meet",
+            "C": "drove",
+            "D": "his home"
+          },
+          "correction": true
+        },
+        {
+          "n": 92,
+          "stem": "A house built of brick lasts longer than the one that is made of woods.",
+          "options": {
+            "A": "built",
+            "B": "brick",
+            "C": "that",
+            "D": "woods"
+          },
+          "correction": true
+        },
+        {
+          "n": 93,
+          "stem": "Neither he nor his two brothers was responsible for the fire which had caused great losses to the family.",
+          "options": {
+            "A": "Neither",
+            "B": "was",
+            "C": "for",
+            "D": "had caused"
+          },
+          "correction": true
+        },
+        {
+          "n": 94,
+          "stem": "The professor’s lecture on grammar was three hours long and Sam felt very boring.",
+          "options": {
+            "A": "professor’s",
+            "B": "was",
+            "C": "long",
+            "D": "boring"
+          },
+          "correction": true
+        },
+        {
+          "n": 95,
+          "stem": "I asked him where he’d like to go to.",
+          "options": {
+            "A": "asked",
+            "B": "where",
+            "C": "like",
+            "D": "go to"
+          },
+          "correction": true
+        },
+        {
+          "n": 96,
+          "stem": "The climate here is often said to be similar in that of Japan.",
+          "options": {
+            "A": "climate",
+            "B": "here",
+            "C": "in",
+            "D": "that"
+          },
+          "correction": true
+        },
+        {
+          "n": 97,
+          "stem": "Although he is considered a great writer, but his works are not widely read.",
+          "options": {
+            "A": "considered",
+            "B": "but",
+            "C": "are",
+            "D": "read"
+          },
+          "correction": true
+        },
+        {
+          "n": 98,
+          "stem": "Without the sun we would freeze to die and starve in almost total darkness.",
+          "options": {
+            "A": "Without",
+            "B": "would",
+            "C": "die",
+            "D": "in"
+          },
+          "correction": true
+        },
+        {
+          "n": 99,
+          "stem": "Japan, after the Second World War, grew into an industrial country rapid.",
+          "options": {
+            "A": "the",
+            "B": "grew into",
+            "C": "industrial",
+            "D": "rapid"
+          },
+          "correction": true
+        },
+        {
+          "n": 100,
+          "stem": "I’m afraid that I have to stop to talk with you because I have to go to the doctor’s for my toothache.",
+          "options": {
+            "A": "afraid",
+            "B": "to talk",
+            "C": "because",
+            "D": "the doctor’s"
+          },
+          "correction": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 X 1 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are supposed to write a composition on the topic The popularity of Microblog. You should write at least 120 words, and base your composition on the.",
+        "The popularity of Microblog",
+        "1.现代社会利用微博进行交流越来越普遍；",
+        "2.微博流行的原因；",
+        "3.自己的看法。"
+      ]
+    }
+  ]
+}

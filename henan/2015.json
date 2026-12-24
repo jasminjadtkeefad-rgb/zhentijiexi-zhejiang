@@ -1,0 +1,1184 @@
+{
+  "year": 2015,
+  "title": "2015 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Both the pink and the blue dresses are pretty but I like the ______ better.",
+          "options": {
+            "A": "earlier",
+            "B": "beginner",
+            "C": "former",
+            "D": "first"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "He made a ______ to let all children learn English, but he soon found it impossible without an online course.",
+          "options": {
+            "A": "confinement",
+            "B": "commitment",
+            "C": "conception",
+            "D": "commission"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "The people living in these apartments have free ______ to that swimming pool.",
+          "options": {
+            "A": "access",
+            "B": "excess",
+            "C": "excursion",
+            "D": "recreation"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "He ______ the old man with 10 pounds for bringing back the lost dog.",
+          "options": {
+            "A": "reward",
+            "B": "prized",
+            "C": "gave",
+            "D": "paid"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "He said he would never be intimidated ______ what he didn't like by big names.",
+          "options": {
+            "A": "do",
+            "B": "to do",
+            "C": "did",
+            "D": "into doing"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "I'm sorry to have ______ you with so many questions on such an occasion.",
+          "options": {
+            "A": "interfered",
+            "B": "offended",
+            "C": "impressed",
+            "D": "disturbed"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "I only work ______ weekdays, not ______ weekends.",
+          "options": {
+            "A": "on...on",
+            "B": "at...at",
+            "C": "on...at",
+            "D": "at...on"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "She grabbed the soap and washed ______.",
+          "options": {
+            "A": "thoroughly",
+            "B": "thorough",
+            "C": "although",
+            "D": "though"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Piano is a popular ______.",
+          "options": {
+            "A": "machine",
+            "B": "instrument",
+            "C": "equipment",
+            "D": "tool"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "We are all ______ at the way her husband treated her.",
+          "options": {
+            "A": "disgusting",
+            "B": "disgusted",
+            "C": "disgustful",
+            "D": "disgust"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "There are many proverbs in Chinese. ______, there are also many proverbs in English.",
+          "options": {
+            "A": "Meanwhile",
+            "B": "Similarly",
+            "C": "Usually",
+            "D": "Typically"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Many youngsters ______ pop songs to old songs. They think pop singers are very cool.",
+          "options": {
+            "A": "suppose",
+            "B": "prefer",
+            "C": "suggest",
+            "D": "expect"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "The engineer tried to ______ the problem with several drawings.",
+          "options": {
+            "A": "Recognize",
+            "B": "impress",
+            "C": "illustrate",
+            "D": "identify"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "She ______ to book a seat on the next flight.",
+          "options": {
+            "A": "pushed",
+            "B": "drew",
+            "C": "rushed",
+            "D": "stroke"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "His favorite ______ is playing drums.",
+          "options": {
+            "A": "pastime",
+            "B": "action",
+            "C": "habit",
+            "D": "moment"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "______ weather may be too hot to the tourists.",
+          "options": {
+            "A": "So",
+            "B": "Such",
+            "C": "What",
+            "D": "Which"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "He ______ yesterday morning, and would stay for three days.",
+          "options": {
+            "A": "checked up",
+            "B": "checked on",
+            "C": "checked out",
+            "D": "checked in"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "There is absolutely no need to ______. We will return to the airport very soon.",
+          "options": {
+            "A": "panic",
+            "B": "terror",
+            "C": "fright",
+            "D": "rage"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "I'd like to ______ my parents' greetings to you and your family.",
+          "options": {
+            "A": "confront",
+            "B": "display",
+            "C": "consult",
+            "D": "convey"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "The new look of the city has ______ a deep impression on those foreign visitors.",
+          "options": {
+            "A": "left",
+            "B": "kept",
+            "C": "marked",
+            "D": "remained"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "It is ______ impossible to work with this noise around.",
+          "options": {
+            "A": "especially",
+            "B": "absolutely",
+            "C": "unreasonably",
+            "D": "unusually"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "A ______ person is extremely thin, in a way that you find unattractive.",
+          "options": {
+            "A": "lonely",
+            "B": "mean",
+            "C": "brave",
+            "D": "skinny"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "Why is it ______ the more connected we get, the more disconnected I feel?",
+          "options": {
+            "A": "that",
+            "B": "whether",
+            "C": "what",
+            "D": "which"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "I was now in a relaxed mood and had no desire ______ the man make a fool of himself.",
+          "options": {
+            "A": "see",
+            "B": "to see",
+            "C": "seeing",
+            "D": "seen"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "why ______ me to do it ______ you can do it yourself?",
+          "options": {
+            "A": "asking; though",
+            "B": "ask; when",
+            "C": "to ask; since",
+            "D": "asked; while"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "I was too ______ to ask him for help.",
+          "options": {
+            "A": "embarrassed",
+            "B": "embarrassing",
+            "C": "thrilled",
+            "D": "thrilling"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Over-working can be a ______ on both body and mind.",
+          "options": {
+            "A": "task",
+            "B": "burden",
+            "C": "bother",
+            "D": "weight"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "The first soon ______ the whole town.",
+          "options": {
+            "A": "spread through",
+            "B": "spread down",
+            "C": "spread over",
+            "D": "spread out"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The accident in which two people were seriously injured resulted ______ careless driving.",
+          "options": {
+            "A": "in",
+            "B": "from",
+            "C": "on",
+            "D": "of"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "Law school doesn't ______ as many years as medical school does.",
+          "options": {
+            "A": "take",
+            "B": "cost",
+            "C": "spend",
+            "D": "pay"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "______ opposing views, our boss declared that the company would enter the furniture market.",
+          "options": {
+            "A": "Despite of",
+            "B": "Although",
+            "C": "Though",
+            "D": "In spite of"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "People ______ believe that the sun went around the earth.",
+          "options": {
+            "A": "would",
+            "B": "be used to",
+            "C": "will",
+            "D": "used to"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "When I saw the expression on his face, I realized he is ______ agreement with me.",
+          "options": {
+            "A": "in",
+            "B": "for",
+            "C": "to",
+            "D": "on"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "She didn't want to go to Africa: probably ______ the weather is too hot.",
+          "options": {
+            "A": "for",
+            "B": "because",
+            "C": "since",
+            "D": "as"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "She is very ______ to her ugly appearance.",
+          "options": {
+            "A": "sensible",
+            "B": "sensitive",
+            "C": "sense",
+            "D": "sentimental"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "It was only a ______ injury, not all that serious.",
+          "options": {
+            "A": "slight",
+            "B": "special",
+            "C": "similar",
+            "D": "substantial"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "They were ______ white.",
+          "options": {
+            "A": "dressed",
+            "B": "put on",
+            "C": "dressed up",
+            "D": "dressed in"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "My children are looking forward to ______ a trip to Paris.",
+          "options": {
+            "A": "make",
+            "B": "making",
+            "C": "be making",
+            "D": "have made"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "______ he tried to explain any new idea, he just couldn't make himself understood.",
+          "options": {
+            "A": "Whoever",
+            "B": "Whatever",
+            "C": "Wherever",
+            "D": "Whenever"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Because they are ______ a date, many of us believe that they are in love.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "out",
+            "D": "at"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "People's attitude (41) gift-giving may (42) from country to country, (43) the desire to convey a feeling of friendship is universal. Here is an example to (44) the differences.",
+          "spans": [
+            [
+              18,
+              22,
+              41
+            ],
+            [
+              39,
+              43,
+              42
+            ],
+            [
+              69,
+              73,
+              43
+            ],
+            [
+              155,
+              159,
+              44
+            ]
+          ]
+        },
+        {
+          "en": "Japan is a (45) country. It is not (46) in Japan to offer a gift to a person who is (47) or has been helpful. When people do that, the gifts (48) be substantial and expensive. (49), at least in the typical Japanese style, it is not (50) to attach a thank-you note or card to the gift. Japanese people may express their (51) and friendship directly through the gift they have (52) and given to the person they love and respect.",
+          "spans": [
+            [
+              11,
+              15,
+              45
+            ],
+            [
+              35,
+              39,
+              46
+            ],
+            [
+              84,
+              88,
+              47
+            ],
+            [
+              141,
+              145,
+              48
+            ],
+            [
+              176,
+              180,
+              49
+            ],
+            [
+              232,
+              236,
+              50
+            ],
+            [
+              319,
+              323,
+              51
+            ],
+            [
+              375,
+              379,
+              52
+            ]
+          ]
+        },
+        {
+          "en": "In (53), you are likely to get more cards (54) gifts in the United States. A card may come with a small gift or no gift at all. In general, American people don't (55) very much whether the gift is expensive or not. As a matter of (56), your gift to them would be (57) all the more if you made it yourself (58) buying it from a store. And the words on the card seem to be the most important thing. (59) someone does not have a card on hand, he or she would write you a thank-you note on a piece of paper, give it to you (60) or put it in your pigeon hole.",
+          "spans": [
+            [
+              3,
+              7,
+              53
+            ],
+            [
+              42,
+              46,
+              54
+            ],
+            [
+              162,
+              166,
+              55
+            ],
+            [
+              230,
+              234,
+              56
+            ],
+            [
+              263,
+              267,
+              57
+            ],
+            [
+              305,
+              309,
+              58
+            ],
+            [
+              397,
+              401,
+              59
+            ],
+            [
+              519,
+              523,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "towards",
+            "B": "in",
+            "C": "on",
+            "D": "of"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "differ",
+            "B": "change",
+            "C": "vary",
+            "D": "become"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "if",
+            "B": "even though",
+            "C": "so",
+            "D": "thus"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "argue",
+            "B": "prove",
+            "C": "against",
+            "D": "illustrate"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "gift give",
+            "B": "gift-giving",
+            "C": "give receive",
+            "D": "gift-receiving"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "unusual",
+            "B": "common",
+            "C": "unique",
+            "D": "extraordinary"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "coming",
+            "B": "going",
+            "C": "leaving",
+            "D": "staying"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "is likely to",
+            "B": "tend to",
+            "C": "turn to",
+            "D": "like to"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "However",
+            "B": "Despite",
+            "C": "But",
+            "D": "Thus"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "ordered",
+            "B": "demanded",
+            "C": "required",
+            "D": "suggested"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "purposes",
+            "B": "sympathy",
+            "C": "apologies",
+            "D": "gratitude"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "select",
+            "B": "selecting",
+            "C": "chosen",
+            "D": "choose"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "comparison",
+            "B": "contrast",
+            "C": "contract",
+            "D": "contrary"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "as",
+            "B": "than",
+            "C": "to",
+            "D": "then"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "care for",
+            "B": "care about",
+            "C": "care",
+            "D": "care to"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "truth",
+            "B": "finding",
+            "C": "fact",
+            "D": "case"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "appreciated",
+            "B": "regarded",
+            "C": "received",
+            "D": "supposed"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "instead of",
+            "B": "when",
+            "C": "instead",
+            "D": "despite of"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "Whether",
+            "B": "Since",
+            "C": "As",
+            "D": "When"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "in person",
+            "B": "in man",
+            "C": "by person",
+            "D": "for person"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "When I was studying English at a training center in Washington D.C. in 1998, I shared a house with two young Americans, Jim, and Steve. Jim was studying French and Steve Chinese, both at the Foreign Service Institute. We shared many things in common, but we also thought and acted quite differently. Steve was interested in speaking Chinese. He always tried every opportunity to talk with me with his very English-like pronunciation. I was often touched with his diligence. However, I wanted to practice English with him, too. So we often speak at the same time in the other's mother tongue. Jim was fresh from college and the youngest of the three. He was going out all the time. The only time we met was at breakfast. There was a small round table in our kitchen, where we sat around to enjoy our food. Steve had Chinese fast food such as dumplings or noodles, and I ate bread and boiled eggs. But Jim often just drank a cup of tea because he had nothing in his fridge. He was too busy dating pretty French girls to do any shopping. I often offered him some of my food. But Steve told me in his poor Chinese that I didn't need to do that. He said that it was Jim's own fault and that it served him right. Although he was learning Chinese, he still held his American sense of value.",
+          "spans": []
+        },
+        {
+          "en": "Two years later, I returned to China. The three of us still keep in touch. Jim now works in a travel agency in Paris. He got married to one of the pretty girls. He wrote to tell us that now he can enjoy a delicious breakfast with his beautiful wife every morning in their comfortable living room. Steve wants to work in China. And I'm helping him with this. I have introduced him to the dean of the Overseas Section of our university. He is very interested in Steve. He wants to know if Steve can work here teaching the overseas students Chinese. I have sent the message to Steve. I'm sure he'd be very happy to accept the job. However, I hope he could try harder to improve himself. Otherwise, all the overseas students would speak with his terrible pronunciation!",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Which of the following statements is true according to the passage?",
+          "options": {
+            "A": "The three of them were all language majors.",
+            "B": "Steve and Jim were more alike in character.",
+            "C": "The author didn't enjoy talking with Steve.",
+            "D": "Their living condition was rather poor."
+          }
+        },
+        {
+          "n": 62,
+          "stem": "What is the author's opinion of Steve?",
+          "options": {
+            "A": "Steve was a very hardworking fellow.",
+            "B": "Steve enjoyed cooking Chinese food.",
+            "C": "Steve enjoyed shopping more than Jim.",
+            "D": "Steve's Chinese accent was quite pure."
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Which of the following is true about Jim?",
+          "options": {
+            "A": "Going out with girls cost him a lot of time.",
+            "B": "He had a French way of making friends.",
+            "C": "He learned French in order to date Paris girls.",
+            "D": "He liked doing housework."
+          }
+        },
+        {
+          "n": 64,
+          "stem": "What does the last sentence of the 1st paragraph imply?",
+          "options": {
+            "A": "Steve didn't like offering help to others.",
+            "B": "American people only eat their own food.",
+            "C": "Americans and Chinese differ in their sense of value.",
+            "D": "Steve wanted Jim to do his own shopping."
+          }
+        },
+        {
+          "n": 65,
+          "stem": "From the last paragraph, we can learn that ______.",
+          "options": {
+            "A": "Jim is a very good husband.",
+            "B": "Steve enjoys teaching Chinese.",
+            "C": "The author works for overseas students.",
+            "D": "The three friends still keep in touch."
+          }
+        }
+      ],
+      "topic": "学外语的室友",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "How often one hears children wishing they were grown-up and old people wishing they were young again. Each age has its pleasures and its pains, and the happiest person is the one who enjoys what each age gives him without wasting his time in useless regrets.",
+          "spans": []
+        },
+        {
+          "en": "Childhood is a time when there are few responsibilities. If a child has good parents, he is well fed, looked after and loved. It is unlikely that he will ever again in his life be given so much without having to do anything in return. In addition, life is always presenting new things to the child — things that have lost their interest for older people because they are too well known. But a child has his pains: He is not so free to do what he wishes to do; he is continually being told not to do things or being punished for what he has done wrong. Therefore, a child is not happy as he wishes to be.",
+          "spans": []
+        },
+        {
+          "en": "When the young man starts to earn his own living, he becomes free from discipline of school and parents; but at the same time he is forced to accept responsibilities. With no one to pay for his food, his clothes, or his room, he has to work if he wants to live comfortably. If he spends most of his time playing about in the way that he used to as a child, he will go hungry. And if he breaks the laws of society as he used to break the laws of his parents, he may get himself into trouble. If, however, he works hard, goes by the law and has good health, he may feel satisfied in seeing himself make steady progress in his job and in building up for himself his own position in society.",
+          "spans": []
+        },
+        {
+          "en": "Old age has always been thought of as the worst age to be; but it is not necessary for the old to be unhappy. With old age comes wisdom and the ability to help others with advice wisely given. The old can have the joy of seeing their children making progress in life; they can watch their grandchildren growing up around them; and, perhaps best of all, they can, if their life has been a useful one, feel the happiness of having come through the battle of life safely and of having reached a time when they can lie back and rest, leaving everything to others.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "The happiest people should be those who ______.",
+          "options": {
+            "A": "face up to difficulties in life",
+            "B": "hope to be young again",
+            "C": "enjoy life in different age",
+            "D": "wish to be grown up"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "The word \"they\" underlined in Line 5, part 2 refers to ____.",
+          "options": {
+            "A": "older people",
+            "B": "new things",
+            "C": "children",
+            "D": "interests"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "A child has his pains because ____.",
+          "options": {
+            "A": "He can not do whatever he wants to",
+            "B": "He is not allowed to play in rain",
+            "C": "He has a lot of new things to learn",
+            "D": "He can not play at the seaside freely"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "When a child becomes a grown-up, he is supposed to ____.",
+          "options": {
+            "A": "live comfortably",
+            "B": "take responsibilities",
+            "C": "make progress in job",
+            "D": "impress the society"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "The best title of the passage might be ____.",
+          "options": {
+            "A": "Pains and Ages",
+            "B": "Differences in Ages",
+            "C": "The Best Age to Be",
+            "D": "Happiness and Ages"
+          }
+        }
+      ],
+      "topic": "不同年龄的愿望",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Life really should be one long journey of joy for children who are born with a world of wealth at their tiny feet. But experts on psychological research now believe that silver spoons can leave a bitter taste. If suicide statistics are a sign of happiness, then the rich are a miserable lot. Figures show that it is the rich who most often do away with themselves.",
+          "spans": []
+        },
+        {
+          "en": "Dr. Robert Coles, an internationally famous doctor, is the world's top expert on the influence of money on children. He has written a well-received book on the subject, The Privileged Ones, and his research shows that too much money in the family can cause as many problems as too little. \"Obviously there are certain advantages to being rich,\" says the 53-year-old doctor, \"such as better health, education and future work expectation. But most important is the quality of family life. Money can't buy love.\"",
+          "spans": []
+        },
+        {
+          "en": "It can buy a lot of other things, though, and that's where the trouble starts. Rich kids have so much to choose from that they often become confused. Their parents' over favoring can make them spoiled. They tend to travel more than other children, from home to home and country to country, which often makes them feel restless.",
+          "spans": []
+        },
+        {
+          "en": "\"But privileged children do have a better sense of their positions in the world,\" adds Mr. Coles, \"and they are more self-assured.\"",
+          "spans": []
+        },
+        {
+          "en": "Today's rich parents perhaps have realized that their riches can be more of a burden than a favor to their children. So their priority is to ensure that their families are as rich in love as they are in money.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "According to the passage, children of rich families ______.",
+          "options": {
+            "A": "enjoy traveling",
+            "B": "can buy love",
+            "C": "usually commit suicide",
+            "D": "are not always happy"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "Dr. Robert Coles believes that ______.",
+          "options": {
+            "A": "being rich has as many advantages as being poor",
+            "B": "rich children often get too little entertainment",
+            "C": "rich children sometimes can't enjoy the thing they are most in need of",
+            "D": "rich children aren't given enough things"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "Which of the following statements is NOT TRUE according to the passage?",
+          "options": {
+            "A": "It is love that is always lacking in rich and poor families alike.",
+            "B": "Silver spoons can sometimes leave a bitter taste.",
+            "C": "Money can't buy everything.",
+            "D": "Rich children are often confused because they have so much to choose from."
+          }
+        },
+        {
+          "n": 74,
+          "stem": "The expression \"silver spoons\" in Paragraph 1 means ______.",
+          "options": {
+            "A": "very expensive spoons",
+            "B": "rich people",
+            "C": "wealth",
+            "D": "spoons made of silver"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "This article is written mainly to tell readers that ______.",
+          "options": {
+            "A": "the rich are more likely to do away with themselves",
+            "B": "money can bring a lot of things, including love",
+            "C": "life is always happy for children of rich parents",
+            "D": "rich parents should realize what is important in the family is love rather than money"
+          }
+        }
+      ],
+      "topic": "富裕家庭的孩子",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Charlene, a 16-year-old student at a high school, found herself faced with a maths test to which she knew none of the answers. Rather than fail, she took the test out with her and filled in the answers with the help of her friends. During a break, she got back into the classroom without being seen, crumpled (揉皱)",
+          "spans": []
+        },
+        {
+          "en": "the test with her shoe, and left it lying on the floor. The teacher thought it had been dropped when the tests were collected; she corrected it, and Charlene received a B.",
+          "spans": []
+        },
+        {
+          "en": "Cheating is, of course, nothing new. But today, educators are finding that cheating on the part of students has become more frequent than in the past. Whether it is copying a friend's homework, using a prepared sheet on an exam, stealing advance copies of a final, writing down rules in one's hand, or paying someone else to write a term paper, cheating appears to have gained acceptance among a growing number of students between 13 and 19.",
+          "spans": []
+        },
+        {
+          "en": "In a 1978 study of cheating at twenty-two high schools in Georgia, it was found that cheating was common among good and poor students alike-although both boys and girls said they thought boys cheated more.",
+          "spans": []
+        },
+        {
+          "en": "Why is student cheating on the rise? No one really knows. Some blame cheating on a general loss of good values among today's youth. They point to facts showing increased damage of public things and school stealing and think that reports, such as Watergate (水门事件) have disappointed youth about the honesty of people in higher positions.",
+          "spans": []
+        },
+        {
+          "en": "Others think that today's youth are far more practical than their forefathers (先辈). In the late sixties and early seventies, students were filled with imaginations about changing the world, but today's students feel great stress to succeed.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "According to Paragraph 1, Charlene took the test out because ____.",
+          "options": {
+            "A": "her friends could answer none of the problems",
+            "B": "she tore the test paper to pieces",
+            "C": "she stepped her shoes on the test paper",
+            "D": "she did not want to fail in the math test"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "Charlene passed the test because ____.",
+          "options": {
+            "A": "she answered all the questions by herself",
+            "B": "she did the test by cheating",
+            "C": "she persuaded her teacher to give her a B",
+            "D": "she returned to the classroom to redo the test"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "Which of the following is not an example to show that cheating is becoming more and more common?",
+          "options": {
+            "A": "A student pays another for doing a test paper.",
+            "B": "A student writes down something to be tested before an exam.",
+            "C": "A student gets well prepared in his studies before an exam.",
+            "D": "A student gets homework from his classmate and then copies it."
+          }
+        },
+        {
+          "n": 79,
+          "stem": "The 1978 study of cheating in Georgia shows that ____.",
+          "options": {
+            "A": "only students in the 24 high schools cheated in examinations",
+            "B": "both good and poor students cheated in examinations",
+            "C": "boys liked cheating while girls did not like it",
+            "D": "more girls cheated in examinations than boys did"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "One of the facts for the rise of cheating is that ____.",
+          "options": {
+            "A": "more and more public things are damaged",
+            "B": "good values disappoint students",
+            "C": "more and more students begin to steal",
+            "D": "honest people are in higher positions"
+          }
+        }
+      ],
+      "topic": "一次数学考试",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "这个漂亮干净的城市给外国旅游者留下了深刻的印象。"
+        },
+        {
+          "n": 82,
+          "stem": "他们住进了市里最好的宾馆。"
+        },
+        {
+          "n": 83,
+          "stem": "教师应当更多的关注学生的差异。"
+        },
+        {
+          "n": 84,
+          "stem": "不敲门就进屋是不礼貌的。"
+        },
+        {
+          "n": 85,
+          "stem": "你开车时系安全带吗？"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "I'd like to make an appointment to see Dr. Smith."
+        },
+        {
+          "n": 87,
+          "stem": "He is more of a poet than a musician."
+        },
+        {
+          "n": 88,
+          "stem": "Good teachers often encourage their students to think for themselves."
+        },
+        {
+          "n": 89,
+          "stem": "Can you promise to return me the computer?"
+        },
+        {
+          "n": 90,
+          "stem": "A typical English gentleman often takes an umbrella with him."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "As usually, when his parents don't like what he wears, they start to bug him."
+        },
+        {
+          "n": 92,
+          "stem": "He is an experienced businessman; he has engaging in foreign trade for a few years."
+        },
+        {
+          "n": 93,
+          "stem": "It was so a long journey that we felt very tired when we arrived."
+        },
+        {
+          "n": 94,
+          "stem": "Jenny is an university student, and she is an honest girl."
+        },
+        {
+          "n": 95,
+          "stem": "It took fifteen minutes for her realize that she had spelled my name incorrectly."
+        },
+        {
+          "n": 96,
+          "stem": "Let's give the patient the hand. The car is waiting for us outside the school."
+        },
+        {
+          "n": 97,
+          "stem": "Every means have been tried but without much success."
+        },
+        {
+          "n": 98,
+          "stem": "No sooner he had entered the room than the telephone rang."
+        },
+        {
+          "n": 99,
+          "stem": "It was in the classroom which we had class meeting yesterday."
+        },
+        {
+          "n": 100,
+          "stem": "No one knows that the experiment will succeed or not."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (1 x20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write a composition with at least 120 words the Happiness in My Mind. Please write it on the Answer Sheet."
+      ]
+    }
+  ]
+}

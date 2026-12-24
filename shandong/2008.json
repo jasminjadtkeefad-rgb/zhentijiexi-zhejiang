@@ -1,0 +1,574 @@
+{
+  "year": 2008,
+  "title": "2008 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "Part I Listening Comprehension (15 points, 1 point each)    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (20 points, 1 point each)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "I left very early last night, but I wish I ________ so early.",
+          "options": {
+            "A": "didn't leave",
+            "B": "hadn't left",
+            "C": "haven't left",
+            "D": "couldn't leave"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "North America produces a great deal more wheat ________.",
+          "options": {
+            "A": "as South America",
+            "B": "than does South America",
+            "C": "like South America does",
+            "D": "than like South America"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "You must remember to ________ all your belongings out of this office today.",
+          "options": {
+            "A": "fetch",
+            "B": "take away",
+            "C": "bring",
+            "D": "take"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "She has got fifty dollars, but she wishes to get ________.",
+          "options": {
+            "A": "one other fifty dollars",
+            "B": "the same amount also",
+            "C": "another fifty",
+            "D": "more fifty"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "I saw ________ boys at the cinema.",
+          "options": {
+            "A": "the both",
+            "B": "many a",
+            "C": "both the",
+            "D": "the several"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "________ dictionary is enough for me.",
+          "options": {
+            "A": "Such one",
+            "B": "One such",
+            "C": "Such a one",
+            "D": "One such a"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "In order to finish the task in time we must agree ________ a plan of action.",
+          "options": {
+            "A": "with",
+            "B": "on",
+            "C": "to",
+            "D": "in"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "By this time next week, the winners ________ their awards.",
+          "options": {
+            "A": "will have receive",
+            "B": "will be received",
+            "C": "will have received",
+            "D": "will have been receiving"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "George is delighted ________ his new secretary because she works very hard.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "of",
+            "D": "at"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "The young man still denies ________ the fire behind the store.",
+          "options": {
+            "A": "to start",
+            "B": "to starting",
+            "C": "having started",
+            "D": "having been started"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "I cannot find my umbrella. I must have ________ it on the bus.",
+          "options": {
+            "A": "lost",
+            "B": "forgotten",
+            "C": "mislaid",
+            "D": "left"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "The streets are all wet. It ________ during the night.",
+          "options": {
+            "A": "must be raining",
+            "B": "must have been rain",
+            "C": "had to rain",
+            "D": "must have rained"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Paul just had ________.",
+          "options": {
+            "A": "cut his hair",
+            "B": "his hair cut",
+            "C": "hair cut",
+            "D": "his hair cutting"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Look ________ the different meanings of these words in a dictionary.",
+          "options": {
+            "A": "out",
+            "B": "for",
+            "C": "up",
+            "D": "on"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "Because they usually receive the same score on examinations, there is disagreement as to ________ is the better student.",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "whom",
+            "D": "whose"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Only after a year ________ to see the results of my experiment.",
+          "options": {
+            "A": "I began",
+            "B": "I had begun",
+            "C": "have I begun",
+            "D": "did I begin"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "I cannot imagine a time when ________ to solve.",
+          "options": {
+            "A": "there no problems will be",
+            "B": "there will be no problems",
+            "C": "no problems there will be",
+            "D": "no problems will be there"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "It is generally believed that teaching is ________ it is a science.",
+          "options": {
+            "A": "an art much as",
+            "B": "much an art as",
+            "C": "as an art much as",
+            "D": "as much an art as"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "A computer can only do ________ you have instructed it to do.",
+          "options": {
+            "A": "how",
+            "B": "after",
+            "C": "what",
+            "D": "when"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "________ him tomorrow? It’s too late now.",
+          "options": {
+            "A": "Why not to call on",
+            "B": "Why don't call on",
+            "C": "Why not calling on",
+            "D": "Why not call on"
+          }
+        }
+      ],
+      "directions": "Directions: There are 20 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE answer that best completes the sentence. Then mark the corresponding letter on the Answer Sheet with a single line though the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "高等教育的变化",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 1",
+      "passages": [
+        {
+          "en": "A historic change is taking place in higher education. Professors are being held responsible as never before for how well they serve students. It has become as common in colleges and universities for students to grade professors as for professors to grade students.",
+          "spans": []
+        },
+        {
+          "en": "In fact, student ratings have become the most widely used and, in many cases, the only source of information on teaching effectiveness. In comparing three studies of the same 600 four-year colleges, it was found that the number of colleges using student ratings to evaluate teachers had climbed from 29 per cent to 68 per cent. No other method of evaluation approached that degree of usage, and other studies have found similar results.",
+          "spans": []
+        },
+        {
+          "en": "One reason that student evaluations of teachers have become so popular is that they are easy to administer and to score. But they also are easy to abuse. If they are to shed meaningful light on teacher’s performance, the rating must be used in a way that reflects at least some of what we've learnt about them from research and from experience.",
+          "spans": []
+        },
+        {
+          "en": "Research and experience have shown us, for example, that student ratings should never be the only basis for evaluating teaching effectiveness. There is much more to teaching than what is evaluated on student rating forms. When ratings are used, we know that students should not be expected to judge whether the materials used in a course are up to date or how well the teacher knows the subject matter of the course. These judgments require professional background and are best left to the professor’s colleagues. On the other hand, students should be asked to estimate what they have learned in a course, and to report on such things as a professor’s ability to communicate at the student’s level, professional behavior in the classroom, relationship with students, and ability to arouse interest in the subject.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 36,
+          "stem": "The central idea of the passage is that ________.",
+          "options": {
+            "A": "student ratings are the only source of information on teaching effectiveness",
+            "B": "ratings have become the most widely used source of information on teaching effectiveness",
+            "C": "besides student ratings, there are other methods to evaluate teachers",
+            "D": "student ratings are very popular and should be properly used"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Which statement is true?",
+          "options": {
+            "A": "Student evaluations of teachers are popular because they are very accurate.",
+            "B": "In student ratings, students should not be asked questions that require professional background.",
+            "C": "Student ratings can be used under any circumstances.",
+            "D": "All colleges are inclined to use student ratings to evaluate teachers."
+          }
+        },
+        {
+          "n": 38,
+          "stem": "In student ratings all the following questions can be asked except ________.",
+          "options": {
+            "A": "Can the teacher make himself easily understood?",
+            "B": "How does the teacher deal with students?",
+            "C": "Is what is taught new?",
+            "D": "Are students interested in what is taught?"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "The sentence in the third paragraph \"But they also are easy to abuse\" means ________.",
+          "options": {
+            "A": "teachers are easy to be misunderstood",
+            "B": "teachers are easy to be wronged",
+            "C": "student ratings can easily be put to wrong use",
+            "D": "student ratings can easily be made use to attack teachers"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "The word \"approach\" in paragraph 2 means ________.",
+          "options": {
+            "A": "be more than",
+            "B": "come near",
+            "C": "equal",
+            "D": "better than"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "智力与成长环境",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 2",
+      "passages": [
+        {
+          "en": "Are some people born clever and others born stupid? Or is intelligence developed by our environment and our experiences? Strangely enough, the answer to both these questions is yes. To some extent our intelligence is given us at birth, and no amount of special education can make a genius out of a child born with low intelligence. On the other hand, a child who lives in a boring environment will develop his intelligence less than a child who lives in rich and varied surroundings. Thus the limits of a person’s intelligence are fixed at birth, but whether or not he reaches those limits will depend on his environment. This view, now held by most experts, can be supported in a number of ways.",
+          "spans": []
+        },
+        {
+          "en": "It is easy to show that intelligence is to some extent something we are born with. The closer the blood relationship between two people, the closer they are likely to be in intelligence. Thus if we take two unrelated people at random from the population, it is likely that their degrees of intelligence will be completely different. If, on the other hand, we take two identical twins, they will very likely be as intelligent as each other. Relations like brothers and sisters, parents and children, usually have similar intelligence, and this clearly suggests that intelligence depends on birth.",
+          "spans": []
+        },
+        {
+          "en": "Imagine now that we take two identical twins and put them in different environments. We might send one, for example, to a university and the other to a factory where the work is boring. We could soon find differences in intelligence developing, and this indicates that environment as well as birth plays a part. This conclusion is also suggested by the fact that people who live in close contact with each other, but who are not related at all, are likely to have similar degrees of intelligence.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "The writer is in favor of the view that man's intelligence is given to him ________.",
+          "options": {
+            "A": "at birth",
+            "B": "through education",
+            "C": "both at birth and through education",
+            "D": "neither at birth nor though education"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "If a child is born with low intelligence, he can ________.",
+          "options": {
+            "A": "never become a genius",
+            "B": "still become a genius if he should be given special education",
+            "C": "exceed his intelligence limits in rich surroundings",
+            "D": "not reach his intelligence in his life"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "In the second paragraph“if we take two unrelated people at random from the population…” means if we ________.",
+          "options": {
+            "A": "pick up any two persons",
+            "B": "choose two persons who are relatives",
+            "C": "take out two different persons",
+            "D": "choose two persons with different intelligence"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "The example of the twins going to a university and to a factory separately shows ________.",
+          "options": {
+            "A": "the importance of their intelligence",
+            "B": "the role of environment on intelligence",
+            "C": "the importance of their positions",
+            "D": "the part that birth plays"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The best title of this passage can be ________.",
+          "options": {
+            "A": "Dependence on Environment",
+            "B": "Intelligence",
+            "C": "Surroundings",
+            "D": "Effect of Education"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "机动车与交通安全",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 3",
+      "passages": [
+        {
+          "en": "The motor vehicle has killed and disabled more people in its brief history than any bomb or weapon ever invented. Much of the blood on the street flows essentially from uncivil behavior of drivers who refuse to respect the legal and moral rights of others. So the massacre on the road may be regarded as a social problem.",
+          "spans": []
+        },
+        {
+          "en": "In fact, the enemies of society on wheels are rather harmless people - just ordinary people acting carelessly, you might say. But it is a principle both of law and common morality that carelessness is no excuse when one’ s actions could bring death or damage to others. A minority of the killers go even beyond carelessness to total negligence.",
+          "spans": []
+        },
+        {
+          "en": "Researchers have estimated that as many as 80% of all automobile accidents can be attributed to the psychological condition of the driver. Emotional upsets can distort drivers’ reactions, slow their judgment, and blind them to dangers that might otherwise be evident. The experts warn that it is vital for every driver to make a conscious effort to keep one's emotions under control.",
+          "spans": []
+        },
+        {
+          "en": "Yet the irresponsibility that accounts for much of the problem is not confined to drivers. Street walkers regularly violate traffic regulations, they at fault in most vehicle-walker accidents, and many cyclists even believe that they are not subject to the basic rules of the road.",
+          "spans": []
+        },
+        {
+          "en": "Significant legal advances have been made toward saver driving in the past few years. Safety standards for vehicle have been raised both at the point of manufacture and through periodic road-worthiness inspections. In addition, speed limits have been lowered. Due to these measures, the accident rate has decreased. But the accident experts still worry because there has been little or no improvement in the way drivers behave. The only real and lasting solution, say the experts, is to convince people that driving is a skilled task requiring constant care and concentration. Those who fail to do all these things present a threat to those with whom they share the road.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "The author's main purpose in writing this passage is ________.",
+          "options": {
+            "A": "to discuss traffic problems and propose possible solutions",
+            "B": "to promote understanding between street walkers and motor drivers",
+            "C": "to prove that motor invention is a very dangerous one",
+            "D": "to warn the drivers of the importance of safe driving"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "According to the passage, traffic accidents may be regarded as a social problem because ________.",
+          "options": {
+            "A": "civilization brings much harm to people",
+            "B": "people usually pay little attention to law and morality",
+            "C": "automobiles have become most destructive to mankind",
+            "D": "the lack of virtue is becoming more severe"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The author mentions the psychological condition of the drivers, in order to ________.",
+          "options": {
+            "A": "show some of the inaccurate estimations by researchers",
+            "B": "show how important it is for drivers to be emotionally healthy",
+            "C": "give an example to the various reasons for road accidents",
+            "D": "illustrate the hidden tensions in the course of driving"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Who are NOT mentioned as being responsible for the road accidents?",
+          "options": {
+            "A": "Mindless people walking on the road.",
+            "B": "Careless bicycle riders.",
+            "C": "Irresponsible drivers.",
+            "D": "Irresponsible manufacturers of automobiles."
+          }
+        },
+        {
+          "n": 50,
+          "stem": "Which of the following best reflects the author’s attitude toward a future without traffic accident problems?",
+          "options": {
+            "A": "Doubtful yet longing for.",
+            "B": "Surprised and very pleased.",
+            "C": "Happy and rather confident.",
+            "D": "Disappointed and deeply worried."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "short",
+      "sheetId": "sd-short",
+      "title": "简答题",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Reading Comprehension (2) (5 points, 1 point each)\nTask 4",
+      "passages": [
+        {
+          "en": "The first English window was just a slit in the wall. It was cut long, so that it would let in as much light as possible, and narrow, to keep out the bad weather. However, the slit let in more wind than light. This is why it was called \"the wind's eye\". The word \"window\" itself comes from two Old Norse words for wind and eye.",
+          "spans": []
+        },
+        {
+          "en": "Before windows were used, the ancient halls and castles of northern Europe and British were dark and smoky. Their great rooms were high, with only a hole in the roof to let out the smoke from torches and cooking fires.",
+          "spans": []
+        },
+        {
+          "en": "As time went on, people wanted more light and air in their homes. They made \"the wind's eyes\" wider. But to keep out the bad weather, they covered the windows with canvas.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Why was the first English window cut long?\nThe English window was cut long to ______________________."
+        },
+        {
+          "n": 52,
+          "stem": "Why was the first English window made narrow?\nThe English window was made narrow to ______________________."
+        },
+        {
+          "n": 53,
+          "stem": "Why did the window get its name \"the wind's eye\"?\nBecause the slit in the wall ______________________."
+        },
+        {
+          "n": 54,
+          "stem": "What were the ancient halls and castles of northern Europe like before windows were used?\nThe ancient halls and castles were ______________________."
+        },
+        {
+          "n": 55,
+          "stem": "What did people do to keep out the bad weather while getting more light and air?\nPeople ______________________."
+        }
+      ],
+      "directions": "Directions: In this task, there is a passage with 5 questions (51 through 55). Read the passage carefully. Then answer the questions in the fewest possible words. The answer should be written after the corresponding numbers on the Answer Sheet."
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (20 points, 2 points each)\nDirections: The translations should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section A. Translate the following English into Chinese. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "By pooling their resources together, small groups of students generally gain advantages over individuals who prefer to study alone."
+        },
+        {
+          "n": 57,
+          "stem": "It seems strange that in the past ten years Mike and I might just as well have been in differentworlds."
+        },
+        {
+          "n": 58,
+          "stem": "Pessimists are such people who always expect bad things to happen in the world."
+        },
+        {
+          "n": 59,
+          "stem": "Too little brushing and too many sweets can cause tooth decay, sometimes very seriously."
+        },
+        {
+          "n": 60,
+          "stem": "A few years ago it was popular to speak of a generation gap, a disagreement between young peopleand their elders."
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (20 points, 2 points each)\nDirections: The translations should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section B. Translate the following Chinese into English. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "通常一顿西餐可能包括汤、鱼、肉和甜点，也许还会有水果和奶酪。"
+        },
+        {
+          "n": 62,
+          "stem": "要达到他们想去的地方，人们需要运用他们的感官，尤其是眼睛。"
+        },
+        {
+          "n": 63,
+          "stem": "西方流传最广的迷信之一是，人走在梯子下面是不吉利的。"
+        },
+        {
+          "n": 64,
+          "stem": "总抱怨是无用的。"
+        },
+        {
+          "n": 65,
+          "stem": "阅读使人全面，写作使人精确。"
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (10 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: This part is to test your ability to do writing. You are required to write a Composition entitled On Outdoor Exercise. Remember to express your ideas clearly in your composition. You should write in no less than 80 words on the Composition Sheet."
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

@@ -1,0 +1,611 @@
+{
+  "year": 2015,
+  "title": "2015 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分。考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1.答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、身份证号填写到试卷规定的位置上。\n2.第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答案不能答在试卷上。\n3.第Ⅱ卷答题必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。\nPart I Listening Comprehension (1 point each, 20 points)    略\t第Ⅰ卷\nSection B    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "She tries her best to ________ the changes in fashion.",
+          "options": {
+            "A": "keep up with",
+            "B": "put off",
+            "C": "come up with",
+            "D": "go by"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "If you try to learn too many things at a time, you may get ________.",
+          "options": {
+            "A": "troubled",
+            "B": "mistaken",
+            "C": "confused",
+            "D": "interfered"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "We can ________ with people in most parts of the world by telephone.",
+          "options": {
+            "A": "communicate",
+            "B": "tell",
+            "C": "relate",
+            "D": "connect"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "The book tells us about the author’s life ________ about his writings.",
+          "options": {
+            "A": "also",
+            "B": "as much as",
+            "C": "as well as",
+            "D": "as well"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "I got a splitting headache. It kept me ________ the whole night.",
+          "options": {
+            "A": "waken",
+            "B": "aware",
+            "C": "awake",
+            "D": "waking"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "I’d like to ________ a special seat for the concert of May 5.",
+          "options": {
+            "A": "serve",
+            "B": "reserve",
+            "C": "preserve",
+            "D": "conserve"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "The students of this university complain about traffic noises which ________ them when they are having classes.",
+          "options": {
+            "A": "disturb",
+            "B": "interrupt",
+            "C": "prevent",
+            "D": "interfere"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Mary ________ her bag at the first sight by seeing its color.",
+          "options": {
+            "A": "identified",
+            "B": "told",
+            "C": "knew",
+            "D": "claimed"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The picture ________ me of the days when I spent my childhood in the countryside.",
+          "options": {
+            "A": "reminded",
+            "B": "recollected",
+            "C": "remembered",
+            "D": "recalled"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "Over the years my father had gradually ________ a collection of precious stamps.",
+          "options": {
+            "A": "collected",
+            "B": "gathered",
+            "C": "accumulated",
+            "D": "absorbed"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "It was hard work, but they ________ to it and got the job done.",
+          "options": {
+            "A": "adjust",
+            "B": "follow",
+            "C": "continue",
+            "D": "stuck"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "This article ________ more attention to the problem of cultural interference in foreign language teaching and learning.",
+          "options": {
+            "A": "calls for",
+            "B": "allows for",
+            "C": "cares for",
+            "D": "applies for"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "Although buses are ________ to depart at a certain hour, they are often late.",
+          "options": {
+            "A": "scheduled",
+            "B": "obligated",
+            "C": "requested",
+            "D": "loaded"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "What ________ to him is whether the job allows him to pursue his studies.",
+          "options": {
+            "A": "matters",
+            "B": "happens",
+            "C": "refers",
+            "D": "applies"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "A smart appearance makes a ________ impression at an interview.",
+          "options": {
+            "A": "favorable",
+            "B": "favored",
+            "C": "favorite",
+            "D": "favoring"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Mary ________ like to surf the Internet. She often spends hours on line.",
+          "options": {
+            "A": "did",
+            "B": "does",
+            "C": "do",
+            "D": "is"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "She pretended ________ indifferent but her facial expression betrayed her.",
+          "options": {
+            "A": "to be",
+            "B": "being",
+            "C": "be",
+            "D": "been"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "We have to get the road repaired ________.",
+          "options": {
+            "A": "no matter how much does it cost",
+            "B": "no matter how much costs it",
+            "C": "no matter how much it costs",
+            "D": "no matter it costs how much"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "She said that the doctor must have got stuck in a traffic jam; otherwise he ________ by then.",
+          "options": {
+            "A": "would arrive",
+            "B": "would have arrived",
+            "C": "should arrive",
+            "D": "must have arrived"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Mr. Smith insisted that the work ________ finished by the end of April.",
+          "options": {
+            "A": "be",
+            "B": "had been",
+            "C": "was",
+            "D": "were"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "The person ________ I complained is the supervisor.",
+          "options": {
+            "A": "whom",
+            "B": "to whom",
+            "C": "who",
+            "D": "to who"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "Dr. John ________ be in Paris because I met him in town just now.",
+          "options": {
+            "A": "may",
+            "B": "can’t",
+            "C": "might not",
+            "D": "may not"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Michael very much liked the carving, which cost him $2,000. However, he would gladly have paid ________ for it.",
+          "options": {
+            "A": "as twice much",
+            "B": "much as twice",
+            "C": "as much twice",
+            "D": "twice as much"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Only when she had accomplished the task ________ that she had made a mistake.",
+          "options": {
+            "A": "did she realize",
+            "B": "she then realized",
+            "C": "she realized",
+            "D": "before she realize"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "I find it hard to imagine a time when ________ to solve.",
+          "options": {
+            "A": "no problems will be there",
+            "B": "there will be no problems",
+            "C": "no problems there will be",
+            "D": "there no problems will be"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "When we arrived at the airport, the plane ________.",
+          "options": {
+            "A": "already took off",
+            "B": "took off already",
+            "C": "had already taken off",
+            "D": "has already taken off"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "“Would you like to go out for a picnic?”“Yes, it’s ________ day!”",
+          "options": {
+            "A": "so a beautiful",
+            "B": "so beautiful",
+            "C": "such beautiful",
+            "D": "such a beautiful"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "She grabbed me ________ and pulled me out of the taxi.",
+          "options": {
+            "A": "a arm",
+            "B": "an arm",
+            "C": "by the arm",
+            "D": "the arm"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "I know Mike is slow at understanding, but we should be patient ________ him.",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "at",
+            "D": "about"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "He is studying diligently ________ he should fall behind.",
+          "options": {
+            "A": "for fear that",
+            "B": "so that",
+            "C": "unless",
+            "D": "before"
+          }
+        }
+      ],
+      "directions": "Directions: For each of the following items, there are four choices marked A), B), C), D). Decide which is the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "写作与职业理想",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are three passages in this part. For each of them there are four choices marked A), B), C) and D). Choose the one that you think is the best answer. Mark your answer on the Answer Sheet.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Many a young person tells me he wants to be a writer. I always encourage such people, but I also explain that there’s a big difference between being a writer and writing. In most cases these individuals are dreaming of wealth and fame, not the long hours alone at a typewriter. “You’ve got to want to write,” I say to them, “not want to be a writer.”",
+          "spans": []
+        },
+        {
+          "en": "The reality is that writing is a lonely, private and poor-paying affair. For every writer kissed by fortune there are thousands more whose longing is never rewarded. When I left a 20-year career in the U.S. Coast Guard to become a freelance writer, I had no prospects at all. What I did have was a friend who found for me my room in a New York apartment building. It didn’t even matter that it was cold and had no bathroom. I immediately bought a used manual typewriter and felt like a genuine writer.",
+          "spans": []
+        },
+        {
+          "en": "After a year or so, however, I still hadn’t got a break and began to doubt myself. It was so hard to sell a story that I barely made enough to eat. But I knew I wanted to write. I had dreamed about it for years. I wasn’t going to be one of those people who died wondering. What if I would keep putting my dream to test (even though it meant living with uncertainty and fear of failure). This is the shadow-land of hope, and anyone with a dream must learn to live there.",
+          "spans": [],
+          "targets": [
+            [
+              246,
+              271,
+              null
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "The passage is meant to ________.",
+          "options": {
+            "A": "warn young people of the hardships that a successful writer has to experience",
+            "B": "encourage young people to pursue a writing career",
+            "C": "show young people it is unrealistic for a writer to pursue wealth",
+            "D": "advise young people to give up their idea of becoming a professional writer"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "What can be concluded from the passage?",
+          "options": {
+            "A": "A writer’s success depends on luck rather than on effort.",
+            "B": "Genuine writers often find their work interesting and rewarding.",
+            "C": "Famous writers usually live in poverty and isolation.",
+            "D": "The chances for writers to become successful are small."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "Why did the author begin to doubt himself after the first year of his writing career?",
+          "options": {
+            "A": "He found his dream would never come true.",
+            "B": "He hadn’t seen a change for the better.",
+            "C": "He wasn’t able to have a rest for a whole year.",
+            "D": "He was not able to produce a single book."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "In Line 13“...people who died wondering”, “who” refers to those ________.",
+          "options": {
+            "A": "who think a lot without making a decision",
+            "B": "who regret giving up their career halfway",
+            "C": "who think too much of the dark side of life",
+            "D": "who are full of imagination even upon death"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "在美国旅行",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are three passages in this part. For each of them there are four choices marked A), B), C) and D). Choose the one that you think is the best answer. Mark your answer on the Answer Sheet.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Students can travel in the United States without spending too much money if they follow these suggestions.",
+          "spans": []
+        },
+        {
+          "en": "A travel agent can give you information on special economy fares for trains, buses and planes. Think about hiking or biking for a part of your trip, too. You’ll not only save money, but you’ll also see a lot more of the country.",
+          "spans": []
+        },
+        {
+          "en": "Some students may want to travel by car. Be sure to think about going with other students — many colleges have “ride boards” that list when and where other students plan to travel. Many radio stations provide the same sort of service — they announce who’s driving where, when, how many riders they will take and what the expenses will be.",
+          "spans": []
+        },
+        {
+          "en": "There are many inexpensive, older hotels near bus or train stations. Check your travel guide for names of the best. Many parts of the country also have youth hostels where young people can stay for only a few dollars a night.",
+          "spans": []
+        },
+        {
+          "en": "You don’t have to eat in restaurants all the time, but we don’t recommend a diet of candy and cola, either. You can usually get a healthy, cheap breakfast in a restaurant. If the weather is warm, you can buy food in supermarkets or at roadside stands and have a picnic for lunch. For dinner you can get the names of good, cheap restaurants from travel guides or friends.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "The passage tells students ________.",
+          "options": {
+            "A": "how to get help while traveling",
+            "B": "how to make travel plans",
+            "C": "how to use less money while traveling",
+            "D": "how to choose hotels"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "To see more of the country, you’d better travel ________.",
+          "options": {
+            "A": "by plane",
+            "B": "by train",
+            "C": "by bus",
+            "D": "by bike"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "According to the passage, staying at youth hostels is ________.",
+          "options": {
+            "A": "cheap",
+            "B": "enjoyable",
+            "C": "comfortable",
+            "D": "convenient"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "To save money, you can ________.",
+          "options": {
+            "A": "eat in restaurants sometimes",
+            "B": "invite your friends for a picnic",
+            "C": "take some food with you",
+            "D": "have more candy and cola"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "诗人狄金森",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are three passages in this part. For each of them there are four choices marked A), B), C) and D). Choose the one that you think is the best answer. Mark your answer on the Answer Sheet.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "Emily Dickinson was a nineteenth-century American woman who lived her life completely unknown to anyone except her family and a few friends. Less than a dozen of her poems were published during her lifetime. In spite of this, she is regarded today as a great poet, perhaps the greatest poet the United States has produced. Along with the Greek poet Sappho, she may be one of the two greatest women poets who have ever lived.",
+          "spans": []
+        },
+        {
+          "en": "Dickinson was born on December 10, 1830, in a small Massachusetts town called Amherst. Hers was an old family; her ancestors had come to the United States 200 years before. Her parents were not really rich, but they were certainly not poor. She had an older brother, Austin, and a younger sister, Lavinia. Her parents seem to have been rather withdrawn people, and the members of the family spent a good deal of time by themselves. She doesn’t seem to have liked her mother very much. She spoke once of never really having a mother.",
+          "spans": []
+        },
+        {
+          "en": "She was educated at the local Amherst Academy and Mount Holyoke Women’s Seminary. Although she was sometimes described as pretty, she never married. In all outward respects, her life appeared to be rather boring.",
+          "spans": []
+        },
+        {
+          "en": "The time and place in which she lived was not a good one for a woman artist to succeed. Women are expected to be obedient to men and to remain in their place at home. Rather than waste her life in the meaningless round of social events that were open to women, she decided at some point to retreat from the world in order to write her poetry. From then on, she spent a great deal of time in her bedroom writing. In later years when she was standing in front of her bedroom door, she looked at her niece and said, “It’s just a turn-and freedom, Mary!” It was when she closed the door of her room and turned the key that locked the door that the most important and creative hours of her life were spent, the hours when she wrote her poetry. She was regarded as a recluse by many of her neighbors, that is, as a person who spent a good deal of time by herself.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "According to the author, who is the greatest woman poet in America?",
+          "options": {
+            "A": "Both Sappho and Dickinson",
+            "B": "Emily Dickinson",
+            "C": "Sappho",
+            "D": "Not mentioned"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Women in Emily Dickinson’s time ________.",
+          "options": {
+            "A": "are regarded as recluses",
+            "B": "are expected to be obedient to men",
+            "C": "spend most of their time in social event",
+            "D": "are expected to retreat from the world"
+          }
+        },
+        {
+          "n": 61,
+          "stem": "Emily Dickinson’s ancestors came to the United States in around ________.",
+          "options": {
+            "A": "1630",
+            "B": "1830",
+            "C": "1730",
+            "D": "1930"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "Which of the following statement is NOT true?",
+          "options": {
+            "A": "It is quite likely that Emily Dickinson didn’t like her mother.",
+            "B": "Emily Dickinson regarded being locked in her room as “freedom”.",
+            "C": "She is well-known in her lifetime and is still regarded as a great poet now.",
+            "D": "Her parents seem to have been rather withdrawn people, and they spent a good deal of time with their family members."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section A English-Chinese Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "In most cases these individuals are dreaming of wealth and fame, not the long hours alone at a typewriter."
+        },
+        {
+          "n": 72,
+          "stem": "It was so hard to sell a story that I barely made enough to eat."
+        },
+        {
+          "n": 73,
+          "stem": "Think about hiking or biking for a part of your trip, too. You’ll not only save money, but you’ll also see a lot more of the country."
+        },
+        {
+          "n": 74,
+          "stem": "Many parts of the country also have youth hostels where young people can stay for only a few dollars a night."
+        },
+        {
+          "n": 75,
+          "stem": "In spite of this, she is regarded today as a great poet, perhaps the greatest poet the United States has produced."
+        }
+      ],
+      "directions": "Directions: Translate the following sentences from the reading passages in Part III into Chinese."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section B Chinese-English Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "我们想知道他是如何解决那个问题的。"
+        },
+        {
+          "n": 77,
+          "stem": "这是一个非常重要的会议，请务必不要迟到。"
+        },
+        {
+          "n": 78,
+          "stem": "明天下午有一场足球比赛。"
+        },
+        {
+          "n": 79,
+          "stem": "汤姆非常喜爱读书，每周都去书店。"
+        },
+        {
+          "n": 80,
+          "stem": "不管他们是谁，都得对这次事故负责。"
+        }
+      ],
+      "directions": "Directions: Translate the following Chinese sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write a composition on the topic. You should write at least 120 words and base your composition on the outline given in Chinese below.",
+        "你想要申请一份经理助理的职位。写一封求职信，内容应包括：",
+        "1. 表现你对该工作的兴趣；",
+        "2. 介绍自己；",
+        "3. 说明自己为什么适合该工作。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力和阅读理解 B 节标为「略」。"
+}

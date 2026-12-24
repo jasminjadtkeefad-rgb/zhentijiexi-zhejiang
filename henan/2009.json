@@ -1,0 +1,1178 @@
+{
+  "year": 2009,
+  "title": "2009 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x 40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Julie spent one month ______ her term paper on Chinese poems.",
+          "options": {
+            "A": "to write",
+            "B": "and wrote",
+            "C": "written",
+            "D": "writing"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "I was so ______ the night before my examination that I could not sleep.",
+          "options": {
+            "A": "worrying",
+            "B": "tired",
+            "C": "happy",
+            "D": "nervous"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Whether you learn or not is entirely ______ you.",
+          "options": {
+            "A": "up to",
+            "B": "as to",
+            "C": "about to",
+            "D": "due to"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "I finally ______ to study much harder in the future.",
+          "options": {
+            "A": "prepared",
+            "B": "made up my mind",
+            "C": "worked out",
+            "D": "made out"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "The old couple decided to ______ a boy though they had three of their own.",
+          "options": {
+            "A": "adapt",
+            "B": "bring",
+            "C": "receive",
+            "D": "adopt"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "The teacher insisted that we ______ our homework before 9:00 o'clock",
+          "options": {
+            "A": "finished",
+            "B": "had finished",
+            "C": "finish",
+            "D": "was finishing"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The little girl showed the policeman the corner ______ she was knocked off her bike.",
+          "options": {
+            "A": "and",
+            "B": "which",
+            "C": "that",
+            "D": "where"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "The garden requires ______.",
+          "options": {
+            "A": "watering",
+            "B": "being watered",
+            "C": "to water",
+            "D": "having watered"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Is this the house ______ Shakespeare was born?",
+          "options": {
+            "A": "which",
+            "B": "in that",
+            "C": "in which",
+            "D": "at which"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "______ leaves the room last ought to turn off the lights.",
+          "options": {
+            "A": "Anyone",
+            "B": "The person",
+            "C": "Whoever",
+            "D": "Who"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "The population of the world is growing at a dangerous ______.",
+          "options": {
+            "A": "pace",
+            "B": "measure",
+            "C": "progress",
+            "D": "rate"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "You ______ not have seen her yesterday, for she was abroad.",
+          "options": {
+            "A": "must",
+            "B": "should",
+            "C": "could",
+            "D": "would"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Alice trusts you; only you can ______ her to give up the foolish idea.",
+          "options": {
+            "A": "suggest",
+            "B": "attract",
+            "C": "tempt",
+            "D": "persuade"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "When Mary paid the bill she was given a ______ for her money.",
+          "options": {
+            "A": "cheque",
+            "B": "receipt",
+            "C": "ticket",
+            "D": "label"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "It was at the music hall ______ we met each other for the first time.",
+          "options": {
+            "A": "when",
+            "B": "where",
+            "C": "which",
+            "D": "that"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "They found the lecture hard ______.",
+          "options": {
+            "A": "to understand",
+            "B": "to be understand",
+            "C": "being understood",
+            "D": "understood"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "It is no use ______ me not to worry about his injury.",
+          "options": {
+            "A": "for you to tell",
+            "B": "your telling",
+            "C": "you tell",
+            "D": "having told"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "You must walk slowly if you want the children to ______ you.",
+          "options": {
+            "A": "put up with",
+            "B": "come up with",
+            "C": "keep up with",
+            "D": "go on with"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Little John caught a(n) ______ fish this morning.",
+          "options": {
+            "A": "alive",
+            "B": "alone",
+            "C": "lonely",
+            "D": "living"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "______ finished his work, he had to stay at home at the weekend.",
+          "options": {
+            "A": "Having not been",
+            "B": "Being not",
+            "C": "Not having",
+            "D": "Having not"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "I took the medicine, but it didn't have any ______ on me.",
+          "options": {
+            "A": "effect",
+            "B": "relation",
+            "C": "touch",
+            "D": "affect"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "The age of the students in this class ______ from eighteen to twenty.",
+          "options": {
+            "A": "changes",
+            "B": "ranges",
+            "C": "alters",
+            "D": "limits"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "It would be ______ a risk to let the child go to school by himself.",
+          "options": {
+            "A": "following",
+            "B": "passing",
+            "C": "running",
+            "D": "carrying"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "He ______ a knowledge of this language by careful study.",
+          "options": {
+            "A": "acquired",
+            "B": "required",
+            "C": "inquired",
+            "D": "requested"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "We develop trade with that company for our shared ______.",
+          "options": {
+            "A": "honour",
+            "B": "reward",
+            "C": "benefit",
+            "D": "prize"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "If you take this medicine twice a day, it should ______ your cold.",
+          "options": {
+            "A": "heal",
+            "B": "cure",
+            "C": "treat",
+            "D": "recover"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "We object ______ punishing a whole group for one person's fault.",
+          "options": {
+            "A": "against",
+            "B": "about",
+            "C": "to",
+            "D": "for"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "She has fallen in love with Jack, ______ I find hard to imagine.",
+          "options": {
+            "A": "who",
+            "B": "that",
+            "C": "whom",
+            "D": "which"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Are you going downtown this afternoon? I am going to have these letters ______.",
+          "options": {
+            "A": "mailed",
+            "B": "mail",
+            "C": "to mail",
+            "D": "mailing"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "______, everything would have been all right.",
+          "options": {
+            "A": "He had been here",
+            "B": "Been here he had",
+            "C": "Here he had been",
+            "D": "Had he been here"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "______, water resources have been severely wasted or polluted.",
+          "options": {
+            "A": "They are scarce",
+            "B": "Scarce they are",
+            "C": "Scarce as they are",
+            "D": "As scarce they are"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "______ from space, our earth, with water covering 70% of its surface, appears as a “blue planet”.",
+          "options": {
+            "A": "Seen",
+            "B": "Seeing",
+            "C": "To be seen",
+            "D": "Having seen"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "He'll never succeed in passing the CET-6, ______ hard he tries.",
+          "options": {
+            "A": "however",
+            "B": "whatever",
+            "C": "despite",
+            "D": "though"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "Her face is ______ to me, but I can't remember where I saw her.",
+          "options": {
+            "A": "similar",
+            "B": "friendly",
+            "C": "alike",
+            "D": "familiar"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "You'll have to book the tickets for the holiday in ______.",
+          "options": {
+            "A": "front",
+            "B": "advance",
+            "C": "ahead",
+            "D": "forward"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "Children who are overprotected by their parents may become ______.",
+          "options": {
+            "A": "hurt",
+            "B": "spoiled",
+            "C": "damaged",
+            "D": "harmed"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Kids are very curious ______.",
+          "options": {
+            "A": "at heart",
+            "B": "in person",
+            "C": "by nature",
+            "D": "on purpose"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "He has made another wonderful discovery, ______ of great importance to science and man.",
+          "options": {
+            "A": "which I think is",
+            "B": "which I think it is",
+            "C": "of which I think it is",
+            "D": "I think which is"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "My daughter and I took a ______ tour around New York City.",
+          "options": {
+            "A": "two day",
+            "B": "two day's",
+            "C": "two-days",
+            "D": "two-day"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Your brother is very tall. What is his exact ______?",
+          "options": {
+            "A": "size",
+            "B": "length",
+            "C": "height",
+            "D": "breadth"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "A wealthy Persian Prince loved good stories. The older he grew, the fonder he became of them. But he always regretted they had to have an end. So he decided to give half his wealth and his beautiful daughter to the man who could tell him a story without an end. Anybody who failed would be sent to prison for life. The risk was so great that nobody came to the palace to tell the Prince a story for a whole year. Then one day a tall, handsome young man came and said he wanted to tell a story that would go on forever. The Prince agreed but warned him what would happen if he failed. “The risk is worth the head of your fair daughter,” the young man replied poetically（有诗意地）. He then began this well-known story:",
+          "spans": []
+        },
+        {
+          "en": "“Once upon a time there was a certain King who feared famine. So he ordered his men to build an enormous storehouse, which he filled with corn. Then, when it was up, made water-proof and made fire- proof, the King felt happy. But one day he noticed a small hole in the roof and as he looked at it, a locust came out with a grain of corn. A minute later, another locust came out with another grain of corn. Then a third locust with another grain of corn. Then a fourth locust, flying at great speed, pushed through the hole and came out with two grains of corn. Then a fifth locust came and ...”",
+          "spans": []
+        },
+        {
+          "en": "“Stop,” shouted the Prince. “I can't,” answered the young man. “I must go on until I tell you what happened to each grain of the corn.” “But that will go on for ever.” The Prince protested. “Exactly,” the young man replied, and he smiled as he turned towards the Prince's beautiful young daughter.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "The Prince always felt regretted about story because ______.",
+          "options": {
+            "A": "he had too much wealth",
+            "B": "there was terrible famine",
+            "C": "all stories have ends",
+            "D": "there was no story-teller"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The young man risked to tell an endless story to the Prince for ______.",
+          "options": {
+            "A": "a great sum of money",
+            "B": "the prince's beautiful daughter",
+            "C": "showing his bravery",
+            "D": "Both A and C"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "The young man would be sent to prison ______ if he failed to tell a story without an end.",
+          "options": {
+            "A": "forever",
+            "B": "for some time",
+            "C": "for a while",
+            "D": "for a year"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "In order to prevent famine, the King asked to build ______.",
+          "options": {
+            "A": "a huge storehouse",
+            "B": "a large farm",
+            "C": "a beautiful palace",
+            "D": "a waterproof kitchen"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The thing the King noticed first in the roof was ______.",
+          "options": {
+            "A": "a loaf",
+            "B": "a small hole",
+            "C": "a grain of corn",
+            "D": "a locust"
+          }
+        }
+      ],
+      "topic": "波斯王子与故事",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Packaging is an important form of advertising. A package can sometimes motivate someone to buy a product. For example, a small child might ask for a breakfast food that comes in a box with a picture of a TV character. The child is more interested in the picture than in the breakfast food. Pictures for children to color or cut out, games printed on a package, or small gifts inside a box also motivate many children to buy products or to ask their parents for them.",
+          "spans": []
+        },
+        {
+          "en": "Some packages suggest that a buyer will get something for nothing. Food products sold in reusable containers are examples of this. Although a similar product in a plain container might cost less, people often prefer to buy the product in a reusable glass or dish, because they believe the container is free. However, the cost of the container is added to the cost of the product.",
+          "spans": []
+        },
+        {
+          "en": "The size of a package also motivates a buyer. Maybe the package has “Economy Size” printed on it. This suggests that the large size has the most product for the least money. But that is not always true. To find out, a buyer has to know how the product is sold and the price of the basic unit.",
+          "spans": []
+        },
+        {
+          "en": "The information on the package should provide some answers. But the important thing for any buyer to remember is that a package is often an advertisement. The words and pictures do not tell the whole story. Only the product inside can do that.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "Which of the following statements could best summarize the main idea of the passage?",
+          "options": {
+            "A": "Children are interested in some packages of products.",
+            "B": "Package is one of the important ways of advertising.",
+            "C": "People prefer to buy the products in plain containers.",
+            "D": "The size of a package usually motivates a buyer."
+          }
+        },
+        {
+          "n": 47,
+          "stem": "The phrase “a buyer will get something for nothing” (Line 1, Para 2) probably means ______.",
+          "options": {
+            "A": "a buyer will get something free of charge",
+            "B": "a buyer will get something useless",
+            "C": "a buyer will get something useful",
+            "D": "nothing is worth buying"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "Which of the following statements is NOT true according to the passage?",
+          "options": {
+            "A": "Sometimes people are easily motivated by packages.",
+            "B": "Small children sometimes are more interested in games printed on a package than the product itself.",
+            "C": "A product in a reusable container must be cheaper than a similar product in a plain container.",
+            "D": "“Economy Size” doesn't always suggest that people can buy the most product for the least money"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "What does the word “them” (Line 5, Para.1) refer to? ______.",
+          "options": {
+            "A": "Small gifts",
+            "B": "Pictures",
+            "C": "Games",
+            "D": "Products"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "What does the author imply in the last paragraph?",
+          "options": {
+            "A": "Package is just an advertisement.",
+            "B": "Buyers shouldn't believe the information on the package too much.",
+            "C": "The package has nothing to do at all with the product.",
+            "D": "Buyers can always find answers in the information on the package."
+          }
+        }
+      ],
+      "topic": "包装与广告",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "For any Englishman, there can never be any discussion as to who is the world's greatest poet and greatest dramatist. Only one name can possibly suggest itself to him: that of William Shakespeare. Every Englishman has some knowledge, however slight, of the works of our greatest writer. All of us use words, phrases and quotations from Shakespeare's writings that have become part of the common property of",
+          "spans": []
+        },
+        {
+          "en": "English-speaking people. Most of the time we are probably unaware of the source of the words we use, rather like the old lady who was taken to see a performance of HAMLET and complained that “it was full of well-known proverbs and quotations.”",
+          "spans": []
+        },
+        {
+          "en": "Shakespeare, more perhaps than any other writer, made full use of the great resources of the English language. Most of us use about five thousand words in our normal employment of English; Shakespeare in his works used about twenty-five thousand. There is probably no better way for a foreigner to appreciate the richness and variety of the English language than by studying the various ways in which Shakespeare used it. Such a study is well worth the effort (it is not, of course, recommended to beginners) even though some aspects of English usage, and the meaning of many words, have changed since Shakespeare's day.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "English people ______.",
+          "options": {
+            "A": "have never discussed who is the world's greatest poet and greatest dramatist",
+            "B": "never discuss about the world's greatest poets or dramatists",
+            "C": "are sure who is the world's greatest poet and greatest dramatist",
+            "D": "do not care who is the world's greatest poet and greatest dramatist"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Every Englishman knows ______.",
+          "options": {
+            "A": "more or less about Shakespeare",
+            "B": "Shakespeare, but only slightly",
+            "C": "all the Shakespeare's writings",
+            "D": "only the name of greatest English writer"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "Which of the following is TRUE?",
+          "options": {
+            "A": "We use all the words, phrases and quotations from Shakespeare's writings.",
+            "B": "Shakespeare's writings have become the property of those who are learning to speak English.",
+            "C": "It is likely to be true that people often do not know the origin of the words they use.",
+            "D": "All the words people use are taken from Shakespeare's writings."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "“HAMLET” is",
+          "options": {
+            "A": "a play written by Shakespeare",
+            "B": "a play recommended by Shakespeare",
+            "C": "a play appreciated by Shakespeare",
+            "D": "a play people have been complaining about"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "It is worthwhile to study the various ways in which Shakespeare used English because ______.",
+          "options": {
+            "A": "English words have changed a lot since Shakespeare's time",
+            "B": "by doing so one can be fully aware of the richness of English language",
+            "C": "English words are now being used in the same way as in Shakespeare's days",
+            "D": "English words are now the same in various ways as in Shakespeare' days"
+          }
+        }
+      ],
+      "topic": "英国人与莎士比亚",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part II Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice, and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Most cities and/or states in the U. S. collect a sales tax on almost everything you buy. You must ask when you move into a new community how much the local sales tax is, and what items are and are not taxable. Both taxable items and the amount of tax vary considerably from place to place, from one or two percent in some places up to eight or ten in others. The New York City sales tax, for examples, is currently 8%, so if you buy a pair of $ 40 shoes you will actually have to pay $ 43.20. This makes paying and getting correct change much more difficult (not to mention making everything more expensive).",
+          "spans": []
+        },
+        {
+          "en": "Another thing that makes money changes more complicated is tipping. The Chinese people have happily put an end to tipping, but Westerners are still plagued(遭受折磨) with this indignity. Waiters and",
+          "spans": []
+        },
+        {
+          "en": "waitresses, cab drivers, hotel bellboys, barbers and hairdressers and all sorts of other people must be tipped. Their employers give them low wages because it is expected that you, the customer, will make up the difference. If you don't, the service person can't earn a living. Tipping also varies from place to place, generally in the area of 15% of your bill (before taxes), but again you should ask local residents whom to tip and how much.",
+          "spans": []
+        },
+        {
+          "en": "There is another kind of tipping as well. You are generally expected to give something (either cash or a bottle of whisky) to the mailman at Christmas time. You should discuss this also with neighbors and friends.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "The main idea of this passage is ______.",
+          "options": {
+            "A": "shopping and tipping",
+            "B": "sales and shopping",
+            "C": "sales taxes and tipping",
+            "D": "sales taxes and people"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "According to the passage, if you buy a pair of $ 50 shoes in the New York City, you pay extra ______ as sales tax.",
+          "options": {
+            "A": "$4.5",
+            "B": "$4",
+            "C": "$5",
+            "D": "$5.5"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "Usually, cab drivers ______.",
+          "options": {
+            "A": "get high wages from the employer",
+            "B": "get great benefits from the employer",
+            "C": "get low wages from the employer",
+            "D": "get prize from the employer"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "According to the passage, which of the following statements is true?",
+          "options": {
+            "A": "The Chinese people have to pay tips in western countries.",
+            "B": "The westerners don't have to pay high tips in their own country.",
+            "C": "Barbers, hotel bellboys and all sorts of other people can earn a living if they are not tipped.",
+            "D": "Tipping varies from place to place, generally in the area of 20% of your bill."
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Usually, taxable items and the amount of tax ______.",
+          "options": {
+            "A": "have no difference from place to place in the U. S.",
+            "B": "are over 15% in the U. S.",
+            "C": "have been put an end in the U. S.",
+            "D": "vary from place to place in the U. S."
+          }
+        }
+      ],
+      "topic": "美国的销售税",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part III Cloze (1 x 20 points)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Most Americans don't like to get advice from members of their family. When they need advice, they don't usually __61__ people they know. __62__, many Americans write letters to newspapers and magazines which give advice __63__ many different subjects, including family problems, sex, the use __64__ the language, health, cooking, childcare, clothes, and how to buy a house or a car.",
+          "spans": [
+            [
+              112,
+              118,
+              61
+            ],
+            [
+              137,
+              143,
+              62
+            ],
+            [
+              220,
+              226,
+              63
+            ],
+            [
+              292,
+              298,
+              64
+            ]
+          ]
+        },
+        {
+          "en": "__65__ newspapers regularly print letters __66__ readers with problems. Along __67__ the letters there are answers written __68__ people who are supposed to know how to __69__ such problems. Some of these writers are doctors; __70__ are lawyers or educators. But two of the most famous writers of advice __71__ women without special training __72__ this kind of work. One of them answers letters __73__ to “Dear Abby”. The other is addressed __74__ “Dear Ann Landers” Experience is their preparation for __75__ advice.",
+          "spans": [
+            [
+              0,
+              6,
+              65
+            ],
+            [
+              42,
+              48,
+              66
+            ],
+            [
+              78,
+              84,
+              67
+            ],
+            [
+              123,
+              129,
+              68
+            ],
+            [
+              169,
+              175,
+              69
+            ],
+            [
+              226,
+              232,
+              70
+            ],
+            [
+              304,
+              310,
+              71
+            ],
+            [
+              342,
+              348,
+              72
+            ],
+            [
+              396,
+              402,
+              73
+            ],
+            [
+              442,
+              448,
+              74
+            ],
+            [
+              504,
+              510,
+              75
+            ]
+          ]
+        },
+        {
+          "en": "There is one writer who has not lived long __76__ to have much experience. She is a girl named Angel Cavaliere, who started writing __77__ for newspaper readers __78__ the age of ten. Her advice to young readers now __79__ regularly in the Philadelphia Bulletin in a column __80__ DEAR ANGEL.",
+          "spans": [
+            [
+              43,
+              49,
+              76
+            ],
+            [
+              132,
+              138,
+              77
+            ],
+            [
+              161,
+              167,
+              78
+            ],
+            [
+              216,
+              222,
+              79
+            ],
+            [
+              274,
+              280,
+              80
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "",
+          "options": {
+            "A": "talk",
+            "B": "ask",
+            "C": "tell",
+            "D": "speak"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "",
+          "options": {
+            "A": "Because",
+            "B": "Instead",
+            "C": "When",
+            "D": "As"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "in",
+            "C": "on",
+            "D": "with"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "",
+          "options": {
+            "A": "with",
+            "B": "on",
+            "C": "to",
+            "D": "of"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "",
+          "options": {
+            "A": "Most",
+            "B": "These",
+            "C": "Those",
+            "D": "The"
+          }
+        },
+        {
+          "n": 66,
+          "stem": "",
+          "options": {
+            "A": "from",
+            "B": "for",
+            "C": "to",
+            "D": "about"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "with",
+            "C": "on",
+            "D": "for"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "",
+          "options": {
+            "A": "to",
+            "B": "for",
+            "C": "about",
+            "D": "by"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "",
+          "options": {
+            "A": "make",
+            "B": "overcome",
+            "C": "beat",
+            "D": "solve"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "",
+          "options": {
+            "A": "some",
+            "B": "many",
+            "C": "others",
+            "D": "those"
+          }
+        },
+        {
+          "n": 71,
+          "stem": "",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "were",
+            "D": "was"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "on",
+            "C": "at",
+            "D": "by"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "",
+          "options": {
+            "A": "made",
+            "B": "addressed",
+            "C": "written",
+            "D": "sent"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "",
+          "options": {
+            "A": "with",
+            "B": "for",
+            "C": "to",
+            "D": "by"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "",
+          "options": {
+            "A": "producing",
+            "B": "giving",
+            "C": "making",
+            "D": "sending"
+          }
+        },
+        {
+          "n": 76,
+          "stem": "",
+          "options": {
+            "A": "time",
+            "B": "yet",
+            "C": "way",
+            "D": "enough"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "",
+          "options": {
+            "A": "advise",
+            "B": "answers",
+            "C": "advice",
+            "D": "problems"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "",
+          "options": {
+            "A": "at",
+            "B": "on",
+            "C": "in",
+            "D": "about"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "",
+          "options": {
+            "A": "gives",
+            "B": "sends",
+            "C": "appears",
+            "D": "writes"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "",
+          "options": {
+            "A": "called",
+            "B": "arranged",
+            "C": "reached",
+            "D": "claimed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "sheetId": "hn-form",
+      "title": "词形转换",
+      "heading": "Part IV Word Formation (10 points)",
+      "directions": "Directions: There are 10 incomplete statements in this part. You should fill in each blank with the proper form of the given word, and write the right answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "They are not ______ with the performance of the students. (satisfy)"
+        },
+        {
+          "n": 82,
+          "stem": "There is ______ of religion in our country. (free)"
+        },
+        {
+          "n": 83,
+          "stem": "The police were delayed by the ______ of information about the crime. (absent)"
+        },
+        {
+          "n": 84,
+          "stem": "It is ______ that the company will make a big profit in the export trade. (like)"
+        },
+        {
+          "n": 85,
+          "stem": "Reading English novels can ______ your vocabulary. (large)"
+        },
+        {
+          "n": 86,
+          "stem": "When college students are caught ______ in exam, they can be kicked out of school. (cheat)"
+        },
+        {
+          "n": 87,
+          "stem": "Following the ______ settlement of the strike, the train service is now back normal. (success)"
+        },
+        {
+          "n": 88,
+          "stem": "______ more time, the experts will be able to find out the cause of this disease finally. (give)"
+        },
+        {
+          "n": 89,
+          "stem": "It is essential that we ______ informed of your plans in advance. (be)"
+        },
+        {
+          "n": 90,
+          "stem": "The news that her son failed to pass the exam was so ______ that she hardly believe it. (disappoint)"
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part V Translation (2 x 10 points)",
+      "directions": "Directions: There are 5 sentences in this section, Please translate them Chinese into English, and write the answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "他们已经十年没见面了。"
+        },
+        {
+          "n": 92,
+          "stem": "在我看来，讨论是解决问题的好方法。"
+        },
+        {
+          "n": 93,
+          "stem": "你应该利用课外一切机会学英语。"
+        },
+        {
+          "n": 94,
+          "stem": "她对知识有强烈的渴望，但不知道如何求知。"
+        },
+        {
+          "n": 95,
+          "stem": "人们只有生病了才知道健康的价值。"
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part V Translation (2 x 10 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them English into Chinese, and write the answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 96,
+          "stem": "A friend in need is a friend indeed."
+        },
+        {
+          "n": 97,
+          "stem": "This idea sounds good, but will it work in practice?"
+        },
+        {
+          "n": 98,
+          "stem": "It is estimated that about 80% of the world's population cannot afford to proper food, housing or medical care."
+        },
+        {
+          "n": 99,
+          "stem": "Americans often say that there are only two things a person can be sure of in death and taxes."
+        },
+        {
+          "n": 100,
+          "stem": "We know that a cat, whose eyes can take in many more rays of light than our can see clearly at night."
+        }
+      ],
+      "subheading": "Section B"
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write a composition on the topic “Getting to Know the Society”. You should write at least 120 words, and composition should be based on the outline given in Chinese below and write your composition on the Answer Sheet.",
+        "Getting to Know the Society",
+        "1. 大学生了解社会的必要性；",
+        "2. 了解社会的途径（大众媒体、社会实践活动等）；",
+        "3. 我在这方面是怎样做的。"
+      ]
+    }
+  ]
+}

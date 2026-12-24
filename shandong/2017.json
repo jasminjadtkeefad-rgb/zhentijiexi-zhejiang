@@ -1,0 +1,629 @@
+{
+  "year": 2017,
+  "title": "2017 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分。考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1.答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、身份证号填写到试卷规定的位置上。\n2.第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答案不能答在试卷上。\n3.第Ⅱ卷答题必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。\nPart I Listening Comprehension (1 point each, 20 points)    略\t第Ⅰ卷\nSection B    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "I'm sorry I have made so many mistakes. I wish I ________.",
+          "options": {
+            "A": "didn't",
+            "B": "hadn't",
+            "C": "wouldn't",
+            "D": "won't"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Obviously they didn't see the significance of the plan. That's ________ the problem was.",
+          "options": {
+            "A": "where",
+            "B": "why",
+            "C": "/",
+            "D": "how"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "It was ________ he arrived home ________ he realized that he had left his keys in the office.",
+          "options": {
+            "A": "until... that",
+            "B": "not until... had",
+            "C": "until... had",
+            "D": "not until... that"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "He insisted on his name ________ in full.",
+          "options": {
+            "A": "write",
+            "B": "was written",
+            "C": "be written",
+            "D": "being written"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "All I can do now is nothing ________.",
+          "options": {
+            "A": "but waiting",
+            "B": "but wait",
+            "C": "except waiting",
+            "D": "only to wait"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "The reason why they changed their mind ________ to us yet.",
+          "options": {
+            "A": "has not explained",
+            "B": "has not been explained",
+            "C": "did not explain",
+            "D": "was not explained"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "I need one more stamp before my collection ________.",
+          "options": {
+            "A": "has completed",
+            "B": "completes",
+            "C": "will be completed",
+            "D": "is completed"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "The Bunsen Burner is so named because it is thought ________ by Robert Bunsen.",
+          "options": {
+            "A": "to be invented",
+            "B": "having been invented",
+            "C": "invented",
+            "D": "to have been invented"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The old man ________ since he came into the hospital.",
+          "options": {
+            "A": "has taken good care of",
+            "B": "has been taken good care of",
+            "C": "has taken good care",
+            "D": "has been taken good care"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "If only you ________ him what I said! Everything would have been all right.",
+          "options": {
+            "A": "do not tell",
+            "B": "would not tell",
+            "C": "have not told",
+            "D": "had not told"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Under no circumstances ________ the party.",
+          "options": {
+            "A": "we shall cancel",
+            "B": "shall we cancel",
+            "C": "we cancel",
+            "D": "shall not we cancel"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The size of audience, ________ we had expected, was well over two thousand.",
+          "options": {
+            "A": "that",
+            "B": "who",
+            "C": "whom",
+            "D": "as"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "Mary changed her dollars for the ________ amount of pounds.",
+          "options": {
+            "A": "likely",
+            "B": "alike",
+            "C": "equivalent",
+            "D": "similar"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "It is highly desirable that a new manager ________ for this company.",
+          "options": {
+            "A": "should appoint",
+            "B": "be appointed",
+            "C": "should be appointing",
+            "D": "appoint"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "Compared with last year, our summer crops output has increased ________ 10 percent.",
+          "options": {
+            "A": "by",
+            "B": "for",
+            "C": "in",
+            "D": "to"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "In my mind, ________ that famous university will be the only way to become a world-class writer.",
+          "options": {
+            "A": "attending",
+            "B": "attended",
+            "C": "attend",
+            "D": "having attended"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "The little girl jumped ________ the door to welcome her father.",
+          "options": {
+            "A": "from",
+            "B": "behind",
+            "C": "from behind",
+            "D": "from on"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "He doesn't have enough ________, while his brother is ________ in repairing cars.",
+          "options": {
+            "A": "experiences; experience",
+            "B": "experiences; experienced",
+            "C": "experience; experience",
+            "D": "experience; experienced"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Mother told me that she will come back ________, maybe in a few weeks.",
+          "options": {
+            "A": "long ago",
+            "B": "long before",
+            "C": "later on",
+            "D": "before long"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "The huntsman caught only a ________ of the deer before it ran into the woods.",
+          "options": {
+            "A": "glaze",
+            "B": "glare",
+            "C": "glimpse",
+            "D": "stare"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "Don't ________ the news to public until you are asked to.",
+          "options": {
+            "A": "release",
+            "B": "show",
+            "C": "announce",
+            "D": "expose"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The only thing now standing ________ of further progress is lack of money.",
+          "options": {
+            "A": "on the way",
+            "B": "in the way",
+            "C": "by the way",
+            "D": "off the way"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "If we go on consuming energy so wastefully, ________ are our oil wells will be dried up before new energy resources can be found to replace oil.",
+          "options": {
+            "A": "chances",
+            "B": "opportunities",
+            "C": "questions",
+            "D": "problems"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "________ the opportunity, everyone of us will be a success.",
+          "options": {
+            "A": "Giving",
+            "B": "Given",
+            "C": "Give",
+            "D": "Gave"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "When asked by news reporters, the Prime Minister ________ that he would visit France next month.",
+          "options": {
+            "A": "discovered",
+            "B": "confirmed",
+            "C": "ascertained",
+            "D": "inquired"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "What will happen to the children if their parents ________ some day?",
+          "options": {
+            "A": "break out",
+            "B": "break away",
+            "C": "break up",
+            "D": "break off"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Under no ________ should you leave this city.",
+          "options": {
+            "A": "conditions",
+            "B": "circumstances",
+            "C": "situations",
+            "D": "environments"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The road was wet this morning. It ________ last night.",
+          "options": {
+            "A": "must be raining",
+            "B": "must rain",
+            "C": "must have rained",
+            "D": "must have been rained"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "________ I was trying to do is to persuade my brother to give up smoking.",
+          "options": {
+            "A": "That",
+            "B": "Now",
+            "C": "What",
+            "D": "Which"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "These results must be accurate, because all the calculations have been done by an ________ computer.",
+          "options": {
+            "A": "electric",
+            "B": "electronic",
+            "C": "electrical",
+            "D": "electricity"
+          }
+        }
+      ],
+      "directions": "Directions: There are 30 incomplete sentences in this part. For each sentence there are four choices marked A), B), C).and D). Choose the answer that best completes the sentence. Then mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "儿童上网",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "A lot of kids are getting online these days --- sharing data, talking about social issues, meeting adults as well as kids, and learning about other cultures. There seems to be everything on the network. Just like any other form of media, the quality of this massive collection of information is unequal, and there is good information as well as rubbish. Networks hold great promise; however, it's also home to people who mean to hurt others or use their technical knowledge to steal from them. Although many Web pages can teach kids useful things, there are some other sites waiting to tempt young people who are immature and easily affected.",
+          "spans": []
+        },
+        {
+          "en": "By now, you may shake your head, but wait, let's try to put the problem into perspective. Generally, it's safe for kids to use the Internet. The number of sites considered harmful is between 1% and 3%, which shows about 4.5 million other sites are interesting and educational. Besides, to stop children from using these services just because crimes are being committed online would be like telling them not to attend college because students may have accidents on campus.",
+          "spans": []
+        },
+        {
+          "en": "What can parents do to protect their children from those harmful sites? The simplest solution is the use of programs which block offensive sites. Such programs are set to screen out certain words likely to appear on “unhealthy” sites. But many sites inappropriate to young people are clever at using words with double meanings that may appear harmless. What's more, not only do the programs fail to do the job satisfactorily, they also take away the decisive role of parents in children's education. A child who downloads bad information or pictures can only be corrected by positive family influence. No filtering program is necessary for a child who has learned to say “no” to sites he knows are inappropriate for him.",
+          "spans": []
+        },
+        {
+          "en": "Today, when children are exposed to technology at a younger age, parents often find themselves lagging behind in computer skills. Surprisingly, this may be the key to your involvement. What is better way to learn about the Internet than to do so alongside your children? They'll most likely pick it up more quickly than you do, of course, but you'll have the chance to see, and take pride in your child at work. You may search for information that interests your child together with him and get to know the “friends” he has online, just as you would get to know his other friends.",
+          "spans": [],
+          "targets": [
+            [
+              95,
+              109,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Thoughtful parents would combine supervision with communication, which is the best way to take advantage of the Internet as a resource while protecting their children. Follow their examples and have fun with kids on the Net!",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "According to the passage, is it wise for parents to keep their children away from the computer? Why?",
+          "options": {
+            "A": "No. Because there are also millions of sites which are interesting and educational.",
+            "B": "No. Because their children have the right to use computer.",
+            "C": "Yes. Because there are many rubbish sites which may hurt children.",
+            "D": "Yes. Because children may become addicted to computer games."
+          }
+        },
+        {
+          "n": 52,
+          "stem": "In the last two paragraphs, parents are advised to ________.",
+          "options": {
+            "A": "learn about the Internet along with their children",
+            "B": "watch their children while they are at work",
+            "C": "search for information for their children",
+            "D": "make friends with their children"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "According to the article, the best way to protect children as well as take advantage of the Internet is ________.",
+          "options": {
+            "A": "the use of filtering programs",
+            "B": "parents’ mastery of computer skills",
+            "C": "the combination of supervision and communication",
+            "D": "forbidding them to make friends on the Internet"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "Which of the following is closest in meaning to the underlined expression \"lagging behind\"?",
+          "options": {
+            "A": "hide behind",
+            "B": "run behind",
+            "C": "walk behind",
+            "D": "fall behind"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "大学学位",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "When you go to university to study for a degree, you have decided to study professionally, rather than as an amateur; so being a student is now your profession for at least the next four years.",
+          "spans": []
+        },
+        {
+          "en": "This involves a change of attitude in many ways. Although the process has been going on since you went to middle school, the biggest change is going to take place. Now, instead of taking several subjects, you have chosen one major subject because you find it interesting and worth exploring further. The choice was yours. You also have the goal of getting a degree. The degree and the stages you have to pass through to achieve it give you motivation, even though it may become weak from time to time, and not all parts of the course will be exciting; a sure way to lose interest is to do too little work. It is a law of diminishing returns — the less work you do, the less interest you will have and the more bored you will become. So, regular work is added to keep up your interest as well as to keep pace with new work.",
+          "spans": []
+        },
+        {
+          "en": "Another change is in the relationship with teachers. This may well have changed during middle school and high school, but now the whole context is different. You are no longer forced to stay in school all day, and apart from your class time, you organize your own time and place for studying. You are there to study (an active process) rather than to be taught (passive). Your teachers may or may not urge you, but they do want you to share their interest in the subject and they want you to succeed.",
+          "spans": []
+        },
+        {
+          "en": "Some activities, like discussing and reading, are basic to studying. Make sure that you are doing these efficiently.",
+          "spans": []
+        },
+        {
+          "en": "Group discussions give you a chance to train yourself to speak and discuss: more effectively. They will fail in their purpose if you keep silent and if you start off this way, the harder it will become to get out of the situation of being the non-speaking member of the group. In the future you are almost certainly going to have to be good at speaking, so get into the way of talking about your subject now. This is actually more fun than sitting being silently miserable because you are not saying anything. Nobody will think what you say is foolish. Everyone will be thankful not to face awkward silence.",
+          "spans": [],
+          "targets": [
+            [
+              94,
+              98,
+              null
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "When does a person start to study professionally?",
+          "options": {
+            "A": "The time when he starts a profession.",
+            "B": "The time when he goes to university.",
+            "C": "The time when he knows how to study.",
+            "D": "The time when he goes to high school."
+          }
+        },
+        {
+          "n": 56,
+          "stem": "Which of the following is not unique to university?",
+          "options": {
+            "A": "Students have to choose one major subject.",
+            "B": "The goal of study is to get a degree.",
+            "C": "Students need to work hard.",
+            "D": "Students organize their own time for studying."
+          }
+        },
+        {
+          "n": 57,
+          "stem": "University teachers ________.",
+          "options": {
+            "A": "don't care about students’ performance",
+            "B": "hope students can share their interest in the subject",
+            "C": "force students to stay in school all day",
+            "D": "know nothing about their students"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "Who does the underlined word \"they\" in paragraph 5 refer to?",
+          "options": {
+            "A": "University teachers.",
+            "B": "Group discussions.",
+            "C": "University students.",
+            "D": "The topics of discussions."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "我与妮娜",
+      "heading": "Part III Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statements. Choose the best answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "When I first met Nina, I disliked her at once. She was wearing skintight pedal pushers, a flashy, floppy top, and sneakers with no socks bizarrely inappropriate even at our very informal company. Soon, Nina was doggedly pumping me for information about the new department I was running, where she hoped to get a permanent job. Not a chance, I thought. Not if I have anything to say about it.",
+          "spans": []
+        },
+        {
+          "en": "However, I didn't. Within a few days she was 'trying out' for me. I gave her a moderately difficult, uninteresting, and unimportant project that I didn't need for months. It took that long for her successor to put in order the mess she had made out of it. Although I couldn't have prediction exactly what Nina would do, in three minutes I had assessed her as someone who could not be relied on to get a job done.",
+          "spans": []
+        },
+        {
+          "en": "We all make quick judgments about strangers, within seconds after we meet someone, we take in a host of details and draw rather large conclusions from them. We may decide in a minute whether it is someone's nature to be warm or cold, friendly or hostile; anxious or calm, happy or troubled. Unconsciously, we often ask and quickly answer certain questions: Will I enjoy talking to him at this party? Will she make an interesting friend? Will he/she make a good boss/sales manager/secretary for me? If we get to know the person better, we may change our minds. But we may not have the chance.",
+          "spans": []
+        },
+        {
+          "en": "From Nina's inappropriate dress and aggressive behavior toward me, I'd decided she was pushy, stupid and had poor judgment. I also had a lot of vague impressions I couldn't explain. It was as if a warning bell went off in my head. Its message: this person was not to be trusted; her behavior would be unpredictable; she was motivated by a peculiar agenda of her own that I would never understand.",
+          "spans": []
+        },
+        {
+          "en": "I was using a combination of observation, inference and intuition.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "Why did the author dislike Nina?",
+          "options": {
+            "A": "Because of her badly looking sneakers.",
+            "B": "Because of her inappropriate dress and aggressive behavior.",
+            "C": "Because of her special uniform.",
+            "D": "Because of her dirty words to the author."
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Why did the author give Nina an“unimportant project” that he didn't need for month?",
+          "options": {
+            "A": "Because the author wanted to play trick on her.",
+            "B": "Because he had no other job for her to do at the moment.",
+            "C": "Because the author believed she was the right person for the job.",
+            "D": "Because the author thought she couldn't be relied on to get a job done."
+          }
+        },
+        {
+          "n": 61,
+          "stem": "According to the passage, which of the following is NOT true?",
+          "options": {
+            "A": "People tend to make quick judgment about strangers.",
+            "B": "The author's first judgment about Nina was totally wrong.",
+            "C": "Nina behaved rather pushy when she first met the author.",
+            "D": "The author actually disliked Nina at the first sight."
+          }
+        },
+        {
+          "n": 62,
+          "stem": "The author's judgment about Nina was based on ________.",
+          "options": {
+            "A": "a combination of observation, inference and intuition",
+            "B": "a combination of imagination and observation",
+            "C": "a combination of observation, intuition and imagination",
+            "D": "a combination of inference, analysis and imagination"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section A English-Chinese Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Networks hold great promise; however, it’s also home to people who mean to hurt others or use their technical knowledge to steal from them."
+        },
+        {
+          "n": 72,
+          "stem": "Thoughtful parents would combine supervision with communication, which is the best way to take advantage of the Internet as a resource while protecting their children."
+        },
+        {
+          "n": 73,
+          "stem": "When you go to university to study for a degree, you have decided to study professionally, rather than as an amateur."
+        },
+        {
+          "n": 74,
+          "stem": "This is actually more fun than sitting being silently miserable because you are not saying anything."
+        },
+        {
+          "n": 75,
+          "stem": "From Nina's inappropriate dress and aggressive behavior toward me, I'd decided she was pushy, stupid, and had poor judgment."
+        }
+      ],
+      "directions": "Directions: Translate the following sentences from the reading passages in Part III into Chinese."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (2 points each, 20 points)\t第Ⅱ卷",
+      "subheading": "Section B Chinese-English Translation",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "暴风雨增加了士兵们营救被火灾困住的人们的困难。"
+        },
+        {
+          "n": 77,
+          "stem": "我对他的第一印象是他是一个优雅的人。"
+        },
+        {
+          "n": 78,
+          "stem": "令我们惊讶的是，结果比我们预计的要好得多。"
+        },
+        {
+          "n": 79,
+          "stem": "他的邻居指责他每天晚上都发出噪音。"
+        },
+        {
+          "n": 80,
+          "stem": "她脸上满意的表情显示了她喜欢这个宾馆。"
+        }
+      ],
+      "directions": "Directions: Translate the following Chinese sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part you are allowed 30 minutes to write a short essay entitled What Should Determine a Student's Grade. You should write at least 120 words following the outline given below:",
+        "1. 有人认为学生的成绩应该由考试来决定。",
+        "2. 有人认为学生的成绩应该由学习态度和课堂表现来定。",
+        "3. 我的看法。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力和阅读理解 B 节标为「略」。"
+}

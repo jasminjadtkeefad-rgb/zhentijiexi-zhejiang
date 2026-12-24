@@ -1,0 +1,1193 @@
+{
+  "year": 2006,
+  "title": "2006 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "hn-form",
+      "title": "词形转换",
+      "heading": "Part I Word Formation (10 points)",
+      "directions": "Directions: There are 10 incomplete statements in this part. You should fill in each blank with the proper form of the given word, and write the right answer in the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "She was engaged in an (argue) ______ with Roberts about equal pay for men and women."
+        },
+        {
+          "n": 2,
+          "stem": "These methods are (effect) ______ in English teaching."
+        },
+        {
+          "n": 3,
+          "stem": "The professor has a large (collect) ______ of books."
+        },
+        {
+          "n": 4,
+          "stem": "If you read the paper (care) ______ I am sure you will pass the exam."
+        },
+        {
+          "n": 5,
+          "stem": "The (excite) ______ crowd rushed into the mayor's office."
+        },
+        {
+          "n": 6,
+          "stem": "I don't think it wise to teach students of different (able) ______ in the same class."
+        },
+        {
+          "n": 7,
+          "stem": "The whole world looks upon the rapid (economy) ______ development of our country as a great wonder."
+        },
+        {
+          "n": 8,
+          "stem": "It is (scientific) ______ to think that science can solve all the problems for human beings."
+        },
+        {
+          "n": 9,
+          "stem": "Many television viewers take him as their (favor) ______ actor."
+        },
+        {
+          "n": 10,
+          "stem": "After he finished the assignment, he found some (addition) ______ exercises to do."
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure (40 points)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "The departure time of the plane has been postponed, so we have nothing to do now but ______.",
+          "options": {
+            "A": "wait",
+            "B": "to be waiting",
+            "C": "to wait",
+            "D": "waiting"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "I couldn't understand why he pretended ______ in the garden.",
+          "options": {
+            "A": "not to see me",
+            "B": "not see me",
+            "C": "to see me not",
+            "D": "to see not me"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Only when we came back home, ______ that my watch was missing.",
+          "options": {
+            "A": "did I find",
+            "B": "I found",
+            "C": "I had found",
+            "D": "had I found"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "______ more time, the scientists will be able to work out a good solution to the problem.",
+          "options": {
+            "A": "Given",
+            "B": "Giving",
+            "C": "To give",
+            "D": "Be given"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "Some of the apples were rotten before reaching the market and ______ away.",
+          "options": {
+            "A": "could be thrown",
+            "B": "had to be thrown",
+            "C": "could throw",
+            "D": "had to throw"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "______ in Beijing for more than twenty years, he knows the city very well.",
+          "options": {
+            "A": "Living",
+            "B": "Lived",
+            "C": "Having lived",
+            "D": "To live"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Mr. Zhang, ______ came to see me yesterday, is an old friend of my father's.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "who",
+            "D": "whom"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "We plan to increase the output of the machine ______ 7.4 percent this year.",
+          "options": {
+            "A": "at",
+            "B": "in",
+            "C": "by",
+            "D": "with"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "I don't mind ______ out for a walk in such bad weather.",
+          "options": {
+            "A": "go",
+            "B": "to go",
+            "C": "going",
+            "D": "gone"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "As a lawyer he spent a lot of time ______ investigations.",
+          "options": {
+            "A": "conducted",
+            "B": "to conduct",
+            "C": "conduct",
+            "D": "conducting"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "The new invention is to make our daily life easier, ______ it more difficult.",
+          "options": {
+            "A": "not to make",
+            "B": "not make",
+            "C": "not making",
+            "D": "do not make"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "______, the old man had a sharp ear for even the slightest sound.",
+          "options": {
+            "A": "As he was blind",
+            "B": "As blind he was",
+            "C": "Blind as he was",
+            "D": "As he was just blind"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "I ______ a little earlier, but I met a friend of mine on the way.",
+          "options": {
+            "A": "should arrive",
+            "B": "would be arriving",
+            "C": "could have arrived",
+            "D": "arrived"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "The news ______ our football team had won the match excited all of us.",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "that",
+            "D": "as"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "Henry looked very much ______ when he was caught cheating in the exam.",
+          "options": {
+            "A": "discouraged",
+            "B": "embarrassed",
+            "C": "disappointed",
+            "D": "pleased"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "We are interested in the weather because it ______ us so directly.",
+          "options": {
+            "A": "benefits",
+            "B": "affects",
+            "C": "guides",
+            "D": "effects"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Janet, ______ was read by the teacher, is a top student in our class.",
+          "options": {
+            "A": "the composition of hers",
+            "B": "the composition of whom",
+            "C": "her composition",
+            "D": "whose composition"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Hardly had he entered the classroom ______ the bell rang.",
+          "options": {
+            "A": "than",
+            "B": "then",
+            "C": "when",
+            "D": "so"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I would rather you ______ to the party with her.",
+          "options": {
+            "A": "go",
+            "B": "went",
+            "C": "will go",
+            "D": "has gone"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "His English was so poor that he found it difficult to make himself ______.",
+          "options": {
+            "A": "understood",
+            "B": "understand",
+            "C": "be understood",
+            "D": "to understand"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "The sun heats the earth, ______ makes it possible for plants to grow.",
+          "options": {
+            "A": "that",
+            "B": "where",
+            "C": "which",
+            "D": "what"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "Little ______ that the police are about to arrest him.",
+          "options": {
+            "A": "does he know",
+            "B": "he knows",
+            "C": "he doesn't know",
+            "D": "he didn't know"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "It's high time we ______ something to stop road accidents.",
+          "options": {
+            "A": "are doing",
+            "B": "did",
+            "C": "will do",
+            "D": "do"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "This is the best novel ______ I have ever read.",
+          "options": {
+            "A": "which",
+            "B": "where",
+            "C": "that",
+            "D": "what"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "It's necessary that the problem ______ in some way or other.",
+          "options": {
+            "A": "is settled",
+            "B": "has been settled",
+            "C": "be settled",
+            "D": "was settled"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "______ you say, I am sure that the young man is innocent.",
+          "options": {
+            "A": "Whatever",
+            "B": "Whoever",
+            "C": "However",
+            "D": "Wherever"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Staying in a hotel costs ______ renting a room in an apartment for a week.",
+          "options": {
+            "A": "twice as more as",
+            "B": "as more twice as",
+            "C": "twice as much as",
+            "D": "as much twice as"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "John puts up his hand ______ the teacher asks a question.",
+          "options": {
+            "A": "every time",
+            "B": "in time",
+            "C": "some time",
+            "D": "at times"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "When you are free this afternoon, please help me to have these letters ______.",
+          "options": {
+            "A": "to mail",
+            "B": "mail",
+            "C": "mailed",
+            "D": "mailing"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "I wish you ______ here last night. All of us were waiting for your arrival.",
+          "options": {
+            "A": "came",
+            "B": "had come",
+            "C": "come",
+            "D": "will come"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "By the time you arrive in London, we ______ in Europe for two weeks.",
+          "options": {
+            "A": "shall stay",
+            "B": "will have stayed",
+            "C": "have stayed",
+            "D": "have been staying"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "I didn't see him at the meeting yesterday afternoon. He ______ it.",
+          "options": {
+            "A": "mustn't attend",
+            "B": "can't have attended",
+            "C": "wouldn't have attended",
+            "D": "needn't have attended"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "I think there's no comparison between the two cars, one ______ clearly far better than the other.",
+          "options": {
+            "A": "being",
+            "B": "was",
+            "C": "having been",
+            "D": "be"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Many of his novels are reported ______ into several foreign languages last year.",
+          "options": {
+            "A": "to be translated",
+            "B": "to translate",
+            "C": "being translated",
+            "D": "to have been translated"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "Mary said it was ______ box for me to carry.",
+          "options": {
+            "A": "a too heavy",
+            "B": "too a heavy",
+            "C": "too heavy a",
+            "D": "too heavy"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "The children are required not to leave the building unless ______ to do so.",
+          "options": {
+            "A": "being told",
+            "B": "they will be told",
+            "C": "be told",
+            "D": "told"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "I've never seen the young man ______ next to the director.",
+          "options": {
+            "A": "sits",
+            "B": "sat",
+            "C": "sitting",
+            "D": "to sit"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "We object ______ carrying out the plan.",
+          "options": {
+            "A": "for",
+            "B": "to be",
+            "C": "about",
+            "D": "to"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Shanghai has experienced such great changes that everyone can recognize that it is no longer ______.",
+          "options": {
+            "A": "what it used to",
+            "B": "that it used to like",
+            "C": "the same it used to be",
+            "D": "what it used to be"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "He bought a new mobile phone last Sunday, because his old one ______.",
+          "options": {
+            "A": "had stolen",
+            "B": "had been stolen",
+            "C": "was stolen",
+            "D": "stolen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Who takes care of the elderly in the United States today? The fact is that family members provide over 80% of the care that elderly people need. In most cases the elderly live in their own homes. A very small percentage of America's elderly live in nursing homes.",
+          "spans": []
+        },
+        {
+          "en": "Samuel Preston, a sociologist at the University of Pennsylvania, studied how the American family is changing. He reported that by the time the average American couple reaches about 40 years of age, their parents are usually still alive. The statistics show the change in lifestyles and responsibilities of aging (老龄 化) Americans. The average middle-aged couple can look forward to caring for elderly parents sometime after their own children have grown up. Moreover, because people today live longer after an illness than people did years ago, family members must provide long-term care. These facts also mean that after caregivers provide for their elderly parents, who will eventually die, they will be old and may require care too. When they do, their spouses (配偶) will probably take care of them because they have had fewer children than their parents did.",
+          "spans": []
+        },
+        {
+          "en": "Because Americans are living longer than ever, more social workers have begun to study ways of caregiving to improve the care of the elderly. They have found that all caregivers share a common characteristic: They believe that they are the best people for the job. The social workers have also discovered three basic reasons why the caregivers take on the responsibility of caring for an elderly, dependent relative. Many caregivers believe they had an obligation (职责) to help their relatives. Some think that helping others makes them feel more useful. Others hope that by helping someone now, they will deserve care when they become old and dependent.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Samuel Preston's study shows that ______.",
+          "options": {
+            "A": "lifestyles and responsibilities of the elderly are not changing",
+            "B": "most American couples over 40 have no living parents",
+            "C": "middle-aged Americans have to take care of their children and parents at the same time",
+            "D": "elderly people may need care for a long time because they live longer after an illness"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Who will most probably take care of the middle-aged Americans when they need care themselves?",
+          "options": {
+            "A": "They themselves",
+            "B": "Their close friends.",
+            "C": "Their children.",
+            "D": "Their husbands or wives."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "All caregivers believe that they can ______.",
+          "options": {
+            "A": "care for their elderly parents better than any other people",
+            "B": "keep closer to their old parents by this means",
+            "C": "do much better if they have a job as social workers",
+            "D": "improve the care of the elderly with the help of the social workers"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "Which of the following is NOT a reason why people look after their relatives?",
+          "options": {
+            "A": "They feel they are of use to other people.",
+            "B": "They want to set an example to their children.",
+            "C": "They think it is their duty to help their relatives.",
+            "D": "They hope they deserve care when they need it."
+          }
+        },
+        {
+          "n": 55,
+          "stem": "What is the main idea of the passage?",
+          "options": {
+            "A": "Most old people live longer today after an illness than people did years ago.",
+            "B": "Many old people are put into nursing homes by their families, who do not visit them regularly.",
+            "C": "Most elderly people are taken care of by their families, who assume the responsibility for different reasons.",
+            "D": "Most elderly people are satisfied with the better ways of care giving that social workers have come up with."
+          }
+        }
+      ],
+      "topic": "美国的养老照护",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "I once knew a young man, nineteen years of age, who lived with absolute outward ( 外表的 ) confidence and self-possession for a number of years before I discovered that he could not read or write. His various methods of trick, which were also skills of self-protection, were so skillful and so desperate (绝 望) that neither I nor any of his other adult friends were aware of his entire helplessness in face of written words until we went to dinner one night at a local restaurant--and suddenly discovered that he could not read.",
+          "spans": []
+        },
+        {
+          "en": "Even here, it was not the first time we went out to eat, but something like the second or third, that Peter's desperation shocked me. The first time, he was clever enough to cover the truth. He studied the menu for a moment, then looked up to the waitress and asked her if he could have \"just a coke and a hamburger\". He told me later that he had done the same thing many times before and that he had learned to",
+          "spans": []
+        },
+        {
+          "en": "act as if he were examining the menu: \"Then I ask for a coke and a hamburger....Sometimes they give me a hamburger on a plate with salad and potatoes....Then I ask them for a roll and make my own hamburger.\"",
+          "spans": []
+        },
+        {
+          "en": "As we began to go out to eat more frequently, Peter would ask to go to Howard Johnson's. I soon discovered the reason for his choice: The photographs, attached in cellophane (玻璃纸) containers to each of the standard items on the menu, could help him not to struggle with the shape of words at all. Howard Johnson's, whether intentionally or not, had provided the perfect escape for the endangered pride of an adult who was illiterate (文盲).",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "When he went to a restaurant, Peter would ______.",
+          "options": {
+            "A": "pretend that he could not read or write",
+            "B": "pretend to be studying the menu",
+            "C": "be desperate for help from other people",
+            "D": "protect himself by playing a musical instrument"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "The young man was not found to be illiterate until ______.",
+          "options": {
+            "A": "he dined out with his adult friends at Howard Johnson's.",
+            "B": "he could no longer come up with various ways of deception.",
+            "C": "he had dinner with his friends at a certain local restaurant for the second or third time.",
+            "D": "he was not careful enough to be aware of his entire helplessness in face of written words."
+          }
+        },
+        {
+          "n": 58,
+          "stem": "What did the young man usually have at a restaurant?",
+          "options": {
+            "A": "Standard items on the menu",
+            "B": "Foods that other people ordered",
+            "C": "A hamburger made by himself",
+            "D": "A coke and a hamburger"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "The word “self-possession” (Para. 1) probably means ______.",
+          "options": {
+            "A": "self-confidence",
+            "B": "self-consciousness",
+            "C": "self-discipline",
+            "D": "self-devotion"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Why did the young man like to go to Howard Johnson's?",
+          "options": {
+            "A": "Howard Johnson's provided a perfect escape when anything dangerous should happen.",
+            "B": "The menu at Howard Johnson's gave a clear introduction of the food it served.",
+            "C": "The photographs attached to the main items on the menu helped conceal his illiteracy.",
+            "D": "He would feel at ease because eaters at Howard Johnson's were all adult non-readers."
+          }
+        }
+      ],
+      "topic": "不识字的年轻人",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "After practicing as a surgeon for several years, Dr. Giroux decided to apply for membership in the American College of Surgeons (美国外科医生学会), a highly selective and distinguished (著名的) professional organization.",
+          "spans": []
+        },
+        {
+          "en": "As part of the application procedure ( 手续 ), Dr. Giroux was asked to prepare a list of all the operations performed in the previous seven years. Slowly, as she worked on the long list, she began to feel uncertain. She began to question some of her decisions. Had she used the best technique in that case? Maybe, in this case, she should have given one more test before operating? On the other hand, maybe she should have....Would the doctors on the selection committee understand that, as the only trained surgeon in the area, she usually could not get advice from others and therefore, had to rely completely on her own judgment? For the first time, Dr. Giroux felt lonely and isolated.",
+          "spans": []
+        },
+        {
+          "en": "The longer Dr. Giroux worked on the application forms, the more depressed she became. As hope faded, she wondered if a \"country doctor\" had a realistic chance of being accepted by the American College of Surgeons.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Dr. Giroux was working in ______.",
+          "options": {
+            "A": "a large city",
+            "B": "the American College of Surgeons",
+            "C": "an area far from any big city",
+            "D": "a selective organization"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "It was most probable that Dr. Giroux was ______.",
+          "options": {
+            "A": "a member in that organization",
+            "B": "a well-trained surgeon",
+            "C": "a graduate from American College of Surgeons",
+            "D": "a distinguished surgeon in America"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "When she was filling the application forms, Dr. Giroux began to be ______.",
+          "options": {
+            "A": "realistic",
+            "B": "depressed",
+            "C": "puzzled",
+            "D": "decisive"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "The application forms must include ______.",
+          "options": {
+            "A": "the decision procedure",
+            "B": "the college achievements",
+            "C": "the best technique",
+            "D": "a list of advice and judgments"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "When filling the forms, Dr. Giroux felt depressed because ______.",
+          "options": {
+            "A": "she didn't perform enough operations",
+            "B": "some operations were unsuccessful",
+            "C": "she didn't get advice from the selection committee",
+            "D": "she was doubtful about her previous operations"
+          }
+        }
+      ],
+      "topic": "外科医生的入会申请",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (40 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and write it on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Are some people born clever and others born stupid? Or is intelligence developed by our environment and our experience? Strangely enough, the answer to these questions is yes. To some extent our intelligence is given to us at birth, and no amount of special education can make a genius out of a child born with low intelligence. On the other hand, a child who lives in a boring environment will develop his intelligence less than one who lives in rich and varied surroundings. Thus the limits of a person's intelligence are fixed at birth, whether or not he reaches those limits will depend on his environment. This view, now held by most experts, can be supported in a number of ways.",
+          "spans": []
+        },
+        {
+          "en": "It is easy to show that intelligence is to some extent something we are born with. The closer the blood relationship between two people is, the closer they are likely to be in intelligence. Thus if we take two unrelated people at random from the population, it is likely that their degree of intelligence will be completely different. If, on the other hand, we take two identical twins, they will very likely be as intelligent as each other. Relations like brothers and sisters, parents and children, usually have similar intelligence, and this clearly suggests that intelligence depend on birth.",
+          "spans": []
+        },
+        {
+          "en": "Imagine now that we take two identical twins and put them in different environments. We might send one, for example, to a university and the other to a factory where the work is boring. We would soon find differences in their intelligence developing, and this indicates that environment as well as birth plays a part. This conclusion is also suggested by the fact that people who live in close contact with each other, but who are not related at all are likely to have similar degree of intelligence.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "If a child is born with low intelligence, he can ______.",
+          "options": {
+            "A": "not reach his intelligence in his life",
+            "B": "go beyond his intelligence limits in rich surroundings",
+            "C": "still become a genius if he should be given special education",
+            "D": "become a genius"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "“If we take two unrelated people at random from the population” (Para. 2) means if we ______.",
+          "options": {
+            "A": "choose two persons with different intelligence",
+            "B": "choose two persons who are relative",
+            "C": "take out two persons of close relationship",
+            "D": "pick any two persons"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "The example of the twins going to a university and to a factory separately shows ______.",
+          "options": {
+            "A": "the part that birth plays",
+            "B": "the importance of their positions",
+            "C": "the role of environment on intelligence",
+            "D": "the importance of their intelligence"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "The writer is in favor of the view that man's intelligence is given to him ______.",
+          "options": {
+            "A": "neither at birth nor through education",
+            "B": "through education",
+            "C": "both at birth and through education",
+            "D": "at birth"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "The best title of this passage can be ______.",
+          "options": {
+            "A": "Effect of Education",
+            "B": "Dependence on Environment",
+            "C": "Intelligence",
+            "D": "Surroundings"
+          }
+        }
+      ],
+      "topic": "智力与成长环境",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part IV Cloze (20 points)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Earthquakes are something that most people fear. There are some places that have __71__ or no earthquakes. Most places in the world, __72__, have them regularly. Some places, __73__ Iran and Guatemala have them frequently. Countries that have a lot of earthquakes are usually quite __74__.",
+          "spans": [
+            [
+              81,
+              87,
+              71
+            ],
+            [
+              133,
+              139,
+              72
+            ],
+            [
+              175,
+              181,
+              73
+            ],
+            [
+              282,
+              288,
+              74
+            ]
+          ]
+        },
+        {
+          "en": "The earthquake that the people most __75__ about in the United States was the one happening in San Francisco in 1906. Over 500 people died __76__ it. The strongest one in North America was in 1964. It happened in Alaska.",
+          "spans": [
+            [
+              36,
+              42,
+              75
+            ],
+            [
+              139,
+              145,
+              76
+            ]
+          ]
+        },
+        {
+          "en": "Strong earthquakes are not always the ones that kill __77__. In 1755, one of the strongest earthquakes ever __78__ happened in Portugal. Around 20,000 people died.",
+          "spans": [
+            [
+              53,
+              59,
+              77
+            ],
+            [
+              108,
+              114,
+              78
+            ]
+          ]
+        },
+        {
+          "en": "In 1923, a very powerful earthquake __79__ the Tokyo--Yokohama area of Japan. A hundred and forty thousand people died. Most of them died in fires which __80__ the earthquake.",
+          "spans": [
+            [
+              36,
+              42,
+              79
+            ],
+            [
+              153,
+              159,
+              80
+            ]
+          ]
+        },
+        {
+          "en": "One of the __81__ earthquakes ever was in China in 1976. It killed __82__ people. The most destructive (破坏性的) earthquake ever reported was also in China. 400,000 people were killed or __83__ in this quake, which happened in 1556.",
+          "spans": [
+            [
+              11,
+              17,
+              81
+            ],
+            [
+              67,
+              73,
+              82
+            ],
+            [
+              184,
+              190,
+              83
+            ]
+          ]
+        },
+        {
+          "en": "Earthquakes are __84__ which people fear. Floods and tidal waves also cause people to be __85__, as __86__ like typhoons and cyclones (飓风). Sometimes these things cause lots of deaths. In 1970, a cyclone and tidal wave killed over 200,000 in Pakistan.",
+          "spans": [
+            [
+              16,
+              22,
+              84
+            ],
+            [
+              89,
+              95,
+              85
+            ],
+            [
+              100,
+              106,
+              86
+            ]
+          ]
+        },
+        {
+          "en": "These kinds of things make people afraid and they are very dangerous. But they probably do not worry people __87__ earthquakes do, especially in these modern times. The reason is __88__ we often know they are coming, because we have some __89__. Some day we may be able to know an earthquake is coming. So far, however, there is no sure way to __90__ an earthquake. When one comes, it is a surprise. People cannot prepare for it.",
+          "spans": [
+            [
+              108,
+              114,
+              87
+            ],
+            [
+              179,
+              185,
+              88
+            ],
+            [
+              238,
+              244,
+              89
+            ],
+            [
+              344,
+              350,
+              90
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "",
+          "options": {
+            "A": "less",
+            "B": "much",
+            "C": "few",
+            "D": "little"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "",
+          "options": {
+            "A": "therefore",
+            "B": "however",
+            "C": "for that",
+            "D": "likewise"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "",
+          "options": {
+            "A": "so far as",
+            "B": "as",
+            "C": "except for",
+            "D": "like"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "",
+          "options": {
+            "A": "mysterious",
+            "B": "portable",
+            "C": "mountainous",
+            "D": "movable"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "",
+          "options": {
+            "A": "talking",
+            "B": "talks",
+            "C": "talked",
+            "D": "talk"
+          }
+        },
+        {
+          "n": 76,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "over",
+            "C": "of",
+            "D": "for"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "",
+          "options": {
+            "A": "most",
+            "B": "the majority",
+            "C": "most the people",
+            "D": "the most people"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "",
+          "options": {
+            "A": "broken out",
+            "B": "exploded",
+            "C": "recorded",
+            "D": "brought about"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "",
+          "options": {
+            "A": "hindered",
+            "B": "imposed",
+            "C": "happened",
+            "D": "hit"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "",
+          "options": {
+            "A": "participated",
+            "B": "invested",
+            "C": "followed",
+            "D": "pursued"
+          }
+        },
+        {
+          "n": 81,
+          "stem": "",
+          "options": {
+            "A": "maximum",
+            "B": "worst",
+            "C": "heaviest",
+            "D": "mature"
+          }
+        },
+        {
+          "n": 82,
+          "stem": "",
+          "options": {
+            "A": "a large sum of",
+            "B": "a great deal of",
+            "C": "a large number of",
+            "D": "a large amount of"
+          }
+        },
+        {
+          "n": 83,
+          "stem": "",
+          "options": {
+            "A": "damaged",
+            "B": "injured",
+            "C": "harmed",
+            "D": "wrecked"
+          }
+        },
+        {
+          "n": 84,
+          "stem": "",
+          "options": {
+            "A": "not only the acts of nature",
+            "B": "not only the nature of acts",
+            "C": "not only acts of the nature",
+            "D": "not the only acts of nature"
+          }
+        },
+        {
+          "n": 85,
+          "stem": "",
+          "options": {
+            "A": "feared",
+            "B": "surprised",
+            "C": "confused",
+            "D": "afraid"
+          }
+        },
+        {
+          "n": 86,
+          "stem": "",
+          "options": {
+            "A": "the bad storm did",
+            "B": "do the bad storms",
+            "C": "the storms did badly",
+            "D": "the bad storms do"
+          }
+        },
+        {
+          "n": 87,
+          "stem": "",
+          "options": {
+            "A": "as many as",
+            "B": "as much as",
+            "C": "so many as",
+            "D": "as more as"
+          }
+        },
+        {
+          "n": 88,
+          "stem": "",
+          "options": {
+            "A": "because",
+            "B": "why",
+            "C": "that",
+            "D": "whether"
+          }
+        },
+        {
+          "n": 89,
+          "stem": "",
+          "options": {
+            "A": "warnings",
+            "B": "clues",
+            "C": "symbols",
+            "D": "evidences"
+          }
+        },
+        {
+          "n": 90,
+          "stem": "",
+          "options": {
+            "A": "advocate",
+            "B": "proclaim",
+            "C": "put forward",
+            "D": "predict"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part V Translation (20 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from Chinese into English.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "就是在这间小屋里，他们勤奋地工作着。"
+        },
+        {
+          "n": 92,
+          "stem": "如果我们不努力的话，就学不好英语。"
+        },
+        {
+          "n": 93,
+          "stem": "一个人的学习能力是无限的。"
+        },
+        {
+          "n": 94,
+          "stem": "人和动物的最大区别在于人能学习并使用语言。"
+        },
+        {
+          "n": 95,
+          "stem": "萨姆买不起他极想要的那种照相机，因为那相机太贵了。"
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part V Translation (20 points)",
+      "directions": "Directions: There are 5 sentences in this section. Please translate them from English into Chinese.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 96,
+          "stem": "Whenever our motherland needs me, I will respond to her call."
+        },
+        {
+          "n": 97,
+          "stem": "It is obvious that the development of science and technology is vital to the modernization of China."
+        },
+        {
+          "n": 98,
+          "stem": "She refused to hand over the car keys to her husband until he had promised to wear his safety belt."
+        },
+        {
+          "n": 99,
+          "stem": "Quite a few young people nowadays have the habit of listening to background music while doing their homework."
+        },
+        {
+          "n": 100,
+          "stem": "As far as the method itself is concerned, it is worth trying."
+        }
+      ],
+      "subheading": "Section B"
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are required to write a composition on the topic \"Money\". You should write no less than 120 words and base your composition on the Chinese outline given below.",
+        "1.有人认为金钱万能;",
+        "2.有人认为金钱是万恶之源（the source of all crimes）;",
+        "3.我对金钱的看法。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,981 @@
+{
+  "year": 2026,
+  "title": "2026 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked ABCD. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Trees are close companions in our daily life. Although they cannot speak, we can still connect with them by hugging and observing them.",
+          "spans": []
+        },
+        {
+          "en": "As we step into a summer filled with greenery, many people are excited to embrace nature. The trend of tree-hugging therapy has once again made waves on social media. Those who have tried \"tree hugging\" say it can ease stress and anxiety and help people give it a heartfelt hug. The practice is quite simple: step outside, find a park, find a tree that catches your eye, open your arms, hug it and quietly feel the connection.",
+          "spans": []
+        },
+        {
+          "en": "But does \"tree hugging\" really have such magical effects? The answer is: yes! Research shows that spending some time each day hugging a tree can indeed lower stress, lift your mood, boost immunity, and even change your brain chemistry to make you feel happier. Tree hugging helps increase the level of oxytocin. There's actually quite a lot you can do. You can study a tree by examining the bark's texture and color and searching for things, pores on the trunk that allow the tree to \"breathe\". You can tell single leaves from compound leaves, observe the shape, edges, tips and veins of the leaves, and even touch and smell them. If you come across a tree in bloom, you can examine the flower's shape, color, scent and structure to help quickly identify the species. You can also engage with a tree's life story. You can feel the passage of time by placing your hand on the trunk with your eyes closed, or sense the flow of energy within by pressing your ear against the bark.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "How can people establish connections with trees though trees cannot speak?",
+          "options": {
+            "A": "By hugging them warmly.",
+            "B": "By observing them carefully.",
+            "C": "By hugging and observing them.",
+            "D": "By having close conversation with them."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the underlined word greenery best mean?",
+          "options": {
+            "A": "Green leaves and plants.",
+            "B": "Green grassland.",
+            "C": "Green leaves.",
+            "D": "Green branches."
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Which is NOT TRUE about the effects of tree-hugging therapy?",
+          "options": {
+            "A": "Easing stress and anxiety.",
+            "B": "Changing brain's nutrients.",
+            "C": "Helping people rediscover joy and relaxation.",
+            "D": "Improving immunity and making people happier."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "About increasing the level of oxytocin by hugging trees which is NOT mentioned?",
+          "options": {
+            "A": "Studying a tree's roots in detail.",
+            "B": "Examining the bark's texture and color.",
+            "C": "Searching for a tree's tiny pores on the trunk.",
+            "D": "Observing a tree's leaves from different aspects."
+          }
+        },
+        {
+          "n": 5,
+          "stem": "What is this passage mainly about?",
+          "options": {
+            "A": "The origin of tree-hugging therapy.",
+            "B": "The method of hugging trees made on social media.",
+            "C": "The popularity of hugging trees.",
+            "D": "The emotional functions and practices of connecting with trees."
+          }
+        }
+      ],
+      "topic": "拥抱树木与身心健康",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked ABCD. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In late March, 22-year-old Wu Miao finished her volunteer service with the World Food Programme (WFP) in Bolivia, a country in South America.",
+          "spans": []
+        },
+        {
+          "en": "\"I've always been passionate about volunteering and want to make a positive impact,\" Wu explained. She studied the UN's structure and the WFP's mission, taught herself basic Spanish and learned about Bolivia's history, environment and culture. Her hard work paid off, and she was finally accepted into the program.",
+          "spans": []
+        },
+        {
+          "en": "After arriving in La Paz, Bolivia, the world's highest capital city, Wu had trouble with altitude sickness (高原反应). She also found it hard to get used to the local food so she had an upset stomach.",
+          "spans": []
+        },
+        {
+          "en": "Despite these challenges, Wu quickly adjusted to the new environment. When heavy rainfall caused landslides, she acted quickly in her role as a resource mobilization assistant with the WFP. \"I hurried to the disaster front line and helped distribute WFP relief supplies to families, ensuring they received food and other essential aid,\" she recalled. She also used her photojournalism skills from university to film interviews for WFP's social media.",
+          "spans": []
+        },
+        {
+          "en": "Besides volunteering, cultural exchange was an important part of Wu's experience in Bolivia. She shared Chinese food with local people and other volunteers, teaching them how to use chopsticks and cooking her favorite dishes.",
+          "spans": []
+        },
+        {
+          "en": "On International Volunteer Day 2024, Wu and her fellow volunteers discussed the responsibilities and challenges of their work. \"Despite coming from different countries, we are all united by the same belief: the desire to help and serve others,\" Wu said.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "Why did Wu Miao study Bolivia's history, environment and culture before her assignment?",
+          "options": {
+            "A": "To impress the UN selection committee.",
+            "B": "To pass a language test for UN problem.",
+            "C": "To learn how to cook traditional Bolivian dishes.",
+            "D": "To prepare for her role in World Food Programme."
+          }
+        },
+        {
+          "n": 7,
+          "stem": "What challenges did Wu Miao face after arriving in La Paz?",
+          "options": {
+            "A": "Difficulty in communicating with the local people.",
+            "B": "Lack of support from the WFP team members.",
+            "C": "Altitude sickness and digestive issues from local cuisine.",
+            "D": "Conflicts with fellow volunteers from different areas."
+          }
+        },
+        {
+          "n": 8,
+          "stem": "What did Wu Miao do for WFP's social media?",
+          "options": {
+            "A": "She organized volunteer recruitment campaigns.",
+            "B": "She wrote articles about Bolivia's traditional culture.",
+            "C": "She translated many WFP materials into Spanish.",
+            "D": "She filmed interviews using her photojournalism skills."
+          }
+        },
+        {
+          "n": 9,
+          "stem": "The sentences \"we are all united by the same belief\" (Para 6) means ___.",
+          "options": {
+            "A": "Volunteers from different countries share a common goal.",
+            "B": "Volunteers from different countries speak the same language.",
+            "C": "Volunteers from different countries complete the same jobs.",
+            "D": "Volunteers from different countries receive the same training."
+          }
+        },
+        {
+          "n": 10,
+          "stem": "How did Wu Miao fulfill her responsibilities as an international volunteer?",
+          "options": {
+            "A": "By mastering basic Spanish to communicate with locals.",
+            "B": "By balancing professional skills, cultural empathy and commitment to service.",
+            "C": "By using her photojournalism skills to film social media content for WFP.",
+            "D": "By prioritizing western volunteers over local talents in different organizations."
+          }
+        }
+      ],
+      "topic": "玻利维亚的志愿服务",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked ABCD. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Do you want a phone that looks like your school lunch card? It seems like a lot of students are interested in getting one or making it themselves. It all started with a video on Xiaohongshu where an 18- year-old high school student called Liu Yiyang from Guangdong shared his cool invention. Many people wanted to buy it from him or asked for a tutorial.",
+          "spans": []
+        },
+        {
+          "en": "Liu has designed both hardware and software. One of his inventions is an app called \"Sam\", which is also Liu's English name. \"The app keeps the tools I often use in one place, like my browser, environmental noise monitoring, QR code generation,\" he said. So far, a lot of people have downloaded the app.",
+          "spans": []
+        },
+        {
+          "en": "The idea of a canteen card phone wasn't his original idea. The concept was already popular on the internet. \"Seeing that everyone was asking for a tutorial, I made one myself and shared a video on my Xiaohongshu,\" Liu said. However, Liu realized that the idea could also have a bad influence on young people. He once talked to a primary school student on WeChat who planned to use a lunch card phone at school, hoping his teachers wouldn't realize it. \"I canceled all the orders,\" Liu said, \"Now I only keep the phones I have already made as a reminder of my work.\"",
+          "spans": []
+        },
+        {
+          "en": "This situation made Liu reflect on the role of technology, which he believes is a double-edged sword. \"As innovators, we should consider the negative impacts of what we create, and my lunch card phone is a good example of that,\" Liu said. Now, Liu is working on a patent that he hopes can help the medical industry. He wants to make the world a more convenient place through his original products.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "According to the passage, what is the primary function of the app called \"Sam\"?",
+          "options": {
+            "A": "To monitor environmental noise and generate QR code.",
+            "B": "To replace a school canteen card for lunch purchases.",
+            "C": "To organize frequently used digital tools in one platform.",
+            "D": "To help students avoid detection during school activities."
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Why did Liu Yiyang share this video on Xiaohongshu?",
+          "options": {
+            "A": "To sell his \"Sam\" app to students.",
+            "B": "To show how to cheat during school classes.",
+            "C": "To promote his medical patent application.",
+            "D": "To respond to many people asking for a tutorial."
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Why did Liu Yiyang cancel all orders for the canteen card phone?",
+          "options": {
+            "A": "The app was too difficult to use for students.",
+            "B": "He realized the device could be misused for cheating.",
+            "C": "The patent process delayed production.",
+            "D": "Primary school students demanded refund."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "What does Liu Yiyang mean by saying technology is a \"double-edged sword\" (Para.4)?",
+          "options": {
+            "A": "It solves problems but creates new ones when misused.",
+            "B": "It requires both hardware and software development to function.",
+            "C": "It is equally beneficial to students and educators.",
+            "D": "It has limited applications in the medical field."
+          }
+        },
+        {
+          "n": 15,
+          "stem": "The author's primary purpose in writing this passage is to ______.",
+          "options": {
+            "A": "promote Liu Yiyang's new medical patent application",
+            "B": "explain the technical process of creating a cartoon card phone",
+            "C": "emphasize the ethical responsibilities of innovators",
+            "D": "criticize students for missing technologies in schools"
+          }
+        }
+      ],
+      "topic": "校园里的卡片手机",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2x20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked ABCD. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In a city where East meets West on dining plates, Shanghai has launched a yearlong celebration of international cuisine, Global Taste in Shanghai, positioning itself as one of the world's premier culinary(烹 饪) destinations.",
+          "spans": []
+        },
+        {
+          "en": "The festival kicked off this month, representing a move to showcase Shanghai's rich and diverse international dining scene and fusion of flavors and cultural intersections. The city currently boasts nearly 10,000 restaurants representing 43 countries and regions across five continents.",
+          "spans": []
+        },
+        {
+          "en": "Global cuisine is not just a carrier of city culture, but is also a universal language for international exchange that transcends borders and speaks directly to hearts. The concentration of global cuisines is a unique charm of Shanghai, and systematically enhances its influence is of strategic significance .",
+          "spans": []
+        },
+        {
+          "en": "The story of Shanghai's international dining scene is perhaps best told through its restaurateurs, who have witnessed and shaped the city's gastronomic(美食文化) evolution.",
+          "spans": []
+        },
+        {
+          "en": "John Liu, the Chinese-American founder of the restaurant Scarpetta Trattoria, has lived this transformation. \"When we first opened nearly 14 years ago, high-level international restaurants were not as common, and expatriates (外籍工作人员) dominated our customer base,\" Liu recalled. \"Today, 80 to 90 percent of our clientele is Chinese, reflecting a remarkable shift in local palates and preferences.\" The evolution has sparked innovation in Shanghai's kitchens. At Scarpetta Trattoria, Liu has developed signature dishes like Napoli pizza that have evolved to cater to local tastes.",
+          "spans": []
+        },
+        {
+          "en": "\"We're seeing a fascinating convergence,\" Liu noted. \"Western restaurants are now learning from Chinese restaurants, particularly their expertise in sourcing exceptional ingredients from across regions.\"",
+          "spans": []
+        },
+        {
+          "en": "The opening season features Italian food and wine carnivals, Greek food markets, and Spanish ham- tasting master classes. Subsequent quarters will celebrate flavors inspired by the Americas, Asian cuisines, and innovative fusion concepts.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "What is the primary purpose of the Global Taste in Shanghai celebration?",
+          "options": {
+            "A": "To promote Shanghai's plastic-free dining initiatives.",
+            "B": "To showcase Shanghai's international dining scene and cultural fusion.",
+            "C": "To compete globally with other major food festivals.",
+            "D": "To train foreign chefs authentic Chinese cooking techniques."
+          }
+        },
+        {
+          "n": 17,
+          "stem": "What does \"a universal language for international exchange\" (para 3)mean?",
+          "options": {
+            "A": "It substitutes for spoken language in commercial dealings.",
+            "B": "It goes beyond the borders and connects people emotionally.",
+            "C": "It is only used in diplomatic events.",
+            "D": "It simplifies food regulations for global consistency."
+          }
+        },
+        {
+          "n": 18,
+          "stem": "What was the main change in Scarpetta Trattoria's customer base over 14 years?",
+          "options": {
+            "A": "It shifted from being dominated by foreigners to Chinese.",
+            "B": "Restaurant shifted its menu from European to Asian cuisine.",
+            "C": "It focused more on fusion dishes to attract international tourists",
+            "D": "It saw an increase in foreign customers compared to 14 years ago"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "According to Liu, why are Western restaurants now learning from Chinese restaurants?",
+          "options": {
+            "A": "Chinese restaurants now dominate global dining trends and set new standards.",
+            "B": "Chinese restaurants excel at sourcing high-quality ingredients from different regions.",
+            "C": "Western restaurants aim to cut costs by adopting Chinese culinary methods.",
+            "D": "Western restaurants seek to attract more customers through Chinese-inspired concepts."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "Which of the following is not mentioned in the opening season?",
+          "options": {
+            "A": "Italian food and wine carnivals.",
+            "B": "Greek food markets.",
+            "C": "Spanish ham-tasting master classes.",
+            "D": "Asian cuisines."
+          }
+        }
+      ],
+      "topic": "上海的国际美食",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1x20 points)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each blank there are four choices marked A,B,C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "For some time, Chinese dietary therapy has continued to heat up. \"Punk yangsheng\"— young Chinese people compensating for unhealthy habits by __21__ yangsheng, or body-healing, habits of older generations — describes the desire to pursue both a healthy lifestyle and instant pleasure. Middle-aged individuals may enjoy __22__ tea to maintain their youth, while their offspring buy bottled drinks with infused goji berries to compensate for sleep loss.",
+          "spans": [
+            [
+              141,
+              147,
+              21
+            ],
+            [
+              318,
+              324,
+              22
+            ]
+          ]
+        },
+        {
+          "en": "New-style tea brands offer the night owl beverages and a variety of yangsheng drinks. Many people use them to __23__ busy lifestyles marked by long workdays, screen time and spicy and fatty foods. These trends are part of a __24__ wellness boom, but the traditional __25__ of yangsheng gives the trend a unique cultural twist (转变) in China.",
+          "spans": [
+            [
+              110,
+              116,
+              23
+            ],
+            [
+              224,
+              230,
+              24
+            ],
+            [
+              266,
+              272,
+              25
+            ]
+          ]
+        },
+        {
+          "en": "Rooted in Taoism and TCM, yangsheng includes habits like eating healthily, __26__, meditating and so on.",
+          "spans": [
+            [
+              75,
+              81,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "However, experts __27__ the actual health benefits of these products. Without clinical data, it is hard to confirm whether a product making function claims can actually __28__ improvements. Yangsheng is not chasing trends. It is a scientific way of life and a __29__ method. So punk yangsheng is __30__ to saying: first me and then care for others, which will do absolutely no __31__. Most people believe the trend stems from __32__ anxiety about the negative health effects of high pressure modern life. People indulging in punk yangsheng seek __33__ fixes for late-night and hard-work impacts. They chase quick solutions, __34__ yangsheng' true essence. This __35__ contradicts yangsheng's core philosophy. This __36__ of yangsheng lies in its historic framework, balancing diet, exercise and mindfulness. Crucially, it's not a __37__ but a lifelong practice. As one expert noted, real yangsheng __38__ consistent effort, not half- hearted shortcuts.",
+          "spans": [
+            [
+              17,
+              23,
+              27
+            ],
+            [
+              169,
+              175,
+              28
+            ],
+            [
+              260,
+              266,
+              29
+            ],
+            [
+              296,
+              302,
+              30
+            ],
+            [
+              377,
+              383,
+              31
+            ],
+            [
+              426,
+              432,
+              32
+            ],
+            [
+              545,
+              551,
+              33
+            ],
+            [
+              624,
+              630,
+              34
+            ],
+            [
+              661,
+              667,
+              35
+            ],
+            [
+              714,
+              720,
+              36
+            ],
+            [
+              830,
+              836,
+              37
+            ],
+            [
+              898,
+              904,
+              38
+            ]
+          ]
+        },
+        {
+          "en": "Today China's yangsheng movement __39__ global attention, yet its authenticity remains __40__ in tradition.",
+          "spans": [
+            [
+              33,
+              39,
+              39
+            ],
+            [
+              87,
+              93,
+              40
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "",
+          "options": {
+            "A": "breaking",
+            "B": "following",
+            "C": "changing",
+            "D": "making"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "",
+          "options": {
+            "A": "strawberry",
+            "B": "longan",
+            "C": "goji berry",
+            "D": "blueberry"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "",
+          "options": {
+            "A": "confront",
+            "B": "adjust",
+            "C": "reject",
+            "D": "get rid of"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "",
+          "options": {
+            "A": "local",
+            "B": "globally",
+            "C": "globe",
+            "D": "global"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "",
+          "options": {
+            "A": "accept",
+            "B": "definition",
+            "C": "concept",
+            "D": "conceive"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "",
+          "options": {
+            "A": "exercising",
+            "B": "exercise",
+            "C": "exercised",
+            "D": "exercises"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "",
+          "options": {
+            "A": "claim",
+            "B": "confirm",
+            "C": "accept",
+            "D": "question"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "",
+          "options": {
+            "A": "lead to",
+            "B": "bring up",
+            "C": "make up",
+            "D": "result from"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "",
+          "options": {
+            "A": "native",
+            "B": "positive",
+            "C": "passive",
+            "D": "creative"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "",
+          "options": {
+            "A": "similar",
+            "B": "meaning",
+            "C": "equivalent",
+            "D": "alike"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "",
+          "options": {
+            "A": "better",
+            "B": "well",
+            "C": "wellness",
+            "D": "good"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "",
+          "options": {
+            "A": "personal",
+            "B": "widespread",
+            "C": "tender",
+            "D": "minor"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "",
+          "options": {
+            "A": "long-term",
+            "B": "complex",
+            "C": "quick",
+            "D": "natural"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "",
+          "options": {
+            "A": "ignore",
+            "B": "ignoring",
+            "C": "ignored",
+            "D": "to ignore"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "",
+          "options": {
+            "A": "medicine",
+            "B": "match",
+            "C": "approach",
+            "D": "drink"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "",
+          "options": {
+            "A": "essence",
+            "B": "origin",
+            "C": "source",
+            "D": "idea"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "",
+          "options": {
+            "A": "result",
+            "B": "trend",
+            "C": "lesson",
+            "D": "effect"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "",
+          "options": {
+            "A": "inquires",
+            "B": "depends",
+            "C": "refuses",
+            "D": "requires"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "",
+          "options": {
+            "A": "draws",
+            "B": "pushes",
+            "C": "drags",
+            "D": "appeals"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "",
+          "options": {
+            "A": "grown",
+            "B": "fixed",
+            "C": "steady",
+            "D": "rooted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "sheetId": "hn-judge",
+      "title": "判断正误",
+      "heading": "Part III True or False (2x5 points)",
+      "directions": "Directions: For this part, you are going to read a passage with 5 statements attached to it. You are required to decide whether the statements are True or False. Mark A (for TRUE) if the statement agrees with the information given in the passage; mark B (for FALSE) if the statement contradicts the information given in the passage. You should make your judgement and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "In Xi'an Chanba International Port, Xi'an people can enjoy noodles made from Kazakhstan flour. And at Zhengzhou East Railway station, Henan people can buy German milk, French wine and Italian coffee beans. All these products are available thanks to the China-Europe freight trains. On November 28, 2023, the X8086 China-Europe freight train left Chengdu for Malaszewicze, Poland, marking the 120000th journey of these amazing trains.",
+          "spans": []
+        },
+        {
+          "en": "China-Europe freight train operations began in March 2011. Two years later, after the Belt and Road Initiative started, the train service grew quickly.",
+          "spans": []
+        },
+        {
+          "en": "A large logistics(物流) network has now been set up. The Chinese cities involved have grown from only a few to 128, connecting with 232 cities in 26 European countries and over 100 cities in 11 Asian countries. This steel network has opened new paths for inland areas that are neither coastal nor close to other countries, covering the whole Eurasian continent.",
+          "spans": []
+        },
+        {
+          "en": "The 120000 train trips have carried over 50000 types of goods. At first, they carried mainly light industrial products, but now high-value goods such as cars, machinery and electronics are their main exports.",
+          "spans": []
+        },
+        {
+          "en": "A technology company from Chengdu supplies smart meters to power companies in Europe. In the past, it took 60 days to ship the products by sea. Now thanks to the freight trains, it takes only about 30 days. Also, as more trains are running, transportation costs have fallen by more than 40 percent. Meanwhile,",
+          "spans": []
+        },
+        {
+          "en": "the trains have greatly changed the regions. For example, Chongqing's export business grows by 30 percent each year and Xi'an has become a major electronics hub（中心）.",
+          "spans": []
+        },
+        {
+          "en": "In Europe, Malaszewicze has become a key logistics center, and 20000 new jobs have been created in Duisburg, Germany. China-Europe freight trains go beyond transporting goods, connecting the world and uniting communities. They offer stable, efficient, low-cost logistics solutions as global logistics costs rise and supply chain issues increase for businesses.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "The 120000th China-Europe freight train journey departed from Chengdu on November 28, 2023.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "This newly-opened steel network covered the whole Eurasian continent.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Some regions along the rail route have experienced significant economic growth directly linked to the freight trains.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Transportation costs have decreased by over 40% due to increased freight train frequency.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The China-Europe rail network serves both freight and passenger transport, enabling the movement of goods and people.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: This part, numbered 46 to 50, is to test your ability to translate English into Chinese. Each sentence is followed by four choices of suggested translation marked A,B,C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "We cannot praise the teacher too highly for his devotion.",
+          "options": {
+            "A": "我们不能过分表扬这些老师们的付出。",
+            "B": "我们不能太过赞扬这位老师奉献精神。",
+            "C": "这些老师的奉献精神值得我们高度赞扬。",
+            "D": "我们无论怎样赞扬这位老师的奉献都不为过。"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Nestled among forests and lakes, these villas appear exceptionally attractive.",
+          "options": {
+            "A": "被山脉和湖泊环绕，这些山庄看起来十分迷人。",
+            "B": "被森林和河流环绕，这些村庄看起来十分朦胧。",
+            "C": "掩映在森林与湖泊之间，这些别墅显得格外迷人。",
+            "D": "坐落在森林与河流之间，这些城堡显得格外朦胧。"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "The motivation to succeed comes from the burning desire to achieve a purpose.",
+          "options": {
+            "A": "成功的动机来自燃烧的强烈愿望。",
+            "B": "成功的动力需要点燃奋斗目标。",
+            "C": "人们为了成功必须努力达成目标。",
+            "D": "成功的动力来源于实现目标的强烈渴望。"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "None but Tom has ever been there.",
+          "options": {
+            "A": "除了汤姆，没人去过那里。",
+            "B": "只有汤姆和别人去过那里。",
+            "C": "没有人去过包括汤姆。",
+            "D": "所有人都跟汤姆去过。"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "His work finished, he sat down in the garden for a cup of black tea.",
+          "options": {
+            "A": "工作完成后，他坐在花园里喝红茶。",
+            "B": "工作完成后，他坐在院子里喝黑茶。",
+            "C": "工作还没有完成，他就坐在院子里喝红茶。",
+            "D": "工作还没有完成，他就坐在院子里喝黑茶。"
+          }
+        }
+      ],
+      "subheading": "Section A English-Chinese Translation (2x5 points)"
+    },
+    {
+      "id": "bank",
+      "sheetId": "hn-bank",
+      "title": "选词填空",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: For this part, there is a passage with 5 blanks. You are required to select the best choice for each blank from a list of choices given in the box. Read the passage through carefully before making your choices. Each choice in the box is identified by a letter. Please mark the corresponding letter for each choice on the Answer Sheet. You may not use any of the choices in the box more than one.",
+      "passages": [
+        {
+          "en": "万宁桥始建于元代，位于北京中轴线与大运河玉河段的交汇点，是北京中轴上最古老的桥梁， 也是联系城市南北交通的重要桥梁。作为确立元大都中轴线位置与走向的基点之一，万宁桥的位置 及功能历经七个世纪始终未变，记录着不同时期的历史信息，为元大都、明清与当代北京城中轴线 的叠压关系提供了重要的物质实证。",
+          "spans": []
+        },
+        {
+          "en": "Wanning Bridge, constructed during the Yuan Dynasty, __51__ at the confluence of Beijing's Central Axis and the Yuhe River section of the Grand Canal. As the oldest bridge on Beijing's Central Axis and a vital __52__ for north-south transportation, it has served as one of the key __53__ for establishing the axis's position and orientation. Its __54__ and function have remained unchanged for over seven centuries, __55__ historical developments across different eras. The bridge provides crucial material evidence for understanding the superimposed relationship between the Central Axis of Yuan Dadu, the Ming and Qing dynasties, and modern Beijing.",
+          "spans": [
+            [
+              53,
+              59,
+              51
+            ],
+            [
+              210,
+              216,
+              52
+            ],
+            [
+              281,
+              287,
+              53
+            ],
+            [
+              346,
+              352,
+              54
+            ],
+            [
+              416,
+              422,
+              55
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51
+        },
+        {
+          "n": 52
+        },
+        {
+          "n": 53
+        },
+        {
+          "n": 54
+        },
+        {
+          "n": 55
+        }
+      ],
+      "subheading": "Section B Blanked Cloze (3x5 points)",
+      "options": {
+        "A": "stands",
+        "B": "witnessing",
+        "C": "link",
+        "D": "markers",
+        "E": "location",
+        "F": "watching",
+        "G": "lies",
+        "H": "relationship",
+        "I": "stickers",
+        "J": "situation"
+      }
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: There are 5 sentences in this part. Please translate sentences 56-60 from Chinese into English. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "20 元人民币背面的图案是桂林山水。"
+        },
+        {
+          "n": 57,
+          "stem": "每个人的生命都值得尊重。"
+        },
+        {
+          "n": 58,
+          "stem": "这对夫妇在这所学校已经工作了 20 多年。"
+        },
+        {
+          "n": 59,
+          "stem": "乐观的态度被认为是当代大学生必备的素质之一。"
+        },
+        {
+          "n": 60,
+          "stem": "近年来，农村居民的住房条件已显著改善。"
+        }
+      ],
+      "subheading": "Section C Chinese-English Translation (3x5 points)"
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (2x10 points)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A,B,C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Yesterday they go to the library to study English."
+        },
+        {
+          "n": 62,
+          "stem": "He said afterward that it had been the most unforgettable experiences in his life"
+        },
+        {
+          "n": 63,
+          "stem": "She is a honest person who never lies, even when it's hard."
+        },
+        {
+          "n": 64,
+          "stem": "Francis is bounded and determined to win at least five races this year."
+        },
+        {
+          "n": 65,
+          "stem": "This educational method is so efficient as the previous one."
+        },
+        {
+          "n": 66,
+          "stem": "The government needs to recognize the fully dimensions of the problem."
+        },
+        {
+          "n": 67,
+          "stem": "The teacher praised my sister and I for our excellent work on that project."
+        },
+        {
+          "n": 68,
+          "stem": "Each visitor were allowed about one minute to view the pandas."
+        },
+        {
+          "n": 69,
+          "stem": "What we should protect the Great Wall is a responsibility of every citizen."
+        },
+        {
+          "n": 70,
+          "stem": "The cooperation on intellectual property protection will be continuously deepen."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are required to write a composition with the title How to Achieve Balanced AI Usage based on the material given below, you should write at least 120 words. You are required to write your composition on the Answer Sheet.",
+        "In today's digital age, it is common for some individuals to depend on AI in our life, while others don't realize the practical benefits of AI technology. This issue has big effects on society, education, and daily life. Please provide your view based on your understanding with concrete, real-world examples to support your argument and explain how balanced AI usage can be achieved."
+      ]
+    }
+  ]
+}

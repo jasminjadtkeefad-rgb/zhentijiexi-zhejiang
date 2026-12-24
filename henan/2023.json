@@ -1,0 +1,963 @@
+{
+  "year": 2023,
+  "title": "2023 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Do you use soap every day? Do you know when people started using soap and how it is made? The word \"soap\" comes from the Celtic word \"saipo\", which means \"fat\", the material that soap is made from. The oldest soap dates back to 3000 BC, when people in Mesopotamia used it for cleaning the wool. Over the following centuries, soap continued to be used to clean everything but the human body.",
+          "spans": []
+        },
+        {
+          "en": "In the second century, a Greek doctor who was called Galen wrote about the practice of using soap to clean the body. However, bathing with soap was still not popular. It was not until the seventeenth century that soap was used for bathing in Europe, but only the rich people could afford it. In the nineteenth century, the soap became available to most people. As a result, cleanliness standards improved in many places.",
+          "spans": []
+        },
+        {
+          "en": "One reason that soap has been so popular throughout history is that it is not hard to make. To make it, take some alkali(碱)and mix it with fat or oil. Once everything is mixed, leave the soap in a mold (模具) until it becomes hard. After 24 hours, it's ready to cut into pieces. But please remember, you must be patient. Because the soap still needs around two to three weeks to become hard enough before you can use it.",
+          "spans": []
+        },
+        {
+          "en": "Being easy to make, soap has helped humans stay clean all the way to the modern age. You could even say it is one of the most important inventions in human history.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What was the original purpose of soap in Mesopotamia?",
+          "options": {
+            "A": "To wash faces.",
+            "B": "To wash dishes.",
+            "C": "To clean the wool.",
+            "D": "To clean the wood."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "When did soap become available to most people?",
+          "options": {
+            "A": "In the second century.",
+            "B": "In the third century.",
+            "C": "In the seventeenth century.",
+            "D": "In the nineteenth century."
+          }
+        },
+        {
+          "n": 3,
+          "stem": "How long does it need for the soap to become hard before you can use it?",
+          "options": {
+            "A": "1~2 days.",
+            "B": "3~4 days.",
+            "C": "1 ~2 weeks.",
+            "D": "2~3 weeks."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "It's very difficult to make soap.",
+            "B": "Soap is an important invention.",
+            "C": "Soap is extremely useful in life.",
+            "D": "Soap plays a crucial role in people's life."
+          }
+        },
+        {
+          "n": 5,
+          "stem": "Where is the passage most probably from?",
+          "options": {
+            "A": "A recipe book.",
+            "B": "A health magazine.",
+            "C": "A science fiction.",
+            "D": "A political report."
+          }
+        }
+      ],
+      "topic": "肥皂的历史",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "My mom is a big fan of posting pictures on her WeChat Moments: from the bright blue sky and lush green mountains to tranquil clear waters—these were what our family enjoyed when camping in a park during this summer holiday. In fact, it is not difficult to find such places in our cities these days. Because,",
+          "spans": []
+        },
+        {
+          "en": "in the past decade, thousands of parks have been built in China, some even transformed from garbage dumps.",
+          "spans": []
+        },
+        {
+          "en": "My mom cherishes natural scenery and green environment because she comes from a small, poor village where people' s life once depended on mining. When she was my age, the air there was so polluted that even the green bamboo leaves on the mountains were covered by black coal dust. In the past decade, however, things have changed.",
+          "spans": []
+        },
+        {
+          "en": "With the mines closed, the environment has improved tremendously, and the local people have found new ways to live. Many of our relatives there are now engaged in business, such as selling tea and running a hotel, and one third of the local population lives on tourism-related services. Their experiences truly prove \"green mountains are gold mountains\".",
+          "spans": []
+        },
+        {
+          "en": "The past decade has witnessed a momentous shift in China' s development strategies, and we have undertaken the path toward green development and a more beautiful China. For instance, eight years ago, Beijing won its bid to host the 2022 Winter Olympics and promised a greener Olympic Games. Last year, we enjoyed the most eco-friendly and sustainable Olympic Games in human history. These Chinese contributions to world environmental efforts represent China' s wisdom and set an example for the globe.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "According to the passage, what does the author' s mother like?",
+          "options": {
+            "A": "She likes singing and dancing very much.",
+            "B": "She likes traveling around the country very much.",
+            "C": "She likes posting pictures on her WeChat Moments.",
+            "D": "She likes making comments on her WeChat Moments."
+          }
+        },
+        {
+          "n": 7,
+          "stem": "Which of the following is NOT the present condition about the mother's hometown?",
+          "options": {
+            "A": "The mines have been closed.",
+            "B": "Half of the local population lives on tourism-related services.",
+            "C": "The local people are trying their best to find new ways to live.",
+            "D": "Many of the author's relatives are now engaged in business."
+          }
+        },
+        {
+          "n": 8,
+          "stem": "What does the word \"momentous\"(in Para. 4) mean in the passage?",
+          "options": {
+            "A": "Necessary.",
+            "B": "Unimportant.",
+            "C": "Just so so.",
+            "D": "Very important."
+          }
+        },
+        {
+          "n": 9,
+          "stem": "How does the mother feel about natural scenery and green environment?",
+          "options": {
+            "A": "The mother loves natural scenery and green environment.",
+            "B": "The mother does not like natural scenery and green environment.",
+            "C": "The mother is indifferent to natural scenery and green environment.",
+            "D": "The mother thinks there is no difference between the past and the present."
+          }
+        },
+        {
+          "n": 10,
+          "stem": "Which of the following statements is TRUE according to the passage?",
+          "options": {
+            "A": "The mother comes from a small city.",
+            "B": "China's development strategies have not changed greatly.",
+            "C": "The author's family camped in a park during this summer holiday.",
+            "D": "When the mother was young, the air in her hometown was not polluted."
+          }
+        }
+      ],
+      "topic": "妈妈的朋友圈",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "It's a long-awaited evening. The League for People with Disabilities is transformed into a shining nightclub for disabled adults, Lucky Club. The classrooms become dancing halls. DJs play strong club music. Hundreds of the disabled come to dance and make friends in Lucky Club. Some want to find love.",
+          "spans": []
+        },
+        {
+          "en": "Lucky Club attracts all of them because it has the sense of safety. It has the feeling that no one is judging them. They can be like anyone else out for the night.",
+          "spans": []
+        },
+        {
+          "en": "The League for People with Disabilities was founded in June, 2016. The club opened exactly three years later and grew quickly, packing in many people from all over the state. The ultimate goal is \"full inclusion\", which means people with disabilities should be integrated into all aspects of life.",
+          "spans": []
+        },
+        {
+          "en": "Mike Hornby, 27, says, \"It is one of my favorite places in the whole wide world. \" Adults with disabilities, like Mike, yearn for more opportunities to socialize. Lucky Club stands out because it is held once a month and draws many people. Local, state, and national supporters are not aware of another event like it in the country.",
+          "spans": []
+        },
+        {
+          "en": "Sally Stem, 63, says \"whatever you come looking for, you can find it here.\" She uses a wheelchair after being paralyzed in 1994. She was hit by a car. \"We see a lot of relationships blossom. Some fail. Love is always in the air here at Lucky Club. Everybody feels free here.\"",
+          "spans": []
+        },
+        {
+          "en": "Organizers said most club-goers have intellectual or developmental disabilities. Roughly 1 in 6 is unable to speak. About 1 in 4 uses a wheelchair.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "When did Lucky Club open?",
+          "options": {
+            "A": "In June 2016.",
+            "B": "In July 2016.",
+            "C": "In June 2019.",
+            "D": "In July 2019."
+          }
+        },
+        {
+          "n": 12,
+          "stem": "People with disabilities go to Lucky Club because______.",
+          "options": {
+            "A": "some relationships fail in the club",
+            "B": "they do not feel being judged there",
+            "C": "some medical problems can be solved there",
+            "D": "the attractive club event is held once a month"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "According to the passage, which is the most important reason why Sally Stem goes to Lucky Club?",
+          "options": {
+            "A": "She likes strong club music.",
+            "B": "She wants to find love there.",
+            "C": "She feels love and freedom there.",
+            "D": "She wants to deal with mental disability."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "What is the percentage of club-goers who use a wheelchair?",
+          "options": {
+            "A": "15%.",
+            "B": "25%.",
+            "C": "30%.",
+            "D": "40%."
+          }
+        },
+        {
+          "n": 15,
+          "stem": "According to the passage, which of the following statements is NOT true?",
+          "options": {
+            "A": "The disabled can go to the club every weekend.",
+            "B": "Some people do not successfully develop a relationship in the club.",
+            "C": "Adults with disabilities may get opportunities to socialize in the club.",
+            "D": "The nightclub is transformed from The League for People with Disabilities."
+          }
+        }
+      ],
+      "topic": "残障人士的活动",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Science fiction has suddenly become popular since the 21st century. Before the year 2000, Chinese science fiction was known to only a small number of people in China. Few works were translated, and the Western world had little taste for it. But the once sub-genre has become internationally recognized, mainly because of Ken Liu, a writer, translator, and computer scientist. Ken Liu has done more work than anyone else to translate Chinese science fiction. However, his and the genre's defining moment was Liu Cixin's novel called The Three-Body Problem, a mind-boggling, hard science fiction. When Ken Liu translated The Three-Body Problem, it became the first contemporary Chinese science fiction novel in English. Published in 2014, it proved to be a big success.",
+          "spans": []
+        },
+        {
+          "en": "Of course, writing in Chinese is different from writing in English. The meaning and references used in Chinese science fiction are unique to the genre. In the stories Ken Liu translated, multiple footnotes are used to describe details. Western readers may not understand, and they explain why a word or sentence is written in a certain way.",
+          "spans": []
+        },
+        {
+          "en": "The use of traditional and cultural objects and places in Chinese science fiction makes the genre a cultural and historical analysis of China. This also gives translated works a foreign and distinct feel. After reading The Three-Body Problem, for example, Western readers discover some differences and similarities between Western and Asian cultures.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "When did science fiction become popular?",
+          "options": {
+            "A": "After the year 2000.",
+            "B": "After the year 2014.",
+            "C": "Before the year 2000.",
+            "D": "Before the year 2014."
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Which of the following statements is TRUE?",
+          "options": {
+            "A": "The Three-Body Problem is the first Chinese science fiction novel.",
+            "B": "The Three-Body Problem is a hard science fiction written by Ken Liu.",
+            "C": "The Three-Body Problem is a soft science fiction written by Liu Cixin.",
+            "D": "Ken Liu' s translation of The Three-Body Problem is the first contemporary Chinese science fiction novel in English."
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Which is the feature of Ken Liu's translation?",
+          "options": {
+            "A": "The references are special.",
+            "B": "It is a mind-boggling work.",
+            "C": "There are multiple footnotes.",
+            "D": "It is a new and unique genre."
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Why was Chinese science fiction little known to westerners before the year 2000?",
+          "options": {
+            "A": "Because Western readers do not like science fiction.",
+            "B": "Because few works were translated into English then.",
+            "C": "Because The Three-Body Problem was not published then.",
+            "D": "Because there are differences between Western and Asian cultures."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "According to the passage, which is NOT the reason why The Three-Body Problem is a big success in the Western world?",
+          "options": {
+            "A": "Chinese places make it a distinct feel to westerners.",
+            "B": "Chinese cultures make it a distinct feel to westerners.",
+            "C": "Chinese histories make it a distinct feel to westerners.",
+            "D": "Western readers are very familiar with Chinese culture."
+          }
+        }
+      ],
+      "topic": "中国科幻的发展",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1×20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Foreigners Also Love Chinese Martial Arts",
+          "spans": []
+        },
+        {
+          "en": "Chinese martial arts have __21__ a long history. They form a splendid part of the Chinese culture, and they are a part of the nation's spirit. Not only do Chinese people love their martial arts, but many foreigners are also crazy __22__ them. Perhaps I m one of those eager foreigners.",
+          "spans": [
+            [
+              26,
+              32,
+              21
+            ],
+            [
+              230,
+              236,
+              22
+            ]
+          ]
+        },
+        {
+          "en": "Actually, I've exercised all my life. I used to be a football player and I once loved swimming very much. But I __23__ a Chinese martial art fan the moment I saw them in a film. So, I __24__ to take them up while I was studying in Hangzhou.",
+          "spans": [
+            [
+              112,
+              118,
+              23
+            ],
+            [
+              184,
+              190,
+              24
+            ]
+          ]
+        },
+        {
+          "en": "Practicing Chinese martial arts requires a lot of __25__. You have to be able to \" stand as straight as a pine tree, sit as square as a stone, and move as __26__ as a gust of wind(一阵风)\". What's __27__, it __28__ a long time for you to realize the deep meaning of Chinese martial arts. Not all people who practice Chinese martial arts have a deep enough __29__ of them. Some regard them only as __30__ movement: You move here; you hit your rival( 对手 ) there. But my coach has tried to make me realize their underlying(内在的) meaning, which has a great deal to do with one's mental state. Gradually, we've come to understand that Chinese martial arts do not only improve my physical __31__, but also make me __32__ more confident in dealing with the world __33__ me.",
+          "spans": [
+            [
+              50,
+              56,
+              25
+            ],
+            [
+              155,
+              161,
+              26
+            ],
+            [
+              194,
+              200,
+              27
+            ],
+            [
+              205,
+              211,
+              28
+            ],
+            [
+              353,
+              359,
+              29
+            ],
+            [
+              394,
+              400,
+              30
+            ],
+            [
+              679,
+              685,
+              31
+            ],
+            [
+              704,
+              710,
+              32
+            ],
+            [
+              752,
+              758,
+              33
+            ]
+          ]
+        },
+        {
+          "en": "Many actions of Chinese martial arts are actually __34__ meditation(冥想). They make the goal better fitted for each person. __35__ forms of exercise do not necessarily make people feel happy, but when exercising Chinese martial arts, you will become calmer and more cheerful. Such beneficial function has long been realized and treasured. Many of my American friends have benefited a lot __36__ practicing Chinese martial arts, mentally and physically.",
+          "spans": [
+            [
+              50,
+              56,
+              34
+            ],
+            [
+              123,
+              129,
+              35
+            ],
+            [
+              387,
+              393,
+              36
+            ]
+          ]
+        },
+        {
+          "en": "Now there are quite a lot of Chinese martial arts clubs in the United States. American people are willing to spend their free time learning Chinese martial arts. For them, Chinese martial arts are a unique culture as well as a __37__ form of exercise. __38__ to a report, one in every ten Americans once __39__ or is studying a kind of Chinese martial art. Myself am planning to set up a Chinese martial arts school in my home country as __40__ as I complete my studies in China.",
+          "spans": [
+            [
+              227,
+              233,
+              37
+            ],
+            [
+              252,
+              258,
+              38
+            ],
+            [
+              304,
+              310,
+              39
+            ],
+            [
+              438,
+              444,
+              40
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "",
+          "options": {
+            "A": "very",
+            "B": "quiet",
+            "C": "quietly",
+            "D": "quite"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "",
+          "options": {
+            "A": "with",
+            "B": "in",
+            "C": "about",
+            "D": "up"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "",
+          "options": {
+            "A": "encountered",
+            "B": "became",
+            "C": "met",
+            "D": "found"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "",
+          "options": {
+            "A": "decided",
+            "B": "delighted",
+            "C": "divided",
+            "D": "dejected"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "",
+          "options": {
+            "A": "effect",
+            "B": "efforts",
+            "C": "affects",
+            "D": "affords"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "",
+          "options": {
+            "A": "slowly",
+            "B": "frequently",
+            "C": "quickly",
+            "D": "fluently"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "",
+          "options": {
+            "A": "many",
+            "B": "most",
+            "C": "much",
+            "D": "more"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "",
+          "options": {
+            "A": "takes",
+            "B": "spends",
+            "C": "wastes",
+            "D": "makes"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "",
+          "options": {
+            "A": "doing",
+            "B": "understanding",
+            "C": "meaning",
+            "D": "exercising"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "",
+          "options": {
+            "A": "visual",
+            "B": "mental",
+            "C": "chemical",
+            "D": "physical"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "",
+          "options": {
+            "A": "condition",
+            "B": "attitude",
+            "C": "mind",
+            "D": "work"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "",
+          "options": {
+            "A": "to feel",
+            "B": "felt",
+            "C": "feels",
+            "D": "feel"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "",
+          "options": {
+            "A": "round",
+            "B": "around",
+            "C": "along",
+            "D": "behind"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "",
+          "options": {
+            "A": "focused on",
+            "B": "dependent on",
+            "C": "turned on",
+            "D": "based on"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "",
+          "options": {
+            "A": "Another",
+            "B": "The other",
+            "C": "Other",
+            "D": "Others"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "",
+          "options": {
+            "A": "of",
+            "B": "from",
+            "C": "in",
+            "D": "on"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "",
+          "options": {
+            "A": "financial",
+            "B": "finance",
+            "C": "beneficial",
+            "D": "benefit"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "",
+          "options": {
+            "A": "According",
+            "B": "In addition",
+            "C": "Amount",
+            "D": "Owing"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "",
+          "options": {
+            "A": "studied",
+            "B": "study",
+            "C": "had studied",
+            "D": "studies"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "",
+          "options": {
+            "A": "fast",
+            "B": "many",
+            "C": "much",
+            "D": "soon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "sheetId": "hn-judge",
+      "title": "判断正误",
+      "heading": "Part III True or False (2×5)",
+      "directions": "Directions: For this part, you are going to read a passage with 5 statements attached to it. You are required to decide whether the statements are True or False. Mark A (for TRUE) if the statement agrees with the information given in the passage; mark B (for FALSE) if the statement contradicts the information given in the passage. You should make your judgement and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "After meeting someone for the first time, do you see yourself as attractive? Or do you find yourself doing everything wrong? If you have the former description, you are in the minority. Studies show lots of people take a rather low opinion of their conversational abilities, as well as the social impressions they have.",
+          "spans": []
+        },
+        {
+          "en": "In most situations, we are often much more pleasant company than we think, yet we forget all the signals of friendliness towards us. We are so busy worrying about the impression we've given that we miss all the positive signals. We worry about trifling things that we might have said wrong. We don't notice someone's encouraging smile or the warmth in their eyes.",
+          "spans": []
+        },
+        {
+          "en": "A little self-awareness can be healthy. But many of us are far too pessimistic. This may prevent us from connecting with people who may really appreciate us.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "After meeting someone for the first time, few people think they are attractive.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "In most occasions, we can find the signals of friendliness.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "We are so anxious about the first impression we have given that we pay little attention to positive signals.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Much self-awareness during the first conversation with others is necessary.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "Pessimistic judgement about our first impression helps to form relationship.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: This part, numbered 46 to 50, is to test your ability to translate English into Chinese. Each sentence is followed by four choices of suggested translation marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "I can still picture my primary school I studied in.",
+          "options": {
+            "A": "我平静地画出我就读的小学。",
+            "B": "我仍然有我就读小学的照片。",
+            "C": "我还能回忆起我就读的小学。",
+            "D": "我能平静地回忆起我的小学。"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Quite a few people are interested in the novels that he translated from foreign languages.",
+          "options": {
+            "A": "少数人对他翻译的外国小说感兴趣。",
+            "B": "许多人对他翻译的外国小说感兴趣。",
+            "C": "少数人对他创作的外国小说感兴趣。",
+            "D": "许多人对他创作的外国小说感兴趣。"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "It is too hot to go out.",
+          "options": {
+            "A": "天热了适合外出。",
+            "B": "发热后不能出去。",
+            "C": "发热了可以外出。",
+            "D": "天太热不能出去。"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "If only she'd remembered to send that letter then.",
+          "options": {
+            "A": "要是当时她记得去寄出那封信就好了。",
+            "B": "要是当时她忘记去寄出那封信就好了。",
+            "C": "当时只有她一个人记得去寄出那封信。",
+            "D": "假如她当时忘记去寄出那封信就好了。"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The suggestion put forward by Li Ming has been rejected.",
+          "options": {
+            "A": "李明提出的建议被接受了。",
+            "B": "李明提出的建议被拒绝了。",
+            "C": "提出建议的李明被拒绝了。",
+            "D": "建议被接受了，是李明提出的。"
+          }
+        }
+      ],
+      "subheading": "Section A English-Chinese Translation (2×5)"
+    },
+    {
+      "id": "bank",
+      "sheetId": "hn-bank",
+      "title": "选词填空",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: For this part, there is a passage with 5 blanks. You are required to select the best choice for each blank from a list of choices given in the box. Read the passage through carefully before making your choices. Each choice in the box is identified by a letter. Please mark the corresponding letter for each choice on the Answer Sheet. You may not use any of the choices in the box more than once.",
+      "passages": [
+        {
+          "en": "在中国西北方，居民住宅的代表是窑洞。人们仍然住在这种窑洞里，因为黄土高原的土层有 100 多米厚，具有水渗透性差但垂直可塑性强的特点。于是人们充分利用当地的气候和土壤条件建 造出此类民居。窑洞有诸多优点，比如节约能源,绿色环保,冬暖夏凉。",
+          "spans": []
+        },
+        {
+          "en": "In Northwest China, the __51__ of civil residence is cave or Yaodong. The reason why people __52__ live in such caves is that the depth of the __53__ of Loess Plateau is more than 100 meters, with poor water permeability but strong uprightness. The people make full use of the local __54__ and soil conditions to develop this kind of folk house. There are many advantages to live in such caves, for example, saving energy, environment friendly, warm in winter and __55__ in summer.",
+          "spans": [
+            [
+              24,
+              30,
+              51
+            ],
+            [
+              92,
+              98,
+              52
+            ],
+            [
+              143,
+              149,
+              53
+            ],
+            [
+              283,
+              289,
+              54
+            ],
+            [
+              464,
+              470,
+              55
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51
+        },
+        {
+          "n": 52
+        },
+        {
+          "n": 53
+        },
+        {
+          "n": 54
+        },
+        {
+          "n": 55
+        }
+      ],
+      "subheading": "Section B Blanked Cloze (3×5)",
+      "options": {
+        "A": "cold",
+        "B": "still",
+        "C": "represent",
+        "D": "representative",
+        "E": "stile",
+        "F": "soil layer",
+        "G": "soil appearance",
+        "H": "weather",
+        "I": "cool",
+        "J": "climate"
+      }
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: There are 5 sentences in this part. Please translate sentences 56-60 from Chinese into English. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "这三个家庭正在一起登泰山。"
+        },
+        {
+          "n": 57,
+          "stem": "昨天我们看了一场非常有趣的电影。"
+        },
+        {
+          "n": 58,
+          "stem": "中国文化已经传播到了世界上很多国家。"
+        },
+        {
+          "n": 59,
+          "stem": "当地政府将在市中心建立一个大型的现代化医院。"
+        },
+        {
+          "n": 60,
+          "stem": "上周六，就是这个年轻的士兵把那个小女孩从河里救了出来。"
+        }
+      ],
+      "subheading": "Section C Chinese-English Translation (3×5)"
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (2×10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Since 2004, a number of people who live there has grown from 200 to 800."
+        },
+        {
+          "n": 62,
+          "stem": "It was over 30 years since I graduated from college."
+        },
+        {
+          "n": 63,
+          "stem": "We are amazed that she dances so beautifully as if she is a butterfly."
+        },
+        {
+          "n": 64,
+          "stem": "Mary can count on him to take care from problem in her absence."
+        },
+        {
+          "n": 65,
+          "stem": "My mother told me to take it ease for some time."
+        },
+        {
+          "n": 66,
+          "stem": "For years, we had little knowledge of that life was like in the poor village."
+        },
+        {
+          "n": 67,
+          "stem": "Nothing would prevent him for speaking out against injustice."
+        },
+        {
+          "n": 68,
+          "stem": "Even though she is annoyed sometimes, I still like her."
+        },
+        {
+          "n": 69,
+          "stem": "The professor told us we should do it for us own good."
+        },
+        {
+          "n": 70,
+          "stem": "She had the chance of get a good job."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are required to write a composition on the topic: The Power of Kindness. You should write at least 120 words and base your composition on the outline given in Chinese below.",
+        "(1). 自古以来就有人性善恶之争，但善良一直是人类所推崇的；",
+        "(2). 请列举一些生活中你所经历或了解到的有关善良的事例；",
+        "(3). 请谈谈你对\"善良的力量\"的看法。"
+      ]
+    }
+  ]
+}

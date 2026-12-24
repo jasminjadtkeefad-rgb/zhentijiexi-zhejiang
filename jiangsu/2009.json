@@ -1,0 +1,34 @@
+{
+  "year": 2009,
+  "title": "2009 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2009 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "互联网的出现改变了人们的生活、工作与思维方式。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2009 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Ways of Finding Information",
+        "请写一篇英文短文，介绍获取信息的不同途径。选择其中你最喜欢的一种或几种，说明你偏爱这些途径的原因。"
+      ]
+    }
+  ]
+}

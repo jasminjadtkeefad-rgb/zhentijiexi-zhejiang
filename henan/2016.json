@@ -1,0 +1,1191 @@
+{
+  "year": 2016,
+  "title": "2016 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Jane hadn't been to London before. ______ had her husband.",
+          "options": {
+            "A": "Neither",
+            "B": "Either",
+            "C": "So",
+            "D": "Or"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "No sooner had he arrived in Rome ______ he heard of the good news.",
+          "options": {
+            "A": "when",
+            "B": "than",
+            "C": "then",
+            "D": "until"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "I'm for the suggestion that a special board ______ to examine the problem.",
+          "options": {
+            "A": "be set up",
+            "B": "will be set up",
+            "C": "must be set up",
+            "D": "has to be set up"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "The disabled children need many things, but ______, they need love.",
+          "options": {
+            "A": "first of all",
+            "B": "not at all",
+            "C": "after all",
+            "D": "all in all"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "The coal industry in the north of China is now barely half its ______ size.",
+          "options": {
+            "A": "formal",
+            "B": "former",
+            "C": "latter",
+            "D": "later"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "The football player is hoping to ______ to another team soon.",
+          "options": {
+            "A": "transfer",
+            "B": "transport",
+            "C": "transplant",
+            "D": "transact"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "______ the garden, the old man went to have a rest.",
+          "options": {
+            "A": "Having been watered",
+            "B": "Watering",
+            "C": "Having watered",
+            "D": "Being watered"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "Her ______ to the job left her with very little free time.",
+          "options": {
+            "A": "devotion",
+            "B": "faith",
+            "C": "trust",
+            "D": "interest"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "The children have been ______ since their father left.",
+          "options": {
+            "A": "out of style",
+            "B": "under control",
+            "C": "out of control",
+            "D": "in style"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "It is reported ______ great changes have been made with the application of the new policy.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "while",
+            "D": "what"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "The manager promised to keep me ______ of how the project was going on.",
+          "options": {
+            "A": "be informed",
+            "B": "informed",
+            "C": "inform",
+            "D": "informing"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "He announced that the company had been transferred to ______ city.",
+          "options": {
+            "A": "another",
+            "B": "others",
+            "C": "the other",
+            "D": "one another"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "A great cheer went up from the crowd as they caught ______ of the hero.",
+          "options": {
+            "A": "vision",
+            "B": "view",
+            "C": "sight",
+            "D": "glance"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Physics ______ my favorite subject when I studied in the university.",
+          "options": {
+            "A": "were",
+            "B": "was",
+            "C": "is",
+            "D": "are"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "______ we can succeed or not depends on how well we cooperate with others.",
+          "options": {
+            "A": "Then",
+            "B": "Thus",
+            "C": "What",
+            "D": "Whether"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "I will lend you the book ______ you return it to me in time.",
+          "options": {
+            "A": "on condition that",
+            "B": "in case",
+            "C": "in order that",
+            "D": "so that"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Mr. Brown is supposed to ______ for Italy last month.",
+          "options": {
+            "A": "be leaving",
+            "B": "have left",
+            "C": "leave",
+            "D": "have been left"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "--Did you enjoy the TV program last night? --No, ______ not.",
+          "options": {
+            "A": "particularly",
+            "B": "obviously",
+            "C": "surprisingly",
+            "D": "normally"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "We are disappointed yesterday because it wasn't such a good dinner ______ she had promised us.",
+          "options": {
+            "A": "like",
+            "B": "as",
+            "C": "which",
+            "D": "what"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "She walked along the path, ______ her daughter close behind.",
+          "options": {
+            "A": "following",
+            "B": "follow",
+            "C": "to follow",
+            "D": "was followed"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "She insisted that the seats in the theater ______ in advance to insure a better view.",
+          "options": {
+            "A": "booked",
+            "B": "be booked",
+            "C": "are booked",
+            "D": "were to book"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "We are sometimes ______ of selfishness in our lives, though we are mostly generous in personality.",
+          "options": {
+            "A": "miserable",
+            "B": "greedy",
+            "C": "guilty",
+            "D": "sorry"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "The teacher doesn't allow his students ______ on the exam.",
+          "options": {
+            "A": "cheated",
+            "B": "cheating",
+            "C": "cheat",
+            "D": "to cheat"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "There is a lot of evidence ______ to much stress is partly responsible for the disease.",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "As",
+            "D": "that"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "\"______ everyone's here,\" she said, \"let's begin to discuss the solution to the problems we have found.\"",
+          "options": {
+            "A": "As far as",
+            "B": "Now that",
+            "C": "So far",
+            "D": "By far"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "Most computer users are ______ threat from computer viruses.",
+          "options": {
+            "A": "within",
+            "B": "upon",
+            "C": "towards",
+            "D": "under"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "No matter how ______, it's impossible that he has never lost money.",
+          "options": {
+            "A": "a businessman smart is",
+            "B": "a businessman smart is",
+            "C": "smart is a businessman",
+            "D": "smart a businessman is"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "David told the truth ______ to annoy her, and she was angry for being betrayed by her good friend.",
+          "options": {
+            "A": "on purpose",
+            "B": "in need",
+            "C": "in detail",
+            "D": "at all"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The classroom is quite clean ______ some waste paper on the floor.",
+          "options": {
+            "A": "except for",
+            "B": "besides",
+            "C": "except",
+            "D": "without"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "The bad weather ______ the building program by several weeks.",
+          "options": {
+            "A": "went on",
+            "B": "put on",
+            "C": "set back",
+            "D": "built up"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "They naturally hope that their choice of the play will be ______ with the school and parents.",
+          "options": {
+            "A": "pleasing",
+            "B": "welcome",
+            "C": "kind",
+            "D": "popular"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "These two pictures are so ______ that it's very difficult to tell them apart.",
+          "options": {
+            "A": "exact",
+            "B": "familiar",
+            "C": "likely",
+            "D": "similar"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "These tickets for the performance are ______ until the end of the month.",
+          "options": {
+            "A": "acceptable",
+            "B": "available",
+            "C": "advisable",
+            "D": "applicable"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "Please ______ the water tap when you have finished your washing.",
+          "options": {
+            "A": "turn on",
+            "B": "turn off",
+            "C": "turn out",
+            "D": "turn over"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "Don't associate with bad boys ______ your whole life will be ruined.",
+          "options": {
+            "A": "or",
+            "B": "but",
+            "C": "and",
+            "D": "so that"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "I shall have a companion in the house after all these ______ years.",
+          "options": {
+            "A": "alone",
+            "B": "lonely",
+            "C": "single",
+            "D": "simple"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "You ______ if you had had higher score in the examination.",
+          "options": {
+            "A": "must have got scholarship",
+            "B": "would have got scholarship",
+            "C": "should get scholarship",
+            "D": "had got scholarship"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The bank has established ______ in many big cities in the world.",
+          "options": {
+            "A": "parts",
+            "B": "twigs",
+            "C": "benches",
+            "D": "branches"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "While studying abroad, he financially depended ______ his wife.",
+          "options": {
+            "A": "on",
+            "B": "of",
+            "C": "to",
+            "D": "from"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Only in this way ______ out of the plan.",
+          "options": {
+            "A": "you can talk him",
+            "B": "can you talk him",
+            "C": "him you can talk",
+            "D": "him can you talk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Who won the World Cup 1994 football game? What happened at the United Nations? How did the critics like the new play? (41) an event takes place, newspapers are on the streets (42) the details. Wherever anything happens in the world, reports are on the spot to (43) the news.",
+          "spans": [
+            [
+              118,
+              122,
+              41
+            ],
+            [
+              175,
+              179,
+              42
+            ],
+            [
+              260,
+              264,
+              43
+            ]
+          ]
+        },
+        {
+          "en": "Newspapers have one basic (44) to get the news as quickly as possible from its source, from those who make it to those who want to (45) it. Radio, telegraph, television, and (46) inventions brought competition for newspapers. So did the development of magazines and other means of communication. (47), this competition merely spurred the newspapers on. They quickly made use of the newer and faster means of communication to improve the (48) and thus the efficiency of their own operations. Today more newspapers are (49) and read than ever before. Competition also led newspapers to branch out to many other fields. Besides keeping readers (50) of the latest news, today's newspapers (51) and influence readers about politics and other important and serious matters. Newspapers influence readers' economic choices (52) advertising. Most newspapers depend on advertising for their very (53). Newspapers are sold at a price that (54) even a small fraction of the cost of production. The main (55) of income for most newspapers is commercial advertising. The (56) in selling advertising depends on a newspaper's value to advertisers. This (57) in terms of circulation. How many people read the newspaper? Circulation depends (58) on the work of the circulation department and on the services or entertainment (59) in a newspaper's pages. But for the most part, circulation depends on a newspaper's value to readers as a source of information (60) the community, city, country, state, nation, and world---and even outer space.",
+          "spans": [
+            [
+              26,
+              30,
+              44
+            ],
+            [
+              131,
+              135,
+              45
+            ],
+            [
+              174,
+              178,
+              46
+            ],
+            [
+              296,
+              300,
+              47
+            ],
+            [
+              437,
+              441,
+              48
+            ],
+            [
+              517,
+              521,
+              49
+            ],
+            [
+              641,
+              645,
+              50
+            ],
+            [
+              685,
+              689,
+              51
+            ],
+            [
+              815,
+              819,
+              52
+            ],
+            [
+              886,
+              890,
+              53
+            ],
+            [
+              928,
+              932,
+              54
+            ],
+            [
+              991,
+              995,
+              55
+            ],
+            [
+              1057,
+              1061,
+              56
+            ],
+            [
+              1137,
+              1141,
+              57
+            ],
+            [
+              1223,
+              1227,
+              58
+            ],
+            [
+              1307,
+              1311,
+              59
+            ],
+            [
+              1440,
+              1444,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "Just when",
+            "B": "While",
+            "C": "Soon after",
+            "D": "Before"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "to give",
+            "B": "giving",
+            "C": "given",
+            "D": "being given"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "gather",
+            "B": "spread",
+            "C": "carry",
+            "D": "bring"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "reason",
+            "B": "cause",
+            "C": "problem",
+            "D": "purpose"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "make",
+            "B": "publish",
+            "C": "know",
+            "D": "write"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "another",
+            "B": "other",
+            "C": "one another",
+            "D": "the other"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "However",
+            "B": "And",
+            "C": "Therefore",
+            "D": "So"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "value",
+            "B": "ratio",
+            "C": "rate",
+            "D": "speed"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "spread",
+            "B": "passed",
+            "C": "printed",
+            "D": "completed"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "inform",
+            "B": "be informed",
+            "C": "to be informed",
+            "D": "informed"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "entertain",
+            "B": "encourage",
+            "C": "educate",
+            "D": "edit"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "on",
+            "B": "through",
+            "C": "with",
+            "D": "of"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "forms",
+            "B": "existence",
+            "C": "contents",
+            "D": "purpose"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "tries to cover",
+            "B": "manages to cover",
+            "C": "fails to cover",
+            "D": "succeeds in"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "source",
+            "B": "origin",
+            "C": "course",
+            "D": "finance"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "way",
+            "B": "means",
+            "C": "chance",
+            "D": "success"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "measures",
+            "B": "measured",
+            "C": "is measured",
+            "D": "was measured"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "somewhat",
+            "B": "little",
+            "C": "much",
+            "D": "something"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "offering",
+            "B": "offered",
+            "C": "which offered",
+            "D": "to be offered"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "by",
+            "B": "with",
+            "C": "at",
+            "D": "about"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Many post-80s couples are complaining that going to the movies, shopping or attending parties have become impossible since their kids were born. That's the way most parents are living their lives, no weekends of their own, no time to visit friends, not even a chance of promotion in their jobs.",
+          "spans": []
+        },
+        {
+          "en": "Asking help from their parents might be a way out, but problems are that some aging parents are not strong enough to take care of the kids, and that the kids may also become too spoiled by their grandparents.",
+          "spans": []
+        },
+        {
+          "en": "Then, here comes a solution: families with kids can form a small group, and parents of each family can take turns to look after all the kids in this group on weekends. Thus, other parents can have some quiet time and feel free to do something they've been planning for a long time. At the same time, the kids can make new friends and won't be hanging around their parents all day long. This is baby-pooling.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Many post-80s couples can't go to the movies, shop or attend parties because ____.",
+          "options": {
+            "A": "they have to look after their kids",
+            "B": "they have to look after their parents",
+            "C": "they are busy with their work",
+            "D": "they have no money"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "In paragraph 2, \"a way out\" means ____.",
+          "options": {
+            "A": "out of date",
+            "B": "a solution",
+            "C": "without question",
+            "D": "a complaint"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "According to the last paragraph, the solution to the problem of post-80s couples is that ____.",
+          "options": {
+            "A": "families with kids form a small group",
+            "B": "they ask their aging parents for help",
+            "C": "they give up their jobs",
+            "D": "they take their kids wherever they go"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "What is (are) the advantage(s) of baby-pooling?",
+          "options": {
+            "A": "The parents can have much more free time.",
+            "B": "The kids can make new friends.",
+            "C": "The kids won't be hanging around their parents all day long.",
+            "D": "All of the above."
+          }
+        },
+        {
+          "n": 65,
+          "stem": "The passage mainly discusses ____.",
+          "options": {
+            "A": "post-80s couples and their friends",
+            "B": "post-80s couples and baby-pooling",
+            "C": "post-80s couples and their parents",
+            "D": "kids and their grandparents"
+          }
+        }
+      ],
+      "topic": "有了孩子后的生活",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "It is a terrible illustration of man's weakness to nature, and the tsunami(海啸) that struck the Japanese coast in March, 2011 has illustrated the difficulty of fighting against natural disasters, even for a prosperous nation.",
+          "spans": []
+        },
+        {
+          "en": "Totally preventing tsunami-damage is impossible. But there is much that can be done to minimize damage and loss of life. Measures that can be taken include designing solid buildings, and developing early-warming systems, public education programs and evacuation ( 疏散 ) strategies. Moreover, the approach of a tsunami is possibly picked up by the sensors of complicated international systems. Countries can use radio and television broadcasts as well as loudspeaker networks to warn the public.",
+          "spans": []
+        },
+        {
+          "en": "But an early warming system depends on how far the tsunami strikes, if it's close by, the warning system is not going to be very effective. When people are faced with an unstoppable force like a tsunami the massive waves created by events like underwater earthquakes, the best course of action for them is to get inland and to the higher ground as quickly as possible.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "The first paragraph tells us that ____.",
+          "options": {
+            "A": "man can easily defeat the nature",
+            "B": "tsunamis take place only in Japan",
+            "C": "man's ability to cope with natural disasters is limited",
+            "D": "the tsunami-damage in Japan is not so terrible"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "To prevent tsunami-damage, the following measures can be taken EXCEPT ____.",
+          "options": {
+            "A": "designing firm buildings",
+            "B": "developing early-warning systems",
+            "C": "developing evacuation strategies",
+            "D": "keeping the public unaware of the seriousness of tsunamis"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "According to the passage, which of the following can cause a tsunami?",
+          "options": {
+            "A": "Storms.",
+            "B": "Massive waves.",
+            "C": "Underwater earthquakes.",
+            "D": "Floods."
+          }
+        },
+        {
+          "n": 69,
+          "stem": "When a tsunami happens, the best course of action for people is to ____.",
+          "options": {
+            "A": "listen to radio and television broadcasts for information",
+            "B": "get inland and to the higher ground as quickly as possible",
+            "C": "stay where they are",
+            "D": "rely on the warning systems"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "Which of the following statements is correct according to the passage?",
+          "options": {
+            "A": "The total prevention of tsunamis is possible",
+            "B": "Rich countries are less affected by tsunamis than poor countries",
+            "C": "Approaching tsunamis can possibly be picked up by sensors.",
+            "D": "An early warning system is effective when a tsunami is close by."
+          }
+        }
+      ],
+      "topic": "海啸与自然灾害",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Global warming is causing more than 300,000 deaths and about $125 billion in economic losses each year, according to a report by the Global Humanitarian Forum, an organization led by Annan, the former United Nations secretary general.",
+          "spans": []
+        },
+        {
+          "en": "The report, to be released Friday, analyzed data and existing studies of health, disaster, population and economic trends. It found that human-influenced climate change was raising the global death rates from illnesses including malnutrition (营养不良) and heat-related health problems.",
+          "spans": []
+        },
+        {
+          "en": "But even before its release, the report drew criticism from some experts on climate and risk, who questioned its methods and conclusions.",
+          "spans": []
+        },
+        {
+          "en": "Along with the deaths, the report said that the lives of 325 million people, primarily in poor countries, were being seriously affected by climate change. It projected that the number would double by 2030.",
+          "spans": []
+        },
+        {
+          "en": "Roger Pielke Jr., a political scientist at the University of Colorado, Boulder, who studies disaster trends, said the Forum's report was \"a methodological embarrassment\" because there was no way to distinguish deaths or economic losses related to human-driven global warming amid the much larger losses resulting from the growth in populations and economic development in vulnerable (易受伤害的) regions. Dr. Pielke said that \"climate change is an important problem requiring our utmost attention.\" But the report, he said, \"will harm the cause for action on both climate change and disasters because it is so deeply flawed (有瑕疵的).\"",
+          "spans": []
+        },
+        {
+          "en": "However, Soren Andreasen, a social scientist at Dalberg Global Development Partners who supervised the writing of the report, defended it, saying that it was clear that the numbers were rough estimates. He said the report was aimed at world leaders, who will meet in Copenhagen in December to negotiate a new international climate treaty.",
+          "spans": []
+        },
+        {
+          "en": "In a press release describing the report, Mr. Annan stressed the need for the negotiations to focus on increasing the flow of money from rich to poor regions to help reduce their vulnerability to climate hazards while still curbing the emissions of the heat-trapping gases. More than 90% of the human and economic losses from climate change are occurring in poor countries, according to the report.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "What is the finding of the Global Humanitarian Forum?",
+          "options": {
+            "A": "Global temperatures affect the rate of economic development.",
+            "B": "Rates of death from illnesses have risen due to global warming.",
+            "C": "Malnutrition has caused serious health problems in poor countries.",
+            "D": "Economic trends have to do with population and natural disasters."
+          }
+        },
+        {
+          "n": 72,
+          "stem": "What do we learn about the Forum's report from the passage?",
+          "options": {
+            "A": "It was challenged by some climate and risk experts.",
+            "B": "It aroused a lot of interest in the scientific circles.",
+            "C": "It was warmly received by environmentalists.",
+            "D": "It caused a big stir in developing countries."
+          }
+        },
+        {
+          "n": 73,
+          "stem": "What does Dr. Pielke say about the Forum's report?",
+          "options": {
+            "A": "Its statistics look embarrassing.",
+            "B": "It is invalid in terms of methodology.",
+            "C": "It deserves our closest attention.",
+            "D": "Its conclusion is purposely exaggerated."
+          }
+        },
+        {
+          "n": 74,
+          "stem": "What is Soren Andreasen's view of the report?",
+          "options": {
+            "A": "Its conclusions are based on carefully collected data.",
+            "B": "It is vulnerable to criticism if the statistics are closely examined.",
+            "C": "It will give rise to heated discussions at the Copenhagen conference.",
+            "D": "Its rough estimates are meant to draw the attention of world leaders."
+          }
+        },
+        {
+          "n": 75,
+          "stem": "What does Kofi Annan say should be the focus of the Copenhagen conference?",
+          "options": {
+            "A": "How rich and poor regions can share responsibility in curbing global warming.",
+            "B": "How human and economic losses from climate change can be reduced.",
+            "C": "How emissions of heat-trapping gases can be reduced on a global scale.",
+            "D": "How rich countries can better help poor regions reduce climate hazards."
+          }
+        }
+      ],
+      "topic": "全球变暖的代价",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Reaching new peaks of popularity in North America is Iceberg Water, which is harvested from icebergs off the coast of Newfoundland, Canada.",
+          "spans": []
+        },
+        {
+          "en": "Arthur von Wiesenberger, who carries the title Water Master, is one of the few water critics in North America. As a boy, he spent time in the larger cities of Italy, France and Switzerland, where bottled water is consumed daily. Even then, he kept a water journal, noting the brands he liked best. \"my dog could tell the difference between bottled and tap water,\" He says.",
+          "spans": []
+        },
+        {
+          "en": "But is plain tap water all that bad? Not at all. In fact, New York's municipal water for more than a century was called the champagne of tap water and until recently considered among the best in the world in terms of both taste and purity. Similarly, a magazine in England found that tap water from the Thames River tasted better than several leading brands of bottled water that were 400 times more expensive.",
+          "spans": []
+        },
+        {
+          "en": "Nevertheless, soft-drink companies view bottled water as the next battle-ground for market share--- this despite the fact that over 25 percent of bottled water comes from tap water: PepsiCo's Aquafina and Coca-Cola's Dasani are both purified tap water rather than spring water.",
+          "spans": []
+        },
+        {
+          "en": "As diners thirst for leading brands, bottlers and restaurateurs salivate ( 垂涎 ) over the profits. A restaurant's typical mark-up on wine is 100 to 150 percent, whereas on bottled water it's often 300 to 500 percent. But since water is much cheaper than wine, and many of the fancier brands aren't available in stores, most diners don't notice or care.",
+          "spans": []
+        },
+        {
+          "en": "As a result, some restaurants are turning up the pressure to sell bottled water. According to an article in The Street Journal, some of the more shameless tactics include placing attractive bottles on the table for a visual sell, listing brands on the menu without prices, and pouring bottled water without even asking the diners if they want it.",
+          "spans": []
+        },
+        {
+          "en": "Regardless of how it's sold, the popularity of bottled water taps into our desire for better health, our wish to appear cultivated, and even a longing for lost purity.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "What do we know about Iceberg Water from the passage?",
+          "options": {
+            "A": "It is a kind of iced water.",
+            "B": "It is just plain tap water.",
+            "C": "It is a kind of bottled water.",
+            "D": "It is a kind of mineral water."
+          }
+        },
+        {
+          "n": 77,
+          "stem": "By saying \"My dog could tell the difference between bottled and tap water (Line 4 Para2),\" Von Wiesenberger wants to convey the message that ____?",
+          "options": {
+            "A": "plain tap water is certainly unfit for drinking",
+            "B": "bottled water is clearly superior to tap water",
+            "C": "bottled water often appeals more to dogs taste",
+            "D": "dogs can usually detect a fine difference in taste"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "The \"fancier brands\" (Line 4 Para 5) refers to ____.",
+          "options": {
+            "A": "tap water from the Thames River",
+            "B": "famous wines not sold in ordinary stores",
+            "C": "PepsiCo's Aquafina and Coca-Cola's Dasani",
+            "D": "expensive bottled water with impressive names"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "Why are some restaurants turning up the pressure to sell bottled water?",
+          "options": {
+            "A": "Bottled water brings in huge profits.",
+            "B": "Competition from the wine industry is intense.",
+            "C": "Most diners find bottled water affordable.",
+            "D": "Bottled water satisfied diners' desire to fashionable."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "According to passage, why is bottled water so popular?",
+          "options": {
+            "A": "It is much cheaper than wine.",
+            "B": "It is considered healthier.",
+            "C": "It appeals to more cultivated people.",
+            "D": "It is more widely promoted in the market."
+          }
+        }
+      ],
+      "topic": "北美的冰山水",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "只要明天天气好，我们就和同学一起去游泳。"
+        },
+        {
+          "n": 82,
+          "stem": "有这么多人的关心，在国外的最初几个月里，她感到非常幸福"
+        },
+        {
+          "n": 83,
+          "stem": "新图书馆比以前的大两倍（或者译为\"新图书馆是以前的三倍大\"）。"
+        },
+        {
+          "n": 84,
+          "stem": "这张照片让我想起了在上海度过的快乐时光。"
+        },
+        {
+          "n": 85,
+          "stem": "地震中，许多房屋受损严重，成千上万的人无家可归。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "Professional hair-care products indicates that consumers are playing as much attention to their hair as to their skin."
+        },
+        {
+          "n": 87,
+          "stem": "Women would double their risk of suffering from lung cancer if they were exposed to 40 or more years of household tobacco smoke."
+        },
+        {
+          "n": 88,
+          "stem": "Though technically quite advanced today, the Internet is far from being popular with average household users in some developing countries."
+        },
+        {
+          "n": 89,
+          "stem": "You have sold so well but for a lot of advertisements we put on the television."
+        },
+        {
+          "n": 90,
+          "stem": "The regulation make it safer for you to use your credit card for shopping on the Internet or over the phone."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "Mr. Black, a good friend of me, likes drawing horses."
+        },
+        {
+          "n": 92,
+          "stem": "Don't stay at home, You had better to go out for a walk."
+        },
+        {
+          "n": 93,
+          "stem": "In the girls'100-metre race, Lily from Class 1 ran very fast."
+        },
+        {
+          "n": 94,
+          "stem": "There is a people in the room But nobody knows who it is."
+        },
+        {
+          "n": 95,
+          "stem": "We will hold a sports meeting next Monday if it won't rain."
+        },
+        {
+          "n": 96,
+          "stem": "The boy called Tom was born in the morning of May 2nd, 1990."
+        },
+        {
+          "n": 97,
+          "stem": "Mother asked me if the Blacks were going to move here long before."
+        },
+        {
+          "n": 98,
+          "stem": "Today is September the tenth. Happy Teachers' Day to you. Thank you for teach us so well."
+        },
+        {
+          "n": 99,
+          "stem": "Jim is much cleverer than any other students in Grade 3, but he doesn't work hard."
+        },
+        {
+          "n": 100,
+          "stem": "Look! Two hundreds students are watching a football match on the playground."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 x1)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: In this part, you're required to write a composition with at least 120 words on the topic of The Attitude Toward Crisis. Please write it on the Answer Sheet."
+      ]
+    }
+  ]
+}

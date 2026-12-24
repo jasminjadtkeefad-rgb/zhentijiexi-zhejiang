@@ -1,0 +1,42 @@
+{
+  "year": 2025,
+  "title": "2025 年四川省普通专升本大学英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sc-vocab",
+      "title": "词汇与语法",
+      "heading": "2025 年四川省普通专升本大学英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 2,
+          "stem": "We invited Linda and Cathy to dinner, but __________ of them came.",
+          "options": {
+            "A": "both",
+            "B": "none",
+            "C": "neither",
+            "D": "either"
+          }
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "sc-write",
+      "title": "写作",
+      "heading": "2025 年四川省普通专升本大学英语 · 77.  写作",
+      "directions": "约 100 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 77,
+      "prompt": [
+        "One Day Without a Mobile Phone",
+        "校英语协会要举行英语写作比赛。请以上面的英文标题写一篇参赛短文，讲述自己在没有手机的情况下是怎样度过一天的。",
+        "可以补充适当的生活细节，让叙述自然连贯。"
+      ]
+    }
+  ]
+}

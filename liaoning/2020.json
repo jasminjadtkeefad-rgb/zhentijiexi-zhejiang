@@ -1,0 +1,60 @@
+{
+  "year": 2020,
+  "title": "2020 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "ln-vocab",
+      "title": "词汇与语法",
+      "heading": "2020 年辽宁省普通专升本英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 2,
+          "stem": "It is required that the students __________ the term paper tomorrow.",
+          "options": {
+            "A": "finished",
+            "B": "finish",
+            "C": "will finish",
+            "D": "may finish"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2020 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 40,
+          "stem": "I remember (see) __________ her last year at Mary's birthday party."
+        },
+        {
+          "n": 47,
+          "stem": "You should send me the report on the program (immediate) __________."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2020 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "医院求职邮件",
+        "你叫王明，在招聘网站看到了某医院的职位信息。请以 wangming@163.com 为发件地址，给该院人事处张先生写一封英文求职邮件，收件地址为 hrzhangdaifu@163.com。",
+        "介绍自己的临床医学专业背景、对医生职业的热爱、丰富的社会实践经历和与患者沟通的能力，并争取一次面试机会。"
+      ]
+    }
+  ]
+}

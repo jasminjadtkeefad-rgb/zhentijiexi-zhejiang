@@ -1,0 +1,11 @@
+[Unit]
+Description=Check the aliyun-deploy branch for a verified release
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+RandomizedDelaySec=30s
+Unit=zhejiang-exam-update.service
+
+[Install]
+WantedBy=timers.target

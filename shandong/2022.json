@@ -1,0 +1,546 @@
+{
+  "year": 2022,
+  "title": "2022 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分，考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1. 答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2. 第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3. 第Ⅱ卷必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "It is estimated that there are now more smartphones ___1___ people on the planet. The manufacture and disposal of phones are clear environmental ___2___. The US ___3___ has more than a quarter of a billion phones ready to be recycled and an extra 11 million are ___4___ to this figure every month. It is reported ___5___ less than 20% of these phones end up actually being recycled.",
+          "spans": [
+            [
+              52,
+              59,
+              1
+            ],
+            [
+              145,
+              152,
+              2
+            ],
+            [
+              161,
+              168,
+              3
+            ],
+            [
+              262,
+              269,
+              4
+            ],
+            [
+              313,
+              320,
+              5
+            ]
+          ]
+        },
+        {
+          "en": "The metals that are used in the ___6___ of smartphones are precious resources. Some ___7___ metals are often mined in extremely poor working conditions. If phones are not recycled, more and more of these metals ___8___ to be mined to keep up with the demand for new models. And when phones are buried under the ground, harmful elements leak into the ___9___, polluting groundwater. To reduce the negative effect of this problem, we should think ___10___ about how to recycle our old phones.",
+          "spans": [
+            [
+              32,
+              39,
+              6
+            ],
+            [
+              84,
+              91,
+              7
+            ],
+            [
+              211,
+              218,
+              8
+            ],
+            [
+              350,
+              357,
+              9
+            ],
+            [
+              445,
+              453,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in the box. Read the passage through carefully before making our choices. Each choice in the box is identified by a letter. You may not use any of the words in the box more than once. Please mark the corresponding letter for each choice on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "that",
+        "B": "alone",
+        "C": "his",
+        "D": "concerns",
+        "E": "valuable",
+        "F": "carefully",
+        "G": "need",
+        "H": "added",
+        "I": "production",
+        "J": "soil",
+        "K": "than",
+        "L": "which"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "收藏心理",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "Many people love to collect things, but why? Psychologists and collectors have different opinions.",
+          "spans": []
+        },
+        {
+          "en": "The psychologist Carl Jung believed that collecting is part of our ancient human history. Thousands of years ago, humans collected nuts and fruits. They kept them carefully and ate them when there was no food. The best collectors survived long cold winters or seasons without rain. Their genes passed to future generations. Nowadays, we still have a collecting instinct.",
+          "spans": []
+        },
+        {
+          "en": "Philipp Bloom, a historian, has a different opinion. He thinks collectors want to make something that will remain after their death. By bringing many similar items together, collectors gain historical importance. Sometimes, their collections become museums or libraries, for example, Henry Huntington, who founded a library in Los Angeles to house his collection of books.",
+          "spans": []
+        },
+        {
+          "en": "An actor named Steve Roach thinks that people collect things to remember their childhood. Many children collect things, but few have enough money to buy the things they really want, and they lose interest. In later life, they remember their collections fondly. Now, they have enough money and opportunities to find special items, and they start collecting again. In this way, they can relive and enjoy their childhood years.",
+          "spans": []
+        },
+        {
+          "en": "Werner Berger, an art collector, agrees that collecting is linked to childhood. But he believes that we collect in order to feel safe and secure. While babies hold toys to feel safe when their mothers are not there, adults collect things to stop feeling lonely or anxious.",
+          "spans": []
+        },
+        {
+          "en": "An autograph (亲笔签名) collector named Mark Baker agrees that collecting is emotional, but he does not collect to reduce anxiety. “For me, it's the excitement,” he says. “I love trying to get a famous person's autograph. Sometimes I succeed, and sometimes I fail. Also, by collecting autographs, I feel connected to famous people. I don't just watch them on television. I actually meet them.”",
+          "spans": []
+        },
+        {
+          "en": "These are just some ideas about collecting. Do you know any people with collections? Why do they collect?",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "Carl Jung believed that collecting is ________",
+          "options": {
+            "A": "an instinct for survival",
+            "B": "an approach to growing fruits",
+            "C": "a means of learning psychology",
+            "D": "a way of praying for good weather"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "According to Philipp Bloom, people collect things to ________",
+          "options": {
+            "A": "write books for libraries",
+            "B": "build houses in Los Angeles",
+            "C": "build theatres in Los Angeles",
+            "D": "acquire historical significance"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "According to Steve Roach, why do many children lose interest in collecting things?",
+          "options": {
+            "A": "Because they hold toys to feel safe.",
+            "B": "Because they have too many special items.",
+            "C": "Because they cannot remember their collections.",
+            "D": "Because they cannot afford what they really want."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Mark Baker likes collecting autographs because it ________",
+          "options": {
+            "A": "makes him rich",
+            "B": "makes him famous",
+            "C": "brings him great joy",
+            "D": "reduces his anxiety"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "Methods of collecting.",
+            "B": "Reasons for collecting.",
+            "C": "How to become less anxious.",
+            "D": "How to remember one's childhood."
+          }
+        }
+      ],
+      "directions": "Questions 11 to 15 are based on the following passage"
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "视障人士的生活",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "For many blind people and those with vision difficulties, life can be made easier with a guide dog. However, making a good guide dog takes much work. For many, the long road begins when the dog is a puppy (幼犬).",
+          "spans": [],
+          "targets": [
+            [
+              160,
+              173,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Take for example, the five 8-week-old puppies that arrived at the Tipton Airport in Maryland early in February. They were loving, playful animals — like all puppies. Now, however, these puppies are on the road to becoming useful members of society. If they prove themselves able, they could become guide dogs. They will help to improve the lives of people with vision loss and vision impairment. These faithful-friends-to-be are part of a training program of an organization called the Guiding Eyes for the Blind. Born in New York, these puppies spent the first two months of their lives with their mothers. They were bred (饲养) for health and the way they respond to their environment.",
+          "spans": [],
+          "targets": [
+            [
+              384,
+              394,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "However, breeding alone will not be enough to turn these puppies into guide dogs. The puppies flew from the organization's head office in New York to Maryland. They will need training from dog training experts. They will also need to be looked after by volunteers (志愿者) called the Puppy Raisers. The goal of this caring by the Puppy Raisers and their families is to turn the dynamic, playful puppies into well-behaved dogs. These are the qualities needed for a successful guide dog: well-bred, well-trained, and well-behaved.",
+          "spans": []
+        },
+        {
+          "en": "The process will take about 14 to 16 months of weekly classes and testing. Training starts with the basics: name recognition, behavior, and commands such as “sit” and “down”. The trainers then move on to more complex commands. After that, the puppies are given to the Puppy Raisers. The raisers and their families will show the puppies the world and how to act in it.",
+          "spans": [],
+          "targets": [
+            [
+              364,
+              366,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Cindy Tait, the Puppy Program manager of the Guiding Eyes for the Blind, said that other experts would keep a watchful eye on the training and help with any problems the raisers may have along the way. Once a solid, loving foundation is in place, puppies must leave their raisers and return to the training center of the Guiding Eyes for the Blind in New York for official guide dog training. Formal training is where the dogs demonstrate whether they will become a guide dog for the blind.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "The phrase “the long road” in Paragraph 1 probably refers to ________.",
+          "options": {
+            "A": "the journey from New York to Maryland",
+            "B": "the process of turning puppies into guide dogs",
+            "C": "the journey from Maryland to the Tipton Airport",
+            "D": "the process of transforming volunteers into puppy raisers"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "The word “impairment” in Paragraph 2 is closest in meaning to ________.",
+          "options": {
+            "A": "damage",
+            "B": "danger",
+            "C": "impatience",
+            "D": "imitation"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Puppies will be trained by the Puppy Raisers to be ________.",
+          "options": {
+            "A": "well-behaved",
+            "B": "passive",
+            "C": "violent",
+            "D": "well-shaped"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "What does the word “it” in Paragraph 4 refer to?",
+          "options": {
+            "A": "The program.",
+            "B": "The world.",
+            "C": "The testing",
+            "D": "The class."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "Where will the puppies receive their official guide dog training?",
+          "options": {
+            "A": "In the manager's office.",
+            "B": "In the Puppy Raisers' homes",
+            "C": "In the training center in Maryland.",
+            "D": "In the training center in New York"
+          }
+        }
+      ],
+      "directions": "Questions 16 to 20 are based on the following passage."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "外卖与塑料垃圾",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "Food delivery services are a major contributor to single-use plastic waste. Plastic containers, drinking cups and straws make up about 269,000 tons of plastic found in the oceans.",
+          "spans": []
+        },
+        {
+          "en": "Restrictions on in-person dining during the COVID-19 pandemic lead many consumers to shift from in-person dining to takeout orders, increasing plastic waste. For something that is used very briefly for convenience, single-use plastics have long-term environmental consequences. Luckily, there are several ways for consumers to reduce their plastic use to the lowest level.",
+          "spans": []
+        },
+        {
+          "en": "The first thing that anyone can do is simply not to use single-use plastics when it is not necessary. Consumers can refuse the use of unnecessary single-use items when they order takeout.",
+          "spans": []
+        },
+        {
+          "en": "“If you'd like to see plastic waste reduced, write in the notes when you order that you don't want the extra packaging that might typically come with your order,” says John Mann, executive director of a nonprofit organization. “Call and politely tell them you support reducing plastic waste, and see if they've considered moving to reusable packaging or other things that aren't plastic.”",
+          "spans": []
+        },
+        {
+          "en": "“While individuals play a large part in demanding companies and manufacturers to act and commit to sustainability, a top-down approach from policymakers may immediately and significantly reduce waste,” says Moore, a Californian environmentalist. “Single-use plastic bans (禁令) have shown to be effective in reducing waste.”",
+          "spans": []
+        },
+        {
+          "en": "According to a 2019 study, California's ban on single-use plastic carryout bags can reduce 40 million pounds of plastic per year. Banning or imposing a tax on all single-use items, not just plastics, can be a much more effective strategy for reducing consumption and global sea pollution.",
+          "spans": []
+        },
+        {
+          "en": "“If manufacturers were made responsible for disposing of or taking back the products and packaging they create, we would see a large-scale shift toward more circular models of consumption.” says Moore. On the policy side, there is some movement toward holding manufacturers responsible for the life cycle of the products they produce, given that consumers and governments have been stuck with the disposal of large amounts of packaging and waste for decades, Moore adds. This kind of policy approach is called Extended Producer Responsibility. It is up to each of us to encourage our policymakers to continue promoting environmentally friendly behavior.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "Restrictions on in-person dining during the COVID-19 pandemic result in ________",
+          "options": {
+            "A": "fewer plastic bags",
+            "B": "more plastic waste",
+            "C": "fewer takeout orders",
+            "D": "more in-person dining"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "The first thing that one can do to reduce the plastic use is to ________",
+          "options": {
+            "A": "order more food on delivery apps",
+            "B": "avoid using unnecessary single-use items",
+            "C": "buy something used briefly for convenience",
+            "D": "shift from in-person dining to takeout orders"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "According to John Mann, to reduce plastic waste, consumers may ask for ________",
+          "options": {
+            "A": "extra dishes",
+            "B": "extra straws",
+            "C": "reusable packaging",
+            "D": "plastic drinking cups"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "According to the last paragraph, manufacturers should ________",
+          "options": {
+            "A": "produce more plastic bags",
+            "B": "cut off supplies of reusable products",
+            "C": "advise the government to increase state income tax",
+            "D": "take responsibility for the life cycle of their products"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What is the author's attitude toward reducing plastic waste?",
+          "options": {
+            "A": "Doubtful",
+            "B": "Tolerant",
+            "C": "Positive",
+            "D": "Unsure"
+          }
+        }
+      ],
+      "directions": "Questions 21 to 25 are based on the following passage."
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "Your happiness is like a retirement account: the sooner you invest, the greater your returns will be. Just as financial planners advise their clients to engage in specific behaviors, we can all teach ourselves to do some specific things at any age to make our last decades much happier. _____26_____",
+          "spans": [
+            [
+              287,
+              299,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Don't smoke. _____27_____ The earlier you start the quitting process, the more smoke-free years you can invest in your happiness account.",
+          "spans": [
+            [
+              13,
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "_____28_____ If you have any drinking problem in your life, get help now. Although quitting drinking can be difficult, you will never be sorry if you make this decision.",
+          "spans": [
+            [
+              0,
+              12,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "Keep learning. _____29_____ You don't have to go to Harvard; you simply need to engage in lifelong learning.",
+          "spans": [
+            [
+              15,
+              27,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "_____30_____ For most people, this includes a steady marriage, but other relationships with family, friends and partners matter as well. The point is to find people with whom you can grow, no matter what comes your way.",
+          "spans": [
+            [
+              0,
+              12,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "Develop the habits above today and see where you need to invest a little more time, energy or money to start moving in the right direction.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. For Questions 26-30, choose the most suitable one from the list A-G to fit into each of the numbered blanks. There are two extra choices, which do not fit into any of the blanks. Please mark the corresponding letter on the on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Watch your drinking.",
+        "B": "If you already smoke, quit now.",
+        "C": "Maintain a healthy body weight.",
+        "D": "She is shocked when I show her the data.",
+        "E": "Develop stable, long-term relationships now.",
+        "F": "More education means more active mind in old age.",
+        "G": "Here are some habits that could lead to happiness in old age."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "What I hate most is to keep birds in cages(笼子). We enjoy them while they are shut up in prison. I must say that I always love birds, but there is a proper way of doing it. One who loves birds should plant trees, so that the house shall be surrounded with hundreds of shady branches and be a home for birds."
+        }
+      ],
+      "directions": "31. Directions: In this section, you should translate a passage from English into Chinese, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "中医(traditional Chinese medicine)，是一种独特的医疗体系，也是中国传统文化的重要组成部分。不同于西医，中医把人体看作一个整体，与周围环境相互影响。中医博大精深，被认为是中国的“第五大发明”，值得更多的关注和研究。"
+        }
+      ],
+      "directions": "32. Directions: In this section, you should translate a passage from Chinese into English, you should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this section, write an essay on How to Play a Leading Role in the National Reading Campaign based on the following information:",
+        "The First National Conference on Reading was held in Beijing on 23 April and a national campaign was launched to promote people's love of reading. As a college student, how should you play a leading role in this campaign?",
+        "Your essay should include:",
+        "(1) your understanding of the national reading campaign;",
+        "(2) how to play a leading role in the campaign.",
+        "You should write at least 100 words in English. Please write your essay on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

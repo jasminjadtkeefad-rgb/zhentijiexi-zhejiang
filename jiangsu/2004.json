@@ -1,0 +1,50 @@
+{
+  "year": 2004,
+  "title": "2004 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "js-form",
+      "title": "词形转换",
+      "heading": "2004 年江苏省普通高校专转本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "They are poor but __________ (respect)."
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "js-e2c",
+      "title": "英译汉",
+      "heading": "2004 年江苏省普通高校专转本英语 · 英译汉",
+      "directions": "请将下列英文译成中文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "While respected, he is not liked."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2004 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 150 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "How to Solve the Problem of Heavy Traffic",
+        "针对交通拥堵，一种建议是增建道路，另一种建议是控制私家车的数量。请用英文介绍这两种主张，并说明你自己的看法。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "year": 2018,
+  "title": "2018 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Lovely weather, ______?",
+          "options": {
+            "A": "is it",
+            "B": "isn't it",
+            "C": "right",
+            "D": "ok"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "______ at in his way, the situation doesn't seem so desperate.",
+          "options": {
+            "A": "Looking",
+            "B": "Looked",
+            "C": "Being looked",
+            "D": "To look"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Mathematics ______ the language of science.",
+          "options": {
+            "A": "is",
+            "B": "has been",
+            "C": "are",
+            "D": "have been"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "We have been there for ______ times.",
+          "options": {
+            "A": "hundred of",
+            "B": "hundreds",
+            "C": "hundreds of",
+            "D": "hundred"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "By the time you get to New York, I ______ for London.",
+          "options": {
+            "A": "would be leaving",
+            "B": "am leaving",
+            "C": "have already left",
+            "D": "shall have left"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "______ the whole situation, I wouldn't have said it.",
+          "options": {
+            "A": "If I should know",
+            "B": "If I knew",
+            "C": "If I had known",
+            "D": "If I were to know"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The master was very angry and had all the slaves ______ before him.",
+          "options": {
+            "A": "to be brought",
+            "B": "be brought",
+            "C": "brought",
+            "D": "being brought"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "Never before that night ______ the extent of my own power.",
+          "options": {
+            "A": "had I felt",
+            "B": "I felt",
+            "C": "did I feel",
+            "D": "I had felt"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "He is determined to get a seat for the concert ______ it means standing in a queue all night.",
+          "options": {
+            "A": "as if",
+            "B": "even if",
+            "C": "provided",
+            "D": "whatever"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "I was very interested in ______ he told me.",
+          "options": {
+            "A": "all that",
+            "B": "all which",
+            "C": "all what",
+            "D": "that"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "Only under special circumstances ______ to take make-up tests.",
+          "options": {
+            "A": "are freshmen permitted",
+            "B": "freshmen are permitted",
+            "C": "permitted are freshmen",
+            "D": "are permitted freshmen"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "What a lovely party! It's worth ______ all my life.",
+          "options": {
+            "A": "remembering",
+            "B": "to remember",
+            "C": "to be remembered",
+            "D": "being remembered"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "She ran back to the kitchen, eggs ______ carefully in her hands.",
+          "options": {
+            "A": "to be held",
+            "B": "held",
+            "C": "was held",
+            "D": "holding"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "It's necessary ______ the dictionary immediately.",
+          "options": {
+            "A": "that he will return",
+            "B": "that he returned",
+            "C": "that he return",
+            "D": "that he has returned"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "The boy whom you lent the bike to ______ by a car.",
+          "options": {
+            "A": "hit",
+            "B": "be hit",
+            "C": "having been hit",
+            "D": "was hit"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "He will not be at the picnic, ______ to my disappointment.",
+          "options": {
+            "A": "much",
+            "B": "more",
+            "C": "too much",
+            "D": "much more"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "In Britain, the best season of the year is probably ______ spring.",
+          "options": {
+            "A": "later",
+            "B": "last",
+            "C": "latest",
+            "D": "late"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "This is ______ wonderful party!",
+          "options": {
+            "A": "so a",
+            "B": "such a",
+            "C": "such",
+            "D": "so"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "I can hardly imagine ______ so much money on a coat like that.",
+          "options": {
+            "A": "spending",
+            "B": "spend",
+            "C": "to spend",
+            "D": "spent"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "We have to take a taxi ______ we can arrive at the airport earlier.",
+          "options": {
+            "A": "as soon as",
+            "B": "in order to",
+            "C": "so as to",
+            "D": "so that"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "There is a growing ______ of Australian wines among consumers.",
+          "options": {
+            "A": "relativity",
+            "B": "regularity",
+            "C": "popularity",
+            "D": "population"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "Because of ______ of time, I didn't go shopping with my sister yesterday.",
+          "options": {
+            "A": "lack",
+            "B": "shortage",
+            "C": "zero",
+            "D": "poverty"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "Jane, my closest friend, often ______ her secrets with me.",
+          "options": {
+            "A": "speaks",
+            "B": "shares",
+            "C": "report",
+            "D": "finds"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "When he came for the interview, Sam felt ______ at first, but soon calmed down.",
+          "options": {
+            "A": "nervous",
+            "B": "exciting",
+            "C": "curious",
+            "D": "anxiously"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "We would like you to know that we greatly ______ your timely help.",
+          "options": {
+            "A": "appreciate",
+            "B": "thank",
+            "C": "accept",
+            "D": "admire"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "The manager told his secretary to ______ a contract.",
+          "options": {
+            "A": "draw in",
+            "B": "draw on",
+            "C": "draw out",
+            "D": "draw up"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "Careless driving may ______ your life.",
+          "options": {
+            "A": "cost",
+            "B": "spend",
+            "C": "pay",
+            "D": "buy"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "We ______ have thirty full-time and fifteen part-time employees in our company.",
+          "options": {
+            "A": "currently",
+            "B": "mostly",
+            "C": "likely",
+            "D": "internationally"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "The ______ of my new job were better than the old one.",
+          "options": {
+            "A": "conditions",
+            "B": "position",
+            "C": "boss",
+            "D": "pay"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "The rich man ______ his poor neighbors.",
+          "options": {
+            "A": "looked down to",
+            "B": "looked down upon",
+            "C": "saw down to",
+            "D": "saw down on"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Hard work can often ______ a lack of intelligence.",
+          "options": {
+            "A": "make for",
+            "B": "make up for",
+            "C": "make at",
+            "D": "make out at"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The car was badly smashed up, but the driver got away without serious ______.",
+          "options": {
+            "A": "damage",
+            "B": "wound",
+            "C": "pain",
+            "D": "injury"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "You must give us more time. ______ we shall not be able to make a good job of it.",
+          "options": {
+            "A": "otherwise",
+            "B": "whether",
+            "C": "therefore",
+            "D": "consequently"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "You may speak ______; say what you like.",
+          "options": {
+            "A": "readily",
+            "B": "willingly",
+            "C": "freely",
+            "D": "independently"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "The autumn air felt ______ so she went to fetch a coat for her son.",
+          "options": {
+            "A": "chilly",
+            "B": "shivery",
+            "C": "chill",
+            "D": "cool"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "He is very ______ about his ugly appearance.",
+          "options": {
+            "A": "sensible",
+            "B": "sensitive",
+            "C": "senseless",
+            "D": "sentimental"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Since she is angry, we ______ leave her alone.",
+          "options": {
+            "A": "had better to",
+            "B": "had rather",
+            "C": "might have",
+            "D": "might as well"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Because the company was doing more business, it was necessary to ______ the factory.",
+          "options": {
+            "A": "extend",
+            "B": "increase",
+            "C": "rise",
+            "D": "grow"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Breakfast ______ is in the dining room from 8 to 9:30 a.m.",
+          "options": {
+            "A": "served",
+            "B": "made",
+            "C": "cooked",
+            "D": "eaten"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "The date of the meeting has been ______ from the 5th to 8th June.",
+          "options": {
+            "A": "postponed",
+            "B": "advanced",
+            "C": "put forward",
+            "D": "brought of"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "“Have you eaten your meal?” It is traditionally the first sentence coming out of our __41__ when we Chinese __42__ each other. This __43__ greeting can best show that food culture is very important in our everyday life. Whatever the __44__, whether it be for business negotiation or for family gatherings, people like to __45__ together to make business negotiation successful or to __46__ family ties. Without dining together, all gatherings might be regarded __47__ not satisfying and not complete. Eating does not just mean __48__ the stomach; being able to enjoy a good __49__ of food, and knowing what and how to eat are all viewed as a good \"fortune\". There's probably __50__ place in this world that has as great a __51__ of delicious food as China and has long and rich food culture as China.",
+          "spans": [
+            [
+              85,
+              91,
+              41
+            ],
+            [
+              108,
+              114,
+              42
+            ],
+            [
+              132,
+              138,
+              43
+            ],
+            [
+              233,
+              239,
+              44
+            ],
+            [
+              321,
+              327,
+              45
+            ],
+            [
+              383,
+              389,
+              46
+            ],
+            [
+              461,
+              467,
+              47
+            ],
+            [
+              527,
+              533,
+              48
+            ],
+            [
+              574,
+              580,
+              49
+            ],
+            [
+              675,
+              681,
+              50
+            ],
+            [
+              722,
+              728,
+              51
+            ]
+          ]
+        },
+        {
+          "en": "On the one hand, many famous people, known as epicures, __52__ a lot to developing Chinese food culture. Su Dongpo, a great poet of the Song Dynasty, was famous not only for being outstanding __53__ writing, but also for being talented __54__ an epicure. His creation Dongpo Pork is a popular and __55__ praised dish.",
+          "spans": [
+            [
+              56,
+              62,
+              52
+            ],
+            [
+              192,
+              198,
+              53
+            ],
+            [
+              236,
+              242,
+              54
+            ],
+            [
+              297,
+              303,
+              55
+            ]
+          ]
+        },
+        {
+          "en": "Another person is Yuan Mei, who also plays a very important role __56__ developing Chinese food culture. In his book Sui Yuan Shi Dan Yuan Mei talked about cooking __57__ and northern and southern dishes systematically. This book __58__ over 300 dishes popular in the 18th century China, ranging __59__ exotic meat dishes __60__ superb seafood.",
+          "spans": [
+            [
+              65,
+              71,
+              56
+            ],
+            [
+              164,
+              170,
+              57
+            ],
+            [
+              230,
+              236,
+              58
+            ],
+            [
+              296,
+              302,
+              59
+            ],
+            [
+              322,
+              328,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "mind",
+            "B": "brain",
+            "C": "heart",
+            "D": "memory"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "meet",
+            "B": "see",
+            "C": "greet",
+            "D": "cheat"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "daily",
+            "B": "monthly",
+            "C": "weekly",
+            "D": "yearly"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "situation",
+            "B": "occasion",
+            "C": "condition",
+            "D": "circumstance"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "diner",
+            "B": "dinner",
+            "C": "dinning",
+            "D": "dine"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "lengthen",
+            "B": "heighten",
+            "C": "strengthen",
+            "D": "broaden"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "as",
+            "B": "at",
+            "C": "with",
+            "D": "to"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "to be filled",
+            "B": "to fill",
+            "C": "filling",
+            "D": "being filled"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "number",
+            "B": "amount",
+            "C": "lot",
+            "D": "taste"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "no",
+            "B": "no other",
+            "C": "no others",
+            "D": "not"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "variety",
+            "B": "various",
+            "C": "kind",
+            "D": "species"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "distribute",
+            "B": "contribute",
+            "C": "attribute",
+            "D": "tribute"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "on",
+            "B": "out",
+            "C": "of",
+            "D": "in"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "as",
+            "C": "of",
+            "D": "to"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "high",
+            "B": "highly",
+            "C": "much",
+            "D": "more"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "as",
+            "D": "of"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "devices",
+            "B": "technology",
+            "C": "instruments",
+            "D": "techniques"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "conceals",
+            "B": "reveals",
+            "C": "covers",
+            "D": "discovers"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "from",
+            "B": "in",
+            "C": "on",
+            "D": "at"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "at",
+            "B": "to",
+            "C": "and",
+            "D": "with"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Holiday Accommodation Parks, sometimes referred to as motor camps, are found in towns, resorts and rural areas, often near a natural or tourist attraction. As well as offering Tent and Power Sites, accommodation can include On-site Caravans, Standard and Kitchen Cabins and Ensuite Units.",
+          "spans": []
+        },
+        {
+          "en": "Holiday Parks have central facilities for showers, toilets, cooking and laundry and most have recreational facilities such as playgrounds, TV and games rooms. For campervans and mobile homes, holiday parks offer security and protection for overnight stays. They provide access to waste and rubbish dump stations, laundry and toilet facilities. Many holiday parks also provide units with ensuite facilities and some are fully self-contained with TV, kitchen, bathroom and usually separate bedrooms.",
+          "spans": []
+        },
+        {
+          "en": "Backpacker hostels are generally independently owned where the emphasis is on getting travellers together. Most offer a mixture of shared rooms (dormitories) which may be single-sex on request. Double, twin and single rooms are also available.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "You can find Holiday Accommodation Parks in the following places EXCEPT ______.",
+          "options": {
+            "A": "towns",
+            "B": "rural areas",
+            "C": "resorts",
+            "D": "suburbs"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "Which of the following statement is TRUE?",
+          "options": {
+            "A": "Holiday Parks offer facilities for shower for each campervan.",
+            "B": "All holiday parks provide units with ensuite facilities.",
+            "C": "Separate bedrooms are contained by some units with ensuite facilities.",
+            "D": "Holiday Parks have recreational facilities such as playgrounds."
+          }
+        },
+        {
+          "n": 63,
+          "stem": "What is the emphasis of backpacker hostels on?",
+          "options": {
+            "A": "Getting travellers together.",
+            "B": "Offering a mixture of shared rooms.",
+            "C": "Offering double, twin and single rooms.",
+            "D": "Generating independence."
+          }
+        },
+        {
+          "n": 64,
+          "stem": "What can be inferred from Paragraph 3?",
+          "options": {
+            "A": "Backpackers can only live in the shared rooms.",
+            "B": "Backpackers cannot share dormitories with opposite sex.",
+            "C": "Backpackers can use single rooms.",
+            "D": "Backpackers can cook by themselves."
+          }
+        },
+        {
+          "n": 65,
+          "stem": "How many kinds of accommodation options are mentioned in the passage above?",
+          "options": {
+            "A": "1.",
+            "B": "2.",
+            "C": "3.",
+            "D": "4."
+          }
+        }
+      ],
+      "topic": "度假营地",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Chinese Hoisin Chicken with Asian Noodle Salad",
+          "spans": []
+        },
+        {
+          "en": "Serves 4-6, Prep with 25 mins, Cook 1 hour",
+          "spans": []
+        },
+        {
+          "en": "1.5kg chicken drumsticks (12 drumsticks)",
+          "spans": []
+        },
+        {
+          "en": "2. tsps onion powder",
+          "spans": []
+        },
+        {
+          "en": "Sliced green spring onions, to garnish",
+          "spans": []
+        },
+        {
+          "en": "Salad",
+          "spans": []
+        },
+        {
+          "en": "1/2 small Savoy cabbage (700g), finely shredded",
+          "spans": []
+        },
+        {
+          "en": "2 green spring onions, finely sliced",
+          "spans": []
+        },
+        {
+          "en": "1 medium red chilli, deseeded, thinly sliced",
+          "spans": []
+        },
+        {
+          "en": "100g packet fried noodles",
+          "spans": []
+        },
+        {
+          "en": "1/2 cup dry roasted almonds, chopped",
+          "spans": []
+        },
+        {
+          "en": "Dressing",
+          "spans": []
+        },
+        {
+          "en": "1/2 cup hoisin sauce",
+          "spans": []
+        },
+        {
+          "en": "1/3 cup soy sauce",
+          "spans": []
+        },
+        {
+          "en": "1/4 cup lemon juice",
+          "spans": []
+        },
+        {
+          "en": "2 tsps finely grated fresh ginger",
+          "spans": []
+        },
+        {
+          "en": "3 cloves garlic, crushed",
+          "spans": []
+        },
+        {
+          "en": "(1) To make dressing, combine all ingredients in a jug. Mix well.",
+          "spans": []
+        },
+        {
+          "en": "(2)Toss chicken with onion powder. Place in a single layer in an oiled, large roasting pan.",
+          "spans": []
+        },
+        {
+          "en": "(3)Cook in a hot oven (200℃), turning halfway and brushing with pan juices, for 40 minutes.",
+          "spans": []
+        },
+        {
+          "en": "Remove the pan from oven. Pour one-third of dressing over chicken. Toss well to coat.",
+          "spans": []
+        },
+        {
+          "en": "(4)Return pan to oven. Cook, turning halfway and brushing with pan juices, for a further 20 minutes, or until chicken is cooked.",
+          "spans": []
+        },
+        {
+          "en": "(5)To make salad, combine all ingredients in a bowl with remaining dressing. Toss well.",
+          "spans": []
+        },
+        {
+          "en": "(6)Serve salad with chicken. Garnish with green spring onions.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "Which of the following is NOT included in the salad?",
+          "options": {
+            "A": "Green spring onions.",
+            "B": "Fried noodles.",
+            "C": "Roasted cabbage.",
+            "D": "Medium red chili."
+          }
+        },
+        {
+          "n": 67,
+          "stem": "Which statement is TRUE about garlic used as dressing according to the passage?",
+          "options": {
+            "A": "It must be finely grated.",
+            "B": "It must be crushed",
+            "C": "It must be fresh.",
+            "D": "It must be 3 tsps."
+          }
+        },
+        {
+          "n": 68,
+          "stem": "What is the use of dressing?",
+          "options": {
+            "A": "To coat the chicken.",
+            "B": "To mix with onion powder.",
+            "C": "To brush the chicken.",
+            "D": "To mix with all ingredients."
+          }
+        },
+        {
+          "n": 69,
+          "stem": "What is the use of green spring onions?",
+          "options": {
+            "A": "To make salad.",
+            "B": "To serve as dressing.",
+            "C": "To garnish the meal.",
+            "D": "To brush the roasting pan."
+          }
+        },
+        {
+          "n": 70,
+          "stem": "How many people can this meal serve?",
+          "options": {
+            "A": "1.",
+            "B": "3",
+            "C": "5",
+            "D": "7."
+          }
+        }
+      ],
+      "topic": "鸡肉面条沙拉食谱",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Safety warning and notice",
+          "spans": []
+        },
+        {
+          "en": "Before operating the camera, please make sure that you read and fully understand the content in this section, if you ignore and violate all safety warning notices indicated in this section, the camera warranty may be void. Meanwhile, not only the camera but also you and all other people around you may be severely damaged, injured, or even placed in danger of death.",
+          "spans": []
+        },
+        {
+          "en": "For your safety",
+          "spans": []
+        },
+        {
+          "en": "(1) Keep the camera and its accessories out of the reach of babies, toddlers and children. In particular, small parts such as memory cards and batteries could be easily dismantled and swallowed by them.",
+          "spans": []
+        },
+        {
+          "en": "(2) Use only the original accessories to avoid possible risks to health and property. And thus meet all related legal regulations.",
+          "spans": []
+        },
+        {
+          "en": "(3) Do not dismantle the camera under any circumstances.",
+          "spans": []
+        },
+        {
+          "en": "(4)When using the flash, do not go too close to human eyes (particularly for babies, toddlers, and children) or animal eyes. Otherwise, when the flash fires, the light may cause damage to human eyes or irritate animals.",
+          "spans": []
+        },
+        {
+          "en": "(5)Batteries could explode, for instance. All batteries can cause property damage, injury or burns if a conductive material such as jewelry, keys or beaded chains touch exposed terminals. The material may complete an electrical circuit and become quite hot. Exercise care in handling any battery, particularly when placing it inside your pocket, purse, or other container with metal objects. Do not dispose of batteries in fire as they may explode.",
+          "spans": []
+        },
+        {
+          "en": "(6)To prevent electric shock, do not attempt to disassemble or repair your camera by yourself.",
+          "spans": []
+        },
+        {
+          "en": "(7)Some camera models accept no-rechargeable batteries. When using these batteries, do not charge them. Otherwise, dangers such as explosion and fire may occur.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "What can the word \"void\" in the first paragraph best be replaced by?",
+          "options": {
+            "A": "Invalid",
+            "B": "illegal",
+            "C": "vacant",
+            "D": "hollow"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "Why should memory cards and batteries be kept out of the reach of children?",
+          "options": {
+            "A": "Because children may swallow them.",
+            "B": "Because children may break them.",
+            "C": "Because children may bite them.",
+            "D": "Because children may lose them."
+          }
+        },
+        {
+          "n": 73,
+          "stem": "What if one goes too close to the eyes of animals while using the flash?",
+          "options": {
+            "A": "The light may hurt their eyes.",
+            "B": "The light may make them run away.",
+            "C": "The light may hurt their relationship with human beings.",
+            "D": "The light may make them angry."
+          }
+        },
+        {
+          "n": 74,
+          "stem": "How to deal with batteries when they run out?",
+          "options": {
+            "A": "Dispose of them in fire",
+            "B": "Place them in your pocket",
+            "C": "Put them with a conductive material",
+            "D": "Exercise care in handling them"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "Which of the following statements is WRONG?",
+          "options": {
+            "A": "Use only the original accessories.",
+            "B": "Do not dismantle the camera under any circumstances",
+            "C": "Charge the batteries even if they are not-rechargeable.",
+            "D": "do not attempt to repair your camera by yourself."
+          }
+        }
+      ],
+      "topic": "安全警示与须知",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "FEED THE BRAIN, BUT LESS SUGAR",
+          "spans": []
+        },
+        {
+          "en": "While no single factor has been identified as the cause of Alzheimer's it is thought that lifestyle choices, such as diet exercise and sleep habits can all have a significant impact on the risk. In fact, research by the Albert Einstein College of Medicine has, so far, suggested that lifestyle changes related to healthy ageing looks more \"promising than drug studies.\"",
+          "spans": []
+        },
+        {
+          "en": "For the last decade or so, researchers have been exploring the link between our modern diets and the increasing prevalence of Alzheimer's, specifically the connection between sugar and the disease. A study published in the New England Journal of Medicine demonstrated that even a mild elevation of blood sugar is associated with an elevated risk of dementia.",
+          "spans": []
+        },
+        {
+          "en": "Previous research had shown a higher risk for diabetics in developing Alzheimer's; more recent research has shed further light on this, finding an intricate link between insulin resistance and the brain. Our bodies produce insulin that is necessary for the survival of brain cells, but this process goes awry when a toxic protein, called ADDL, removes receptors from these cells and renders them insulin resistant. As the ADDLs accumulate, our memory can begin to deteriorate.",
+          "spans": []
+        },
+        {
+          "en": "So, what should we be feeding our bodies to give our brain the best change? A diet low in sugar and carbohydrates and high in healthy fats is essential. Opt for \"real\" food above processed options and try to keep added sugar levels to a minimum(ideally between 15 and 25 grams a day). Add plenty of good fats like avocados, raw nuts and coconut and other nut oils to the diet and try a high-quality probiotic to optimise the flora in the gut.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "Which of the following is NOT mentioned as one of the causes of Alzheimer's?",
+          "options": {
+            "A": "Diet.",
+            "B": "Exercise",
+            "C": "Mood",
+            "D": "Sleep habits."
+          }
+        },
+        {
+          "n": 77,
+          "stem": "What does the sentence \"lifestyle change related to healthy ageing look more promising than drug studies\" (Para. 1) imply?",
+          "options": {
+            "A": "We should research more on drugs.",
+            "B": "We should research more on lifestyle changes related to healthy ageing.",
+            "C": "We should promise to have more drug studies.",
+            "D": "We should promise to change lifestyles of whose health is ageing."
+          }
+        },
+        {
+          "n": 78,
+          "stem": "What's the relationship between blood sugar and risk of dementia according to Paragraph 2?",
+          "options": {
+            "A": "They have positive correction.",
+            "B": "They have negative correction.",
+            "C": "They have no relationship.",
+            "D": "They have no obvious relationship."
+          }
+        },
+        {
+          "n": 79,
+          "stem": "Which of the following statement about insulin (Para.3) is TRUE?",
+          "options": {
+            "A": "It can help the survival of brain cells.",
+            "B": "It can resist the aging of brain cells.",
+            "C": "It can help resist ADDLs.",
+            "D": "It can deteriorate our memory."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "The following are all good fats EXCEPT ______.",
+          "options": {
+            "A": "avocados",
+            "B": "raw nuts",
+            "C": "coconut",
+            "D": "probiotic"
+          }
+        }
+      ],
+      "topic": "大脑与糖的摄入",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "即时短信是如此的便捷以至于大家都用它。"
+        },
+        {
+          "n": 82,
+          "stem": "我们对人生应该有积极的态度。"
+        },
+        {
+          "n": 83,
+          "stem": "毫无疑问,她是我们班上学习最好的同学之一。"
+        },
+        {
+          "n": 84,
+          "stem": "整个团队的未来取决于他的决定。"
+        },
+        {
+          "n": 85,
+          "stem": "我们必须仔细观察市场的变化。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "If you were to exert your influence on him, he might change his mind."
+        },
+        {
+          "n": 87,
+          "stem": "Although she was new, she got a promotion three months later for her diligence and intelligence."
+        },
+        {
+          "n": 88,
+          "stem": "When choosing a job, you should find out what you enjoy doing instead of just applying for any job."
+        },
+        {
+          "n": 89,
+          "stem": "He spoke on behalf of all staff of the company."
+        },
+        {
+          "n": 90,
+          "stem": "The more exercise you take, the less you are likely to catch a cold."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "He smashes up my car, and then expects me paying for the repairs."
+        },
+        {
+          "n": 92,
+          "stem": "The book will show the readers how that they have observed can be used in other contexts."
+        },
+        {
+          "n": 93,
+          "stem": "On the grassland lays the farmer and his family, enjoying the sunshine happily."
+        },
+        {
+          "n": 94,
+          "stem": "He will surely finish the job on time in that he's left to do it in his own way"
+        },
+        {
+          "n": 95,
+          "stem": "I can't boot my computer now. Something must have gone wrong in its operation system."
+        },
+        {
+          "n": 96,
+          "stem": "Bob fails to attend the evening school. He may be sick, because he never asks for leave."
+        },
+        {
+          "n": 97,
+          "stem": "The doctor attempted to reason the girl from her anxieties; nevertheless, he failed in the end."
+        },
+        {
+          "n": 98,
+          "stem": "While taking down his instructions, you should take care not to leave away any sentences."
+        },
+        {
+          "n": 99,
+          "stem": "While we are appreciating the good quality of your black tea, we regret that your price to be on the low side."
+        },
+        {
+          "n": 100,
+          "stem": "The local health organization is believed to be set up thirty years ago when George became the first president."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (1 x20)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are supposed to write a composition on the topic: On Lifelong Learning. You should write at least 120 words, and base you composition on the outline given in Chinese below.",
+        "1.什么是终身学习？",
+        "2.为什么要终身学习？",
+        "3.我的打算。"
+      ]
+    }
+  ]
+}

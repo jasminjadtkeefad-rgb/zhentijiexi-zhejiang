@@ -1,0 +1,1188 @@
+{
+  "year": 2010,
+  "title": "2010 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x 40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "The fire must have ______ after the shop was closed.",
+          "options": {
+            "A": "broken out",
+            "B": "broken down",
+            "C": "broken in",
+            "D": "broken through"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "He is ______ join the army.",
+          "options": {
+            "A": "too young to",
+            "B": "enough young to",
+            "C": "very young to",
+            "D": "young enough to"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Finally he got time for a glance ______ this report.",
+          "options": {
+            "A": "off",
+            "B": "round",
+            "C": "on",
+            "D": "at"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "Your idea seems to be good but it isn't ______.",
+          "options": {
+            "A": "practical",
+            "B": "possible",
+            "C": "plentiful",
+            "D": "precious"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "He enjoys ______ pop music while I prefer classical music.",
+          "options": {
+            "A": "to listen to",
+            "B": "to listen",
+            "C": "listening",
+            "D": "listening to"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "When the little girl awoke, she found herself ______ by a group of soldiers.",
+          "options": {
+            "A": "surround",
+            "B": "be surrounded",
+            "C": "being surrounded",
+            "D": "being surrounding"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The manager lost his ______ just because his secretary was ten minutes late.",
+          "options": {
+            "A": "mood",
+            "B": "temper",
+            "C": "mind",
+            "D": "passion"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "There are several characteristics of the textbook ______ attention.",
+          "options": {
+            "A": "worthwhile",
+            "B": "worth of",
+            "C": "worthy",
+            "D": "worthy of"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "The new building ______ all the other buildings in the town.",
+          "options": {
+            "A": "dwarfs",
+            "B": "distorts",
+            "C": "deserts",
+            "D": "depresses"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "I passed the test. I ______ it without your help.",
+          "options": {
+            "A": "would not pass",
+            "B": "wouldn't have passed",
+            "C": "didn't pass",
+            "D": "had not passed"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "The Internet has brought ______ big changes in the way we work.",
+          "options": {
+            "A": "about",
+            "B": "out",
+            "C": "back",
+            "D": "up"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "The father writes in his will that every son and daughter ______ a share of his property.",
+          "options": {
+            "A": "has",
+            "B": "to have",
+            "C": "having",
+            "D": "have"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "He hurried to the hospital, only ______ his father had just died.",
+          "options": {
+            "A": "to tell",
+            "B": "to be told",
+            "C": "telling",
+            "D": "told"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "______ tomorrow, he would be able to see the opening ceremony.",
+          "options": {
+            "A": "Would he come",
+            "B": "If he comes",
+            "C": "Was he coming",
+            "D": "Were he to come"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "The speaker could hardly find safe ground ______ his arguments.",
+          "options": {
+            "A": "on which to base",
+            "B": "to base on",
+            "C": "on the base",
+            "D": "which to base on"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "He is a man who is always ______ fault with other people.",
+          "options": {
+            "A": "putting",
+            "B": "seeking",
+            "C": "finding",
+            "D": "looking for"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "The factory had to ______ a number of employees because of the economic crisis in the country.",
+          "options": {
+            "A": "lay out",
+            "B": "lay off",
+            "C": "lay aside",
+            "D": "lay down"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Would you spare some time to have a chat with me ______ a cup of coffee?",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "during",
+            "D": "over"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Ten days ago the young man ______ his boss ______ his intention to resign.",
+          "options": {
+            "A": "informed ... of",
+            "B": "informed ... on",
+            "C": "informed ... in",
+            "D": "informed ... to"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "It is necessary that he ______ the task by the end of next week.",
+          "options": {
+            "A": "fulfill",
+            "B": "will fulfill",
+            "C": "will have fulfilled",
+            "D": "fulfills"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "It is impossible for so ______ workers to do so ______ work in a single day.",
+          "options": {
+            "A": "few... much",
+            "B": "few... many",
+            "C": "little... much",
+            "D": "little... many"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "No further discussions ______, the meeting was brought to an end.",
+          "options": {
+            "A": "arose",
+            "B": "arising",
+            "C": "to arise",
+            "D": "be arisen"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "The other day, Mum and I went to St. James's Hospital, and they did lots and lots of tests on me, ______ are horrible and frightening.",
+          "options": {
+            "A": "most of them",
+            "B": "most of which",
+            "C": "most of that",
+            "D": "most of what"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "He is a pleasant fellow to ______.",
+          "options": {
+            "A": "work",
+            "B": "work with",
+            "C": "be working",
+            "D": "be worked"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "On his way to the airport, it ______ to him that he had forgotten to take his passport.",
+          "options": {
+            "A": "happened",
+            "B": "occurred",
+            "C": "reflected",
+            "D": "took place"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "Orlando, a city in Florida, ______ for its main attraction, Magic Kingdom.",
+          "options": {
+            "A": "which is well known",
+            "B": "being well known",
+            "C": "well known",
+            "D": "is well known"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "______, he couldn't earn enough to support the family.",
+          "options": {
+            "A": "Hard as he worked",
+            "B": "As he worked hard",
+            "C": "As hard he worked",
+            "D": "Hard as did he work"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "I used ______ on the left in England, but I soon got used ______ on the right in China.",
+          "options": {
+            "A": "to driving... to drive",
+            "B": "to drive... to driving",
+            "C": "to drive... to drive",
+            "D": "to driving... to driving"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Can machines perform the same tasks ______?",
+          "options": {
+            "A": "that man does",
+            "B": "what man does",
+            "C": "how man does",
+            "D": "as man does"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "______ that the trade between the two countries reached its highest point.",
+          "options": {
+            "A": "During the 1960's",
+            "B": "It was in the 1960's",
+            "C": "That it was in the 1960's",
+            "D": "It was the 1960's"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "It's no use ______ with him since he has made up his mind.",
+          "options": {
+            "A": "to argue",
+            "B": "arguing",
+            "C": "to be argued",
+            "D": "argued"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "The more he tried to please her, ______ she seemed to appreciate it.",
+          "options": {
+            "A": "less",
+            "B": "lesser",
+            "C": "the less",
+            "D": "the lesser"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "The information technology has greatly ______ people's life.",
+          "options": {
+            "A": "affected",
+            "B": "effect",
+            "C": "impact",
+            "D": "infected"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "Having a good command of English is ______ an easy thing.",
+          "options": {
+            "A": "by all means",
+            "B": "by any means",
+            "C": "by every means",
+            "D": "by no means"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "My mobile phone isn't working. It ______.",
+          "options": {
+            "A": "needs being repaired",
+            "B": "needs repairing",
+            "C": "needs to repair",
+            "D": "needs repaired"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "That was so serious a matter that I had no choice but ______ the police.",
+          "options": {
+            "A": "called in",
+            "B": "calling in",
+            "C": "call in",
+            "D": "to call in"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "He never ______ to his customers in his business except occasionally for some special reasons. This time he cut the price by half, which really shocked me.",
+          "options": {
+            "A": "leaked",
+            "B": "drew",
+            "C": "quoted",
+            "D": "yielded"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "It is useful to be able to predict the extent ______ which a price change will influence supply and demand.",
+          "options": {
+            "A": "from",
+            "B": "with",
+            "C": "to",
+            "D": "for"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Undergraduate students ______ the rare books in the school library.",
+          "options": {
+            "A": "have access for",
+            "B": "keep access in",
+            "C": "keep access on",
+            "D": "have access to"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "______ sat down ______ the phone rang.",
+          "options": {
+            "A": "No sooner had he ... than",
+            "B": "No sooner he had ... than",
+            "C": "No sooner had he ... when",
+            "D": "No sooner he had ... when"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x 20 points)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "What do we mean by a perfect English pronunciation? In one sense there are as many different kinds of __41__ as there are speakers of it. No two speakers __42__ in exactly the same __43__. We can always hear differences __44__ them, and the pronunciation of English __45__ a great deal in different geographical __46__. How do we decide what sort of English to use as a __47__? This is not a question that can be __48__ in the same way for all foreign learners of English. __49__ you live in a part of the world as __50__, where there is a long __51__ of speaking English for general communication purpose, you should select to __52__ a good variety of the pronunciation of this area. It would be mistaken in these __53__ to use as a model BBC English or __54__ of the sort. On the other hand, if you live in a country __55__ there is no traditional __56__ of English, you must take as your model some forms of __57__ English pronunciation. It does not __58__ very much which form you choose. The most __59__ way is to take as your model the sort of English you can __60__ most often.",
+          "spans": [
+            [
+              102,
+              108,
+              41
+            ],
+            [
+              154,
+              160,
+              42
+            ],
+            [
+              181,
+              187,
+              43
+            ],
+            [
+              220,
+              226,
+              44
+            ],
+            [
+              266,
+              272,
+              45
+            ],
+            [
+              312,
+              318,
+              46
+            ],
+            [
+              370,
+              376,
+              47
+            ],
+            [
+              413,
+              419,
+              48
+            ],
+            [
+              473,
+              479,
+              49
+            ],
+            [
+              515,
+              521,
+              50
+            ],
+            [
+              545,
+              551,
+              51
+            ],
+            [
+              628,
+              634,
+              52
+            ],
+            [
+              715,
+              721,
+              53
+            ],
+            [
+              755,
+              761,
+              54
+            ],
+            [
+              819,
+              825,
+              55
+            ],
+            [
+              850,
+              856,
+              56
+            ],
+            [
+              911,
+              917,
+              57
+            ],
+            [
+              953,
+              959,
+              58
+            ],
+            [
+              1002,
+              1008,
+              59
+            ],
+            [
+              1066,
+              1072,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "language",
+            "B": "linguistic",
+            "C": "English",
+            "D": "linguist"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "spoke",
+            "B": "spoken",
+            "C": "speaks",
+            "D": "speak"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "way",
+            "B": "form",
+            "C": "sort",
+            "D": "type"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "of",
+            "B": "among",
+            "C": "between",
+            "D": "from"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "varies",
+            "B": "changes",
+            "C": "shifts",
+            "D": "alters"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "spaces",
+            "B": "parts",
+            "C": "countries",
+            "D": "areas"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "guide",
+            "B": "model",
+            "C": "symbol",
+            "D": "direction"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "given",
+            "B": "answered",
+            "C": "satisfied",
+            "D": "responded"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "Because",
+            "B": "When",
+            "C": "Whether",
+            "D": "If"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "Russia",
+            "B": "Mongolia",
+            "C": "India",
+            "D": "Japan"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "tradition",
+            "B": "use",
+            "C": "custom",
+            "D": "habit"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "seize",
+            "B": "acquire",
+            "C": "have",
+            "D": "hold"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "actions",
+            "B": "decisions",
+            "C": "combinations",
+            "D": "circumstances"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "everything",
+            "B": "nothing",
+            "C": "things",
+            "D": "anything"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "where",
+            "D": "wherever"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "use",
+            "B": "used",
+            "C": "useful",
+            "D": "usefulness"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "domestic",
+            "B": "practical",
+            "C": "national",
+            "D": "new"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "matter",
+            "B": "affect",
+            "C": "trouble",
+            "D": "care"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "ordinary",
+            "B": "sensitive",
+            "C": "effective",
+            "D": "careful"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "listen",
+            "B": "find",
+            "C": "notice",
+            "D": "hear"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Thousands of years ago, in the middle of an ocean, miles from the nearest island, an undersea volcano broke out. The hot liquid got higher and higher and spread wider and wider. In this way, an island rose up in the sea.",
+          "spans": []
+        },
+        {
+          "en": "As time went on, hot sun and cool rains made the rock split and break to pieces. Sea waves hit against the rock. In this way, soil and sand came into being.",
+          "spans": []
+        },
+        {
+          "en": "Nothing lived on the naked soil. And then the wind and birds brought plant seeds, spiders and other little living things there. Only plants could grow first. Only they, in sunlight, could produce food from the soil, water and air. While many animals landed on the island, they could find no food. A spider made its web uselessly, because there were no insects(昆虫) for its web to catch. Insects couldn't stay until there were plants for them to eat. So plants had to be the first life on this new island.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "The passage centers on ______.",
+          "options": {
+            "A": "how an undersea volcano broke out",
+            "B": "how an island rose up in the sea",
+            "C": "how soil was formed on a new island",
+            "D": "how life began on a volcano produced island"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "According to the passage, the island got its first soil from ______.",
+          "options": {
+            "A": "sea waves",
+            "B": "the sand brought by the wind",
+            "C": "its own rock",
+            "D": "cool rains"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "The word “naked” (in Para. 3) could be replaced by which of the following?",
+          "options": {
+            "A": "red",
+            "B": "new",
+            "C": "old",
+            "D": "bare"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "The order of coming into being on the island is ______.",
+          "options": {
+            "A": "soil, plants and animals",
+            "B": "soil, little creatures and plants",
+            "C": "soil, birds and plants",
+            "D": "soil, human beings and animals"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "According to the passage, which of the following is TRUE?",
+          "options": {
+            "A": "Spiders were the first life that could live on the island.",
+            "B": "The island is far away from any piece of land.",
+            "C": "Insects could not live on the island without plants",
+            "D": "Plants were brought to the island by human beings"
+          }
+        }
+      ],
+      "topic": "海底火山与岛屿",
+      "subheading": "Passage1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Ernest Miller Hemingway was born on July 21, 1899 in Oak Park, Illinois. In the nearly sixty two years of his life that followed, he built a literary fame unsurpassed（无法超越） in the twentieth century.",
+          "spans": []
+        },
+        {
+          "en": "As a boy he was taught by his father to hunt and fish along the shores and in the forests around Lake Michigan. The Hemingways had a summer house in northern Michigan, and the family would spend the summer months there trying to stay cool. Hemingway would either fish the different streams that ran into the lake, or would take the small boat out to do some fishing there. He would also go squirrel hunting in the woods, discovering early in life the peace to be found while alone in the forest or going through a stream. It was something he could always go back to throughout his life, and though he often found himself living in major cities like Chicago, Toronto and Paris early in his life, once he became successful he chose somewhat isolated places to live in.",
+          "spans": []
+        },
+        {
+          "en": "When he wasn't hunting or fishing his mother taught him the good points of music. She was a skilled singer who once had wished a life on stage, but at last settled down with her husband and spent her time by giving voice and music lessons to local children, including her own. Hemingway was never talented for music and suffered through singing practices and music lessons, however, the musical knowledge he got from his mother helped him share in his first wife Hadley's interest in the piano.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "Ernest Hemingway died in ______.",
+          "options": {
+            "A": "1969",
+            "B": "1979",
+            "C": "1981",
+            "D": "1961"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "Which of the following statements is NOT true according to the passage?",
+          "options": {
+            "A": "His father taught him to fish and hunt when he was a boy.",
+            "B": "His family had a summer house in northern Michigan.",
+            "C": "He taught himself music when he was a boy.",
+            "D": "He also went squirrel hunting in the woods."
+          }
+        },
+        {
+          "n": 68,
+          "stem": "After he became successful, Ernest Hemingway ______.",
+          "options": {
+            "A": "preferred to stay in big cities",
+            "B": "chose to live in somewhat isolated places",
+            "C": "moved his family to Paris",
+            "D": "killed himself"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "Being talented in music, Hemingway's mother once wanted to ______.",
+          "options": {
+            "A": "be a music teacher",
+            "B": "help Hemingway learn music",
+            "C": "perform on the stage as a singer",
+            "D": "marry a rich husband"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "The passage is most probably from ______.",
+          "options": {
+            "A": "a literary biography",
+            "B": "a science textbook",
+            "C": "a term paper",
+            "D": "a personal diary"
+          }
+        }
+      ],
+      "topic": "海明威的生平",
+      "subheading": "Passage2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "What will man be like in the future -- in 5000 or even 50000 years from now? We can only make a guess, of course, but we can be sure that he will be different from what he is today. For man is slowly changing all the time.",
+          "spans": []
+        },
+        {
+          "en": "Let us take an obvious example. Man, even five hundred years ago, was shorter than he is today. Now, on average, men are about three inches taller. Five hundred years is a relatively short period of time, so we may assume that man will continue to grow taller.",
+          "spans": []
+        },
+        {
+          "en": "Again, in the modern world we use our brains a great deal. Even so, we still make use of only about 20% of the brains capacity. As time goes on, however, we shall have to use our brains more and more, and eventually we shall need larger ones. This is likely to bring about a physical change --- the head, in particular the forehead, will grow larger.",
+          "spans": []
+        },
+        {
+          "en": "Nowadays our eyes are in constant use. In fact, we use them so much that very often they become weaker and we have to wear glasses. But over very long period of time it is likely that man's eyes will grow stronger.",
+          "spans": []
+        },
+        {
+          "en": "On the other hand, we tend to make less use of our arms and legs. These, as a result, are likely to grow weaker. At the same time, however, our fingers will grow more sensitive because they are used a great deal in modern life.",
+          "spans": []
+        },
+        {
+          "en": "But what about hair? It will probably disappear from the body altogether in course of time because it does not serve a useful purpose any longer. In the future, then, both sexes are likely to be bald.",
+          "spans": []
+        },
+        {
+          "en": "Perhaps all this gives the impression that future man will not be a very attractive creature to look at. This may well be true. All the same, in spite of all these changes, future man will still have a lot in common with us. He will still be a human being, with thoughts and emotions similar to our own.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "The passage tells us about ______.",
+          "options": {
+            "A": "how man's life will be in the future",
+            "B": "how future man will look like",
+            "C": "the fact that man's organs will function differently in the future",
+            "D": "the fact that man is growing uglier as time passes"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "There is evidence that man is changing, ______.",
+          "options": {
+            "A": "he has been growing taller over the past 500 years",
+            "B": "he has got stronger eyes than he ever had",
+            "C": "his hair is getting thinner and thinner",
+            "D": "his limbs are getting weaker because he tends to make less use of them"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "Man's forehead will grow larger because ______.",
+          "options": {
+            "A": "he will make use of only about 20% of the brain's capacity",
+            "B": "the other 80% of his brain will grow in due time",
+            "C": "he had rather narrow forehead a few hundred years ago",
+            "D": "he will have to use his brain more and more as time goes on"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "Future man will probably ______.",
+          "options": {
+            "A": "have smaller eyes",
+            "B": "have larger eyes",
+            "C": "see better",
+            "D": "have to wear better glasses"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "The reason for believing that future man will be different is that he ______.",
+          "options": {
+            "A": "will grow stronger",
+            "B": "never stops changing",
+            "C": "hopes for a change",
+            "D": "will live a different life"
+          }
+        }
+      ],
+      "topic": "未来的人类",
+      "subheading": "Passage3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x 20 points)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete statements. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Auctions（拍卖） are public sales of goods, made by an officially approved auctioneer. He asked the crowd assembled in the auction room to make offers, or bids, for the various items on sale. He encouraged buyers to bid higher figures, and finally named the highest bidder as the buyer of the goods. This is called “knocking down the goods, for the bidding ends when the auctioneer bangs a small hammer on a table at which he stands”. This is often set on a raised platform called a rostrum.",
+          "spans": []
+        },
+        {
+          "en": "The ancient Romans probably invented sales by auction, and the English word comes from the Latin auction, meaning “increase”. The Romans usually sold in this way the spoils taken in war, these sales were called “sub hash”, meaning “under the spear”, a spear being stuck in the ground as a signal for a crowd to gather. In England in the eighteenth century, goods were often sold “by the candle”: a short candle was lit by the auctioneer, and bids could be made while it stayed alight.",
+          "spans": []
+        },
+        {
+          "en": "Practically all goods whose qualities varied are sold by auction. Among these are coffee, hides, skins, wool, tea, cocoa, furs, spices, fruit, vegetables and wines. Auction sales are also usual for land and property, antique furniture, pictures, rare books, old china and similar works of art. The auction rooms at Christie's and Sotheby's in London and New York are world famous.",
+          "spans": []
+        },
+        {
+          "en": "An auction is usually advertised beforehand with full particulars of the articles to be sold and where and when they can be viewed by prospective buyers. If the advertisement cannot give full details, catalogues are printed, and each group of goods to be sold together, called a “lot”, is usually given a number. The auctioneer need not begin with Lot 1 and continue in numerical order he may wait until he registers the fact that certain dealers are in the room and then produce the lots they are likely to be interested in. The auctioneer's services are paid for in the form of a percentage of the price the goods are sold for. The auctioneer therefore has a direct interest in pushing up the bidding as high as possible.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "A “bidder” (in Para.1) is a person ______.",
+          "options": {
+            "A": "who sells something",
+            "B": "who buys something",
+            "C": "who offers a price",
+            "D": "who borrows something"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "Auctioned goods are sold ______ price offered.",
+          "options": {
+            "A": "for the highest",
+            "B": "for the fixed",
+            "C": "for the lowest",
+            "D": "for the unexpected"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "The end of the bidding is called “knocking down” because ______.",
+          "options": {
+            "A": "the auctioneer knocks the buyer down",
+            "B": "the auctioneer knocks the rostrum down",
+            "C": "the goods are knocked down onto the table",
+            "D": "the auctioneer bangs the table with a hammer"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "The “candle” used in paragraph 2 is ______.",
+          "options": {
+            "A": "because they took place at night",
+            "B": "as a signal for the crowd to gather",
+            "C": "to give light to the auctioneer",
+            "D": "to limit the time when offers could be made"
+          }
+        },
+        {
+          "n": 80,
+          "stem": "An auction catalogue gives prospective buyers ______.",
+          "options": {
+            "A": "the current market values of the goods",
+            "B": "details of the goods to be sold",
+            "C": "the order in which goods must be sold",
+            "D": "free admission to the auction sale"
+          }
+        }
+      ],
+      "topic": "拍卖与竞价",
+      "subheading": "Passage4"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (30 points)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "长城是中国的历史文化符号之一。"
+        },
+        {
+          "n": 82,
+          "stem": "无论生活多难，我都不会失去信心。"
+        },
+        {
+          "n": 83,
+          "stem": "物体离我们越远，看起来就越小。"
+        },
+        {
+          "n": 84,
+          "stem": "政府已经采取积极措施防止空气污染。"
+        },
+        {
+          "n": 85,
+          "stem": "建设和谐校园的关键在于让每个学生都能积极参与进来。"
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (30 points)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85 from Chinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "Practice should go hand in hand with theory."
+        },
+        {
+          "n": 87,
+          "stem": "Closely related to our daily life are goods prices."
+        },
+        {
+          "n": 88,
+          "stem": "One who makes no investigation has no right to speak."
+        },
+        {
+          "n": 89,
+          "stem": "Individual freedom does not in any way mean that you can do what you like at your freewill."
+        },
+        {
+          "n": 90,
+          "stem": "When it came to his amazing achievements, the famous scientist put an emphasis on the importance of creating rather than waiting for opportunities."
+        }
+      ],
+      "subheading": "Section A"
+    },
+    {
+      "id": "talk",
+      "sheetId": "hn-talk",
+      "title": "对话翻译",
+      "heading": "Part IV Translation (30 points)",
+      "directions": "Directions: There are 2 dialogues in this section. Each has 5 sentences. Please translate Dialogue One from Chinese into English and translate Dialogue Two from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "A:你好！我叫张明，我在外语系学习。你学的是什么专业？"
+        },
+        {
+          "n": 92,
+          "stem": "B:我学的是数学。英语难学吗？"
+        },
+        {
+          "n": 93,
+          "stem": "A:难学，不过很有趣。"
+        },
+        {
+          "n": 94,
+          "stem": "B:我很喜欢英国的文化，和我们国家的不一样。"
+        },
+        {
+          "n": 95,
+          "stem": "A:是的。如果想更好地了解英国文化，首先应该学好英语。"
+        },
+        {
+          "n": 96,
+          "stem": "A: I like this dress. It's the latest, but the problem is the price, sort of expensive."
+        },
+        {
+          "n": 97,
+          "stem": "B: The price is quite reasonable, Madam."
+        },
+        {
+          "n": 98,
+          "stem": "A: But I'm still wondering if you could possibly give me a discount."
+        },
+        {
+          "n": 99,
+          "stem": "B: It's already on sale, Madam. But since it fits you so perfectly, 10% off, is that OK?"
+        },
+        {
+          "n": 100,
+          "stem": "A: That's a deal! Thank you and I'd like to pay by credit card."
+        }
+      ],
+      "subheading": "Section B"
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part V Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write An Application Letter. You should write at least 120 words, and your composition should be based on the outline given in Chinese below and write your composition on the Answer Sheet.",
+        "（2010 年Writing）请以北方大学刘峰的名义，给上海世博会组委会相关负责人王先生写一封申请",
+        "函，申请做一名上海世博会的志愿者。",
+        "写信日期：2010 年3 月2 日",
+        "申请函内容包括：",
+        "1. 个人信息（年龄、性别及外语能力等）；",
+        "2. 简要说明申请志愿者工作的理由；",
+        "3. 联系方式。",
+        "Words for reference:",
+        "北方大学Beifang University",
+        "志愿者volunteer",
+        "上海世博会the Shanghai Expo"
+      ]
+    }
+  ]
+}

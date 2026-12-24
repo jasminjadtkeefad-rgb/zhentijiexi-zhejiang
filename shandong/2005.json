@@ -1,0 +1,653 @@
+{
+  "year": 2005,
+  "title": "2005 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "（考试时间：120分钟）\n注意事项\n一、将自己的姓名、准考证号码写在答题纸上，并将准考证号码涂在答题卡上的相应位置。考试结束后，把试题、答题纸和答题卡放在桌上。教师收卷后才可离开考场。试题答题纸和答题卡均不得带走。\n二、仔细读懂题目的说明。\n三、在120分钟内答完全部试题，不得拖延时间。\n四、选择题的答案一定要涂在答题卡上，其他题做在答题纸上。凡是写在试题上的答案一律无效。\n五、选择题只能选一个答案，多选作废。选定答案后，用2B铅笔在答题卡上相应字母的中部划一条横线。使用其他符号者不给分。画线要有一定的粗度，浓度要盖过底色。\n六、如果要改动答案，必须用橡皮擦干净原来选定的答案，然后再按上面的规定重新答题。\nPart I Listening Comprehension (15 points, 15 minutes)    略",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "sd-form",
+      "title": "词形转换",
+      "heading": "Part II Vocabulary and Structure    (20 points, 20 minutes)",
+      "subheading": "Section A Vocabulary (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "She has a pleasant and easy-going __________ (personal) which has won her many friends and has won us many customers."
+        },
+        {
+          "n": 22,
+          "stem": "__________ (evidence) the working conditions in our country have been greatly improved with modern science and technology, and people can work with more pleasure."
+        },
+        {
+          "n": 23,
+          "stem": "It has been proved that children's bones are very __________ (sense) to radiation, so they should try every means to avoid it."
+        },
+        {
+          "n": 24,
+          "stem": "The little girl looked out of the window from time to time, waiting with __________ (anxious) for her father to return."
+        },
+        {
+          "n": 25,
+          "stem": "It is obvious that Mr. Yang is sufficiently prepared for the position. I shall highly appreciate it if you can give a __________ (favor) consideration to his application."
+        },
+        {
+          "n": 26,
+          "stem": "It is obvious that this is not the __________ (origin) picture, but just a copy of it."
+        },
+        {
+          "n": 27,
+          "stem": "The main road through the downtown area was blocked for three hours today after an accident __________ (involve) three lorries."
+        },
+        {
+          "n": 28,
+          "stem": "In reply to your inquiry, I regret to inform you that I am __________ (capable) of supplying the needed information."
+        },
+        {
+          "n": 29,
+          "stem": "He tried every solution __________ (imagine), but still can not solve the difficult problem."
+        },
+        {
+          "n": 30,
+          "stem": "Before Jack went to the job interview, his teacher __________ (courage) him to remain calm."
+        }
+      ],
+      "directions": "Directions: There are 10 incomplete statements here. You should fill in each blank with the proper form of the word given in the brackets. Write the word or words in the corresponding space on the Answer Sheet."
+    },
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (20 points, 20 minutes)",
+      "subheading": "Section B  Structure (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "________ from the hilltop, the lake scenery is beyond description.",
+          "options": {
+            "A": "Seen",
+            "B": "To see",
+            "C": "Seeing",
+            "D": "Having seen"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "________ for your laziness, you could have finished the assignment by now.",
+          "options": {
+            "A": "Had not it been",
+            "B": "Had it not been",
+            "C": "It were not",
+            "D": "Weren't it"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "It was ________ of you not to play the piano while I was having a sleep.",
+          "options": {
+            "A": "considerate",
+            "B": "considerable",
+            "C": "considered",
+            "D": "considering"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "He liked the painting very much, which cost him $1 000. However, he would gladly have paid ________ for it.",
+          "options": {
+            "A": "as much twice",
+            "B": "much as twice",
+            "C": "as twice much",
+            "D": "twice as much"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "It was to save the child ________ he got drowned.",
+          "options": {
+            "A": "as",
+            "B": "that",
+            "C": "when",
+            "D": "while"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "________ a certain doubt among the students as to the necessity of the work.",
+          "options": {
+            "A": "There existed",
+            "B": "It existed",
+            "C": "There had",
+            "D": "They had"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "Everyone can borrow this dictionary ________ he keeps it clean; otherwise he will have to pay for the damage.",
+          "options": {
+            "A": "as far as",
+            "B": "so as that",
+            "C": "as soon as",
+            "D": "as long as"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "I regret ________ you that you are to be dismissed from next week.",
+          "options": {
+            "A": "to be informed",
+            "B": "informing",
+            "C": "being informed",
+            "D": "to inform"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "The chair looks rather hard, but it is very comfortable to ________.",
+          "options": {
+            "A": "sit on",
+            "B": "sit",
+            "C": "be sat on",
+            "D": "be sat"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "We ________ for her because she never came.",
+          "options": {
+            "A": "needn't wait",
+            "B": "can't have waited",
+            "C": "mustn't wait",
+            "D": "needn't have waited"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "My sister is used to ________ with all the windows open.",
+          "options": {
+            "A": "sleep",
+            "B": "have slept",
+            "C": "slept",
+            "D": "sleeping"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "His English is very good. He can speak English better than ________ in his grade.",
+          "options": {
+            "A": "anyone else",
+            "B": "the one",
+            "C": "any one",
+            "D": "other student"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "________ is known to the world, Mark Twain is a great American writer.",
+          "options": {
+            "A": "As",
+            "B": "That",
+            "C": "It",
+            "D": "Which"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "________ leaves the room last should turn off the lights.",
+          "options": {
+            "A": "Anyone",
+            "B": "Whoever",
+            "C": "The person",
+            "D": "Who"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "The current situation urged that more attention ________ to problems less studied by the city government.",
+          "options": {
+            "A": "paid",
+            "B": "should give",
+            "C": "be given",
+            "D": "should pay"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "It was quite some time ________ the president managed to save his firm from near bankruptcy.",
+          "options": {
+            "A": "before",
+            "B": "that",
+            "C": "when",
+            "D": "until"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "It is necessary that a person ________ exercises every day if he wishes to be healthy.",
+          "options": {
+            "A": "does",
+            "B": "do",
+            "C": "did",
+            "D": "takes"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "Don't have your children ________ for hours doing their homework in ________ dark a room.",
+          "options": {
+            "A": "sit, such",
+            "B": "sitting, so",
+            "C": "to sit, such",
+            "D": "to be sitting, so"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Professor Smith ________ be in New York because I met him in town just now.",
+          "options": {
+            "A": "may",
+            "B": "can’t",
+            "C": "might not",
+            "D": "may not"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The house needs ________, but they plan to wait until next spring to do it.",
+          "options": {
+            "A": "painting",
+            "B": "to paint",
+            "C": "paint",
+            "D": "be painted"
+          }
+        }
+      ],
+      "directions": "Directions: In this section, there are 20 incomplete sentences. You are required to complete each one by deciding on the most appropriate word or words from the 4 choices marked A., B., C. and D. Then you should mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "抑郁症研究",
+      "heading": "Part III Reading Comprehension    (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are required.",
+      "subheading": "Task 1 (10 points)",
+      "passages": [
+        {
+          "en": "(71) Experts have long thought that depression could be bad for your heart. A new research demonstrates just how dangerous it can be. Brenda Penninx, a gerontologist (老年病学家) in Forest University, North Carolina and her colleagues followed 2, 847 people over the age of 55 both with and without heart disease — for four years in order to trace the effects of depression.",
+          "spans": [],
+          "targets": [
+            [
+              5,
+              133,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "(72) In the end, they found that people with major depression were at least three times as likely to die of heart disease as were patients who weren't depressed. Even subjects with mild depression experienced a fatality rate that was 50 percent higher than normal.",
+          "spans": [],
+          "targets": [
+            [
+              5,
+              161,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Brenda Penninx isn't sure exactly what the connection between heart disease and depression is, but since depression can raise stress, and stress triggers an outpouring of the hormone cortisol (荷尔蒙肾上腺皮质素), and this could cause heart rate and blood pressure to rise.",
+          "spans": []
+        },
+        {
+          "en": "Other factors could also play a part: Depressed people are less likely to do physical exercises and eat right than those who do not suffer from the malady. \"Depression deserves a lot more attention than it usually gets,\" Penninx warns. \"It's a huge risk factor, so it's really crucial to take care of our emotions.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Why did Brenda Penninx and her colleagues follow 2, 847 people over 55 years old?",
+          "options": {
+            "A": "Because they wanted to know their physical conditions.",
+            "B": "Because the people all had heart disease.",
+            "C": "Because 50% of the people died of heart disease.",
+            "D": "Because they wanted to know how depression affect people’s hearts."
+          }
+        },
+        {
+          "n": 52,
+          "stem": "Which of the following statements is true?",
+          "options": {
+            "A": "Mild depression is not at all harmful.",
+            "B": "Depression would cause pressure.",
+            "C": "Depression would cause blood pressure to go down.",
+            "D": "Depression had definite connection with heart disease."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "What does “malady” mean in the passage?",
+          "options": {
+            "A": "Heart disease.",
+            "B": "Blood pressure.",
+            "C": "Depression.",
+            "D": "Stress."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "What did we usually do concerning depression?",
+          "options": {
+            "A": "We didn't pay much attention to it.",
+            "B": "We tried to avoid it.",
+            "C": "We paid too much attention to it.",
+            "D": "We simply ignored it."
+          }
+        },
+        {
+          "n": 55,
+          "stem": "Which of the following is the proper title of the passage?",
+          "options": {
+            "A": "Heart Disease",
+            "B": "Depression and Fatality Rate",
+            "C": "Depression",
+            "D": "Depression Hurts the Heart"
+          }
+        }
+      ],
+      "directions": "Directions: After reading the following passage, you will find 5 questions or unfinished statements, numbered 51 through 55. For each question or statement there are 4 choices marked A., B., C. and D. You should make the correct choice and mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "律师与法律服务",
+      "heading": "Part III Reading Comprehension    (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are required.",
+      "subheading": "Task 2 (10 points)",
+      "passages": [
+        {
+          "en": "A lawyer friend of mine has devoted herself to the service of humanity. Her special area is called \"public interest law\". Many other lawyers represent only clients who can pay high fees. (73) All lawyers have had expensive and highly specialized training, and they work long, difficult hours for the money they earn. But what happens to people who need legal help and can not afford to pay these lawyers' fee?",
+          "spans": [],
+          "targets": [
+            [
+              192,
+              316,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Public interest lawyers fill this need. Patricia, like other public interest lawyers, earns a salary much below what some lawyers can earn. Because she is willing to take less money, her clients have got help they need, even if they can pay nothing at all.",
+          "spans": []
+        },
+        {
+          "en": "Some clients need legal help because stores have cheated them with faulty merchandise. Others live in unsafe apartments, or are threatened with eviction (being driven) and have no place to go. These cases are all called \"civil\" cases. Still others are accused of criminal acts, and seek those public interest lawyers who handle \"criminal\" cases. (74) These are just a few of the many situations in which the men and women who are public interest lawyers serve to extend justice throughout the country.",
+          "spans": [],
+          "targets": [
+            [
+              351,
+              501,
+              null
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "A lawyer friend of mine has devoted herself to the service of humanity\" means ________.",
+          "options": {
+            "A": "she has tried to work for the cause of law at any cost",
+            "B": "she has devoted herself to the public relationship in spite of loss of income",
+            "C": "she has tried to earn her living by providing service for human beings",
+            "D": "she has tried to provide service to people in need out of humane consideration"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "What is the difference between public interest lawyers and other lawyers?",
+          "options": {
+            "A": "They have had more highly specialized training.",
+            "B": "They may offer help to those who can't afford to pay.",
+            "C": "Their training is much cheaper.",
+            "D": "They work long, difficult hours for the money they earn."
+          }
+        },
+        {
+          "n": 58,
+          "stem": "The word \"clients\" in this passage means ________.",
+          "options": {
+            "A": "people who needs and uses legal help from lawyers",
+            "B": "people who have been cheated by stores or threatened with eviction",
+            "C": "people who are very poor and can't afford to pay their lawyers",
+            "D": "people who can pay high fees to their lawyers"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "Public interest law includes ________.",
+          "options": {
+            "A": "criminal and civil cases",
+            "B": "wealthy clients cases",
+            "C": "civil cases only",
+            "D": "criminal cases only"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "Which of the following is NOT a matter for a civil case?",
+          "options": {
+            "A": "A tenant is faced with eviction.",
+            "B": "A burglar is arrested.",
+            "C": "A store sells a faulty radio.",
+            "D": "A landlord refuses to fix a dangerous staircase."
+          }
+        }
+      ],
+      "directions": "Directions: This part is the same as task 1. The 5 questions or unfinished statements are numbered 56 through 60."
+    },
+    {
+      "id": "terms",
+      "sheetId": "sd-terms",
+      "title": "术语匹配",
+      "heading": "Part III Reading Comprehension    (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are required.",
+      "subheading": "Task 3 (5 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "（　　）保密制度\t（　　）抵押协议",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 62,
+          "stem": "（　　）违约\t（　　）付账通知书",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 63,
+          "stem": "（　　）岁入\t（　　）仲裁",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 64,
+          "stem": "（　　）合同的终止\t（　　）浮动汇率",
+          "pair": true,
+          "group": 0
+        },
+        {
+          "n": 65,
+          "stem": "（　　）货到付款\t（　　）不动产",
+          "pair": true,
+          "group": 0
+        }
+      ],
+      "directions": "Directions: The following is a list of terms in trade. After reading it, you are required to find those items given in Chinese in the table below. Then you should put the corresponding letters in the brackets on the Answer Sheet, numbered 61 through 65.",
+      "groups": [
+        {
+          "label": "",
+          "options": {
+            "A": "Cash with Order",
+            "B": "Real Estate",
+            "C": "Advice of Charge",
+            "D": "Annual Expenditure",
+            "E": "Termination of Contract",
+            "F": "Actual Rate",
+            "G": "Deferred Payment",
+            "H": "Bill of Exchange",
+            "I": "Assignment",
+            "J": "Arbitration",
+            "K": "Interest Rate",
+            "L": "Breach of Contract",
+            "M": "Annual Revenue",
+            "N": "Cash on Delivery",
+            "O": "Settlement of Disputes",
+            "P": "Confidential Regulations",
+            "Q": "Floating Rate",
+            "R": "Mortgage Agreement"
+          }
+        }
+      ],
+      "example": "Example: (H) 汇票\t（ K）利率"
+    },
+    {
+      "id": "short",
+      "sheetId": "sd-short",
+      "title": "简答题",
+      "heading": "Part III Reading Comprehension    (35 points, 35 minutes)\nDirections: This part is to test your reading ability. There are 4 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are required.",
+      "subheading": "Task 4 (10 points)",
+      "passages": [
+        {
+          "en": "China's employment and re-employment situation remains tough with a surge (激增) this year in the number of graduates hitting the job marketand in unemployment in general, a senior official said.",
+          "spans": []
+        },
+        {
+          "en": "The country's registered average unemployment rate in urban areas reached 4 percent last year and is expected to go higher this year, Labour and Social Security Minister Zheng Silin told Xinhua yesterday.",
+          "spans": []
+        },
+        {
+          "en": "There are nearly 14 million laid-off workers in urban areas so far. And more than 10 million new graduates are predicted to enter the work force, Zheng said.",
+          "spans": []
+        },
+        {
+          "en": "(75) To make things worse, the nation's agricultural adjustment has forced more than 150 million rural workers to quit farming. Many of them will head to the cities to seek employment, posing uncertainties for the State, he said.",
+          "spans": [],
+          "targets": [
+            [
+              5,
+              127,
+              null
+            ]
+          ]
+        },
+        {
+          "en": "Zheng, who was appointed as the minister during the first session of the 10th National People's Congress in March, has urged his departments nationwide to do more to assist laid-off workers to restart their lives.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "What does this news report mainly cover?"
+        },
+        {
+          "n": 67,
+          "stem": "What is expected of the unemployment rate in urban areas for this year?"
+        },
+        {
+          "n": 68,
+          "stem": "Why are there many rural workers who are trying to find jobs in the cities?"
+        },
+        {
+          "n": 69,
+          "stem": "______________________ are posing greater uncertainties for the State."
+        },
+        {
+          "n": 70,
+          "stem": "Minister Zheng’s main purpose is to ____________________________."
+        }
+      ],
+      "directions": "Directions: There is a news report here. After reading the letter you should give brief answers to the 5 questions (No.66through No.70) that follow. The answers should be written after the corresponding numbers on the Answer Sheet."
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (20 points, 20 minutes)",
+      "subheading": "Section A  Put the following into Chinese. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Experts have long thought that depression could be bad for your heart. A new research demonstrates just how dangerous it can be."
+        },
+        {
+          "n": 72,
+          "stem": "In the end, they found that people with major depression were at least three times as likely to die of heart disease as were patients who weren't depressed."
+        },
+        {
+          "n": 73,
+          "stem": "All lawyers have had expensive and highly specialized training, and they work long, difficult hours for the money they earn."
+        },
+        {
+          "n": 74,
+          "stem": "These are just a few of the many situations in which the men and women who are public interest lawyers serve to extend justice throughout the country."
+        },
+        {
+          "n": 75,
+          "stem": "To make things worse, the nation's agricultural adjustment has forced more than 150 million rural workers to quit farming."
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (20 points, 20 minutes)",
+      "subheading": "Section B Put the following into English. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "据估计已经有1000万人从这项工程中获益。"
+        },
+        {
+          "n": 77,
+          "stem": "如果你想获得成功，除了努力工作以外别无选择。"
+        },
+        {
+          "n": 78,
+          "stem": "我们应该勇敢地面对遇到的任何困难，否则我们就无法取得更大的进步。"
+        },
+        {
+          "n": 79,
+          "stem": "他把所有闲暇时间都用来学习英语，目的就是尽快适应国外的生活。"
+        },
+        {
+          "n": 80,
+          "stem": "尽管警察怀疑这名年轻人，但还没有足够证据证明他就是罪犯。"
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (10 points, 30 minutes)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: This part is to test your ability to do practical writing. You are required to write a consolation letter (慰问信) according to the following instruction given in Chinese. Remember to write the letter in no less than 80 words on the Composition Sheet.",
+        "假如你是小明，你的朋友小林家遭遇洪水，房屋被毁，所幸没有人员伤亡。写信向他全家表示慰问，希望他们振作起来，尽快重建家园，并愿提供尽可能的帮助。"
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}

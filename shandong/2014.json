@@ -1,0 +1,603 @@
+{
+  "year": 2014,
+  "title": "2014 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "注意事项\n一、本试卷分为试卷一、试卷二两部分。\n二、将自己的姓名、准考证号码写在试卷和答题卡的相应位置上。考试结束后，把试卷和答题卡放在桌上。教师收卷后才可以离开考场。试卷和答题卡均不得带走。\n三、仔细读懂题目的说明。\n四、在120分钟内答完全部试题，不得拖延时间。\n五、试卷的答案必须填涂在答题卡上，凡写在试卷上的答案一律无效；试卷上所有题目必须在试卷上作答。\n第一部分：听力理解（本大题共20小题，每小题1分，共20分）    略\t试卷一\nSection B    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II   Vocabulary and Structure    (0.5 point each, 15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "The improvement in technology has ________ the prices of computer considerably in recent months.",
+          "options": {
+            "A": "brought back",
+            "B": "brought down",
+            "C": "brought on",
+            "D": "brought up"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "As the manager’s private secretary, Helen has easy ________ to all his correspondence.",
+          "options": {
+            "A": "access",
+            "B": "approach",
+            "C": "accent",
+            "D": "response"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "The editor asked his journalists not to ________ any details in their reports of the accident.",
+          "options": {
+            "A": "leave for",
+            "B": "leave on",
+            "C": "leave off",
+            "D": "leave out"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "The party had to be ________ because the host went down with a bad case of flu.",
+          "options": {
+            "A": "called in",
+            "B": "called off",
+            "C": "called on",
+            "D": "called up"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "Since his wife died, he has ________ himself into the research work.",
+          "options": {
+            "A": "devoted",
+            "B": "dedicated",
+            "C": "thrown",
+            "D": "contributed"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "He has spent all his life working with mentally ________ people.",
+          "options": {
+            "A": "disabled",
+            "B": "diverged",
+            "C": "naked",
+            "D": "abolished"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "The road to the island only appears when the tide has ________.",
+          "options": {
+            "A": "sprinkled",
+            "B": "receded",
+            "C": "tilted",
+            "D": "diminished"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Environmentalists are doing everything within their power to ________ the impact of the oil spill.",
+          "options": {
+            "A": "reject",
+            "B": "belittle",
+            "C": "minimize",
+            "D": "reclaim"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "I would always ________ buying a good quality car rather than a cheap one.",
+          "options": {
+            "A": "appreciate",
+            "B": "approve",
+            "C": "introduce",
+            "D": "recommend"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "I didn’t know anything about any of the books so my choice was quite ________.",
+          "options": {
+            "A": "arbitrary",
+            "B": "obvious",
+            "C": "evident",
+            "D": "fortunate"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "I followed her ________ but I still couldn’t work out how to use the sewing machine.",
+          "options": {
+            "A": "description",
+            "B": "introduction",
+            "C": "instructions",
+            "D": "comments"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "Employees are ________ to join the company’s pension plan after a year’s service.",
+          "options": {
+            "A": "compelled",
+            "B": "acquired",
+            "C": "responded",
+            "D": "regarded"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "She soon ________ the actor who had starred in the popular movie Speed.",
+          "options": {
+            "A": "specified",
+            "B": "realized",
+            "C": "justified",
+            "D": "identified"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "We collected hundreds of ________ in support of not allowing cars into the city center.",
+          "options": {
+            "A": "signatures",
+            "B": "awareness",
+            "C": "stationery",
+            "D": "statements"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "The young man struggled to ________ where he was at the time the murder took place.",
+          "options": {
+            "A": "reflect",
+            "B": "respond",
+            "C": "resolve",
+            "D": "recall"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "All the while he was terrified by the fear ________ he had cancer of the stomach.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "what",
+            "D": "such"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "People found to their horror that two-thirds of the adult population in that area had ________ AIDS.",
+          "options": {
+            "A": "contacted",
+            "B": "contrasted",
+            "C": "contracted",
+            "D": "compacted"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Though faced with many difficulties, he would not ________ online learning.",
+          "options": {
+            "A": "give up",
+            "B": "get through",
+            "C": "get by",
+            "D": "give in"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "As National Day is round the corner, Shanghai is ________ a festive atmosphere.",
+          "options": {
+            "A": "looked on",
+            "B": "involved in",
+            "C": "bathed in",
+            "D": "surrounded with"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "He is so kind and easy-going that the kids go ________ him in a big way.",
+          "options": {
+            "A": "for",
+            "B": "to",
+            "C": "with",
+            "D": "off"
+          }
+        },
+        {
+          "n": 41,
+          "stem": "She seemed to be aware of the delicacy of the situation and she was taking great care not to say anything to ________ her companion.",
+          "options": {
+            "A": "ignore",
+            "B": "neglect",
+            "C": "charm",
+            "D": "embarrass"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The obvious unfairness of such poverty side by side with conspicuous affluence reminded them of their ________ parents back home.",
+          "options": {
+            "A": "vulnerable",
+            "B": "destructive",
+            "C": "critical",
+            "D": "sentimental"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Writing a letter or reading a book may appear to be ________ activities in which individuals exercise personal skill.",
+          "options": {
+            "A": "scarce",
+            "B": "sophisticated",
+            "C": "solitary",
+            "D": "sincere"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "He took her hand and felt the scar on her thumb, ________ of an accident with a kitchen knife in the early days of their marriage.",
+          "options": {
+            "A": "mode",
+            "B": "premise",
+            "C": "signature",
+            "D": "legacy"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "As each black creature ________ and flapped away into the graying sky, she watched it, tears in her eyes.",
+          "options": {
+            "A": "fluttered",
+            "B": "featured",
+            "C": "fussed",
+            "D": "ferried"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "The moment seemed to ________ out endlessly, his gaze travelling across her face, her neck, her shoulder, returning to her eyes.",
+          "options": {
+            "A": "stretch",
+            "B": "expand",
+            "C": "skip",
+            "D": "slip"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Although the poem contains such pessimistic overtones and pathetic acceptance of fate, there is hope to be found in the last two lines which seem to be ________ from the rest.",
+          "options": {
+            "A": "taken apart",
+            "B": "set aside",
+            "C": "set apart",
+            "D": "fallen apart"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "His aim was to ________ pride in being black and to inspire black Americans to campaign for equal rights.",
+          "options": {
+            "A": "respond",
+            "B": "restore",
+            "C": "restrain",
+            "D": "retreat"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "A class is said rather vaguely to ________ a group of persons sharing similar occupations and incomes, and as a consequence similar life-styles and beliefs.",
+          "options": {
+            "A": "consist of",
+            "B": "contrast with",
+            "C": "contribute in",
+            "D": "composed of"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "The couple have tried hard to save their troubled marriage ________ their children.",
+          "options": {
+            "A": "in contrast to",
+            "B": "rather than",
+            "C": "for the sake of",
+            "D": "regardless of"
+          }
+        }
+      ],
+      "directions": "Directions: For each of the following items, there are four choices marked A), B), C), D). Decide which is the best answer and mark the corresponding letter on the ANSWER SHEET with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "居住空间",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statement. Choose the correct answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "How much living space does a person need? What happens when his space requirements are not adequately met? Sociologists and psychologists are conducting experiments on rats to try to determine the effect of overcrowded conditions on man. Recent studies have shown that the behavior of rats is greatly affected by space.",
+          "spans": []
+        },
+        {
+          "en": "If rats have adequate living space, they eat well, sleep well, and reproduce well. However, if their living conditions become too crowded, their behavior patterns and even their health perceptibly change. They cannot sleep or eat well, and signs of fear and tension become obvious. The more crowded they are, the more they tend to bite each other and even kill each other. Thus for rats, population and violence are directly related. Is this a natural law for human society as well? Is adequate space not only desirable, but also essential for human survival?",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "This passage is mainly about ________.",
+          "options": {
+            "A": "living space and behavior",
+            "B": "population and living conditions",
+            "C": "interesting experiments on rats",
+            "D": "a natural law for human society"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "What is the purpose of the experiments described in the passage?",
+          "options": {
+            "A": "To determine how much living space a rat needs.",
+            "B": "To see what happens when rats live in a limited space.",
+            "C": "To know the likely effects of inadequate living space on human beings.",
+            "D": "To find out the relationship between population and living conditions."
+          }
+        },
+        {
+          "n": 53,
+          "stem": "How would rats behave when their living conditions become too crowded?",
+          "options": {
+            "A": "They eat a lot and become friendly to others.",
+            "B": "They sleep little and act quite peacefully",
+            "C": "They eat little but sleep soundly",
+            "D": "They become nervous and tend to be war-like."
+          }
+        },
+        {
+          "n": 54,
+          "stem": "The passage suggests that overcrowded conditions ________.",
+          "options": {
+            "A": "are directly related with population",
+            "B": "may cause an increase in violence",
+            "C": "may lead to high birth rate",
+            "D": "may bring about pollution problems"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "世界通用语",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statement. Choose the correct answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Many people hope that the whole world will one day speak a common language. Over the years, people have made up new languages with this aim. At least six hundred languages have been developed in the search for a language which all human beings would be able to speak. The most famous one, Esperanto (世界语)，was the idea of Ludwig Zamenhof, a doctor in Warsaw. He published a book about his new language in 1887.",
+          "spans": []
+        },
+        {
+          "en": "To encourage people to learn the language, he made it as simple as possible.",
+          "spans": []
+        },
+        {
+          "en": "Esperanto has never been accepted as an official world language, but it has been suggested as an auxiliary language. By 1950 it had been taught to one and a half million people, and more than one hundred newspapers and magazines in the language are published regularly throughout the world. Thousands of books have been written in Esperanto, including those translated from other languages.",
+          "spans": []
+        },
+        {
+          "en": "Today the need for a new auxiliary language like Esperanto seems less obvious. Throughout this century English has grown more and more important. It has become a second language for many millions of people. The fact that more are learning English shows that the use of English is still growing worldwide. No one would deny the usefulness of a world language, but not many people think that Esperanto is likely to play such a role.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 55,
+          "stem": "Over the years, people have made up new languages in the hope that ________.",
+          "options": {
+            "A": "all people will be able to speak a common language",
+            "B": "people will learn a foreign language better",
+            "C": "people can understand each other",
+            "D": "people will be able to speak several languages"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "Zamenhof made the language as simple as possible because ________.",
+          "options": {
+            "A": "he wanted people to learn it quickly",
+            "B": "he hoped more and more people would be willing to learn it",
+            "C": "he wanted everyone to speak it without any difficulty",
+            "D": "he hopes it would be accepted as an official world language"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "Which of the following is NOT true of English?",
+          "options": {
+            "A": "It is widely taught in schools.",
+            "B": "It has become a second language for many millions of people.",
+            "C": "Many books have been written in English.",
+            "D": "It is less popular than Esperanto."
+          }
+        },
+        {
+          "n": 58,
+          "stem": "What is the best title of the passage?",
+          "options": {
+            "A": "The language made by one man",
+            "B": "A talk about the world language.",
+            "C": "English as a second language for everyone",
+            "D": "Esperanto—a better language than English."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "洛杉矶地震",
+      "heading": "Part III   Reading Comprehension    (1.5 points each, 30 points)\nSection A\nDirections: There are 3 passages in this part. Each passage is followed by some questions or unfinished statement. Choose the correct answer and mark the corresponding letter on the Answer Sheet with a single line through the center.",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "After the violent earthquake that shook Los Angeles in 1994, earthquake scientists had news to report: The damage and death toll could have been much worse.",
+          "spans": []
+        },
+        {
+          "en": "More than 60 people died in this earthquake. By comparison, an earthquake of similar intensity that shook America in 1988 claimed 25,000 victims.",
+          "spans": []
+        },
+        {
+          "en": "Injuries and deaths were relatively less in Los Angeles because the quake occurred at 4:31 a.m. on a holiday, when traffic was light on the city’s highways. In addition, changes made to the construction codes in Los Angeles during the last 20 years have strengthened the city’s building and highways, making them more resistant to quakes.",
+          "spans": []
+        },
+        {
+          "en": "Despite the good news, civil engineers aren’t resting on their successes. Pinned to their drawing boards are blueprints for improved quake-resistant buildings. The new designs should offer even greater security to cities where earthquakes often take place.",
+          "spans": []
+        },
+        {
+          "en": "In the past, making structures quake-resistant meant firm yet flexible materials, such as steel and wood, that bent without breaking. Later, people tried to lift a building off its foundation, and insert rubber and steel between the building and its foundation to reduce the impact of ground vibrations. The most recent designs give buildings brains as well as concrete and steel supports. Called smart buildings, the structures respond like living organisms to an earthquake’s vibrations. When the ground shakes and the building tips forward, the computer would force the building to shift in the opposite direction.",
+          "spans": []
+        },
+        {
+          "en": "The new smart structures could be very expensive to build. However, they would save many lives and would be less likely to be damaged during earthquakes.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 59,
+          "stem": "One reason why the loss of lives in the Los Angeles earthquake was comparatively low was that ________.",
+          "options": {
+            "A": "new computers had been installed in the buildings",
+            "B": "it occurred in the residential areas rather than on the highways",
+            "C": "large numbers of Los Angeles residents had gone for a holiday",
+            "D": "improvements had been made in the construction of building and highways"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "The function of the computer mentioned in the passage is to ________.",
+          "options": {
+            "A": "counterbalance an earthquake’s action on the building",
+            "B": "predict the coming of an earthquake with accuracy",
+            "C": "help strengthen the foundation of the building",
+            "D": "measure the impact of an earthquake’s vibrations"
+          }
+        },
+        {
+          "n": 61,
+          "stem": "It can be inferred from the passage that in minimizing the damage caused by earthquakes attention should be focused on ________.",
+          "options": {
+            "A": "the increasing use of rubber and steel in capital construction",
+            "B": "the development of flexible building materials",
+            "C": "the reduction of the impact of ground vibrations",
+            "D": "early forecasts of earthquakes"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "The main purpose of this passage is mostly to ________.",
+          "options": {
+            "A": "compare the consequences of the earthquakes that occurred in the U.S.",
+            "B": "encourage civil engineers to make extensive use of computers",
+            "C": "outline the history of the development of quake-resistant building materials",
+            "D": "report new developments in constructing quake-resistant buildings"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section A",
+      "passages": [],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Recent studies have shown that the behavior of rats is greatly affected by space."
+        },
+        {
+          "n": 72,
+          "stem": "At least six hundred languages have been developed in the search for a language which all human beings would be able to speak."
+        },
+        {
+          "n": 73,
+          "stem": "Throughout this century English has grown more and more important. It has become a second language for many millions of people."
+        },
+        {
+          "n": 74,
+          "stem": "By comparison, an earthquake of similar intensity that shook America in 1988 claimed 25000 victims."
+        },
+        {
+          "n": 75,
+          "stem": "The new designs should offer even greater security to cities where earthquakes often take place."
+        }
+      ],
+      "directions": "Directions: Put the following sentences into Chinese. All of them are taken from the passages you have just read."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV   Translation    (2 points each, 20 points)\t试卷二",
+      "subheading": "Section B",
+      "passages": [],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "我过去常常浪费很多时间玩游戏。"
+        },
+        {
+          "n": 77,
+          "stem": "理论上说，你的计划听上去不错，但实际上行得通吗？"
+        },
+        {
+          "n": 78,
+          "stem": "小女孩的歌声给老人带来了欢乐，帮助他忍受住种种生活的艰辛。"
+        },
+        {
+          "n": 79,
+          "stem": "这个倔强的男孩不愿意听从父母的忠告。"
+        },
+        {
+          "n": 80,
+          "stem": "只要你一辈子不停地努力工作，你在回忆往事时就会感到心满意足的。"
+        }
+      ],
+      "directions": "Directions: Put the following sentences into English."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V   Writing    (15 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are allowed 30 minutes to write a composition on the Topic Online Games. You should write at least 120 words and base your composition. On the outline (given in Chinese) below.",
+        "1. 现在有一些大学生沉迷于网络游戏，家长和学校对此甚为担忧；",
+        "2. 有人认为网络游戏并不是一无是处；",
+        "3. 你对此的看法是……"
+      ]
+    }
+  ],
+  "omission": "原卷中听力和阅读理解 B 节标为「略」。"
+}

@@ -1,0 +1,40 @@
+{
+  "year": 2018,
+  "title": "2018 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2018 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 40,
+          "stem": "We stood there (wait) __________ for the bus."
+        },
+        {
+          "n": 47,
+          "stem": "I'd like to get involved in something (create) __________."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2018 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "婉拒晚餐邀请的道歉信",
+        "露西邀请你于 7 月 7 日星期六晚上与她的家人一起吃晚饭，但你因期末考试无法赴约。请给露西写一封英文道歉信，日期为 2018 年 6 月 24 日。",
+        "表达遗憾，祝他们聚会愉快。询问能否在考试后见面，请她方便时给你打电话，并告诉她你很期待和她聊天。"
+      ]
+    }
+  ]
+}

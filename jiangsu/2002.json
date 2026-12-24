@@ -1,0 +1,38 @@
+{
+  "year": 2002,
+  "title": "2002 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2002 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 88,
+          "stem": "我们要尊重普通读者的要求。"
+        },
+        {
+          "n": 90,
+          "stem": "律师的建议解决了这一难题。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2002 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "What Makes a Good University",
+        "请写一篇英语短文，先说明为什么选好大学很重要，再谈谈在你心目中，一所好大学应具备哪些条件。"
+      ]
+    }
+  ]
+}

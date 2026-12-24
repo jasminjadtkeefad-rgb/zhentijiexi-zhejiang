@@ -1,0 +1,40 @@
+{
+  "year": 2017,
+  "title": "2017 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2017 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "local": true,
+          "stem": "你明天出去时最好带上雨伞，以防下雨。"
+        },
+        {
+          "n": 2,
+          "local": true,
+          "stem": "她希望自己明天面试时会有好运。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2017 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Social Practice",
+        "请用英语说明参加社会实践有什么作用，指出实践过程中可能遇到的问题，并提出你的建议。"
+      ]
+    }
+  ]
+}

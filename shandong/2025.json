@@ -1,0 +1,524 @@
+{
+  "year": 2025,
+  "title": "2025 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "本试卷分为第Ⅰ卷和第Ⅱ卷两部分，满分100分，考试用时120分钟。考试结束后，将本试卷和答题卡一并交回。\n注意事项\n1. 答卷前，考生务必用0.5毫米黑色签字笔将自己的姓名、考生号、座号填写到试卷规定的位置上，并将姓名、考生号、座号填（涂）在答题卡规定的位置。\n2. 第Ⅰ卷每小题选出答案后，用2B铅笔把答题卡上对应题目的答案标号涂黑；如需改动，用橡皮擦干净后，再选涂其他答案标号，答在本试卷上无效。\n3. 第Ⅱ卷必须用0.5毫米黑色签字笔作答，答案必须写在答题卡各题目指定区域内相应的位置；如需改动，先划掉原来的答案，然后再写上新的答案；不能使用涂改液、胶带纸、修正带。不按以上要求作答的答案无效。",
+  "units": [
+    {
+      "id": "bank",
+      "sheetId": "sd-bank",
+      "title": "选词填空",
+      "heading": "Part I Cloze    (15 points)\t第Ⅰ卷",
+      "subheading": "",
+      "passages": [
+        {
+          "en": "A man who is 92 years old is teaching others the secret of ___1___ to live a long and healthy life. Ivan Pedley, a retired toolmaker, plays table tennis twice a week and has no plans to stop any time soon. He took up the sport ___2___ he was 14. Now, 78 years later, he is still playing.",
+          "spans": [
+            [
+              59,
+              66,
+              1
+            ],
+            [
+              227,
+              234,
+              2
+            ]
+          ]
+        },
+        {
+          "en": "Pedley plays roughly 14 games a week at the Great Wyrley Table Tennis Club in Staffordshire, West Midlands, England. He goes to the club on Tuesdays and Fridays. Each time he usually ___3___ three hours playing table tennis. He often goes up against opponents who are much ___4___. Although he may have slowed down a bit over time, he ___5___ gets knocked off the table and his success at the sport is all about technique.",
+          "spans": [
+            [
+              183,
+              190,
+              3
+            ],
+            [
+              273,
+              280,
+              4
+            ],
+            [
+              335,
+              342,
+              5
+            ]
+          ]
+        },
+        {
+          "en": "He first found his ___6___ for table tennis while he was a teenager and let it go for a while in his 20s. But once he reached his 60s, he rediscovered his love of the sport after a chance game with a friend. He then started playing regularly again while also continuing to ___7___ involved in bowling and swimming.",
+          "spans": [
+            [
+              19,
+              26,
+              6
+            ],
+            [
+              273,
+              280,
+              7
+            ]
+          ]
+        },
+        {
+          "en": "Playing table tennis helps him to keep healthy. Continuing to play it well into his senior years is the best thing he has ever ___8___. Pedley says, “If you want to keep fit, this is the way to do it. It is ___9___ of you to be active, eat well, remain connected to others and take care of yourself both ___10___ and mentally.”",
+          "spans": [
+            [
+              127,
+              134,
+              8
+            ],
+            [
+              207,
+              214,
+              9
+            ],
+            [
+              304,
+              312,
+              10
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2
+        },
+        {
+          "n": 3
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 5
+        },
+        {
+          "n": 6
+        },
+        {
+          "n": 7
+        },
+        {
+          "n": 8
+        },
+        {
+          "n": 9
+        },
+        {
+          "n": 10
+        }
+      ],
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in the box. Read the passage through carefully before making your choices. Each choice in the box is identified by a letter Please mark the corresponding letter for each choice on the ANSWER SHEET You may not use any of the words in the box more than once.",
+      "options": {
+        "A": "when",
+        "B": "how",
+        "C": "spends",
+        "D": "rarely",
+        "E": "stay",
+        "F": "physically",
+        "G": "passion",
+        "H": "done",
+        "I": "younger",
+        "J": "wise"
+      }
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "办公室里的猫",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the ANSWER SHEET with a single line through the center:",
+      "subheading": "Passage One",
+      "passages": [
+        {
+          "en": "“Ben was a superstar office cat, and he stole my heart,” said Chloe Sternlicht, a senior manager at the ASPCA Adoption Center. “He would greet me every morning with head rubs.”",
+          "spans": []
+        },
+        {
+          "en": "That fall, Yulia and her daughter were planning to adopt their first cat. They already had two dogs at home and were hoping to find the ideal companion (伙伴) for their family. They reached out to the Adoption Center and asked Chloe to help them figure out which cat would be the right fit. Then, Ben was adopted.",
+          "spans": []
+        },
+        {
+          "en": "In his new home, Ben adjusted very fast and showed off his high confidence right away! “He immediately wanted to explore everything, which we allowed under careful supervision,” Yulia says.",
+          "spans": []
+        },
+        {
+          "en": "For the first few days, Ben was a bit cautious in his new surroundings and stayed independent, but he still asked his new friends for plenty of attention and praise. “And now he’s an incredibly playful, confident and loving cat who always wants to be with you, following you from room to room,” Yulia says.",
+          "spans": []
+        },
+        {
+          "en": "Ben is now 15 years old, and things could not be better for him and the rest of the family. He shares his affection regularly, clinging to everyone's side—even the dogs! Despite his age, every evening includes playtime with Ben's collection of toys, and then an exciting game of fetch around the apartment. When it is time for a meal, he will even lead his family over to the refrigerator to let them know that he is hungry!",
+          "spans": []
+        },
+        {
+          "en": "Yulia feels that Ben changed their lives in the biggest way. When they come home from school or work, they are always greeted by a loud meow（喵）, asking for attention! “In our experience with Ben, we've learned that senior cats are truly the sweetest and most loving,” Yulia says. “Senior cats will truly award you with so much love and gratitude.”",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "What did Yulia and her daughter plan to do that fall?",
+          "options": {
+            "A": "Keep a new pet.",
+            "B": "Run a company.",
+            "C": "Clean their house.",
+            "D": "Buy a refrigerator."
+          }
+        },
+        {
+          "n": 12,
+          "stem": "What can we learn about Ben in his new home?",
+          "options": {
+            "A": "He did not eat.",
+            "B": "He did not sleep.",
+            "C": "He adapted quickly.",
+            "D": "He fought with the dogs."
+          }
+        },
+        {
+          "n": 13,
+          "stem": "When Ben is hungry, he will ________.",
+          "options": {
+            "A": "play games with the dogs",
+            "B": "stay close to Yulia's daughter",
+            "C": "remind his family to feed him",
+            "D": "give a greeting to his new friends"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "According to the last paragraph, what is Yulia's attitude toward senior cats?",
+          "options": {
+            "A": "Unsure",
+            "B": "Bad",
+            "C": "Doubtful",
+            "D": "Positive"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "Where is the passage most probably taken from?",
+          "options": {
+            "A": "A review of plays.",
+            "B": "A book of sports events.",
+            "C": "A magazine of toys.",
+            "D": "A news report of animals."
+          }
+        }
+      ],
+      "directions": "Questions 11 to 15 are based on the following passage."
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "步行锻炼",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the ANSWER SHEET with a single line through the center:",
+      "subheading": "Passage Two",
+      "passages": [
+        {
+          "en": "Walking is one of the simplest and most accessible ways to stay fit, but taking a few steps backward could have even greater benefits. This movement, known as backward walking, is not new. Records suggest that backward walking has been part of traditional exercise routines for centuries. Now, researchers are uncovering just how powerful this small change in movement can be.",
+          "spans": []
+        },
+        {
+          "en": "Unlike forward walking, which primarily engages the ankles, backward walking shifts the workload to the knees. This little change in movement makes different muscle groups active, offering unique benefits for strength and mobility （灵活性）.Janet Dufek, a professor at the University of Nevada, has researched backward movement extensively for over 20 years. She found that backward walking increases leg flexibility and improves balance and stability.",
+          "spans": []
+        },
+        {
+          "en": "But the benefits go beyond flexibility. According to the American College of Sports Medicine, backward walking burns 40 percent more calories per minute than forward walking. A 2014 study found that women between the ages of 20 and 40 who followed a six-week backward walking program lost body fat and improved their overall fitness.",
+          "spans": []
+        },
+        {
+          "en": "Recent research suggests that backward walking does more than strengthen muscles—it also sharpens cognitive（认知的）function. A 2019 study found that participants who walked backward for 10 to 15 minutes three to four times a week showed greater improvements in balance and stability than those who stepped forward or remained inactive.",
+          "spans": []
+        },
+        {
+          "en": "\"Backward walking improves cognitive function by improving spatial awareness and coordination（协调）, because it is an activity that needs greater concentration and focus.\" says Ashwini Nadkarni, an assistant professor at the Harvard Medical School.",
+          "spans": []
+        },
+        {
+          "en": "If you are willing to try it, you'd better bear in mind that safety is key. \"Just be careful in your practice. Use of a running machine can reduce some risks,\" says Dufek.\" Ensure that your walking space is safe without the danger of tripping over yourself.\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "Records indicate that backward walking ________.",
+          "options": {
+            "A": "has a long history",
+            "B": "brings few benefits",
+            "C": "harms one's health",
+            "D": "needs special training"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "According to Paragraph 2, Janet Dufek found that backward walking ________.",
+          "options": {
+            "A": "destroys the balance",
+            "B": "causes more pain",
+            "C": "makes legs more flexible",
+            "D": "makes muscle groups inactive"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "What can we learn about backward walking from Paragraph 3?",
+          "options": {
+            "A": "It helps to lose weight.",
+            "B": "It burns fewer calories.",
+            "C": "It increases the amount of fat.",
+            "D": "It only improves flexibility."
+          }
+        },
+        {
+          "n": 19,
+          "stem": "Ashwini Nadkarni thinks that backward walking ________.",
+          "options": {
+            "A": "needs more attention",
+            "B": "requires better tools",
+            "C": "costs much more money",
+            "D": "makes muscles weaker"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "The danger of exercising.",
+            "B": "The benefits of backward walking.",
+            "C": "The advantages of forward walking.",
+            "D": "The development of cognitive function."
+          }
+        }
+      ],
+      "directions": "Questions 16 to 20 are based on the following passage."
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "蚂蚁与交通拥堵",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the ANSWER SHEET with a single line through the center:",
+      "subheading": "Passage Three",
+      "passages": [
+        {
+          "en": "From a plane, cars on the highway look like ants. But unlike cars, ants somehow manage to avoid the problem of stop-and-go traffic. Researchers are studying these insects’ cooperative methods to learn how to program self-driving cars that do not jam up.",
+          "spans": []
+        },
+        {
+          "en": "The free flow of traffic becomes unstable as the density（密度）of cars increases on a highway. At 15 vehicles per mile per lane, one driver tapping the brakes can cause traffic jams. “It’s like water turning from a liquid to a solid form.” says Katsuhiro Nishinari, a physicist at the University of Tokyo.",
+          "spans": []
+        },
+        {
+          "en": "Nishinari’ s previous research showed that ants can maintain their flow even at high densities. So what is their secret? According to a recent study, ants do not jam because they travel in groups of 3 to 20 that move at nearly constant rates while keeping good distances between one another—and they do not speed up to pass others.",
+          "spans": []
+        },
+        {
+          "en": "Human drivers at rush hour, however, are hardly willing to follow such rules. “We’re maximizing our own interests, which is why we start to have a traffic jam at a given point.” says Nicola Pugno, a researcher at the University of Trento. But self-driving cars, if they one day are widely used, could have more cooperative programming. In one vision of this future, they would share information with nearby cars to optimize（优化）traffic flow.",
+          "spans": []
+        },
+        {
+          "en": "Today's drivers can learn at least one thing from ants to avoid causing a traffic jam: do not drive too close to the cars ahead. By leaving room between their car and the one ahead of them, drivers can absorb a wave of braking in dense traffic conditions that would otherwise develop into a serious traffic jam with no obvious cause. “Just keeping away can help traffic flow smoothly.” Nishinari says.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "Researchers are studying ants' cooperative methods to ________.",
+          "options": {
+            "A": "build better highways",
+            "B": "control ants on a farm",
+            "C": "teach new drivers how to pass others",
+            "D": "program self-driving cars to avoid traffic jams"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "According to Paragraph 2, one driver tapping the brakes can cause traffic jams when ________.",
+          "options": {
+            "A": "drivers cooperate well",
+            "B": "the density of cars increases",
+            "C": "ants are crossing the highway",
+            "D": "the flow of traffic is very stable"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "Nicola Pugno thinks that a traffic jam may occur if drivers ________.",
+          "options": {
+            "A": "drive at the same speed",
+            "B": "maximize their own interests",
+            "C": "share information with nearby drivers",
+            "D": "have no idea as to what causes a traffic jam"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "According to the last paragraph, drivers can avoid a serious traffic jam by ________.",
+          "options": {
+            "A": "waving at other drivers",
+            "B": "ignoring the density of fog",
+            "C": "leaving their cars unlocked",
+            "D": "keeping away from the cars ahead"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "Features of racing cars in the future.",
+            "B": "Strategies used by ants to hunt for food.",
+            "C": "How ants may save you from future traffic jams.",
+            "D": "How people keep a safe distance between each other."
+          }
+        }
+      ],
+      "directions": "Questions 21 to 25 are based on the following passage."
+    },
+    {
+      "id": "gap",
+      "sheetId": "sd-gap",
+      "title": "七选五",
+      "heading": "Part II Reading Comprehension    (45 points)\nSection A (30 points)\nDirections: In this section, there are three passages. Each passage is followed by five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the ANSWER SHEET with a single line through the center:",
+      "subheading": "Section B (15 points)",
+      "passages": [
+        {
+          "en": "In winter, cold weather impacts on all our lives, and it can be both a challenge and an opportunity for improving our overall health. Focusing on our health is particularly crucial. _____26_____",
+          "spans": [
+            [
+              182,
+              194,
+              26
+            ]
+          ]
+        },
+        {
+          "en": "Be smart with layering. If we are not dressed properly, cold weather can make physical activity tiring. _____27_____ Such kind of clothes can make us comfortable without sweating heavily, which can actually make us feel colder when it is damp.",
+          "spans": [
+            [
+              104,
+              116,
+              27
+            ]
+          ]
+        },
+        {
+          "en": "Drink enough water. Many people drink less water in winter, but water is just as important as in summer. _____28_____ It can also prevent dry and heated indoor air from leading to dry skin and brain fog.",
+          "spans": [
+            [
+              105,
+              117,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "_____29_____ Colder weather can slow digestion and metabolism（新陈代谢）, making it important to consume foods like warming soups, which promote better digestion and nutrient absorption during colder months.",
+          "spans": [
+            [
+              0,
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "en": "Make sure that we exercise regularly. It is important to be consistent with our exercise routine, whatever the weather. We often exercise less in winter because the weather is not so good, but we simply have to keep going. _____30_____ So whether the weather is good or bad, we need to keep exercising.",
+          "spans": [
+            [
+              223,
+              235,
+              30
+            ]
+          ]
+        },
+        {
+          "en": "By implementing these strategies, we can boost our health in cold weather.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 26
+        },
+        {
+          "n": 27
+        },
+        {
+          "n": 28
+        },
+        {
+          "n": 29
+        },
+        {
+          "n": 30
+        }
+      ],
+      "directions": "Directions: In this section, some sentences have been removed from the following passage. For questions 26-30, choose the most suitable one from the list A-G to fit into each of the numbered blanks. There are two extra choices, which do not fit into any of the blanks. Please mark the corresponding letter on the ANSWER SHEET with a single line through the center.",
+      "options": {
+        "A": "Consume warming foods.",
+        "B": "The key to better health is consistency.",
+        "C": "Here are some effective ways to enhance our health.",
+        "D": "Parts of the country may experience snow this weekend.",
+        "E": "Avoid touching your face, as hands can introduce viruses.",
+        "F": "Water keeps our energy levels stable and prevents tiredness.",
+        "G": "Choose clothes that can keep us warm without overheating."
+      }
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section A (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 31,
+          "stem": "One summer night, I found that the entire sky above my head was a sea of stars. I enjoyed seeing the beauty. I felt very small when I realized the hugeness of the universe. Yet, I also realized that I was a part of this universe. Then, my heart was filled with joy and happiness."
+        }
+      ],
+      "directions": "31. Directions: In this section, you should translate a passage from English into Chinese. You should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part III Translation    (20 points)\t第Ⅱ卷",
+      "subheading": "Section B (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 32,
+          "stem": "音乐能让锻炼更有趣。锻炼时听音乐，可以提高我们的耐力、注意力和自我控制力，还可以改善我们的情绪和减少焦虑。音乐能使我们更健康，更自信，更快乐。"
+        }
+      ],
+      "directions": "32. Directions: In this section, you should translate a passage from Chinese into English. You should write your answer on the ANSWER SHEET."
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part IV Writing    (20 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "33. Directions: In this part, you should write a letter of no less than 100 words in English based on the following information.",
+        "Suppose you are Li Hua, a student at Hongxing College. Write a letter to apply for membership of the International Cultural Tourism Innovation Team（国际文化旅游创新团队）. Your letter should include:",
+        "1) a brief self-introduction",
+        "2) the reasons for your application.",
+        "You should write neatly on the ANSWER SHEET."
+      ]
+    }
+  ]
+}

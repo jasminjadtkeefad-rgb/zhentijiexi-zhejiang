@@ -1,0 +1,1060 @@
+{
+  "year": 2024,
+  "title": "2024 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Since ancient times, frugality has been one of the traditional virtues among Chinese people. Following this traditional way of life, more young people in China are looking to frugal, low-cost lifestyles in order to spend less and save more.",
+          "spans": []
+        },
+        {
+          "en": "\"In following a trend adopted by their counterparts in many other countries, they are beginning to realize and project the pitfalls of consumerism, believing that simplicity can bring happiness and satisfaction.\" experts said.",
+          "spans": []
+        },
+        {
+          "en": "\"Economic and employment pressures, as well as changing attitudes toward material life, are also resulting in more young people turning their backs on extravagance and waste in the post-pandemic era.\" the experts added.",
+          "spans": []
+        },
+        {
+          "en": "Frugality is being practiced in a number of ways. Some young people choose discounts and low priced goods, while others are replacing well-known brands with those that are cost-effective. Some are cautious when buying nonessential items, while others say they save all they can in order to make important purchases.",
+          "spans": []
+        },
+        {
+          "en": "He Jiazheng, 22, a college student, said he spends about 10 yuan on each meal and no more than 100 yuan on each item of clothing.",
+          "spans": []
+        },
+        {
+          "en": "He, who is studying economics, said his pursuit of frugality stems from the idea of \"realizing maximum happiness through minimum expenditure\".",
+          "spans": []
+        },
+        {
+          "en": "The student added, \"As luxury food and brand-name clothing cannot increase my happiness, why not satisfy myself by spending less for the same amount of happiness?\"",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "According to the passage, what lifestyle are more young people expecting to live?",
+          "options": {
+            "A": "Plain needy lifestyles",
+            "B": "Rich high-cost lifestyles",
+            "C": "Simple low-cost lifestyles",
+            "D": "Extravagant pleasant lifestyles"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What do \"they\"(P2)refer to?",
+          "options": {
+            "A": "more young people in China",
+            "B": "more young people in every country",
+            "C": "more young people in any other countries",
+            "D": "more young people in many other countries"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Which is not the reason for more young people expecting a frugal life?",
+          "options": {
+            "A": "rich and wealthy life",
+            "B": "economic pressure",
+            "C": "employment pressures",
+            "D": "changing attitudes toward material life"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "How many ways of frugality are there being practised in the passage?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "More young people are in pursuit of happiness and satisfaction.",
+            "B": "More young people never buy luxury food and brand-name clothing.",
+            "C": "More young people have changed their attitudes toward consumerism.",
+            "D": "Frugal, low-cost lifestyles only attract a growing number of foreign followers."
+          }
+        }
+      ],
+      "topic": "年轻人的节俭生活",
+      "subheading": "Passage 1"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "His desire to put what he learned into practice increased after the university established a Luban Workshop in Ethiopia in 2021. The workshop was part of the professional training programs offered by China's vocational education colleges with the aim of sharing expertise.",
+          "spans": []
+        },
+        {
+          "en": "To date, Chinese colleges have established 11 Luban Workshops in African countries, offering a wide range of professional training and help for the younger generation in these nations to build up their professional skills.",
+          "spans": []
+        },
+        {
+          "en": "Liu Bin, president of the Alliance for the Development of Luban Workshops, said a crucial factor behind the flourishing vocational training programs is that they seek to meet surging demand for improved local labor forces as Chinese businesses and products go global.",
+          "spans": []
+        },
+        {
+          "en": "A total of 27 Luban Workshops have been established in 25 countries, most of them in the developing world. The programs provide training in vocational skills tailored to meet the demands of host countries.",
+          "spans": []
+        },
+        {
+          "en": "Another crucial factor underpinning the popularity of the workshops is the deepening cooperation between China and countries taking part in the Belt and Road Initiative, or BRI. \"Advancing the BRI gave rise to the need for Luban Workshops, which has also given impetus to the initiative.\" Liu said.",
+          "spans": []
+        },
+        {
+          "en": "Most of the workshops are located at vocational colleges in host countries, and they are usually established through partnerships between such colleges in China and their local counterparts. The Chinese institutions share their equipment, teaching methods and materials, and provide training for teachers.",
+          "spans": []
+        },
+        {
+          "en": "Since the first Luban Workshop outside China was set up in Thailand in 2016, the 27 workshops established to date offer degrees to more than 6,100 students and temporary training programs for some 31,500 students. Liu said the workshops have also provided training for more than 4,000 teachers from host countries.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "stem": "Up to now, how many Luban workshops have been set up in African countries?",
+          "options": {
+            "A": "11",
+            "B": "24",
+            "C": "25",
+            "D": "27"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "About Luban workshops, what is the purpose of the drive by China?",
+          "options": {
+            "A": "To promote international cooperation on high education",
+            "B": "To promote cross-institution cooperation on high education",
+            "C": "To promote international cooperation on vocational education",
+            "D": "To promote cross-institution cooperation on vocational education"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "According to the passage, which help is not offered by the Chinese colleges?",
+          "options": {
+            "A": "Sharing equipment",
+            "B": "Providing financial supports",
+            "C": "Providing training for teachers",
+            "D": "Sharing teaching methods and materials"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "Why did China start the first Luban workshop in Africa?",
+          "options": {
+            "A": "To help maintain and operate the railway.",
+            "B": "To help train talent, which is in short supply.",
+            "C": "To help train students, which are in short supply.",
+            "D": "To help train senior engineers, which are in short supply."
+          }
+        },
+        {
+          "n": 10,
+          "stem": "What is the passage trying to tell us?",
+          "options": {
+            "A": "Luban workshops are specially made programs provided by China.",
+            "B": "Luban workshops have offered degrees to students in Thailand.",
+            "C": "Luban workshops have trained the first 24 students in Djibouti.",
+            "D": "Luban workshops have been beneficial to African vocational education."
+          }
+        }
+      ],
+      "topic": "埃塞俄比亚的鲁班工坊",
+      "subheading": "Passage 2"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Shenzhen is trying to be the first choice among Chinese cities for global brands launching flagship stores in the country and a shop window of global brands, according to a recently released action plan on expanding consumption, improving consumption quality and creating new demands (2021-2023).",
+          "spans": []
+        },
+        {
+          "en": "The plan put forward by the Shenzhen Municipal Commerce Bureau also stressed building local brands to enhance local products' prestige and influence. First-shop economy and brand economy are important indexes reflecting business innovation and influence of a city, and now play driving roles in stimulating consumption.",
+          "spans": []
+        },
+        {
+          "en": "The population structure in which young people take a majority enables Shenzhen to be the first choice for some well-known brands to establish presence in South China market,\" Zeng Li, supervisor with the research firm JLL South China, said.",
+          "spans": []
+        },
+        {
+          "en": "Partial statistics from retail and business data platform winshang.com showed a total of 72 brands launched their flagship stores in Shenzhen from January to June. Among the shops, 13 were the brands' first shops in the country, 25 were the first in South China and 34 were the first in Shenzhen. Statistics from the city's commerce bureau also showed that 26 shopping centers introduced 97 flagship stores of well-known brands to Shenzhen in 2020. Of the 97 brands, 41 are in cosmetics and fashion business, and 39 engage in catering, including bakeries and beverages, which young people favor. It is estimated that Shenzhen will open 20 complexes with these new business modes and more feature brands will bring new experiences to local consumers in the second half of this year.",
+          "spans": []
+        },
+        {
+          "en": "In 2020, in a move to be a central city of global consumption, Shenzhen unveiled measures to stimulate the development of first-shop economy to attract famous global brands to set up shops in Shenzhen.",
+          "spans": []
+        },
+        {
+          "en": "In April this year, the Shenzhen Municipal Commerce Bureau unveiled measures on building international consumption centers. Among the measures, the property owners that introduced first shops or flagship stores of famous brands at home and abroad will receive rewards of 500,000 yuan for a retail outlet and 200,000 yuan for a catering outlet. The reward for one property owner or operator will be no more than 3 million yuan a year. For product launching or shop launching activities of well-known Shenzhen brands, the government will give standard subsidies of 30 percent of the actual cost with a cap of 3 million yuan.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 11,
+          "stem": "What makes it possible for the 121 new flagship stores to open in Shenzhen?",
+          "options": {
+            "A": "The city can provide data to these for foreign and domestic business.",
+            "B": "The city's consumption has made a steady and strong increase.",
+            "C": "The city's consumption mainly depends on foreign and domestic businesses.",
+            "D": "The city is famous as an international consumption center in South China."
+          }
+        },
+        {
+          "n": 12,
+          "stem": "34 stores open in Shenzhen for the first time, which shows ______.",
+          "options": {
+            "A": "a strong appeal",
+            "B": "to leading innovation",
+            "C": "a proper policy",
+            "D": "in driving plan"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "What is the meaning of the word \"catering\"?",
+          "options": {
+            "A": "The work of providing make-up.",
+            "B": "The work of providing costume.",
+            "C": "The work of providing entertainment.",
+            "D": "The work of providing food and drinks."
+          }
+        },
+        {
+          "n": 14,
+          "stem": "Among these new stores, which sector accounts for the highest percentage of first stores?",
+          "options": {
+            "A": "catering",
+            "B": "clothing",
+            "C": "leisure activity",
+            "D": "lifestyle"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "Which is the NOT following related to \"first store economy\" measures?",
+          "options": {
+            "A": "To reward famous global brands for opening their flagship shops in Shenzhen.",
+            "B": "To reward Shenzhen's commerce bureau for its contribution.",
+            "C": "To reward property owners for introducing flagship shop of famous domestic brands.",
+            "D": "To reward property owners for introducing flagship shop of famous global brands."
+          }
+        }
+      ],
+      "topic": "深圳与全球品牌",
+      "subheading": "Passage 3"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part I Reading Comprehension (2×20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Xinjiang reservoir optimizes water use",
+          "spans": []
+        },
+        {
+          "en": "By CHENG SI in Aksu, Xinjiang | China Daily | Updated: 2023-09-09 00:00.",
+          "spans": []
+        },
+        {
+          "en": "Aksu in the Xinjiang Uygur autonomous region is making efforts to optimize the use of water resources by building a world-class reservoir project, which aims to reduce droughts and floods and reduce their influence on local economic development and people's livelihoods, as well as generate power.",
+          "spans": []
+        },
+        {
+          "en": "Located at the junction of Wensu and Wushi counties of Aksu, the Dashixia water reservoir project started construction in December 2017, and is expected to test its water-holding function in October 2025 and finish all construction around October 2026.",
+          "spans": []
+        },
+        {
+          "en": "\"This area has a very harsh climate and complicated geological conditions, posing great challenges to work,\" said Huang Jin, vice-general manager of Xinjiang Gezhouba Dashixia Reservoir Development Co- the company in charge of construction.",
+          "spans": []
+        },
+        {
+          "en": "He said that the project requires high-quality construction because of the height of the dam, with its highest point designed to reach 247 meters, in addition to its high flow rate of floodwater release and higher-level resistance to earthquakes.",
+          "spans": []
+        },
+        {
+          "en": "To better monitor the quality of construction work and collect construction data, the company channeled around 30 million yuan (4.1 million USD) to build a smart monitoring system in late 2021.",
+          "spans": []
+        },
+        {
+          "en": "\"The application of the system can not only help us save human resources, but reduce the risk of human errors. We can monitor the construction work during the whole process,\" said Lijiandong, the company's director of technology management department.",
+          "spans": []
+        },
+        {
+          "en": "\"For example, we can trace the whole process of dam material from the original mining, transportation and its placement through the system.\" He added that the system is in trial operation so far, and will be put into service around October to December.",
+          "spans": []
+        },
+        {
+          "en": "Seeing the project in smooth operation, the 45-year old Xu Shumei, a senior technician from the company, feel her efforts and contributions are rewarded.",
+          "spans": []
+        },
+        {
+          "en": "\"I've worked in Xinjiang since 1999 after finishing my education in Chongqing, my hometown. And I started to work for the project around four years ago,\" she said.",
+          "spans": []
+        },
+        {
+          "en": "She is responsible for quality control, laboratory management and energy saving and emission reduction for the project.",
+          "spans": []
+        },
+        {
+          "en": "\"I've never regretted serving in this industry, and it may be a once-in-a-lifetime chance to get involved in such a world-class project. But I owe a lot to my daughter and parents who need my care because of my work,\" she said.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "Which is not the purpose of building a world-class reservoir project in Aksu?",
+          "options": {
+            "A": "To reduce droughts",
+            "B": "To reduce floods",
+            "C": "To generate power",
+            "D": "To reduce power generation"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "When is the Dashixia water reservoir expected to finish all construction?",
+          "options": {
+            "A": "Around December 2017",
+            "B": "Around late 2021",
+            "C": "Around October 2025",
+            "D": "Around October 2026"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "How did the company better monitor the quality of construction work?",
+          "options": {
+            "A": "To manage laboratory energy",
+            "B": "To build a smart monitoring system",
+            "C": "To protect the right of laborers",
+            "D": "To prohibit the risk of human errors"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "What can you infer from this passage?",
+          "options": {
+            "A": "Xu Shumei is a junior technician in charge of quality.",
+            "B": "Xu Shumei take less care of her daughter and parents.",
+            "C": "Xu Shumei is a workaholic in eyes of her relatives.",
+            "D": "Xu Shumei has been the company director for 4 years."
+          }
+        },
+        {
+          "n": 20,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "The Dashixia water reservoir can generate power.",
+            "B": "The Dashixia water reservoir can reduce drought.",
+            "C": "The Xinjiang reservoir can save energy and reduce emissions.",
+            "D": "The Xinjiang reservoir is trying to optimize water resources."
+          }
+        }
+      ],
+      "topic": "新疆水库与水资源",
+      "subheading": "Passage 4"
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1×20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the one that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Going to the hospital is a tough and tiring experience for many elderly citizens. Especially, __21__ who live alone, have limited mobility, or are unfamiliar __22__ smartphone use.",
+          "spans": [
+            [
+              94,
+              100,
+              21
+            ],
+            [
+              158,
+              164,
+              22
+            ]
+          ]
+        },
+        {
+          "en": "Companies that provide workers to accompany individuals to the hospital and __23__ patients throughout the process __24__ to profit as demand rises.",
+          "spans": [
+            [
+              76,
+              82,
+              23
+            ],
+            [
+              115,
+              121,
+              24
+            ]
+          ]
+        },
+        {
+          "en": "This type of service is known as Peizhen, __25__ translates to \"medical treatment accompaniment\".",
+          "spans": [
+            [
+              42,
+              48,
+              25
+            ]
+          ]
+        },
+        {
+          "en": "The market is quite segmented. The elderly, __26__ certain enterprise customers __27__, and young people living alone in the city, __28__ the majority demand.",
+          "spans": [
+            [
+              44,
+              50,
+              26
+            ],
+            [
+              80,
+              86,
+              27
+            ],
+            [
+              131,
+              137,
+              28
+            ]
+          ]
+        },
+        {
+          "en": "The __29__ typically have more stringent requirements, such as health consultation and expert reservation. The __30__ rate ranges from 20 yuan to 100 yuan, __31__ on the service content requirements and staff background, with those with medical backgrounds charging more.",
+          "spans": [
+            [
+              4,
+              10,
+              29
+            ],
+            [
+              111,
+              117,
+              30
+            ],
+            [
+              156,
+              162,
+              31
+            ]
+          ]
+        },
+        {
+          "en": "\"Peizhen\" is a brand-new industry. Our company's primary market is older individuals __32__ buy the service for themselves or whose children __33__ the service,\" said Yu Weisheng, manager of Shanghai",
+          "spans": [
+            [
+              85,
+              91,
+              32
+            ],
+            [
+              141,
+              147,
+              33
+            ]
+          ]
+        },
+        {
+          "en": "Quanchengjiujiu Health Service Co, whose workers can escort three to four old individuals to the hospital every day.",
+          "spans": []
+        },
+        {
+          "en": "\"We __34__ collaborate with the district some neighborhoods, which __35__ the elderly service\"said Yu.",
+          "spans": [
+            [
+              4,
+              10,
+              34
+            ],
+            [
+              67,
+              73,
+              35
+            ]
+          ]
+        },
+        {
+          "en": "\"Typically, elderly people must travel to a __36__ hospital for out-patient, rehabilitation therapy, and dialysis services. They engage our workers to assist them __37__ they do not have children or the children are not living with them,\" Yu explained.",
+          "spans": [
+            [
+              44,
+              50,
+              36
+            ],
+            [
+              163,
+              169,
+              37
+            ]
+          ]
+        },
+        {
+          "en": "Yu wants the government __38__ a series of access qualification, training, and certification programs to improve management and assure the industry's __39__ development.",
+          "spans": [
+            [
+              24,
+              30,
+              38
+            ],
+            [
+              150,
+              156,
+              39
+            ]
+          ]
+        },
+        {
+          "en": "\"It is a new business; there are no rules governing staff qualification, background, pricing, risk management patients' medical records, __40__ privacy protection,\" he said. \"Service providers should be trained and tested in psychology, medical knowledge, and other necessary skills to ensure service quality and safety.\" he stated.",
+          "spans": [
+            [
+              137,
+              143,
+              40
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 21,
+          "stem": "",
+          "options": {
+            "A": "that",
+            "B": "there",
+            "C": "someone",
+            "D": "those"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "on",
+            "D": "from"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "",
+          "options": {
+            "A": "insisting",
+            "B": "assist",
+            "C": "insist",
+            "D": "assisting"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "",
+          "options": {
+            "A": "is beginning",
+            "B": "is planning",
+            "C": "are beginning",
+            "D": "are planning"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "",
+          "options": {
+            "A": "which",
+            "B": "who",
+            "C": "what",
+            "D": "when"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "",
+          "options": {
+            "A": "as long as",
+            "B": "as soon as",
+            "C": "as well as",
+            "D": "as good as"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "",
+          "options": {
+            "A": "professional",
+            "B": "profession",
+            "C": "professor",
+            "D": "professionals"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "",
+          "options": {
+            "A": "make up",
+            "B": "makes up",
+            "C": "mark up",
+            "D": "marks up"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "",
+          "options": {
+            "A": "formerly",
+            "B": "form",
+            "C": "later",
+            "D": "latter"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "",
+          "options": {
+            "A": "hour",
+            "B": "hourly",
+            "C": "second",
+            "D": "secondly"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "",
+          "options": {
+            "A": "centering",
+            "B": "depending",
+            "C": "surrounding",
+            "D": "focusing"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "",
+          "options": {
+            "A": "who",
+            "B": "that",
+            "C": "whose",
+            "D": "whom"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "",
+          "options": {
+            "A": "purchases",
+            "B": "charge",
+            "C": "purchase",
+            "D": "charges"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "",
+          "options": {
+            "A": "till",
+            "B": "ever",
+            "C": "yet",
+            "D": "also"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "",
+          "options": {
+            "A": "find",
+            "B": "found",
+            "C": "fund",
+            "D": "band"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "",
+          "options": {
+            "A": "distant",
+            "B": "nearby",
+            "C": "thereby",
+            "D": "far"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "",
+          "options": {
+            "A": "so",
+            "B": "because",
+            "C": "because of",
+            "D": "though"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "",
+          "options": {
+            "A": "to create",
+            "B": "create",
+            "C": "created",
+            "D": "to have created"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "",
+          "options": {
+            "A": "rough",
+            "B": "worthy",
+            "C": "wealthy",
+            "D": "healthy"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "",
+          "options": {
+            "A": "and",
+            "B": "but",
+            "C": "or",
+            "D": "nor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "sheetId": "hn-judge",
+      "title": "判断正误",
+      "heading": "Part III True or False (2×5)",
+      "directions": "Directions: For this part, you are going to read a passage with 5 statements attached to it. You are required to decide whether the statements are True or False. Mark A (for TRUE) if the statement agrees with the information given in the passage, mark B (for FALSE) if the statement contradicts the information given in the passage. You should make your judgement and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Secondary schools in the Netherlands will ban mobiles phones, tablets and smart watches from the classroom in the new year to try to reduce distractions.",
+          "spans": []
+        },
+        {
+          "en": "The only exception to the rule will be when the devices are integral to the topic being studied, or if individual students have specific needs because of factors such as disability.",
+          "spans": []
+        },
+        {
+          "en": "Some schools have already introduced voluntary restrictions, but Education Minister Robbert Dijkgraaf said that while such pieces of technology \"are intertwined with our lives, they do not belong in the classroom.\"",
+          "spans": []
+        },
+        {
+          "en": "\"Students need to be able to concentrate and need to be given the opportunity to study well. Mobile phones are a disturbance, scientific research shows. We need to protect students against this,\" he said.",
+          "spans": []
+        },
+        {
+          "en": "The move allows similar steps taken recently in Finland, a country that is widely regarded as having one of the best education systems in the world.",
+          "spans": []
+        },
+        {
+          "en": "France has also had a ban in place since September 2018. Newspaper Le Figaro reported that before the ban, around 30 to 40 percent of all sanctions issued in senior schools related to the use of mobile phones in the classroom.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "Smart devices are to be banned from Dutch classrooms in the new year.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "The disabled students are banned from using smart devices in the Netherlands.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "Robbert Dijkgraaf approved the use of smart devices in the Netherlands.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Finland is widely regarded as having the best education system in the world.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "France has also issued a similar official rule concerning the use of smart devices.",
+          "options": {
+            "A": "True",
+            "B": "False"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: This part, numbered 46 to 50, is to test your ability to translate English into Chinese. Each sentence is followed by four choices of suggested translation marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "All our sale items are slightly imperfect.",
+          "options": {
+            "A": "我们所有所售的商品都非常完美。",
+            "B": "我们所有的特价商品都略有瑕疵。",
+            "C": "我们所售的所有商品都略有瑕疵。",
+            "D": "我们所有的特价商品都非常完美。"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "You don't have to spend a fortune to give your family tasty, healthy meals.",
+          "options": {
+            "A": "让家里人吃美味又健康的餐食一定会是很幸运的。",
+            "B": "让家里人吃美味又健康的餐食肯定需要花许多钱。",
+            "C": "让家里人吃美味又健康的餐食并不需要花许多钱。",
+            "D": "你没必要费钱给你的家人准备美味健康的餐食。"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "We were impressed to see how well they have done already.",
+          "options": {
+            "A": "看到他们身体那么健康，我们很是欣赏。",
+            "B": "看到他们做的那么好，我们很有压力。",
+            "C": "看到他们做的那么好，我们很是欣赏。",
+            "D": "看到他们身体那么健康，我们印象很深刻。"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Without wanting to criticize, I think you could have done better.",
+          "options": {
+            "A": "我得批评你，我觉得你可以做的更好。",
+            "B": "我不是想要批评谁，只是觉得你可以做的更好。",
+            "C": "我不想批评你了，你已经做得很好了。",
+            "D": "我不想批评你了，你可以做的很好。"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "In order to enrich pastime activities for two new pandas, the zoo has installed pools, plants and flowers.",
+          "options": {
+            "A": "为了丰富两只新来的大熊猫的娱乐活动，动物园修缮了水池，种植了植物和花。",
+            "B": "为了让两只新来的大熊猫怀念过往的时光，动物园修建了水池，种植了植物和花。",
+            "C": "为了让两只新来的大熊猫生活更富裕，动物园修缮了水池，添置了植物和花。",
+            "D": "为了丰富两只新来的大熊猫的娱乐活动，动物园修建了水池，添置了植物和花。"
+          }
+        }
+      ],
+      "subheading": "Section A English-Chinese Translation (2×5)"
+    },
+    {
+      "id": "bank",
+      "sheetId": "hn-bank",
+      "title": "选词填空",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: Choose the appropriate translation to fill in each blank to make the following meaningful and write the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "八段锦一直都是中国的传统健身气功，深受老年人的喜爱，现在很多年轻人也喜欢气功，近日 一段外国人在练八段锦的视频火了，很多网民评论到：\"没有人能拒绝八段锦。\"事实上八段锦一直 在世界流传，南非的约翰内斯堡大学就设有八段锦课程。",
+          "spans": []
+        },
+        {
+          "en": "Baduanjin, a traditional Chinese __51__ exercise. It used to be popular mainly among older Chinese folks, but young people are now also __52__ it. Recently, a video of a foreign doing Baduanjin has become a __53__ on Chinese social media, with many netizens leaving __54__ such as \"Apparently, no one can resist the charm of baduanjin\". In fact, this Chinese exercise has been spreading worldwide and has even become a part of the __55__ at the University of Johannesburg in South Africa.",
+          "spans": [
+            [
+              33,
+              39,
+              51
+            ],
+            [
+              136,
+              142,
+              52
+            ],
+            [
+              207,
+              213,
+              53
+            ],
+            [
+              266,
+              272,
+              54
+            ],
+            [
+              431,
+              437,
+              55
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 51
+        },
+        {
+          "n": 52
+        },
+        {
+          "n": 53
+        },
+        {
+          "n": 54
+        },
+        {
+          "n": 55
+        }
+      ],
+      "subheading": "Section B Blanked Cloze (3×5)",
+      "options": {
+        "A": "comments",
+        "B": "column",
+        "C": "curriculum",
+        "D": "moments",
+        "E": "getting into",
+        "F": "fire",
+        "G": "hit",
+        "H": "looking into",
+        "I": "fitness",
+        "J": "witness"
+      }
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (40 points)",
+      "directions": "Directions: There are 5 sentences in this part. Please translate sentences 56-60 from Chinese into English. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "今日事今日毕。"
+        },
+        {
+          "n": 57,
+          "stem": "鼓励员工利用图书馆提高他们的专业水平。"
+        },
+        {
+          "n": 58,
+          "stem": "如果我被允许参观贵校，那我将不胜感激。"
+        },
+        {
+          "n": 59,
+          "stem": "尽管他年事已高，但他仍然过着忙碌的生活。"
+        },
+        {
+          "n": 60,
+          "stem": "这个感人的故事发生于 21 世纪初的中原乡村。"
+        }
+      ],
+      "subheading": "Section C Chinese-English Translation (3×5)"
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (2×10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "Once the flight confirmed, you can pay for it."
+        },
+        {
+          "n": 62,
+          "stem": "I had the satisfaction of seeing him to become a bestseller."
+        },
+        {
+          "n": 63,
+          "stem": "Civilized tourists help the scenery look most beautiful."
+        },
+        {
+          "n": 64,
+          "stem": "We must listen to their problems, real or imagination."
+        },
+        {
+          "n": 65,
+          "stem": "Careful planning help to avoid a last-minute panic."
+        },
+        {
+          "n": 66,
+          "stem": "The star refers to items what are intended for the advanced learners."
+        },
+        {
+          "n": 67,
+          "stem": "When the sun's rays hit the earth, a lot of heat is reflected back into the space."
+        },
+        {
+          "n": 68,
+          "stem": "The reason why she didn't show up was that his car was delayed in a traffic jam."
+        },
+        {
+          "n": 69,
+          "stem": "You should put the vase away before it gets breaking."
+        },
+        {
+          "n": 70,
+          "stem": "The teacher regretted to criticized her student because she later found it was her own fault."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (20 points)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you're required to write an article with at least 120 words based on outline in Chinese below. Write your article on the Answer Sheet.",
+        "1. 有人说，机不可失，时不再来；",
+        "2. 有人说，天道酬勤；",
+        "3. 自拟题目，论述你的观点。"
+      ]
+    }
+  ]
+}

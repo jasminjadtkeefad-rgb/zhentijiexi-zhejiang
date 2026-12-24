@@ -1,0 +1,40 @@
+{
+  "year": 2022,
+  "title": "2022 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2022 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "Going away to college has made me much more (dependent) __________."
+        },
+        {
+          "n": 48,
+          "stem": "Music and lighting are used to (courage) __________ shoppers to buy more."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2022 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "英语演讲比赛通知",
+        "请以学生会名义，面向全校学生发布一则英文通知。发布日期为 2022 年 5 月 21 日，演讲主题为“我的家乡”。",
+        "请同学们于 5 月 25 日前到学生会办公室报名。比赛于 6 月 9 日下午 4 点在第 5 教学楼礼堂举行，前五名将获得奖励。"
+      ]
+    }
+  ]
+}

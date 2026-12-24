@@ -1,0 +1,40 @@
+{
+  "year": 2023,
+  "title": "2023 年四川省普通专升本大学英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "e2c",
+      "sheetId": "sc-e2c",
+      "title": "英译汉",
+      "heading": "2023 年四川省普通专升本大学英语 · 英译汉",
+      "directions": "请将下列英文译成中文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 73,
+          "stem": "Since ancient times, Chinese people have been planting, picking, making and drinking tea."
+        },
+        {
+          "n": 74,
+          "stem": "People using happy emojis may seem cheerful—but are they really happy?"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "sc-write",
+      "title": "写作",
+      "heading": "2023 年四川省普通专升本大学英语 · 75.  写作",
+      "directions": "约 100 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 75,
+      "prompt": [
+        "登山邀请信",
+        "你是李夏。班级准备在 4 月 22 日世界地球日组织登山，请用英文写信邀请外教 Smith 教授参加。",
+        "信中要讲清楚这次登山的目的、活动时间和地点，并告知对方参加活动的注意事项。"
+      ]
+    }
+  ]
+}

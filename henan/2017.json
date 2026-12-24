@@ -1,0 +1,1237 @@
+{
+  "year": 2017,
+  "title": "2017 年河南省普通专升本考试",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "hn-vocab",
+      "title": "词汇与结构",
+      "heading": "Part I Vocabulary and Structure (1 x40)",
+      "directions": "Directions: There are 40 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE that best completes the sentence, and then mark the corresponding letter on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "In order to search for the escaped prisoner, the police decided to question ______ comes along the road.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "whoever",
+            "D": "whomever"
+          }
+        },
+        {
+          "n": 2,
+          "stem": "Albert Einstein often stressed to interviewers that his accomplishments would certainly have been achieved by others ______ lived.",
+          "options": {
+            "A": "he had never",
+            "B": "never had he",
+            "C": "never he had",
+            "D": "had he never"
+          }
+        },
+        {
+          "n": 3,
+          "stem": "Some companies have introduced flexible working time with less emphasis on pressure ______.",
+          "options": {
+            "A": "and more on efficiency",
+            "B": "and more efficiency",
+            "C": "than efficiency",
+            "D": "than more on efficiency"
+          }
+        },
+        {
+          "n": 4,
+          "stem": "They are going to have the serviceman ______ an air-conditioner in the office next week.",
+          "options": {
+            "A": "install",
+            "B": "to install",
+            "C": "to be installed",
+            "D": "installed"
+          }
+        },
+        {
+          "n": 5,
+          "stem": "More and more people begin to realize that it is about time the government ______ further measures to control pollution.",
+          "options": {
+            "A": "must take",
+            "B": "is taking",
+            "C": "takes",
+            "D": "took"
+          }
+        },
+        {
+          "n": 6,
+          "stem": "While crossing the mountain areas, all the men had guns for protection lest they ______ by the local bandits.",
+          "options": {
+            "A": "be attacked",
+            "B": "were attacked",
+            "C": "must be attacked",
+            "D": "would be attacked"
+          }
+        },
+        {
+          "n": 7,
+          "stem": "The manager promised to keep me ______ of how our business was going on.",
+          "options": {
+            "A": "to be informed",
+            "B": "on informing",
+            "C": "informed",
+            "D": "informing"
+          }
+        },
+        {
+          "n": 8,
+          "stem": "______ mirror the ideas and opinions of women in the United States in the latter part of the 1800s.",
+          "options": {
+            "A": "Whether the novels of Mary Jane Homes",
+            "B": "The novels by Mary Jane Homes",
+            "C": "Mary Jane Homes wrote novels",
+            "D": "Why Mary Jane Homes wrote novels"
+          }
+        },
+        {
+          "n": 9,
+          "stem": "______ my father wants to do after he retires is to write a book.",
+          "options": {
+            "A": "Which",
+            "B": "That",
+            "C": "What",
+            "D": "Those"
+          }
+        },
+        {
+          "n": 10,
+          "stem": "The speed ______ light travels is said to be the maximum in the universe.",
+          "options": {
+            "A": "by which",
+            "B": "from which",
+            "C": "in which",
+            "D": "at which"
+          }
+        },
+        {
+          "n": 11,
+          "stem": "Steven ______ my letter; otherwise he would have replied before now.",
+          "options": {
+            "A": "has received",
+            "B": "should have received",
+            "C": "couldn't have received",
+            "D": "ought to have received"
+          }
+        },
+        {
+          "n": 12,
+          "stem": "Your hair wants ______. You'd better have it done tomorrow.",
+          "options": {
+            "A": "to cut",
+            "B": "cutting",
+            "C": "to be cut",
+            "D": "being cut"
+          }
+        },
+        {
+          "n": 13,
+          "stem": "Tom can't speak Chinese, but Peter ______.",
+          "options": {
+            "A": "do",
+            "B": "does",
+            "C": "did",
+            "D": "done"
+          }
+        },
+        {
+          "n": 14,
+          "stem": "All those are matters ______ attention.",
+          "options": {
+            "A": "is worthy",
+            "B": "worthy",
+            "C": "worthy of",
+            "D": "which is worthy of"
+          }
+        },
+        {
+          "n": 15,
+          "stem": "But for your help, I ______.",
+          "options": {
+            "A": "can have failed again",
+            "B": "may have failed again",
+            "C": "will have failed again",
+            "D": "would have failed again"
+          }
+        },
+        {
+          "n": 16,
+          "stem": "Mr. Grant ______ in Hangzhou since 2006. He loves this city.",
+          "options": {
+            "A": "has been living",
+            "B": "lived",
+            "C": "will be living",
+            "D": "will have been living"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "They were in ______ when they left that they forgot the airline tickets.",
+          "options": {
+            "A": "a rush so anxious",
+            "B": "a such anxious rush",
+            "C": "such an anxious rush",
+            "D": "so an anxious rush"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "Under no circumstances ______ our car.",
+          "options": {
+            "A": "they are borrow",
+            "B": "are they to borrow",
+            "C": "they will borrow",
+            "D": "could they be borrowing"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "You're going to the United States next year. You should now practice ______ English as much as possible.",
+          "options": {
+            "A": "speak",
+            "B": "to speak",
+            "C": "speaking",
+            "D": "spoke"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "All flights ______ because of the snowstorm, we decided to take the train.",
+          "options": {
+            "A": "were canceled",
+            "B": "had been canceled",
+            "C": "having canceled",
+            "D": "having been canceled"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "Only one little boy ______ the accident. Everyone else was killed.",
+          "options": {
+            "A": "survived",
+            "B": "submitted",
+            "C": "suffered",
+            "D": "succeeded"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "I don't know whether what he said is true, but I'll try to ______ it.",
+          "options": {
+            "A": "confine",
+            "B": "confess",
+            "C": "conform",
+            "D": "confirm"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "My camera can be ______ to take pictures in cloudy or sunny conditions.",
+          "options": {
+            "A": "treated",
+            "B": "adjusted",
+            "C": "adopted",
+            "D": "remedied"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "Children who are over protected by their parents may become ______.",
+          "options": {
+            "A": "hurt",
+            "B": "damaged",
+            "C": "spoiled",
+            "D": "harmed"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "I think the whole paper has to be rewritten; only the first few paragraphs may be ______.",
+          "options": {
+            "A": "sustained",
+            "B": "contained",
+            "C": "retained",
+            "D": "maintained"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "The boat ______, throwing the boys into the water.",
+          "options": {
+            "A": "turned on",
+            "B": "turned down",
+            "C": "turned off",
+            "D": "turned over"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "The teacher asked a difficult question, but finally Peter ______ a good answer.",
+          "options": {
+            "A": "came up to",
+            "B": "came up for",
+            "C": "came up with",
+            "D": "came up against"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "Mr. Wang is getting too old for football. He decides to ______ tennis instead.",
+          "options": {
+            "A": "take in",
+            "B": "take up",
+            "C": "take for",
+            "D": "take over"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Not long ago, a person who I know very well was ______ an accident.",
+          "options": {
+            "A": "related to",
+            "B": "included in",
+            "C": "involved in",
+            "D": "subjected to"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "It is our ______ policy that we will achieve unity through peaceful means.",
+          "options": {
+            "A": "consistent",
+            "B": "considerate",
+            "C": "continual",
+            "D": "continuous"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "Many people complain of the rapid ______ of modern life.",
+          "options": {
+            "A": "rate",
+            "B": "pace",
+            "C": "speed",
+            "D": "growth"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "We discussed this problem for several days, but couldn't come to a(n) ______.",
+          "options": {
+            "A": "result",
+            "B": "end",
+            "C": "conclusion",
+            "D": "growth"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "I am ______ every day by the slow bus service in this city.",
+          "options": {
+            "A": "annoyed",
+            "B": "confused",
+            "C": "horrified",
+            "D": "irritated"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "No one like him because his action doesn't ______ his words.",
+          "options": {
+            "A": "correspond with",
+            "B": "agree on",
+            "C": "communicate with",
+            "D": "consist of"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "His knowledge of English literature is ______ mine.",
+          "options": {
+            "A": "superior than",
+            "B": "superior to",
+            "C": "superior more than",
+            "D": "superior better to"
+          }
+        },
+        {
+          "n": 36,
+          "stem": "He rarely goes to the cinema as his work ______ almost all his time.",
+          "options": {
+            "A": "takes away",
+            "B": "takes over",
+            "C": "takes up",
+            "D": "takes in"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "The World-Cup football match will be televised ______ to the world.",
+          "options": {
+            "A": "alive",
+            "B": "living",
+            "C": "live",
+            "D": "lively"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "The restaurant is busy on Sundays, so I'll phone up today and ______ a table.",
+          "options": {
+            "A": "preserve",
+            "B": "reserve",
+            "C": "observe",
+            "D": "deserve"
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Never waste anything, but ______ never waste time.",
+          "options": {
+            "A": "after all",
+            "B": "all in all",
+            "C": "above all",
+            "D": "all over"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "Generally speaking, a business letter should be written in formal style ______ in a personal one.",
+          "options": {
+            "A": "rather than",
+            "B": "other than",
+            "C": "less than",
+            "D": "more than"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloze",
+      "sheetId": "hn-cloze",
+      "title": "完形填空",
+      "heading": "Part II Cloze (1 x20)",
+      "directions": "Directions: There are 20 blanks in the following passage. For each of the blank there are four choices marked A, B, C and D. You should choose the ONE that best fits into the passage and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Americans suffer from an overdose of work. Regardless__41__who they are or what they do, Americans spend__42__time at work than at any time since World War II.",
+          "spans": [
+            [
+              53,
+              59,
+              41
+            ],
+            [
+              104,
+              110,
+              42
+            ]
+          ]
+        },
+        {
+          "en": "In 1950, the US had fewer working hours__43__any industrialized country. Today, it exceeds every country__44__Japan, where industrial employees log 2,155 hours a year compared__45__1951 in the US and 1603 in the__46__West Germany.",
+          "spans": [
+            [
+              39,
+              45,
+              43
+            ],
+            [
+              104,
+              110,
+              44
+            ],
+            [
+              175,
+              181,
+              45
+            ],
+            [
+              211,
+              217,
+              46
+            ]
+          ]
+        },
+        {
+          "en": "Between 1969 and 1989, employed Americans__47__an average of 138 hours to their yearly work schedules. The work week__48__at about 40 hours, but people are working more weeks each year. __49__, paid time off holidays, vacations, sick leave shrank__50__15 percent in the 1990s.",
+          "spans": [
+            [
+              41,
+              47,
+              47
+            ],
+            [
+              116,
+              122,
+              48
+            ],
+            [
+              186,
+              192,
+              49
+            ],
+            [
+              246,
+              252,
+              50
+            ]
+          ]
+        },
+        {
+          "en": "As corporations have__51__stiffer competition and slower growth in productivity, they have pressed employees to work longer. Cost-cutting lay-offs in the 1990s__52__the professional and managerial runs, __53__fewer people to get the job done. In lower-paid occupations, __54__wages have been reduced, workers have added hours__55__overtime or extra jobs to__56__their living standard. The Government estimates that more than seven million people hold a second job.",
+          "spans": [
+            [
+              20,
+              26,
+              51
+            ],
+            [
+              159,
+              165,
+              52
+            ],
+            [
+              203,
+              209,
+              53
+            ],
+            [
+              270,
+              276,
+              54
+            ],
+            [
+              325,
+              331,
+              55
+            ],
+            [
+              356,
+              362,
+              56
+            ]
+          ]
+        },
+        {
+          "en": "For the first time, large__57__of people say they want to cut__58__on working hours, even if it means earning less money. __59__most employers are unwilling to let them do so. The Government, which has stepped back from its traditional__60__as a regulator of work time, should take steps to make shorter hours possible.",
+          "spans": [
+            [
+              25,
+              31,
+              57
+            ],
+            [
+              61,
+              67,
+              58
+            ],
+            [
+              122,
+              128,
+              59
+            ],
+            [
+              235,
+              241,
+              60
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "",
+          "options": {
+            "A": "of",
+            "B": "with",
+            "C": "for",
+            "D": "by"
+          }
+        },
+        {
+          "n": 42,
+          "stem": "",
+          "options": {
+            "A": "less",
+            "B": "same",
+            "C": "more",
+            "D": "much"
+          }
+        },
+        {
+          "n": 43,
+          "stem": "",
+          "options": {
+            "A": "to",
+            "B": "like",
+            "C": "than",
+            "D": "among"
+          }
+        },
+        {
+          "n": 44,
+          "stem": "",
+          "options": {
+            "A": "and",
+            "B": "but",
+            "C": "as",
+            "D": "or"
+          }
+        },
+        {
+          "n": 45,
+          "stem": "",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "in",
+            "D": "at"
+          }
+        },
+        {
+          "n": 46,
+          "stem": "",
+          "options": {
+            "A": "past",
+            "B": "late",
+            "C": "earlier",
+            "D": "former"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "",
+          "options": {
+            "A": "added",
+            "B": "increased",
+            "C": "brought",
+            "D": "totaled"
+          }
+        },
+        {
+          "n": 48,
+          "stem": "",
+          "options": {
+            "A": "stood",
+            "B": "stopped",
+            "C": "remained",
+            "D": "set"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "",
+          "options": {
+            "A": "However",
+            "B": "Nevertheless",
+            "C": "Therefore",
+            "D": "Moreover"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "",
+          "options": {
+            "A": "by",
+            "B": "at",
+            "C": "with",
+            "D": "below"
+          }
+        },
+        {
+          "n": 51,
+          "stem": "",
+          "options": {
+            "A": "suffered",
+            "B": "experienced",
+            "C": "undertaken",
+            "D": "endured"
+          }
+        },
+        {
+          "n": 52,
+          "stem": "",
+          "options": {
+            "A": "shortened",
+            "B": "reduced",
+            "C": "lessened",
+            "D": "relieved"
+          }
+        },
+        {
+          "n": 53,
+          "stem": "",
+          "options": {
+            "A": "leaving",
+            "B": "left",
+            "C": "leave",
+            "D": "to leave"
+          }
+        },
+        {
+          "n": 54,
+          "stem": "",
+          "options": {
+            "A": "when",
+            "B": "where",
+            "C": "while",
+            "D": "though"
+          }
+        },
+        {
+          "n": 55,
+          "stem": "",
+          "options": {
+            "A": "by",
+            "B": "for",
+            "C": "to",
+            "D": "in"
+          }
+        },
+        {
+          "n": 56,
+          "stem": "",
+          "options": {
+            "A": "preserve",
+            "B": "conserve",
+            "C": "improve",
+            "D": "protect"
+          }
+        },
+        {
+          "n": 57,
+          "stem": "",
+          "options": {
+            "A": "numbers",
+            "B": "amounts",
+            "C": "figures",
+            "D": "quantities"
+          }
+        },
+        {
+          "n": 58,
+          "stem": "",
+          "options": {
+            "A": "off",
+            "B": "out",
+            "C": "in",
+            "D": "back"
+          }
+        },
+        {
+          "n": 59,
+          "stem": "",
+          "options": {
+            "A": "For",
+            "B": "And",
+            "C": "But",
+            "D": "Furthermore"
+          }
+        },
+        {
+          "n": 60,
+          "stem": "",
+          "options": {
+            "A": "rule",
+            "B": "function",
+            "C": "task",
+            "D": "role"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "sheetId": "hn-r1",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "The White House is the most visited residence in the world. Tours may be scheduled through our Washington DC office. Due to security and scheduling procedures, there are a few things you should know before requesting a tour:",
+          "spans": []
+        },
+        {
+          "en": "*Only groups of 10 or more may request a tour.",
+          "spans": []
+        },
+        {
+          "en": "*Requests must be submitted with a minimum of one month's advance notice from the date of the tour. Notice of whether your application is accepted will be given 10 days prior to the date requested. All tours, even after they have been confirmed, are subject to cancellation due to security interests.",
+          "spans": []
+        },
+        {
+          "en": "*Tours are only conducted Tuesday through Saturday from 7:30 am to 11:30 am.",
+          "spans": []
+        },
+        {
+          "en": "To process your request for a tour, please contact our Washington office at (202) 224-5521 and provide the following information:",
+          "spans": []
+        },
+        {
+          "en": "*Date(s) requesting.",
+          "spans": []
+        },
+        {
+          "en": "*Security information for each person in your party, including: name as it appears on ID (ID required for ages 14 and up), date of birth, social security number, country of origin, and citizenship.",
+          "spans": []
+        },
+        {
+          "en": "*A home address and daytime and evening phone numbers for the designated (指派的) leader of the group.",
+          "spans": []
+        },
+        {
+          "en": "*A contact number while in DC for the designated leader of the group.",
+          "spans": []
+        },
+        {
+          "en": "After your request is confirmed or denied, our office will contact you with further instructions.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "This notice is to provide information about ______.",
+          "options": {
+            "A": "scheduling of Washington DC tours",
+            "B": "the security system of the White House",
+            "C": "application for a tour of the White House",
+            "D": "duties of a tour group leader"
+          }
+        },
+        {
+          "n": 62,
+          "stem": "The White House is open to the public ______.",
+          "options": {
+            "A": "on weekdays only",
+            "B": "five days a week",
+            "C": "every other day",
+            "D": "on weekends only"
+          }
+        },
+        {
+          "n": 63,
+          "stem": "Application for a group tour of the White House must be submitted ______.",
+          "options": {
+            "A": "exactly on the date of application",
+            "B": "at least 30 days in advance",
+            "C": "any day between Tuesday and Saturday",
+            "D": "10 days before the date of the tour"
+          }
+        },
+        {
+          "n": 64,
+          "stem": "After your tour request has been confirmed, ______.",
+          "options": {
+            "A": "it is still possible that your tour may be canceled",
+            "B": "you are still allowed to change your visiting date",
+            "C": "you can surely visit the White House that day",
+            "D": "it is necessary for you to start your tour immediately"
+          }
+        },
+        {
+          "n": 65,
+          "stem": "It can be inferred from the passage that ______.",
+          "options": {
+            "A": "teenagers under 14 are not allowed to visit the White House",
+            "B": "foreigners are less likely to be permitted to tour the White House",
+            "C": "separate tours can also be scheduled for individual visitors",
+            "D": "security is the chief concern in scheduling White House tours"
+          }
+        }
+      ],
+      "topic": "白宫参观指南",
+      "subheading": "Passage One"
+    },
+    {
+      "id": "r2",
+      "sheetId": "hn-r2",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Terms and Conditions of Employment",
+          "spans": []
+        },
+        {
+          "en": "These terms and conditions should be read before you sign your contract.",
+          "spans": []
+        },
+        {
+          "en": "Salary: Your starting salary is: $15, 000. This is reviewed annually.",
+          "spans": []
+        },
+        {
+          "en": "Hours: work are eight hours a day, Monday through Friday. You will start work on Feb.21,2008. On the first morning, report to your line manager John Knight.",
+          "spans": []
+        },
+        {
+          "en": "Health and safety: Please read the safety regulations attached. If you have any questions, contact the health and safety officer, whose name is at the top of the regulation sheet. If you have health problems, please inform the Senior Nurse, Chris Thomas. If you cannot work because of illness, please telephone the factory.",
+          "spans": []
+        },
+        {
+          "en": "Annual leave: During your first year of employment you are allowed twenty days' leave. This should be arranged with your line manager.",
+          "spans": []
+        },
+        {
+          "en": "Overtime(加班): If you work more than forty hours a week, you will be paid at the current overtime rate. Your line manager will keep a record of the overtime you work. If you work on public holidays, you will be paid at the current rates. If you prefer, time can be taken instead of extra pay for public holidays and overtime.",
+          "spans": []
+        },
+        {
+          "en": "Clothing: The Supplies Department provides overalls(工作服). Inform Supplies of your size two days before you need them. You can also order any other equipment you need for your job from Supplies.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 66,
+          "stem": "According to the contract, the salary of the employee ______.",
+          "options": {
+            "A": "is paid weekly",
+            "B": "is adjusted every quarter",
+            "C": "is re-examined from year to year",
+            "D": "is fixed for the whole contract period"
+          }
+        },
+        {
+          "n": 67,
+          "stem": "If employees have any health problem, they should ______.",
+          "options": {
+            "A": "telephone the factory",
+            "B": "inform the Senior Nurse",
+            "C": "report to their line manager",
+            "D": "contact the health and safety officer"
+          }
+        },
+        {
+          "n": 68,
+          "stem": "The line manager is responsible for ______.",
+          "options": {
+            "A": "giving a pay raise",
+            "B": "signing a contract",
+            "C": "arranging annual leave",
+            "D": "helping with personal affairs"
+          }
+        },
+        {
+          "n": 69,
+          "stem": "If employees work on public holidays, usually they will get ______.",
+          "options": {
+            "A": "extra days off",
+            "B": "extra money",
+            "C": "a pay raise",
+            "D": "paid holidays"
+          }
+        },
+        {
+          "n": 70,
+          "stem": "When they need overalls for their job, employees should inform the Supplies Department of ______.",
+          "options": {
+            "A": "the size",
+            "B": "the color",
+            "C": "the style",
+            "D": "the quantity"
+          }
+        }
+      ],
+      "topic": "雇用条款",
+      "subheading": "Passage Two"
+    },
+    {
+      "id": "r3",
+      "sheetId": "hn-r3",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "Are you worried by the rising crime rate? If you are, you probably know that your house, possessions and person are increasingly in danger of suffering from great rise in the cases of burglary and attack (攻击).",
+          "spans": []
+        },
+        {
+          "en": "Figures show an ever-increasing crime rate, but it is only too easy to imagine \"It will never happen to me\". Unfortunately, statistics show that it really can happen to you and, if you live in a large city, you run twice the risk of being a victim.",
+          "spans": []
+        },
+        {
+          "en": "Fortunately, there is something definite which you can do. Protect Alarms can help to protect your house with a burglar alarm system which is effective, simple to operate and easily affordable.",
+          "spans": []
+        },
+        {
+          "en": "You must remember that owning a burglar alarm is no indication that your house is packed with valuable possessions. It quite simply indicates to unwelcome visitors that yours is one house they will not break into easily, so they carry on to an unprotected house where their job is made a lot of easier.",
+          "spans": []
+        },
+        {
+          "en": "Send now for our free leaflet telling you how we can Protect Alarm your house quickly, easily and cheaply. Complete and tear off the slip below and post it to us. Postage is free. Also, telephone us on 3276721 where we have a round-the-clock answering service. It costs nothing to find out about Protect Alarm.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 71,
+          "stem": "Anyone who takes an interest in the crime rate will, according to the text, be aware that ______.",
+          "options": {
+            "A": "more burglars are being caught than ever before",
+            "B": "people have more possessions to worry about nowadays",
+            "C": "burglars are more at risk than they used to be",
+            "D": "homes are more likely to be broken into than before"
+          }
+        },
+        {
+          "n": 72,
+          "stem": "It seems that people who live in cities are ______.",
+          "options": {
+            "A": "more likely to fall victim to burglary than those living in the country",
+            "B": "of the opinion that statistics on robbery are wrong",
+            "C": "twice as well as people living in the country",
+            "D": "convinced that burglars only rob unprotected houses"
+          }
+        },
+        {
+          "n": 73,
+          "stem": "The writer of this text wants to give the impression that the Protect Alarm system is ______.",
+          "options": {
+            "A": "elementary",
+            "B": "expensive",
+            "C": "experimental",
+            "D": "economical"
+          }
+        },
+        {
+          "n": 74,
+          "stem": "The article claims that possessing an alarm system will ______.",
+          "options": {
+            "A": "show burglars that you have nothing worth stealing",
+            "B": "warn burglars not to break into your house",
+            "C": "make the burglars' undertaking more complicated",
+            "D": "persuade burglars to try coming another time"
+          }
+        },
+        {
+          "n": 75,
+          "stem": "The purpose of the article is ______.",
+          "options": {
+            "A": "to warn people against the danger of the rising crime rate",
+            "B": "to help people to protect their house",
+            "C": "to persuade people to buy something",
+            "D": "to discourage the burglars"
+          }
+        }
+      ],
+      "topic": "犯罪与安全防范",
+      "subheading": "Passage Three"
+    },
+    {
+      "id": "r4",
+      "sheetId": "hn-r4",
+      "title": "阅读理解",
+      "heading": "Part III Reading Comprehension (2 x20)",
+      "directions": "Directions: There are 4 passages in this part. Each passage is followed by some questions or incomplete sentences. For each of them there are 4 choices marked A, B, C and D. You should decide on the best choice and mark the corresponding letter on the Answer Sheet.",
+      "passages": [
+        {
+          "en": "College is a new and different experience for me. I'm away from home, so I have many things to adjust to, such as being on my own and meeting many different types of people. There are a lot of things that I like about college that I would like to describe for you.",
+          "spans": []
+        },
+        {
+          "en": "First of all, living at college gives me a sense of responsibility and of being on my own. My parents aren't around to say, \"No, you're not going out tonight,\" or \"Did you finish your homework?\" Everything I do has to be my decision, and that makes me responsible for my own life. During the second week I was at college, I had to go out and look for a bank where I could open an account. And when I got to the bank, I had to decide whether to have a checking or savings account and whether or not to get a credit card. Decisions! Decisions!",
+          "spans": []
+        },
+        {
+          "en": "Friendly people is another thing I like about college. On the first day I came to Mary mount University here in Virginia from New York, I was a bit confused about where I was going. My mother and I drove in. We did not know the building we were supposed to go to, but the guard was very nice. With a smile, he told us what building we were looking for and where we could park our car. My room was on the first floor of New Gerard, and I knew I had to go through some glass doors, but my mother and I didn't know which ones. Some students saw me and asked, \"Are you a new student?\" When they found out I was looking for New Gerard, one said, \"Oh, just follow us; that's where we're going.\" Even now I feel comfortable in the dorm because there are friendly people around to talk with.",
+          "spans": []
+        },
+        {
+          "en": "I do like a lot of things about college, but that doesn't mean I don't think about things at home. Although I like college, I can still get homesick. New York is a very good place, too! And sometimes I miss it!",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 76,
+          "stem": "The text is perhaps written by ______.",
+          "options": {
+            "A": "a new student",
+            "B": "a new teacher",
+            "C": "a foreign reporter",
+            "D": "a foreign visitor"
+          }
+        },
+        {
+          "n": 77,
+          "stem": "What does \"gives me a sense of responsibility\" in the first sentence of Paragraph 2 mean? It means it makes me feel ______.",
+          "options": {
+            "A": "responsible for my parents",
+            "B": "responsible for my teacher",
+            "C": "responsible for the school",
+            "D": "responsible for myself"
+          }
+        },
+        {
+          "n": 78,
+          "stem": "One thing that he liked was ______.",
+          "options": {
+            "A": "the comfortable dorm",
+            "B": "finding his way around",
+            "C": "his studies as a first year student",
+            "D": "the friendly people"
+          }
+        },
+        {
+          "n": 79,
+          "stem": "What is New Gerard?",
+          "options": {
+            "A": "It's a student's name.",
+            "B": "It's a teacher's name.",
+            "C": "It's a dorm's name.",
+            "D": "It's a school's name."
+          }
+        },
+        {
+          "n": 80,
+          "stem": "Which of the following is NOT true?",
+          "options": {
+            "A": "People in Mary mount University are friendly.",
+            "B": "The writer likes the new experience in the university.",
+            "C": "The writer drove to Mary mount University with his mother.",
+            "D": "The writer is not homesick"
+          }
+        }
+      ],
+      "topic": "我的大学生活",
+      "subheading": "Passage Four"
+    },
+    {
+      "id": "c2e",
+      "sheetId": "hn-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 81,
+          "stem": "众所周知，肺癌至少部分地是由于吸烟过多而引起的。"
+        },
+        {
+          "n": 82,
+          "stem": "要是我们接受他的忠告的话，我们本来是可以避免犯这样的错误的。"
+        },
+        {
+          "n": 83,
+          "stem": "他毕业后接替他父亲当了公司的总裁。结果证明他比他父亲更成功。"
+        },
+        {
+          "n": 84,
+          "stem": "他会说点汉语，因此能很容易地适应北京的生活。"
+        },
+        {
+          "n": 85,
+          "stem": "据报道，暴风雨极有可能在未来的 24 小时内到达本市。"
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "hn-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation (2 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Please translate sentences 81-85fromChinese into English, and translate sentences 86-90 from English into Chinese. Write your answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "We have received your letter and would be grateful if you would tell us in detail the way of cooperation."
+        },
+        {
+          "n": 87,
+          "stem": "As far as an Advertising and Sales Manager is concerned, excellent oral English is also a necessary requirement."
+        },
+        {
+          "n": 88,
+          "stem": "Everything taken into consideration, the plan put up by our manager seems to be more workable."
+        },
+        {
+          "n": 89,
+          "stem": "When it comes to successful overseas investments that can yield high profits, the key is which country you should put your capital in."
+        },
+        {
+          "n": 90,
+          "stem": "Thus, if we want to learn to communicate well in a foreign language, we must understand the culture that gives that language meaning."
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "sheetId": "hn-error",
+      "title": "改错",
+      "heading": "Part V Error Correction (1 x10)",
+      "directions": "Directions: There are 10 sentences in this part. Each sentence has 4 underlined parts marked A, B, C and D. You are required to identify the incorrect part, and then write the corresponding letter and the correct answer on the Answer Sheet.",
+      "passages": [],
+      "questions": [
+        {
+          "n": 91,
+          "stem": "It would save him much trouble if he has known her telephone number."
+        },
+        {
+          "n": 92,
+          "stem": "A mature man is one who is good at turning failure into succeed."
+        },
+        {
+          "n": 93,
+          "stem": "Which really matters is not what you said but what you did."
+        },
+        {
+          "n": 94,
+          "stem": "Nowhere in the world you can find a man who is more foolish than John."
+        },
+        {
+          "n": 95,
+          "stem": "Whoever leaves the classroom last should turn up the lights."
+        },
+        {
+          "n": 96,
+          "stem": "Considering that she is a mere child, it is not safe to let her go lonely."
+        },
+        {
+          "n": 97,
+          "stem": "They believe businesses in other countries is not as competitive as those in America."
+        },
+        {
+          "n": 98,
+          "stem": "It is highly desirable that a new president is appointed for this college."
+        },
+        {
+          "n": 99,
+          "stem": "Have no money but not wanting anyone to know, he simply said he would go without dinner."
+        },
+        {
+          "n": 100,
+          "stem": "My wife said in her letter that she would appreciate to hear from you sometimes."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "hn-write",
+      "title": "写作",
+      "heading": "Part VI Writing (1 x20)",
+      "directions": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: For this part, you are supposed to write a composition on the topic Is Frustration a Bad Thing? You should write at least 120 words, and base your composition on the outline given in Chinese below.",
+        "(1)有些人认为挫折是坏事；",
+        "(2)更多的人并不认为挫折是坏事；",
+        "(3)我的看法。"
+      ]
+    }
+  ]
+}

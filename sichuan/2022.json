@@ -1,0 +1,56 @@
+{
+  "year": 2022,
+  "title": "2022 年四川省普通专升本大学英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sc-vocab",
+      "title": "词汇与语法",
+      "heading": "2022 年四川省普通专升本大学英语 · 词汇与语法",
+      "directions": "从四个选项中选出最恰当的一项",
+      "passages": [],
+      "questions": [
+        {
+          "n": 4,
+          "stem": "Put on your coat, __________ you will catch a cold.",
+          "options": {
+            "A": "and",
+            "B": "but",
+            "C": "or",
+            "D": "so"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sc-e2c",
+      "title": "英译汉",
+      "heading": "2022 年四川省普通专升本大学英语 · 英译汉",
+      "directions": "请将下列英文译成中文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 73,
+          "stem": "The attitude toward having side jobs varies among young people."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "sc-write",
+      "title": "写作",
+      "heading": "2022 年四川省普通专升本大学英语 · 75.  写作",
+      "directions": "约 100 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 75,
+      "prompt": [
+        "景点推荐信",
+        "你是第 31 届世界大学生运动会志愿者李夏。请代表组委会，用英文写信向参赛运动员推荐四川的一处著名景点。",
+        "介绍这个景点的特色，说明为什么值得一游，并提醒运动员游览时需要注意什么。"
+      ]
+    }
+  ]
+}

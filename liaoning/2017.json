@@ -1,0 +1,40 @@
+{
+  "year": 2017,
+  "title": "2017 年辽宁省普通专升本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "form",
+      "sheetId": "ln-form",
+      "title": "词形转换",
+      "heading": "2017 年辽宁省普通专升本英语 · 词形转换",
+      "directions": "用括号内所给词的适当形式填空",
+      "passages": [],
+      "questions": [
+        {
+          "n": 45,
+          "stem": "Weather (permit) __________, I would like to invite you to see a film."
+        },
+        {
+          "n": 48,
+          "stem": "The president asked the director to have the letter (short) __________."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "ln-write",
+      "title": "写作",
+      "heading": "2017 年辽宁省普通专升本英语 · 66.  写作",
+      "directions": "80—100 词",
+      "passages": [],
+      "questions": [],
+      "writingNumber": 66,
+      "prompt": [
+        "苹果汁短重索赔函",
+        "你方已收到订单 2017-15 的苹果汁。经检验，每桶少了 1 至 5 公斤，总计短重 300 公斤。请用英文写一封正式索赔函给卖方。",
+        "要求对方赔偿 1,000 美元并另付检验费。请说明随函寄送了编号为 SY2017-312 的检验报告，并希望对方尽早解决此事。"
+      ]
+    }
+  ]
+}

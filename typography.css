@@ -1,0 +1,228 @@
+/* Last in the cascade on both the static site and the account site.
+   The local Han faces cover CJK only, so Latin in a mixed sentence keeps its serif. */
+:root {
+  --font-zh: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-latin: Georgia, "Times New Roman";
+  --font-en: var(--font-latin), serif;
+  --font-mixed: var(--font-latin), "Source Han Sans SC", serif;
+  --font-word: Inter, var(--font-zh);
+  --font-ipa: Arial, "Exam IPA", "Noto Sans", "Segoe UI", "DejaVu Sans", sans-serif;
+  --regular: 400;
+  --semibold: 600;
+  --bold: 700;
+  --size-brand: 24px;
+  --size-nav: 16px;
+  --size-passage: 22px;
+  --size-article: 20px;
+  --size-question: 19px;
+  --size-choice: var(--size-question);
+  --size-analysis: 16px;
+  --size-translation: 17px;
+  --size-sentence: var(--size-article);
+  --size-word: 26px;
+  --size-ipa: 16px;
+  --size-meaning: 16px;
+  --size-answer: 18px;
+  --leading-text: 1.8;
+  --leading-question: 1.65;
+  --leading-title: 1.3;
+  --paragraph-gap: 16px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --size-brand: 20px;
+    --size-nav: 15px;
+    --size-passage: 20px;
+    --size-article: 18px;
+    --size-question: 18px;
+    --size-translation: 16px;
+    --size-word: 24px;
+    --size-ipa: 15px;
+    --size-answer: 17px;
+  }
+}
+
+body, .ink-buttons button, .token-pos, .target-number, .pronunciation-status,
+.exam-tag, .exam-blank b, .question-modal-stem .analysis-label {
+  font-family: var(--font-zh);
+}
+body {font-weight: var(--regular)}
+h1, h2, h3, h4, .card-heading h2, .section-heading h2 {
+  font-weight: var(--bold);
+  letter-spacing: normal;
+}
+.brand-name {font-size: var(--size-brand); font-weight: var(--semibold); line-height: var(--leading-title)}
+.sidebar-year label, .sidebar-section-label, .select-wrap select, .type-card-name,
+.mode-nav .type-card-name, .section-tabs a, .setup-year label, .setup-select select,
+.setup-types h2, .setup-option > span:not(.setup-tick), #practice-jump {
+  font-size: var(--size-nav);
+  letter-spacing: normal;
+}
+.setup-option > span:not(.setup-tick), .type-card-name {font-weight: var(--semibold)}
+.reading-subnav-label, .exam-heading h2, .original-sheet h2,
+.original-sheet h3, .card-heading h2[lang=en] {
+  font: var(--bold) var(--size-passage)/var(--leading-title) var(--font-mixed);
+  letter-spacing: normal;
+}
+/* The picker is a navigation control. Leave room for its circular order badge. */
+.passage-name {font: var(--bold) var(--size-nav)/var(--leading-title) var(--font-en)}
+#practice-jump {font-family: var(--font-mixed)}
+/* Preserve the full site name, including when the account control is visible. */
+.topbar .sidebar-toggle {flex-shrink: 0}
+.brand, .brand-name {min-width: 0}
+.brand-name {text-wrap: balance}
+@media (max-width: 560px) {
+  .brand-name {line-height: 1.2}
+}
+@media (max-width: 350px) {
+  .topbar-inner, .topbar-brand-group, .topbar-actions {column-gap: 2px}
+  .topbar-inner {padding-inline: 4px}
+}
+
+/* Leave text-align-last at auto so final lines stay natural and inline answers stay centered. */
+.article, .exam-passage, .original-prompt, .essay-letter, .writing-prompt-body > p,
+.exam-direction, .paper-instructions > p, .exam-stem, .q-stem, .question-modal-stem,
+.comprehension-question-heading h3, .choice-option > span:last-child,
+.exam-choices button > span, .exam-pool > div > span, .matching-row,
+.sentence-line, .sentence-preview, .study-sentence, .example-translation,
+.explanation blockquote, .evidence-card blockquote, .full-answer, .answer-readback-translation,
+:is(.translation, .grammar-content, .answer-content, .explanation, .reason-list,
+    .answer-steps, .reasoning-section, .option-reasoning, .plan-card, .evidence-card,
+    .reading-paragraph, .pair-english, .pair-chinese, .analysis-source, .answer-readback,
+    .chinese-original, .writing-task-grid, .writing-paragraph-plan, .dict-context) p {
+  text-align: justify;
+}
+
+/* Shared exam text. Spacing leaves paragraphs, inline answers and ink anchors intact. */
+.article, .exam-passage, .reading-paragraph > p, .essay-letter, .explanation blockquote,
+.pair-english > p, .writing-sentence-body .pair-english > p, .analysis-source > p,
+.answer-readback > p, .evidence-card blockquote, .study-sentence, .word-example .study-sentence,
+.study-prompt .study-sentence {
+  font: var(--regular) var(--size-article)/var(--leading-text) var(--font-en);
+  letter-spacing: normal;
+}
+/* Some original English papers include inline Chinese glosses, even inside lang=en. */
+.exam-passage, .study-sentence, .word-example .study-sentence, .study-prompt .study-sentence,
+.written-response, .exam-fix, #check-dialog .answer-modal-content > p {font-family: var(--font-mixed)}
+.article p + p, .exam-passage p + p, .original-prompt p + p, .essay-letter p + p {
+  margin-top: var(--paragraph-gap);
+}
+.sentence-line, .sentence-preview, .syntax-words {
+  font: var(--regular) var(--size-sentence)/var(--leading-text) var(--font-en);
+  letter-spacing: normal;
+}
+.sentence-line, .syntax-words, .article, .exam-passage, .original-prompt,
+.matching-row, .exam-stem, .q-stem, .comprehension-question-heading h3 {
+  overflow-wrap: anywhere;
+}
+.token {max-width: 100%}
+.token .word {white-space: normal}
+/* Inline lookup buttons carry 1px vertical padding. Cancel the extra line-box height
+   without reducing the clickable area or modifying the unpadded paper controls. */
+.word {letter-spacing: normal; margin-block: -1px}
+.exam-passage .word, .exam-stem .word, .exam-pool .word {margin-block: 0}
+.word-tail {white-space: nowrap}
+
+/* Stems and selections, including cloze, word banks and original booklets. */
+.comprehension-question-heading h3, .q-stem, .exam-stem, .exam-direction,
+.matching-group, .original-prompt, .question-modal-stem, .writing-prompt-body,
+.paper-instructions p {
+  font: var(--regular) var(--size-question)/var(--leading-question) var(--font-mixed);
+  letter-spacing: normal;
+}
+.choice-option, .exam-choices button, .paper-cloze .exam-choices button,
+.choice-text, .exam-pool, .paper-bank .exam-pool, .bank-item, .bank-item .word,
+.option-reasoning-heading h4 {
+  font: var(--regular) var(--size-choice)/var(--leading-question) var(--font-mixed);
+  letter-spacing: normal;
+}
+.comprehension-question-heading h3[lang=en], .choice-text[lang=en],
+.word, .bank-item .word, .exam-blank select {
+  font-family: var(--font-en);
+}
+.choice-option > span:last-child, .bank-item > span:last-child,
+.matching-row > *, .reason-list p, .translation > p {min-width: 0; overflow-wrap: anywhere}
+/* Original matching questions have individual clickable words as direct children.
+   Flow them together in the sentence. Practice rows keep their separate blanks. */
+.original-sheet .matching-row {display: block; white-space: normal}
+.choice-letter, .bank-letter, .exam-choices button b, .exam-pool b, .reason-list b {
+  font-family: var(--font-en);
+  font-size: var(--size-choice);
+  font-weight: var(--semibold);
+  white-space: nowrap;
+}
+.choice-letter, .bank-letter {line-height: 1.1}
+.exam-pool b {line-height: var(--leading-question)}
+/* Keep alphabetical order. Let longer words use spare width in the bank. */
+.word-bank {grid-template-columns: repeat(5, auto)}
+.bank-item {align-items: flex-start}
+.bank-letter {margin-top: .23em}
+.bank-item .word, .paper-bank .exam-pool > div > span {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  text-wrap: balance;
+}
+.bank-item .word {display: block; white-space: normal}
+@media (max-width: 860px), (min-width: 961px) and (max-width: 1160px) {
+  .word-bank {grid-template-columns: repeat(3, auto)}
+}
+@media (max-width: 530px) {
+  .word-bank {grid-template-columns: repeat(2, auto)}
+}
+
+/* Chinese explanations can contain verbatim English without extra spans. */
+.grammar-content > p, .answer-content > p, .explanation > p, .reason-list p,
+.editor-note, .plan-card p, .answer-steps p, .reasoning-section > p,
+.option-reasoning > p, .mapping, .mapping td:last-child, .mapping-reason,
+.writing-task-grid p, .writing-paragraph-plan p, .exam-result p {
+  font: var(--regular) var(--size-analysis)/var(--leading-text) var(--font-mixed);
+  overflow-wrap: anywhere;
+}
+.translation > p, .pair-chinese > p, .writing-sentence-body .pair-chinese > p,
+.chinese-original > p, .full-answer, .word-example .example-translation,
+.answer-readback-translation, .evidence-card > p, .mapping-chinese > p {
+  font: var(--regular) var(--size-translation)/var(--leading-text) var(--font-mixed);
+}
+.answer-word, .answer-title .answer-word, .comprehension-answer, .translated-fill,
+.key-word, .answer-modal-result, .question-dialog .answer-modal-result, .exam-result p + p {
+  font-family: var(--font-mixed);
+  font-size: var(--size-answer);
+  font-weight: var(--bold);
+  letter-spacing: normal;
+}
+
+/* Only headwords use Inter. Their original sentences retain the exam typeface. */
+#dict-word, .study-prompt h3, .wordbook-entry-word {
+  font: var(--semibold) var(--size-word)/var(--leading-title) var(--font-word);
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.phonetic-item {min-width: 0; max-width: 100%}
+.phonetic-ipa {
+  font: var(--regular) var(--size-ipa)/var(--leading-text) var(--font-ipa);
+  overflow-wrap: anywhere;
+}
+.dict-sense, .dict-fallback, .study-definition, .wordbook-entry-gloss, .dict-context p {
+  font: var(--regular) var(--size-meaning)/var(--leading-text) var(--font-zh);
+  overflow-wrap: anywhere;
+}
+.dict-pos {font-family: var(--font-mixed); font-style: normal}
+.dict-sense > span:last-child {min-width: 0}
+#account-dialog, #account-form input, #account-profile {
+  font-family: var(--font-zh);
+  font-size: var(--size-analysis);
+}
+#account-form input {min-width: 0; max-width: 100%}
+#account-form label, #account-profile > p, #account-status:not(:empty) {
+  margin-inline: clamp(16px,4vw,24px);
+  line-height: var(--leading-text);
+}
+#account-profile > p {margin-block: .75em}
+#account-username {overflow-wrap: anywhere}
+
+@media print {
+  .article, .reading-paragraph > p, .essay-letter, .pair-english > p, .syntax-words {font-size: 12pt}
+  .grammar-content > p, .answer-content > p, .answer-steps p {font-size: 10pt}
+}

@@ -1,0 +1,38 @@
+{
+  "year": 2011,
+  "title": "2011 年江苏省普通高校专转本英语",
+  "selection": "真题选编",
+  "units": [
+    {
+      "id": "c2e",
+      "sheetId": "js-c2e",
+      "title": "汉译英",
+      "heading": "2011 年江苏省普通高校专转本英语 · 汉译英",
+      "directions": "请将下列中文译成英文",
+      "passages": [],
+      "questions": [
+        {
+          "n": 86,
+          "stem": "日本地震后，人们开始担忧核能安全了。"
+        },
+        {
+          "n": 87,
+          "stem": "是朋友的关爱和信任帮她度过了艰难的日子。"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "sheetId": "js-write",
+      "title": "写作",
+      "heading": "2011 年江苏省普通高校专转本英语 · 写作",
+      "directions": "至少 120 词   /   30 分钟",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "How to Relieve My Pressure",
+        "请用英语概述大学生在学业、经济或就业等方面承受的压力，谈谈你在生活中最主要的压力来自哪里，并说明自己通常如何缓解。"
+      ]
+    }
+  ]
+}

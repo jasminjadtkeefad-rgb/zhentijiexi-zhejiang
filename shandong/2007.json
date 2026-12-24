@@ -1,0 +1,554 @@
+{
+  "year": 2007,
+  "title": "2007 年山东省普通高等教育专升本统一考试英语试卷",
+  "notice": "（考试时间：120分钟）\n注意事项\n一、将自己的姓名、准考证号码写在答题纸上，并将准考证号码涂在答题卡上的相应位置。考试结束后，把试题、答题纸和答题卡放在桌上。教师收卷后才可离开考场。试题答题纸和答题卡均不得带走。\n二、仔细读懂题目的说明。\n三、在120分钟内答完全部试题，不得拖延时间。\n四、选择题的答案一定要涂在答题卡上，其他题做在答题纸上。凡是写在试题上的答案一律无效。\n五、选择题只能选一个答案，多选作废。选定答案后，用2B铅笔在答题卡上相应字母的中部划一条横线。使用其他符号者不给分。画线要有一定的粗度，浓度要盖过底色。\n六、如果要改动答案，必须用橡皮擦干净原来选定的答案，然后再按上面的规定重新答题。\nPart I Listening Comprehension (15 points, 1 point each)    略",
+  "units": [
+    {
+      "id": "vocab",
+      "sheetId": "sd-vocab",
+      "title": "词汇与结构",
+      "heading": "Part II Vocabulary and Structure    (20 points, 1 point each)",
+      "subheading": "",
+      "passages": [],
+      "questions": [
+        {
+          "n": 16,
+          "stem": "Would you please lend me your bike? Mine is not ________.",
+          "options": {
+            "A": "good enough",
+            "B": "very good enough",
+            "C": "enough good",
+            "D": "good one"
+          }
+        },
+        {
+          "n": 17,
+          "stem": "Without air, the candle will ________.",
+          "options": {
+            "A": "go off",
+            "B": "go through",
+            "C": "go over",
+            "D": "go out"
+          }
+        },
+        {
+          "n": 18,
+          "stem": "One of the most important problems is how to ________ students interests in learning English.",
+          "options": {
+            "A": "raise",
+            "B": "arouse",
+            "C": "rise",
+            "D": "arise"
+          }
+        },
+        {
+          "n": 19,
+          "stem": "When we face difficulties in our English learning, we will never ________.",
+          "options": {
+            "A": "give away",
+            "B": "give off",
+            "C": "give in",
+            "D": "give out"
+          }
+        },
+        {
+          "n": 20,
+          "stem": "Tony as well as his brothers and sisters ________ from America.",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "have been",
+            "D": "were"
+          }
+        },
+        {
+          "n": 21,
+          "stem": "Tomorrow I'm leaving for New York and I'll stay there for ________.",
+          "options": {
+            "A": "sometimes",
+            "B": "some times",
+            "C": "sometime",
+            "D": "some time"
+          }
+        },
+        {
+          "n": 22,
+          "stem": "How much did you ________ on this new car?",
+          "options": {
+            "A": "cost",
+            "B": "spend",
+            "C": "pay",
+            "D": "take"
+          }
+        },
+        {
+          "n": 23,
+          "stem": "When the police broke into the house, they found the old man ________ dead on the floor.",
+          "options": {
+            "A": "lying",
+            "B": "laid",
+            "C": "lain",
+            "D": "laying"
+          }
+        },
+        {
+          "n": 24,
+          "stem": "I'm not good at math. This problem is quite ________ me.",
+          "options": {
+            "A": "against",
+            "B": "beyond",
+            "C": "over",
+            "D": "above"
+          }
+        },
+        {
+          "n": 25,
+          "stem": "________ your coming to see me, I would have been very lonely.",
+          "options": {
+            "A": "Owing to",
+            "B": "Thanks to",
+            "C": "But for",
+            "D": "On account of"
+          }
+        },
+        {
+          "n": 26,
+          "stem": "That is a hot tourist line. You should book the tickets ________.",
+          "options": {
+            "A": "in advance",
+            "B": "in return",
+            "C": "in turn",
+            "D": "in schedule"
+          }
+        },
+        {
+          "n": 27,
+          "stem": "We are quite ________ to our parents and our teacher.",
+          "options": {
+            "A": "respectful",
+            "B": "respectable",
+            "C": "respective",
+            "D": "respected"
+          }
+        },
+        {
+          "n": 28,
+          "stem": "\"Shall I help you with the washing up?\"\"Don't ________. I'll do it later. \"",
+          "options": {
+            "A": "care",
+            "B": "bother",
+            "C": "trouble",
+            "D": "disturb"
+          }
+        },
+        {
+          "n": 29,
+          "stem": "Those who felt like ________ the story again came over and added themselves to the audience.",
+          "options": {
+            "A": "being heard",
+            "B": "to be heard",
+            "C": "to hear",
+            "D": "hearing"
+          }
+        },
+        {
+          "n": 30,
+          "stem": "Mary told me that Father would ________ later this year.",
+          "options": {
+            "A": "get the hut to be repaired",
+            "B": "have the hut be repaired",
+            "C": "get the hut being repaired",
+            "D": "have the hut repaired"
+          }
+        },
+        {
+          "n": 31,
+          "stem": "I can hardly hear what he's saying, and ________,",
+          "options": {
+            "A": "nor can all these other people",
+            "B": "so can hardly all these other people",
+            "C": "so can all these other people",
+            "D": "nor all these other people can"
+          }
+        },
+        {
+          "n": 32,
+          "stem": "________ what you intended, I should not have wasted my time trying to explain matters to you.",
+          "options": {
+            "A": "Had realized I",
+            "B": "Realized had I",
+            "C": "Had I realized",
+            "D": "I had realized"
+          }
+        },
+        {
+          "n": 33,
+          "stem": "I prefer clothes which are made out of natural materials ________ cotton and wool.",
+          "options": {
+            "A": "as",
+            "B": "just as",
+            "C": "like",
+            "D": "just like"
+          }
+        },
+        {
+          "n": 34,
+          "stem": "It was his doctor who advised that he ________ a holiday away from the city.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "had",
+            "D": "would have"
+          }
+        },
+        {
+          "n": 35,
+          "stem": "I don't think ________ necessary for Julie to make such a fuss about that sort of thing.",
+          "options": {
+            "A": "her",
+            "B": "that",
+            "C": "it",
+            "D": "this"
+          }
+        }
+      ],
+      "directions": "Directions: There are 20 incomplete sentences in this part. For each sentence there are four choices marked A, B, C and D. Choose the ONE answer that best completes the sentence. Then mark the corresponding letter on the Answer Sheet with a single line through the center."
+    },
+    {
+      "id": "r1",
+      "sheetId": "sd-r1",
+      "title": "阅读理解",
+      "topic": "通信与信息传播",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 1",
+      "passages": [
+        {
+          "en": "Telephone, television, radio, and telegraph all help people communicate with each other. Because of these devices, ideas and news of events spread quickly all over the world. For example, within seconds, people can know the results of an election in another country. An international football match comes into the homes of everyone with a television set. News of a disaster such as an earthquake or flood can bring help from distant countries. Within hours, help is on the way. Because of modern technology like the satellites that travel around the world, information travel fast.",
+          "spans": []
+        },
+        {
+          "en": "How has this speed of communication changed the world? To many people, the world has become smaller. Of course this does not mean that the world is actually physically smaller. It means that the world seems smaller. Two hundred years ago, communication between the continents took a long time. All news was carried on ships that took weeks or even months to cross the oceans. In the seventeenth and eighteenth centuries, it took six weeks for news from Europe to reach Americas. This time difference influenced people's actions. For example, one battle, in the War of 1812 between England and the United Stats could have been avoided. A peace agreement had already been signed. Peace was made in England, but the news of peace took six weeks to reach America. During these six weeks, the large and serious Battle of New Orleans was fought. Many people lost their lives after a peace treaty had been signed. They would not have died if news had come in time. In the past, communication took much more time than it does now.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 36,
+          "stem": "News spreads fast because of ________.",
+          "options": {
+            "A": "a peace agreement",
+            "B": "new technology",
+            "C": "the changes of the world",
+            "D": "modern transportation"
+          }
+        },
+        {
+          "n": 37,
+          "stem": "According to this passage, ________ is very important to people in a disaster area.",
+          "options": {
+            "A": "latest news",
+            "B": "new ideas",
+            "C": "fast communication",
+            "D": "modern technology"
+          }
+        },
+        {
+          "n": 38,
+          "stem": "Which of the following statements is TRUE?",
+          "options": {
+            "A": "The world is changing in size.",
+            "B": "The world now seems smaller because of faster communication.",
+            "C": "The world is actually smaller today.",
+            "D": "The distance between England and America has changed since the War of 1812."
+          }
+        },
+        {
+          "n": 39,
+          "stem": "Two hundred years ago, news between the continents was carried ________.",
+          "options": {
+            "A": "by air",
+            "B": "by sea",
+            "C": "by land",
+            "D": "by telephone and telegraph"
+          }
+        },
+        {
+          "n": 40,
+          "stem": "The New Orleans Battle could have been avoided if the peace agreement had been signed ________.",
+          "options": {
+            "A": "in America",
+            "B": "in England",
+            "C": "by both sides",
+            "D": "in time"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r2",
+      "sheetId": "sd-r2",
+      "title": "阅读理解",
+      "topic": "价格与供求",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 2",
+      "passages": [
+        {
+          "en": "When prices are low people will buy more, and when prices are high they will buy less. Every shopkeeper knows this. But at the same time, producers want higher prices for their goods when they make more goods. How can we find the best price for the goods? The Law of Supply and Demand is the economist's answer to this question.",
+          "spans": []
+        },
+        {
+          "en": "According to this law, changes in the prices of goods cause changes in supply and demand. An increase in the price of the goods causes an increase in supply — the number of goods the producers make. Producers will make more goods when they can get higher prices for the goods. The producer makes more shoes as the price of shoes goes up. At the same time, an increase in the price of the goods causes a decrease in demand — the number of goods the consumers buy. This is because people buy less when the price is high. People buy fewer shoes as the price of shoes goes up. Conversely, a decrease in the price causes an increase in demand (people buy more shoes) and a decrease in supply (producers make fewer shoes).",
+          "spans": []
+        },
+        {
+          "en": "Business firms look at both supply and demand when they make decisions about prices and production. They look for the equilibrium point where supply equals demand. At this point, the number of shoes produced is 3000 and the price of the shoes is $ 30. $ 30 is the equilibrium price; at this price the consumers will buy all of the 3000 shoes which the producers make. If the producers increase the price of the shoes, or if they produce more than 3000 shoes, the consumers will not buy all of the shoes. The producers will have a surplus(过剩) — more supply than demand — so they must decrease the price in order to sell all of the shoes. On the other hand, if they make fewer than 3000 shoes, there will be a shoes shortage —more demand than supply —and the price will go up.",
+          "spans": []
+        },
+        {
+          "en": "According to the Law of Supply and Demand, the equilibrium price is the best price for the goods. The consumers and the producers will agree on this price because it is the only price that helps them both equally.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 41,
+          "stem": "Why does an increase in price cause an increase in supply?",
+          "options": {
+            "A": "Consumers buy more goods when prices are high.",
+            "B": "Producers want to sell all of their goods.",
+            "C": "Producers make more goods when prices are high.",
+            "D": "Consumers will not buy all of the goods."
+          }
+        },
+        {
+          "n": 42,
+          "stem": "Why does a decrease in prices cause an increase in demand?",
+          "options": {
+            "A": "Producers make fewer goods when prices are low.",
+            "B": "Consumers buy fewer goods when prices are low.",
+            "C": "Consumers buy more goods when prices are low.",
+            "D": "Producers make more goods when prices are high."
+          }
+        },
+        {
+          "n": 43,
+          "stem": "What do business firms look at when they make decisions about prices and production?",
+          "options": {
+            "A": "The equilibrium point.",
+            "B": "The demand curve.",
+            "C": "The supply curve.",
+            "D": "All of the above."
+          }
+        },
+        {
+          "n": 44,
+          "stem": "Why will consumers and producers agree on the equilibrium price?",
+          "options": {
+            "A": "It is the only price for the goods.",
+            "B": "It will help them both equally.",
+            "C": "All of the goods will be sold.",
+            "D": "It is the lowest price."
+          }
+        },
+        {
+          "n": 45,
+          "stem": "When will producers have a surplus of goods?",
+          "options": {
+            "A": "When supply equals demand.",
+            "B": "When they sell all of their goods.",
+            "C": "When there is more demand than supply.",
+            "D": "When there is more supply than demand."
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "r3",
+      "sheetId": "sd-r3",
+      "title": "阅读理解",
+      "topic": "货币的用途",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Task 3",
+      "passages": [
+        {
+          "en": "Money is used for buying or selling goods, for measuring value and for storing wealth. Almost every society now has a money economy based on coins and bills of one kind or another. However, this has not always been true. In primitive societies a system of barter was used. Barter was a system of direct exchange of goods. Somebody could exchange a sheep, for example, for anything in the market place that he or she considered to be of equal value. Barter, however, was a very unsatisfactory system because people's precise needs were seldom met. People needed a more practical system of exchange, and various money systems developed based on goods that the members of society recognized as having value. Cattle, grain, teeth, shells, feathers, salt, elephant tusks, and tobacco had all been used. Precious metals gradually took over because, when made into coins, they were portable, durable, recognizable, and divisible into larger and smaller units of value.",
+          "spans": []
+        },
+        {
+          "en": "A coin is a piece of metal, usually disc-shaped, which bears words, designs or numbers showing its value. Until the eighteenth and nineteenth centuries, coins were given monetary worth based on the exact amount of metal contained in them, but most modern coins are based on face value —the value that the governments choose to give them, which doesn't show the actual metal content. Coins have been made of gold, silver, copper, aluminum(铝) , nickel (镍) , lead, zinc(锌) , plastic and in China even from tea leaves. Most governments now issue paper money in the form of bills, which are really\"promise to pay\". Paper money is obviously easier to handle and much more convenient in the modern world. Checks and credit cards are being used increasingly, and it is possible to imagine a world where \"money\" in the form of coins and paper currency will no longer be used. Even today, in the United States, many places, especially filling stations will not accept cash at night for security reasons.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 46,
+          "stem": "Barter here means ________.",
+          "options": {
+            "A": "exchanging goods for goods",
+            "B": "exchanging money for goods",
+            "C": "exchanging goods for money",
+            "D": "exchangingsheep for anything in the market"
+          }
+        },
+        {
+          "n": 47,
+          "stem": "Why were precious metals gradually used for making coins?",
+          "options": {
+            "A": "Because they were durable and portable.",
+            "B": "Because they were recognizable.",
+            "C": "Because they were divisible.",
+            "D": "All of the above."
+          }
+        },
+        {
+          "n": 48,
+          "stem": "Coins were given value according to the exact amount of metals contained in them ________.",
+          "options": {
+            "A": "between the eighteenth and nineteenth centuries",
+            "B": "after the eighteenth and nineteenth centuries",
+            "C": "during the eighteenth and nineteenth centuries",
+            "D": "before the eighteenth and nineteenth centuries"
+          }
+        },
+        {
+          "n": 49,
+          "stem": "Promises to pay means ________.",
+          "options": {
+            "A": "opportunities to pay",
+            "B": "necessities to pay",
+            "C": "obligations to pay",
+            "D": "possibilities to pay"
+          }
+        },
+        {
+          "n": 50,
+          "stem": "A world without any money in the form of coins and paper is ________.",
+          "options": {
+            "A": "suitable",
+            "B": "possible",
+            "C": "avoidable",
+            "D": "necessary"
+          }
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "short",
+      "sheetId": "sd-short",
+      "title": "简答题",
+      "heading": "Part III Reading Comprehension    (1) (30 points, 2 points each)\nDirections: This part is to test your reading ability. There are 3 tasks for you to fulfill. You should read the materials carefully and do the tasks as you are instructed.",
+      "subheading": "Reading Comprehension (2) (5 points, 1 points each)\nTask 4",
+      "passages": [
+        {
+          "en": "Sam and Joe were astronauts. There was once a very dangerous trip and the more experienced astronauts knew there was only a small chance of coming back alive. Sam and Joe, however, thought it would be exciting though a little dangerous. \"We are the best men for the job,\" they said to the boss. \"There may be problems, but we can find the answers.\"\"They are the last people I'd trust,\" thought the boss. \" But all the other astronauts have refused to go. \"",
+          "spans": []
+        },
+        {
+          "en": "Once they were in space, Joe had to go outside to make some repairs. When the repairs were done, he tried to get back inside the spaceship. But the door was locked. He knocked but there was no answer. He knocked again, louder this time, and again, no answer came. Then he hit the door as he could and finally a voice said, \"Who' s there?\"\"It's me. Who else could it be?\" shouted Joe. Sam let him in all right but you can imagine that Joe never asked to go on a trip with Sam again.",
+          "spans": []
+        }
+      ],
+      "questions": [
+        {
+          "n": 51,
+          "stem": "Why were most of the astronauts unwilling to go on the trip?\nThey thought they __________________________________."
+        },
+        {
+          "n": 52,
+          "stem": "Why were Sam and Joe chosen?\nThey were the only men who _________________________."
+        },
+        {
+          "n": 53,
+          "stem": "What did the two astronauts think the trip would be like?\n_________________________________________________."
+        },
+        {
+          "n": 54,
+          "stem": "Joe didn't want to work with Sam again. What's the reason?\nSam was possibly ___________________________________."
+        },
+        {
+          "n": 55,
+          "stem": "What does this story show us?\n________________________________ of the astronauts' life."
+        }
+      ],
+      "directions": "Directions: In this task, there is a passage with 5 questions (51 through 55). Read the passage carefully. Then answer the questions in the fewest possible words. The answer should be written after corresponding numbers on the Answer Sheet."
+    },
+    {
+      "id": "e2c",
+      "sheetId": "sd-e2c",
+      "title": "英译汉",
+      "heading": "Part IV Translation    (20 points, 2 points each)\nDirections: The translation should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section A Translate the following English into Chinese. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 56,
+          "stem": "The words and phrases given in this dictionary are those that are likely to be needed by every person."
+        },
+        {
+          "n": 57,
+          "stem": "The people there will pay two or three times as much as they used to pay for a house."
+        },
+        {
+          "n": 58,
+          "stem": "As far as an Advertising and Sales Manager is concerned, excellent oral English is also a necessary requirement."
+        },
+        {
+          "n": 59,
+          "stem": "It is reported that so far, foreign insurance companies have made their way into 19 cities in China."
+        },
+        {
+          "n": 60,
+          "stem": "Air moves from places where the pressure is high to places where the pressure is low."
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "c2e",
+      "sheetId": "sd-c2e",
+      "title": "汉译英",
+      "heading": "Part IV Translation    (20 points, 2 points each)\nDirections: The translation should be written after the corresponding numbers on the Answer Sheet.",
+      "subheading": "Section B Translate the following Chinese into English. (10 points)",
+      "passages": [],
+      "questions": [
+        {
+          "n": 61,
+          "stem": "是我们的所为和所不为决定着我们的未来。"
+        },
+        {
+          "n": 62,
+          "stem": "他要是知道她的电话，就用不着费那么多事儿了。"
+        },
+        {
+          "n": 63,
+          "stem": "比尔·盖茨是世界上最富裕的人，没有他买不起的东西。"
+        },
+        {
+          "n": 64,
+          "stem": "他会讲法语、德语、西班牙语、更不用说英语了。"
+        },
+        {
+          "n": 65,
+          "stem": "我仍然记得20年前我第一次遇见我的老师的情景。"
+        }
+      ],
+      "directions": ""
+    },
+    {
+      "id": "writing",
+      "sheetId": "sd-write",
+      "title": "写作",
+      "heading": "Part V Writing    (10 points)",
+      "subheading": "",
+      "passages": [],
+      "questions": [],
+      "prompt": [
+        "Directions: This part is to test your ability to do writing. You are required to write a Composition entitled On Internet. Remember to express your ideas clearly in your composition. You should write in on less than 80 words on the Composition Sheet."
+      ]
+    }
+  ],
+  "omission": "原卷中听力标为「略」。"
+}
