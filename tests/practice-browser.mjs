@@ -77,7 +77,14 @@ export async function guestInk(base, context) {
   await page.goto(practiceURL(base,2026,'r1'));
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('.brand-name').textContent(),'浙江省专升本英语历年真题');
-  assert.deepEqual(await page.locator('.mode-nav .type-card-name').allTextContents(),['刷题','历年真题解析','我的单词本']);
+  assert.deepEqual(await page.locator('.mode-nav .type-card-name').allTextContents(),['刷题','历年真题解析','我的单词本','我的']);
+  assert.equal(await page.locator('.topbar #province').count(),0);
+  assert.equal(await page.locator('#profile-settings').isVisible(),false);
+  await page.locator('#profile-toggle').click();
+  await page.locator('#local-records').click();
+  await page.locator('#local-dialog[open] #legacy-wordbook-export').waitFor();
+  await page.locator('[data-close=local-dialog]').click();
+  await page.locator('#profile-toggle').click();
   assert.equal(await page.locator('#year option').count(),14);
   const directory = page.locator('#type-nav');
   const colors = () => directory.locator('[data-type]').evaluateAll(rows =>
@@ -126,6 +133,7 @@ export async function guestInk(base, context) {
   assert.ok(await lines(page).first().isHidden());
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'B');
   async function switchToReading(region){
+    await page.locator('#profile-toggle').click();
     await page.selectOption('#province',region);
     await page.locator('#practice-setup').waitFor();
     assert.equal(await page.locator('#exam-paper').count(),0);
@@ -133,7 +141,7 @@ export async function guestInk(base, context) {
     await page.locator('#practice-start').click();
     await page.locator('#ink-open').waitFor();
     await page.locator('#practice-size').click();
-    await page.locator('#province').waitFor();
+    await page.locator('#profile-toggle').waitFor();
   }
   await switchToReading('henan');
   await page.locator('.exam-passage [data-word=Trees]').first().waitFor();

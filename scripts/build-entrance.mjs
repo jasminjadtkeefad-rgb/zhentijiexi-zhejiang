@@ -7,7 +7,7 @@ export async function buildEntrance(output,versions){
   const original=await source('../index.html');
   const body=original.split('<body>')[1].split('<noscript>')[0].replace('<!-- OPTIONS -->',choices());
   const styles=await Promise.all(Array.from(original.matchAll(/<link rel="stylesheet" href="([^"]+)"/g),m=>source('../'+m[1])));
-  const globals=await Promise.all(['icons','account','learning'].map(f=>source('../'+f+'.js')));
+  const globals=await Promise.all(['icons','account','legacy-wordbook','learning'].map(f=>source('../'+f+'.js')));
   // Same-origin external scripts work with the existing strict CSP. No inline event handlers.
   const beacon=original.match(/<script type='module' src='https:\/\/static\.cloudflareinsights\.com[^>]*><\/script>/)?.[0];
   const study=[

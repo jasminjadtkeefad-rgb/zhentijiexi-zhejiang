@@ -27,6 +27,11 @@ const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
 let mode='analysis', practice;
 let collapsed=false,drawer=false,readingMenu=false,showLabels=false;
+const profileSettings=$('#profile-settings');
+function setProfile(open){
+  profileSettings.hidden=!open;
+  $('#profile-toggle').setAttribute('aria-expanded',String(open));
+}
 function restoreSettings(prefs){
   collapsed=prefs.sidebar==='collapsed';
   showLabels=prefs.pos==='on';
@@ -38,20 +43,27 @@ function restoreSettings(prefs){
 document.addEventListener('settings-render',e=>restoreSettings(e.detail));
 restoreSettings(Learning.values());
 function sidebar() {
-  document.body.classList.toggle('sidebar-collapsed',!mobile.matches&&collapsed);
+  if(mobile.matches&&!drawer)setProfile(false);
+  // The profile can temporarily expand the icon rail without writing a new preference.
+  const compact=!mobile.matches&&collapsed&&profileSettings.hidden;
+  const expanded=mobile.matches?drawer:!compact;
+  document.body.classList.toggle('sidebar-collapsed',compact);
   document.body.classList.toggle('sidebar-open',mobile.matches&&drawer);
-  const expanded=mobile.matches?drawer:!collapsed;
   $('#sidebar-toggle').setAttribute('aria-expanded',String(expanded));
   $('#sidebar-toggle').setAttribute('aria-label',expanded?'收起侧栏':'展开侧栏');
   $('#sidebar-toggle').title=expanded?'收起侧栏':'展开侧栏';
   $('#sidebar-toggle').innerHTML=icon(expanded?'sidebarClose':'sidebarOpen');
   $('#sidebar-backdrop').hidden=!(mobile.matches&&drawer);
   $('#study-sidebar').inert=mobile.matches&&!drawer;
-  $('#sidebar-year-shortcut').hidden=mobile.matches||!collapsed;
+  $('#sidebar-year-shortcut').hidden=!compact;
 }
 function toggleSidebar(){
   if(mobile.matches)drawer=!drawer;
-  else {collapsed=!collapsed;Learning.set('sidebar',collapsed?'collapsed':'expanded')}
+  else if(!collapsed || profileSettings.hidden){
+    collapsed=!collapsed;
+    Learning.set('sidebar',collapsed?'collapsed':'expanded');
+  }
+  setProfile(false);
   sidebar();
   if(mobile.matches&&drawer)$('#year').focus();
 }
@@ -108,6 +120,7 @@ function displayProvince(region){
 }
 async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province,types=[]}={}){
   const stamp=++generation;
+  if(!profileSettings.hidden){setProfile(false);sidebar()}
   cancelLesson();
   rememberRegion(region);
   unit=null;
@@ -508,6 +521,13 @@ document.addEventListener('click',e=>{
   if(b.id==='dict-close'){$('#dictionary-dialog').close();return}
   if(b.id==='sidebar-toggle'||b.id==='sidebar-year-shortcut'){toggleSidebar();return}
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
+  if(b.id==='profile-toggle'){
+    setProfile(profileSettings.hidden);
+    sidebar();
+    if(!profileSettings.hidden)profileSettings.scrollIntoView({block:'nearest',behavior:'instant'});
+    return;
+  }
+  if(b.id==='local-records'){$('#local-dialog').showModal();return}
   if(!catalog)return;
   if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'setup'});return}
   if(b.id==='practice-reselect'){navigate(null,'r1',{view:'setup'});return}
@@ -521,6 +541,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.type){
     const id=b.dataset.type;
     if(id==='reading'){
+      setProfile(false);
       if(collapsed&&!mobile.matches)toggleSidebar();
       if(mode==='analysis' || typeOf(unitId)==='reading'){readingMenu=!readingMenu;nav()}
       else{readingMenu=true;navigate(year,$('#reading-menu [data-unit]').dataset.unit,{keepDrawer:mobile.matches,types:selectedTypes})}
@@ -543,13 +564,23 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{
   if(e.target.id==='province'){
     const region=e.target.value;
+    setProfile(false);
+    if(drawer)closeDrawer();
+    else {sidebar();$('#profile-toggle').focus({preventScroll:true})}
     navigate(null,'r1',{region,view:mode==='analysis'||mode==='browse'?'browse':'setup'});
   }
   if(e.target.id==='practice-jump')navigate(year,e.target.value,{types:selectedTypes});
   if(e.target.id==='year')navigate(e.target.value,unit?.kind||unitId,{keepDrawer:true});
   if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);Learning.set('pos',showLabels?'on':'off')}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape'||document.querySelector('dialog[open]'))return;
+  if(!profileSettings.hidden){
+    setProfile(false);
+    sidebar();
+    $('#profile-toggle').focus({preventScroll:true});
+  }else if(drawer)closeDrawer();
+});
 window.addEventListener('popstate',()=>{
   const [y,id,view,region,types]=currentURL();
   if(catalog && region===province && y===year && id===unitId && view===mode)jump(location.hash.slice(1)||'main',false);

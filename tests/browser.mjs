@@ -165,6 +165,7 @@ async function verifySharedBook(first,second,word) {
     ['jiangsu','art','His paintings have been __________ in art galleries all over the world.']
   ];
   for (const [province,token] of sources) {
+    await a.locator('#profile-toggle').click();
     await a.selectOption('#province',province);
     await a.locator('#practice-setup').waitFor();
     const firstReading=a.locator('[data-passage=r1]');
