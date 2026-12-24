@@ -67,6 +67,20 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .original-prompt {padding:0 28px 23px;font:18px/1.8 Georgia,"Microsoft YaHei",serif}
 .original-prompt p+p {margin-top:7px}.original-prompt figure {margin:15px 0}
 #year option {color:#1d1d1f}
+.dict-cover {border-top:1px solid var(--line);padding-top:18px;margin-top:20px}
+.dict-reveal {
+  display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+  min-height:56px;padding:10px 14px;border-radius:12px;background:#f0f5fc;
+  color:#155aa9;font-size:var(--size-nav);font-weight:var(--semibold);white-space:nowrap
+}
+.dict-reveal svg {width:19px;height:19px}
+.dict-reveal::before,.dict-reveal::after {
+  content:"";flex:1;max-width:86px;margin-inline:6px;height:12px;border-radius:6px;
+  background:repeating-linear-gradient(90deg,#b9c9df 0 9px,transparent 9px 13px);
+  filter:blur(3px);pointer-events:none
+}
+.dict-reveal:hover {background:#e6effd}
+.dict-reveal:active {background:#dceaff}
 .dict-fallback,.pronun-note {font-size:14px;line-height:1.8;color:#636369}
 /* The marker sits behind the text so the grammar colours still identify parts of speech. */
 [data-mark="yellow"] {--highlight:#ffe597;--swatch:#ffd052;--ring:#bd810e}

@@ -306,13 +306,13 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     const result=await lessonFor(region,catalog,year,id);
     if(stamp!==generation)return;
     unit=result;sentences=unit.passages.flatMap(p=>p.sentences||[]);questions=new Map((unit.questions||[]).map(q=>[q.n,q]));
-    wordSources=[];
+    wordSources=[...sentences];
     if(solving){
       if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+(target.edition?' · '+target.edition:'');
-      practice=createPractice({year, unit, sections, lookupText:booklet ? words : null});
+      practice=createPractice({year, unit, sections, lookupText:booklet ? words : practiceWords});
     }else if(booklet)renderOriginal();
     else render();
-    if(!solving || booklet)Dictionary.paintMarks($('#lesson-content'),[province,year,id],mode);
+    Dictionary.paintMarks($('#lesson-content'),[province,year,id],mode);
     if(resume){
       if(anchor)highlightSection(document.getElementById(anchor.replace(/^#/,'')));
       $$('#lesson-content details').forEach((el,i)=>{el.open=resume.expanded.includes(i);if(el.open)revealRow(el)});
@@ -340,12 +340,26 @@ function withPunctuation(token, gap) {
   if (!tail) return token + E(gap);
   return '<span class="word-tail">' + token + E(tail[0]) + '</span>' + E(gap.slice(tail[0].length));
 }
-function words(text,tokens=null,sid=-1,low=0,high=text.length){
-  const rows=tokens||unit.lex?.[text]||[...text.matchAll(fallbackWords)].map(m=>{
+function textTokens(text){
+  return unit.lex?.[text]||[...text.matchAll(fallbackWords)].map(m=>{
     const key=m[0].toLowerCase();
     const lemma=unit.lemmas && Object.hasOwn(unit.lemmas,key) ? unit.lemmas[key] : m[0];
     return [m.index,m.index+m[0].length,'',lemma];
   });
+}
+// Zhejiang ink uses one anchor per non-whitespace run, including punctuation.
+// Put the lookup buttons inside those same anchors, retaining sentence offsets.
+function practiceWords(text,tokens=null,sid=-1,low=0,high=text.length,passage){
+  const rows=passage?.sentences?.length ? paragraphTokens(passage) : tokens||textTokens(text);
+  let next=0;
+  return text.slice(low,high).replace(/\S+/g,(run,offset)=>{
+    const start=low+offset,end=start+run.length,first=next;
+    while(next<rows.length && rows[next][0]<end)next++;
+    return '<span data-pin>'+words(text,rows.slice(first,next),sid,start,end)+'</span>';
+  });
+}
+function words(text,tokens=null,sid=-1,low=0,high=text.length){
+  const rows=tokens||textTokens(text);
   let cursor=low,out='',previous='';
   const original=sentences[sid];
   const gs=(original?.en===text?original.gloss:null)||unit.lexGloss?.[text]||{};
@@ -373,12 +387,17 @@ function fillButton(n,letterOnly=false){
   let label=letterOnly?(q.a?[q.a,...(q.alternative||[])].join(' / '):'见解析'):answerLabel(q);
   return '<button type="button" class="'+cls+'" data-answer="'+n+'" aria-label="第 '+n+' 题，'+E(label)+'，查看解析">'+(letterOnly?'<span class="comprehension-answer-letter">'+E(label)+'</span>':E(label))+'</button>';
 }
-function paragraph(p){
-  let rows=[],cursor=0,out='';
+function paragraphTokens(p){
+  const rows=[];
   for(const s of p.sentences){
     const ix=sentences.indexOf(s);
     for(const t of s.tokens)rows.push([t[0]+s.offset,t[1]+s.offset,t[2],t[3],t[4],ix,s.gloss?.[t[0]]||'',t[0]]);
   }
+  return rows;
+}
+function paragraph(p){
+  const rows=paragraphTokens(p);
+  let cursor=0,out='';
   const marks=p.spans.map(([a,b,n])=>({a,b,n,kind:'blank'}));
   if(unitId==='e2c'){
     for(const [a,b,n] of p.targets||[])marks.push({a,b,n,kind:'target'})
@@ -540,7 +559,6 @@ function renderOriginal(){
     (unit.options?'<div class="comprehension-options">'+options(unit.options)+'</div>':'')+list+'</section>';
 }
 function render(){
-  wordSources = [...sentences];
   let content='',items=[];
   if(unitId==='writing'){
     items=[['passage','写作题目'],['model','参考范文'],['plan','写作思路'],['sentences','逐句分析']];content=writing();
@@ -620,7 +638,7 @@ function openWord(button) {
     source = answer && wordSources[Number(answer.dataset.sid)];
     if (answer) offset = Number(answer.dataset.offset);
   }
-  Dictionary.open(button, source, offset);
+  Dictionary.open(button, source, offset, {covered:mode==='practice'});
 }
 function closeDrawer(){drawer=false;sidebar();$('#sidebar-toggle').focus({preventScroll:true})}
 document.addEventListener('wordbook-import-needed',()=>navigate(year,unitId,{view:'wordbook',bookTab:'plan'}));

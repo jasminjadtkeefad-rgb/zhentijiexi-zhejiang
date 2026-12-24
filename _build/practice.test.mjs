@@ -625,6 +625,76 @@ test('Marking a word in an answer dialog affects only this question and location
   assert.equal(await word.getAttribute('data-mark'),'yellow');
 });
 
+for (const mobile of [false,true]) test('Practice covers each lookup until revealed on '+(mobile?'touch':'desktop'),async t=>{
+  const page=await open(t,mobile);
+  const press=selector=>mobile?page.tap(selector):page.click(selector);
+  await press('[data-passage=r1]');
+  await press('#practice-start');
+  const word='.exam-passage [data-word=behavior]';
+  const reveal='#dict-content .dict-reveal';
+  const definition='#dict-content .dict-sense';
+  await press(word);
+  await page.waitForSelector('#dict-content .phonetic-ipa');
+  assert.equal(await page.locator(definition).count(),0);
+  assert.doesNotMatch(await page.innerText('#dict-content'),/行为|举止/);
+  assert.equal(await page.locator('#dict-content .audio-button').count(),2);
+  await press('#word-marks [data-mark=blue]');
+  await press('#wordbook-save');
+  await page.waitForSelector('#wordbook-save[aria-pressed=true]');
+  assert.equal(await page.locator(definition).count(),0);
+  if(mobile)await page.tap(reveal,{position:{x:12,y:20}});
+  else await page.locator(reveal).press('Enter');
+  await page.waitForSelector(definition);
+  assert.match(await page.innerText('#dict-content'),/行为/);
+  await press('#dict-close');
+  await press(word);
+  await page.waitForSelector(reveal);
+  assert.equal(await page.locator(definition).count(),0);
+  await press('#dict-close');
+  await press('.exam-passage [data-word=Jane]');
+  await page.waitForSelector(reveal);
+  assert.doesNotMatch(await page.innerText('#dict-content'),/简（人名）/);
+  await press(reveal);
+  assert.match(await page.innerText('#dict-content'),/简（人名）/);
+  await press('#dict-close');
+  await press('.exam-choices [data-pick="1"][data-value=B]');
+  assert.equal(await page.isVisible('#dictionary-dialog'),false);
+  await page.waitForSelector('[data-pick="1"][data-value=B][aria-pressed=true]');
+  await page.goto(base+'?year=2026&unit=r1');
+  await press('#passage [data-word=behavior][data-mark=blue]');
+  await page.waitForSelector(definition);
+  assert.equal(await page.locator(reveal).count(),0);
+  await press('#dict-close');
+  await page.goto(base+'wordbook.html');
+  await press('[data-book-view=plan]');
+  await press('[data-review-word=behavior]');
+  await page.waitForSelector(definition);
+  assert.equal(await page.locator(reveal).count(),0);
+  assert.match(await page.innerText('#dict-content .study-sentence'),/animal behavior/);
+});
+
+test('A tap during a delayed dictionary request reveals only that opening',async t=>{
+  const page=await open(t,false);
+  await page.click('[data-passage=r1]');
+  await page.click('#practice-start');
+  let release;
+  const slow=new Promise(resolve=>{release=resolve});
+  t.after(release);
+  await page.route('**/lexicon/*.json',async route=>{await slow;await route.fallback()});
+  await page.click('.exam-passage [data-word=behavior]');
+  await page.click('.dict-reveal');
+  assert.equal(await page.locator('.dict-reveal').count(),0);
+  release();
+  await page.waitForSelector('#dict-content .phonetic-ipa');
+  assert.match(await page.innerText('#dict-content'),/行为/);
+  await page.click('#dict-close');
+  await page.click('.exam-passage [data-word=behavior]');
+  await page.waitForSelector('#dict-content .phonetic-ipa');
+  assert.equal(await page.locator('#dict-content .dict-sense').count(),0);
+  await page.click('.dict-reveal');
+  assert.match(await page.innerText('#dict-content'),/行为/);
+});
+
 test('Touch marks stay on the same occurrence across practice and original text', async t => {
   const page = await open(t,true);
   const lesson = base+'?year=2026&province=henan&unit=r1';
@@ -632,6 +702,10 @@ test('Touch marks stay on the same occurrence across practice and original text'
   await page.tap('#practice-start');
   const word = page.locator('.exam-passage .word[data-word=the]').nth(2);
   await word.tap();
+  await page.waitForSelector('#dict-content .dict-reveal');
+  assert.equal(await page.locator('#dict-content .dict-sense').count(),0);
+  await page.tap('#dict-content .dict-reveal');
+  await page.waitForSelector('#dict-content .dict-sense');
   await page.tap('#word-marks [data-mark=blue]');
   await page.tap('#dict-close');
   assert.equal(await word.getAttribute('data-mark'),'blue');

@@ -49,7 +49,14 @@ export function createWordMarks(normalize) {
       for (const button of words) {
         const paragraph = button.closest('.exam-passage > p');
         let slot;
-        if (paragraph) {
+        if (lesson[0]==='zhejiang' && view==='practice' &&
+            button.closest('.exam-passage, .paper-bank .exam-pool')) {
+          // The Zhejiang passage (including its word bank) follows the same
+          // token order as #passage in analysis. Reuse its occurrence keys.
+          const index=counters.get('passage') ?? 0;
+          counters.set('passage',index+1);
+          slot='analysis/passage/'+index;
+        } else if (paragraph) {
           // Booklet passages use the same paragraph and character offsets in
           // practice and original text, even where one view has blanks.
           slot = 'text/' + paragraphs.get(paragraph) + '/' + button.dataset.offset;

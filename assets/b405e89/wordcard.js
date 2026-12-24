@@ -389,13 +389,13 @@ export const Dictionary = (() => {
         sourceSentence.slice(sourceOffset, sourceOffset + label.length).toLowerCase() !== label.toLowerCase()) return {};
     return { sourceSentence, sourceOffset };
   }
-  function open(button,source,offset){
+  function open(button,source,offset,{covered=false}={}){
     const word=norm(button.dataset.word);
     return openEntry({
       word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext:source?.zh || '',
       ...sourceFor(button, source, offset),
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
-    }, {button});
+    }, {button,covered});
   }
   function cachedLookup({word, lemma, pos}) {
     const found=cachedEntry(word);
@@ -435,7 +435,30 @@ export const Dictionary = (() => {
     if (complete && complete!==preview) target.innerHTML=complete;
     else if (!complete && !preview) target.innerHTML='<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
   }
-  async function openEntry(item, { fromBook = false, button } = {}){
+  // One reveal per opening. Cache hits and late dictionary results share this
+  // panel, so a definition never enters the page before the learner asks for it.
+  function cardDefinition(covered) {
+    const panel=document.createElement('div');
+    panel.setAttribute('aria-live','polite');
+    let latest='';
+    function update(senses,missing){
+      latest=senses;
+      if(covered && (senses || !missing))return;
+      panel.className=senses?'dict-senses':'dict-fallback';
+      if(senses)panel.innerHTML=senses;
+      else panel.textContent=missing || '正在加载词典…';
+    }
+    if(covered){
+      panel.className='dict-cover';
+      panel.innerHTML='<button type="button" class="dict-reveal">'+icon('eye')+'查看释义</button>';
+      panel.firstElementChild.addEventListener('click',()=>{
+        covered=false;
+        update(latest);
+      },{once:true});
+    }
+    return {panel,update};
+  }
+  async function openEntry(item, { fromBook = false, covered = false, button } = {}){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
@@ -446,8 +469,10 @@ export const Dictionary = (() => {
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
     const immediate=quickSenses(item);
     const content=$('#dict-content');
-    content.innerHTML=heading+(immediate?'<div class="dict-senses">'+immediate+'</div>':'')+
-      (immediate?'':'<p class="dict-fallback" role="status">正在加载词典…</p>');
+    const definition=cardDefinition(covered);
+    definition.update(immediate);
+    content.innerHTML=heading;
+    content.append(definition.panel);
     const example=fromBook ? document.createElement('div') : null;
     if(example){
       example.className='word-example';
@@ -460,8 +485,7 @@ export const Dictionary = (() => {
     const { e, b } = await lookup(item,{onHeadword(){
       if (immediate || stamp!==generation || !card.open) return;
       const senses=quickSenses(item);
-      const loading=$('.dict-fallback',content);
-      if (senses && loading) loading.outerHTML='<div class="dict-senses">'+senses+'</div>';
+      if(senses)definition.update(senses);
     }});
     if(stamp!==generation || !card.open)return;
     const exact=Boolean(e.uk||e.us||e.phone),pron=exact?e:(e.basePronunciation||b);
@@ -469,8 +493,8 @@ export const Dictionary = (() => {
     const spoken=exact?label:(pron.word||lemma);
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
     const senses=renderSenses(e,b,word,pos,zhContext,gloss);
-    content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
-    if(example)content.append(example);
+    if(sound)definition.panel.insertAdjacentHTML('beforebegin',sound);
+    definition.update(senses,pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。');
   }
   let player;
   document.addEventListener('click',event=>{
