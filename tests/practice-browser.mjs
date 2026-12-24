@@ -99,6 +99,16 @@ export async function guestInk(base, context) {
   await page.locator('#exam-paper.paper-r2').waitFor();
   await directory.locator('[data-unit=r1]').click();
   await page.locator('#exam-paper.paper-r1').waitFor();
+  const lookup=page.locator('.exam-passage [data-word=behavior]').first();
+  await lookup.click();
+  await page.locator('#dict-content .phonetic-ipa').first().waitFor();
+  assert.equal(await page.locator('#dict-content .dict-sense').count(),0);
+  await page.locator('#dict-content .dict-reveal').click();
+  await page.locator('#dict-content .dict-sense').first().waitFor();
+  await page.locator('#dict-close').click();
+  await lookup.click();
+  await page.locator('#dict-content .dict-reveal').waitFor();
+  await page.locator('#dict-close').click();
   assert.equal(await page.locator('#ink-panel').isVisible(),false);
   await page.getByRole('button',{name:'笔迹', exact:true}).click();
   const word = page.locator('.exam-passage [data-pin]').nth(12);

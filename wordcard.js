@@ -392,13 +392,13 @@ export const Dictionary = (() => {
         sourceSentence.slice(sourceOffset, sourceOffset + label.length).toLowerCase() !== label.toLowerCase()) return {};
     return { sourceSentence, sourceOffset };
   }
-  function open(button,source,offset){
+  function open(button,source,offset,{covered=false}={}){
     const word=norm(button.dataset.word);
     return openEntry({
       word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext:source?.zh || '',
       ...sourceFor(button, source, offset),
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
-    });
+    }, {covered});
   }
   async function lookup({word, lemma, pos}) {
     const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
@@ -413,7 +413,30 @@ export const Dictionary = (() => {
     return renderSenses(e, b, word, pos, zhContext, gloss) ||
       '<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
   }
-  async function openEntry(item, { fromBook = false } = {}){
+  // One reveal per opening. Cache hits and late dictionary results share this
+  // panel, so a definition never enters the page before the learner asks for it.
+  function cardDefinition(covered) {
+    const panel=document.createElement('div');
+    panel.setAttribute('aria-live','polite');
+    let latest='';
+    function update(senses,missing){
+      latest=senses;
+      if(covered && (senses || !missing))return;
+      panel.className=senses?'dict-senses':'dict-fallback';
+      if(senses)panel.innerHTML=senses;
+      else panel.textContent=missing || '正在加载词典…';
+    }
+    if(covered){
+      panel.className='dict-cover';
+      panel.innerHTML='<button type="button" class="dict-reveal">'+icon('eye')+'查看释义</button>';
+      panel.firstElementChild.addEventListener('click',()=>{
+        covered=false;
+        update(latest);
+      },{once:true});
+    }
+    return {panel,update};
+  }
+  async function openEntry(item, { fromBook = false, covered = false } = {}){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
@@ -424,8 +447,10 @@ export const Dictionary = (() => {
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
     const immediate=renderSenses(null,null,word,pos,zhContext,gloss);
     const content=$('#dict-content');
-    content.innerHTML=heading+(immediate?'<div class="dict-senses">'+immediate+'</div>':'')+
-      '<p class="dict-fallback" role="status">正在加载词典…</p>';
+    const definition=cardDefinition(covered);
+    definition.update(immediate);
+    content.innerHTML=heading;
+    content.append(definition.panel);
     $('#youdao-link').href='https://dict.youdao.com/result?word='+encodeURIComponent(word)+'&lang=en';
     if(!card.open)card.showModal();
     card.scrollTop=0;
@@ -436,7 +461,8 @@ export const Dictionary = (() => {
     const spoken=exact?label:(pron.word||lemma);
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
     const senses=renderSenses(e,b,word,pos,zhContext,gloss);
-    content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
+    if(sound)definition.panel.insertAdjacentHTML('beforebegin',sound);
+    definition.update(senses,pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。');
     if(fromBook){
       const example=document.createElement('div');
       example.className='word-example';

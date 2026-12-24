@@ -41,7 +41,7 @@ function article(unit, lookupText, original=false) {
     if (part) underlined.add(part[1]);
   }
   return '<div class="exam-passage" lang="en">' + unit.passages.map(p => {
-    const fragment=(start,end)=>lookupText ? lookupText(p.en,null,-1,start,end) : pinned(p.en.slice(start,end));
+    const fragment=(start,end)=>lookupText ? lookupText(p.en,null,-1,start,end,p) : pinned(p.en.slice(start,end));
     const marks = original ? [] : p.spans.map(([start,end,n]) => ({start,end,n,blank:true}));
     for (const [start,end,n] of p.targets || []) marks.push({start,end,n});
     for (const word of underlined) {
@@ -57,15 +57,16 @@ function article(unit, lookupText, original=false) {
         '<u>' + fragment(m.start,m.end) + '</u>';
       cursor = m.end;
     }
-    return (lookupText?'<p data-pin>':'<p>') + html + fragment(cursor,p.en.length) + '</p>';
+    return (unit.sheetId || original ? '<p data-pin>' : '<p>') + html + fragment(cursor,p.en.length) + '</p>';
   }).join('') + '</div>';
 }
 function prompt(unit, text) {
   const figure = unit.figure ? '<figure><img data-pin class="source-figure" src="' + E(unit.figure.src) +
     '" alt="' + E(unit.figure.alt) + '"></figure>' : '';
+  const cell = unit.sheetId ? pinned : text;
   const table = unit.table ? '<figure><table class="source-table"><thead><tr>' +
-    unit.table.headers.map(t => '<th>' + pinned(t) + '</th>').join('') + '</tr></thead><tbody>' +
-    unit.table.rows.map(row => '<tr>' + row.map(t => '<td>' + pinned(t) + '</td>').join('') + '</tr>').join('') +
+    unit.table.headers.map(t => '<th>' + cell(t) + '</th>').join('') + '</tr></thead><tbody>' +
+    unit.table.rows.map(row => '<tr>' + row.map(t => '<td>' + cell(t) + '</td>').join('') + '</tr>').join('') +
     '</tbody></table></figure>' : '';
   return unit.prompt.map((t,i) => '<p>' + text(t) + '</p>' + (!i ? figure + table : '')).join('');
 }

@@ -175,6 +175,10 @@ async function verifySharedBook(first,second,word) {
     await a.locator('#ink-open').waitFor();
     await a.locator('#practice-size').click();
     await a.locator('#exam-paper [data-word='+token+']').first().click();
+    const reveal=a.locator('#dict-content .dict-reveal');
+    await reveal.waitFor();
+    assert.equal(await a.locator('#dict-content .dict-sense').count(),0);
+    await reveal.click();
     await a.locator('#dict-content .dict-sense').first().waitFor();
     await a.locator('#wordbook-save').click();
     await a.getByText('已同步到云端。').waitFor();
