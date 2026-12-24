@@ -80,6 +80,20 @@ h1, h2, h3, h4, .card-heading h2, .section-heading h2 {
   .topbar-inner {padding-inline: 4px}
 }
 
+/* Leave text-align-last at auto so final lines stay natural and inline answers stay centered. */
+.article, .exam-passage, .original-prompt, .essay-letter, .writing-prompt-body > p,
+.exam-direction, .paper-instructions > p, .exam-stem, .q-stem, .question-modal-stem,
+.comprehension-question-heading h3, .choice-option > span:last-child,
+.exam-choices button > span, .exam-pool > div > span, .matching-row,
+.sentence-line, .sentence-preview, .study-sentence, .example-translation,
+.explanation blockquote, .evidence-card blockquote, .full-answer, .answer-readback-translation,
+:is(.translation, .grammar-content, .answer-content, .explanation, .reason-list,
+    .answer-steps, .reasoning-section, .option-reasoning, .plan-card, .evidence-card,
+    .reading-paragraph, .pair-english, .pair-chinese, .analysis-source, .answer-readback,
+    .chinese-original, .writing-task-grid, .writing-paragraph-plan, .dict-context) p {
+  text-align: justify;
+}
+
 /* Shared exam text. Spacing leaves paragraphs, inline answers and ink anchors intact. */
 .article, .exam-passage, .reading-paragraph > p, .essay-letter, .explanation blockquote,
 .pair-english > p, .writing-sentence-body .pair-english > p, .analysis-source > p,

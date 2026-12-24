@@ -153,6 +153,7 @@ export async function guestInk(base, context) {
     await page.locator('#ink-open').waitFor();
     assert.equal(await page.locator('html').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(245, 245, 247)');
     assert.ok(await page.locator('#exam-paper').isVisible());
+    assert.equal(await page.locator('.exam-passage p').first().evaluate(el=>getComputedStyle(el).textAlign),'justify');
     assert.ok(await page.locator('#practice-size').isVisible());
     assert.equal((await page.locator('#practice-bar').boundingBox()).height,46);
     assert.ok((await page.locator('#practice-size').boundingBox()).height>=44);
